@@ -1,19 +1,19 @@
 {
- "3aGbyBlb32g-20261128-120000.json": [
+ "ZeuTbHVg0Tw-ps91-thumb.json": [
   {
-   "video_id": "3aGbyBlb32g",
+   "video_id": "ZeuTbHVg0Tw",
    "mode": "apply",
-   "time_utc": "2026-11-28T16:53:43",
+   "time_utc": "2026-11-28T19:33:18",
    "changed": [
+    "playlist PLFUwr_G3EjEI",
+    "playlist PLWCACU81qBPE",
     "thumbnail"
    ],
    "skipped": [
     "metadata already matches"
    ],
-   "errors": [
-    "captions: 403 {'error': {'code': 403, 'message': 'Request had insufficient authentication scopes.', 'errors': [{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}], 'stat"
-   ],
-   "live_title": "What Did Jesus Do in Hell for 3 Days? The Bible Answer"
+   "errors": [],
+   "live_title": "Dreading Today? Psalm 91 Prayer Before You Walk Out"
   }
  ]
 }

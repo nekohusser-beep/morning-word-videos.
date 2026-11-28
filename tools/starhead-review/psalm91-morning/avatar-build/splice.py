@@ -3,7 +3,7 @@ import json,subprocess,re,os,sys
 import sherpa_onnx, soundfile as sf, numpy as np
 os.chdir('/home/claude/ps91av')
 B=json.load(open('bnd.json')); MS=B['bnd']['2']; ME=B['bnd']['28']
-MASTER=os.environ.get('MASTER','/home/claude/ps91m/Psalm-91-Before-You-Walk-Out-the-Door.mp4')
+MASTER=os.environ.get('MASTER','/home/claude/ps91m/master_nekovoice.mp4')
 d='/home/claude/vet/models/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8'
 R=sherpa_onnx.OfflineRecognizer.from_transducer(encoder=f'{d}/encoder.int8.onnx',decoder=f'{d}/decoder.int8.onnx',joiner=f'{d}/joiner.int8.onnx',tokens=f'{d}/tokens.txt',model_type='nemo_transducer',num_threads=2)
 OPEN=['o1','o2','o3','o4','o5']; CLOSE=['c1','c2','c3','c4','c5','c6','c7']

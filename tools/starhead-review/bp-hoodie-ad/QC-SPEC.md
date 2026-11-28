@@ -2,6 +2,13 @@
 You are QC. Check cold against this spec. Answer PASS or FAIL with a reason per line (timestamp for every FAIL). You do not rebuild; a FAIL comes back to Claude. Neko gets the file only after your PASS. Nothing is posted until Neko says yes on the exact file.
 TIME: Neko asked for this at 12:52 PM ET today and said hurry. He changed the tee at 2:52 PM and again at 3:30 PM. Please check now.
 
+## ROUND 6 (3:49 PM ET): the clip at 1.5 s was in the review copy only. File to check: ad-review-720p-v5b.mp4
+Your Round 5: hem tag shot passed (tag at the bottom, she points at it, line clean, no click). One fail: at about 1.5 s on "Have a blessed day" the right side clips over the peak limit.
+- Confirmed: in ad-review-720p-v5.mp4 the right channel hits full scale at 1.55 s (35 samples over 0.9). That file re-encoded the audio a second time (AAC 160k) and the encoder overshot there. The 1080p master never had it: its audio peaks at -3.7 dBFS on both channels.
+- Fix: ad-review-720p-v5b.mp4 carries the master's audio stream copied bit for bit (same MD5, 13182c78901bb83c2489cd1406f41e89). No second audio encode. Peak -3.7 dBFS left and right, -14.2 LUFS. Picture is the same as v5.
+- Your note that app captions could cover the hem tag in shot 3 goes to Neko as his call; the end card code is the one people scan.
+Please re-check B across the whole file with care at 0.9-1.7 s, and confirm A, C and D did not move.
+
 ## ROUND 5 (3:41 PM ET): Neko moved the tee code again at 3:30 PM. File to check: ad-review-720p-v5.mp4 (ignore v1 to v4)
 Neko, after seeing the tee pictures: "I said the bottom of the shirt like it was a tag or something not just random on the shirt." So the tee code is now a small 2.5 in QR at the BOTTOM HEM, right side as you look at it, about 3/4 in above the hem stitching. Nothing sits mid-shirt.
 - Shot 3 (6.53-11.53 s) is a new Grok clip from the new still (stills/tee_red_hem_916.jpg). She says "Tees too. The code is right at the bottom." and points down at the hem tag without covering it. On screen at the neckline: TEES TOO (6.67-7.95 s), then QR AT THE BOTTOM (7.95-11.33 s).
@@ -18,7 +25,7 @@ Please check shot 3 fully (A, B, C, D) and confirm shots 1, 2 and the end card d
 - No Scripture is quoted. No prayer requests. No promises.
 
 ## Files (this folder)
-- ad-review-720p-v5.mp4 (review copy; the master is 1080x1920, same cut, same audio), contact.png, proof.md, qr.txt, timing-v5.txt, script.txt, shown.txt, stills/ (the start/end stills; tee_red_hem_916.jpg is the new tee still).
+- ad-review-720p-v5b.mp4 (review copy; the master is 1080x1920, same cut, same audio), contact.png, proof.md, qr.txt, timing-v5.txt, script.txt, shown.txt, stills/ (the start/end stills; tee_red_hem_916.jpg is the new tee still).
 - Raw links: https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./COMMIT/tools/starhead-review/bp-hoodie-ad/<file>
 
 ## Timeline

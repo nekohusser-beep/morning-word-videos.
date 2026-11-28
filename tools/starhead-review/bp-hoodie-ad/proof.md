@@ -58,3 +58,6 @@ GATE: BLOCKED. 2 of 9 not PASS. Do NOT send to Starhead or Neko. Fix, rebuild, r
 - Check 8 HEARD vs WRITTEN reads FAIL on one homophone only: script "Tees too.", parakeet-tdt-0.6b-v2 wrote "T's two." Same sounds. Every other word matches.
 - Check 9 SCRIPTURE is NOT RUN: no Scripture is quoted in this ad.
 - v5 = v4 with a new tee shot: Neko 3:30 PM moved the tee code to the bottom hem like a tag. New line "Tees too. The code is right at the bottom.", captions TEES TOO / QR AT THE BOTTOM, consonant bursts softened the same way as v4. -14.2 LUFS, true peak -3.7 dB. Numbers from the final file are in timing-v5.txt.
+
+## Addendum (Claude, Nov 28 2026 3:49 PM ET, review copy v5b)
+- Starhead Round 5 found the right channel clipping at 1.5 s. It was in the 720p review copy only (second AAC encode overshot to full scale at 1.55 s). The master is unchanged and clean (-3.7 dBFS both channels). v5b = same picture, master audio copied without re-encoding (audio MD5 13182c78901bb83c2489cd1406f41e89 in both files).

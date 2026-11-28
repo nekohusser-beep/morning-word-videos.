@@ -11,7 +11,7 @@ TIME: Neko asked for this at 12:52 PM ET today and said hurry. Please check now.
 
 ## Files (this folder)
 - ad-review-720p.mp4 (review copy; the master is 1080x1920, same cut, same audio), contact.png, proof.md, qr.txt, script.txt, shown.txt, stills/ (the three start/end stills).
-- Raw links: https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./COMMIT/tools/starhead-review/bp-hoodie-ad/<file>
+- Raw links: https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./2ac41782c287cf143239a15e719fc91078d851ef/tools/starhead-review/bp-hoodie-ad/<file>
 
 ## Timeline
 - 0.0-3.2 s man faces camera, says "Have a blessed day." On screen: DEAR PERSON BEHIND ME (0-1.45 s), THIS HOODIE IS FOR YOU (1.45-3.2 s).

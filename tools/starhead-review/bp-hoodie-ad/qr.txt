@@ -1,3 +1,3 @@
-QR decode (zxing-cpp, every frame of the final v4 MP4), target https://www.youtube.com/channel/UCaKI8Xsi-MHu78UnJTY1xpg
+QR decode (zxing-cpp, every frame of the final v5 MP4), target https://www.youtube.com/channel/UCaKI8Xsi-MHu78UnJTY1xpg
 frame runs: [(96, 195), (346, 453)] = hoodie back shot 3.2-6.5 s and end card 11.5-15.1 s
-The small code on the tee front (6.5-11.5 s) is too small in the frame to decode from the video.
+The small code at the tee hem (6.5-11.5 s) is too small in the frame to decode from the video.

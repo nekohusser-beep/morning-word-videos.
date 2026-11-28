@@ -905,9 +905,16 @@ def upload_one(yt, job):
                "defaultLanguage": job.get("language", "en"), "defaultAudioLanguage": job.get("language", "en")}
     when = _publish_time(job)
     meta = {"snippet": snippet, "status": _status(job, when)}
-    src = job["video_url"]
-    req = urllib.request.Request(src, headers={"User-Agent": "yt-push"})
-    data = urllib.request.urlopen(req, timeout=300).read()
+    src = job.get("video_url") or ",".join(job.get("video_parts", []))
+    if job.get("video_parts"):
+        # A video over GitHub's 100 MB file limit, pushed as ordered parts (raw URLs) and joined here.
+        data = b"".join(urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "yt-push"}), timeout=600).read()
+                        for u in job["video_parts"])
+        if job.get("video_sha256") and hashlib.sha256(data).hexdigest() != job["video_sha256"]:
+            return None, "joined parts do not match video_sha256"
+    else:
+        req = urllib.request.Request(src, headers={"User-Agent": "yt-push"})
+        data = urllib.request.urlopen(req, timeout=300).read()
     if len(data) < 100000:
         return None, "video download too small (%d bytes) from %s" % (len(data), src)
     h = {"Authorization": "Bearer " + yt.token, "Content-Type": "application/json; charset=UTF-8",
@@ -935,7 +942,7 @@ def gate_block(job):
     neko_ok is filled in only after Neko has watched that exact file."""
     if PROFILE != "bigskip":
         return ""
-    name = os.path.basename(job.get("video_url", ""))
+    name = os.path.basename(job.get("video_url", "") or (job.get("video_parts") or [""])[0])
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gate", name + ".json")
     if not os.path.exists(p):
         return "no gate record (tools/yt-push/gate/%s.json)" % name

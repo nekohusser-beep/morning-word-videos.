@@ -1,0 +1,2 @@
+QR decode (zxing-cpp, every 3rd frame of the final MP4), target https://www.youtube.com/channel/UCaKI8Xsi-MHu78UnJTY1xpg
+segments (s): [[3.2, 6.5], [11.6, 15.1]]

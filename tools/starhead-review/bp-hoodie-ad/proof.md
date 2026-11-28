@@ -1,5 +1,5 @@
 # PROOF PACK for BlessedPrayers-Hoodie-Tee-Commercial-v3.mp4
-built Nov 28 2026 03:06 PM ET | sha256 0230e58d852e3756... | 14001410 bytes
+built Nov 28 2026 03:08 PM ET | sha256 51fecd7db0b9014f... | 14007666 bytes
 
 | # | Check | Result |
 |---|---|---|
@@ -54,7 +54,8 @@ needs --verse-ref, --verse-file (copied from the live KJV source) and --on-scree
 
 GATE: BLOCKED. 2 of 9 not PASS. Do NOT send to Starhead or Neko. Fix, rebuild, rerun.
 
-## Addendum from the builder (Claude, Nov 28 2026 3:08 PM ET, file v3)
+## Addendum from the builder (Claude, Nov 28 2026 3:14 PM ET, file v3)
 - Check 8 HEARD vs WRITTEN reads FAIL on one homophone only: script "Tees too.", parakeet-tdt-0.6b-v2 wrote "T's two." on the mix and "Tease 2." on the raw clip. Same sounds. Every other word matches.
 - Check 9 SCRIPTURE is NOT RUN: no Scripture is quoted in this ad.
 - v3 = v2 with a new tee shot (Neko 2:52 PM: QR on the bottom right of the tee front, no sleeve code). Timing proof from the final frames is in timing-v3.txt: cuts at frames 96, 196, 346; captions on frames 0-91, 99-190, 200-339, so no caption touches a cut; darkest frame mean 74.4 (no black frame); QR decodes on every frame of 96-195 and 346-453.
+- The end card text block moved up (lowest line now ends near y=1465 of 1920) to clear the Instagram and TikTok buttons, from your Round 2 note.

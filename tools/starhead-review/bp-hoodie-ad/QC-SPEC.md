@@ -2,13 +2,13 @@
 You are QC. Check cold against this spec. Answer PASS or FAIL with a reason per line (timestamp for every FAIL). You do not rebuild; a FAIL comes back to Claude. Neko gets the file only after your PASS. Nothing is posted until Neko says yes on the exact file.
 TIME: Neko asked for this at 12:52 PM ET today and said hurry. He changed the tee at 2:52 PM. Please check now.
 
-## ROUND 3 (3:08 PM ET): Neko changed the tee at 2:52 PM, so the tee shot is new
+## ROUND 3 (3:14 PM ET): Neko changed the tee at 2:52 PM, so the tee shot is new
 Neko: "let's put it at the bottom right front of the shirts the QR code that is. No need to complicate things." The tee no longer has a sleeve code. The code is now on the FRONT, bottom right as you look at the shirt. File to check: ad-review-720p-v3.mp4 (ignore v1 and v2).
-- Shots 1, 2 and the end card are the same picture, voice and timing you checked in Round 2 (hard cut into the end card, captions end 4 to 6 frames before each cut).
+- Shots 1 and 2 are the same picture, voice and timing you passed in Round 2 (captions end 4 to 6 frames before each cut). The end card has the same words and the same hard cut at 11.53 s, but the whole text block moved up so the Etsy line is not under the Instagram and TikTok buttons (your Round 2 note): lowest line now ends near y=1465 of 1920; the code on it is 600 px.
 - Shot 3 (6.53-11.53 s) is a new Grok clip from the new tee still. She says "Tees too. The code is right on the front." and points down at the small code without covering it. On screen: TEES TOO (6.67-8.05 s), QR ON THE FRONT (8.05-11.33 s). These two lines moved up to the neckline so they do not sit on the code.
 - Frame proof: timing-v3.txt. Cuts at frames 96, 196, 346; captions on frames 0-91, 99-190, 200-339.
 - The small code on the tee is about 95 px wide in the frame. It does not decode from the video and is not meant to; the end card code is the one to scan. Say if that reads as a problem.
-Please check shot 3 fully (A, B, C, D) and confirm shots 1, 2 and the end card did not move.
+Please check shot 3 and the end card fully (A, B, C, D) and confirm shots 1 and 2 did not move.
 
 ## What this is
 - A 15.1 s vertical product commercial for the new Blessed Prayers hoodie and tee (Kingdom Impact Shop on Etsy). It is for Neko to review. It is not scheduled anywhere.

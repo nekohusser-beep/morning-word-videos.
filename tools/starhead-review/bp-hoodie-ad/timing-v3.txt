@@ -1,6 +1,7 @@
-frames 454 at 30 fps = 15.133 s; darkest frame mean 74.4 (no black frame); cuts at frames [96, 196, 346]
+frames 454 at 30 fps = 15.133 s; darkest frame mean 70.6 (no black frame); cuts at frames [96, 196, 346]
 caption on, shot 1 (frames 0-95): [(0, 91)]
 caption on, shot 2 (frames 96-195): [(99, 190)]
 caption on, shot 3 (frames 196-345): [(200, 339)]
-QR decodes (zxing, every frame): [(96, 195), (346, 453)]
+QR decodes (zxing, every frame): [(96, 195), (346, 453)]; second reader (OpenCV) on end card frame 400: True
+End card: lowest line (Kingdom Impact Shop on Etsy) now ends near y=1465 of 1920, moved up from about 1680 so app buttons on Instagram and TikTok do not sit on it.
 Tee shot: the 3 in code on the shirt front is about 95 px wide in the 1080x1920 frame, too small to decode from the video; the end card code is the one to scan.

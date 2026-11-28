@@ -35,5 +35,10 @@
  "synthetic": true,
  "iqvid_source": "IQ Vid runs 46055432212 (kw) + 46055435297 (outliers), Nov 27 2026; title A score 88; description rewritten Nov 28 and re-run through prepost: 0 to fix",
  "starhead": "PASS Round 7, Nov 28 2026 1:51 PM ET",
- "neko_ok": "Nov 28 2026 2:26 PM ET: 'I like it post it' + 'At 5 something' on Psalm 91 - Neko Voice - v7.mp4 (same master)"
+ "neko_ok": "Nov 28 2026 2:26 PM ET: 'I like it post it' + 'At 5 something' on Psalm 91 - Neko Voice - v7.mp4 (same master)",
+ "result": {
+  "time_utc": "2026-11-28T19:28:43",
+  "video_id": "ZeuTbHVg0Tw",
+  "result": "uploaded; goes public 2026-11-29T10:30:00Z"
+ }
 }

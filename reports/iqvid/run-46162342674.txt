@@ -1,0 +1,62 @@
+=== KEYWORDS: christian shirts ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+christian shirts                       | 33 low       |    4.2K |     676 |  40% |  80%
+funny christian shirts                 | 21 low       |     152 |       8 |   0% | 100%
+christian songs shorts                 | 48 medium    |    3.7M |   88.4K |   0% |   0%
+christian tee shirts                   | 30 low       |    1.9K |      95 |   0% | 100%
+cute christian shirts                  | 22 low       |     936 |      50 |   0% | 100%
+christian songs tamil shorts           | 48 medium    |    3.6M |    106K |   0% |   0%
+christian short film                   | 52 medium    |  139.5K |    7.9K |  90% |   0%
+can christians wear shorts             | 29 low       |     74K |    1.1K |  10% |  50%
+can christians wear nike               |  4 very low  |     950 |    1.6K |   0% |  70%
+can christians wear bikinis            | 12 very low  |   27.4K |     508 |   0% |  10%
+MATCHING (7): funny christian shirts | christian tee shirts | cute christian shirts | best christian shirts | cool christian shirts | christian t shirts | best christian t shirts
+QUESTIONS (3): can christians wear shorts | can christians wear nike | can christians wear bikinis
+RELATED (46): christian songs shorts | christian songs tamil shorts | christian short film | christian clothing brands | christian clothing business | christian clothing brand owner | christian bridal blouse designs | christian bridal blouse | christian compression shirt | christian cut blouse | christian pulisic shirt celebration | christians clothes | christian shirt design | christian blouse designs | christian clothing designs | christian dior shirt | christian dior shirt price | christian dior clothes | christian t shirt design | christian clothing | christian clothing for men | christian gym clothes | christian girl clothes | christian girl clothing haul | christian clothing haul | christian apparel hoodie | christian clothing in public | christian girl v rose | christian wearing cross | christian women clothes | short christian movies | christian mother blouse | christian manthrakodi blouse designs | christian marriage blouse designs | christian modest clothing | christian modest clothing haul | blouse christian music | christian pulisic shirt | christian clothing style | christian shorts clothing
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: christian hoodie ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+christian hoodie                       | 32 low       |     144 |      61 |  70% |  90%
+christian hoodies                      | 25 low       |    2.2K |      81 |  60% |  90%
+christian hoodie brands                | 22 low       |    4.3K |     112 |   0% |  80%
+christian hoodie designs               | 18 very low  |      22 |      36 |  10% | 100%
+christian hoodies aesthetic            |  7 very low  |    3.1K |     484 |   0% |  90%
+christian hoodie unboxing              | 26 low       |    4.7K |     209 |   0% |  60%
+diy christian hoodie                   | 12 very low  |     570 |     386 |   0% |  70%
+christian audigier hoodie              |  2 very low  |    1.4K |      24 |  10% | 100%
+christian patchwork hoodie             |  8 very low  |   11.5K |     939 |   0% |  50%
+can christians wear bikinis            | 13 very low  |   67.9K |     647 |   0% |  10%
+can christians wear nike               |  4 very low  |     950 |    1.6K |   0% |  70%
+can christians wear shorts             | 26 low       |   30.3K |     556 |  10% |  40%
+MATCHING (11): christian hoodie brands | christian hoodie designs | christian hoodie unboxing | diy christian hoodie | christian audigier hoodie | christian patchwork hoodie | christian streetwear hoodie | christian dior hoodie | christian apparel hoodie | christian faith hoodie | viral christian hoodie
+QUESTIONS (3): can christians wear bikinis | can christians wear nike | can christians wear shorts
+RELATED (22): christian hoodies | christian hoodies aesthetic | christian sweatshirts | christian clothing brands | christian clothing business | christian clothing brand owner | christian clothing designs | christian clothing for men | christian hood | christian sweater | christian graphic hoodies | christian girl clothing haul | christian clothing haul | christian clothing in public | christian modest clothing | christian modest clothing haul | christian clothing style | christian shorts clothing | christian clothing vittnesbörd | christian women clothing | chrome hearts zipper hoodie | chrome heart hoodie review
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: christian apparel ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+christian apparel                      | 33 low       |    6.1K |     698 |  20% |  70%
+christian apparel brands               | 27 low       |    2.9K |     185 |   0% |  80%
+christian apparel hoodie               | 15 very low  |     789 |      66 |   0% |  90%
+christian apparel business             | 28 low       |    4.4K |      96 |  10% |  70%
+christian gym apparel                  | 26 low       |      3K |    1.2K |  30% |  70%
+christian clothing brand               | 34 low       |    8.2K |     201 |  60% |  50%
+christian clothing                     | 33 low       |    5.6K |     697 |  20% |  80%
+how to start a christian clothing bran | 31 low       |    7.2K |    3.4K |  30% |  50%
+can christians wear bikinis            | 12 very low  |     27K |     504 |   0% |  10%
+what can christians wear               | 35 low       |  166.6K |    1.1K |  10% |  40%
+MATCHING (5): christian apparel brands | christian apparel hoodie | christian apparel business | christian gym apparel | best christian apparel
+QUESTIONS (3): how to start a christian clothing brand | can christians wear bikinis | what can christians wear
+RELATED (25): christian clothing brand | christian clothing | best christian clothing brands | starting a christian clothing brand | outfits for christians | christian clothing brands | christian clothing brand owner | christian clothing business | christian clothing designs | christian dior clothes | christian clothing for men | christian girl clothes | christian girl clothing haul | christian clothing haul | christian wear hijab | christian clothing in public | christian modest clothing | christian modest clothing haul | christian never wear | christian party wear | christian clothing style | christian shorts clothing | christian clothing vittnesbörd | christian women clothing | christian workout clothes
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: faith based clothing brand ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+faith based clothing brand             | 22 low       |    5.6K |     290 |   0% |  80%
+faith based clothing                   | 26 low       |    4.5K |     189 |   0% |  80%
+fame clothing                          | 25 low       |    1.3K |      25 |  10% |  80%
+starting a christian clothing brand    | 29 low       |      7K |    3.4K |  10% |  50%
+how to start a christian clothing bran | 31 low       |    3.9K |      3K |  30% |  60%
+where to start a clothing brand        | 40 medium    |  198.2K |    8.7K |   0% |   0%
+MATCHING (0): 
+QUESTIONS (2): how to start a christian clothing brand | where to start a clothing brand
+RELATED (13): faith based clothing | fame clothing | starting a christian clothing brand | best christian clothing brands | clothing brand from home | promoting a clothing brand | ideas for clothing brand names | designers for clothing brand | fabrics for clothing brand | to start a clothing brand | clothing brand inspiration | famous clothing brand | faith schroder all walks
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

@@ -1,5 +1,5 @@
 # PROOF PACK for Psalm-91-Neko-Voice-Final.mp4
-built Nov 28 2026 09:52 AM ET | sha256 89da8b7da341f566... | 283748645 bytes
+built Nov 28 2026 01:23 PM ET | sha256 e25409b58e8c88b0... | 286546617 bytes
 
 | # | Check | Result |
 |---|---|---|
@@ -17,11 +17,11 @@ built Nov 28 2026 09:52 AM ET | sha256 89da8b7da341f566... | 283748645 bytes
 ## Raw evidence
 ### 1. FILE (has video and audio, landscape, longer than 1s): PASS
 ```
-duration 456.96s | video h264 1920x1080 | audio aac 48000 Hz
+duration 456.12s | video h264 1920x1080 | audio aac 48000 Hz
 ```
 ### 2. LOUDNESS (-14 LUFS +/-2, true peak at or under -1 dB): PASS
 ```
-integrated -14.07 LUFS | true peak -1.89 dBTP | LRA 4.50
+integrated -14.23 LUFS | true peak -3.47 dBTP | LRA 4.60
 ```
 ### 3. BLACK FRAMES (none in the middle of the video): PASS
 ```
@@ -33,7 +33,7 @@ none found (silencedetect -50 dB, 1 s). A voice dropout under a music bed is NOT
 ```
 ### 5. FRAMES (first, quarter, middle, three-quarter, last saved for the reviewer to LOOK at): PASS
 ```
-5/5 frames in proof_v6/frames; contact sheet proof_v6/contact.png. Face, outfit, set, text, banned picture: reviewer eyes, not a script.
+5/5 frames in proof_v7/frames; contact sheet proof_v7/contact.png. Face, outfit, set, text, banned picture: reviewer eyes, not a script.
 ```
 ### 6. BANNED PHRASES (tools/humanize/gate.py on the script): PASS
 ```

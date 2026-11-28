@@ -1,5 +1,5 @@
-# PROOF PACK for BlessedPrayers-Hoodie-Tee-Commercial-v2.mp4
-built Nov 28 2026 02:46 PM ET | sha256 49d7ddda64391a9d... | 13421697 bytes
+# PROOF PACK for BlessedPrayers-Hoodie-Tee-Commercial-v3.mp4
+built Nov 28 2026 03:06 PM ET | sha256 0230e58d852e3756... | 14001410 bytes
 
 | # | Check | Result |
 |---|---|---|
@@ -20,7 +20,7 @@ duration 15.15s | video h264 1080x1920 | audio aac 48000 Hz
 ```
 ### 2. LOUDNESS (-14 LUFS +/-2, true peak at or under -1 dB): PASS
 ```
-integrated -14.23 LUFS | true peak -2.86 dBTP | LRA 20.00
+integrated -14.29 LUFS | true peak -2.81 dBTP | LRA 20.20
 ```
 ### 3. BLACK FRAMES (none in the middle of the video): PASS
 ```
@@ -32,7 +32,7 @@ none found (silencedetect -50 dB, 1 s). A voice dropout under a music bed is NOT
 ```
 ### 5. FRAMES (first, quarter, middle, three-quarter, last saved for the reviewer to LOOK at): PASS
 ```
-5/5 frames in /tmp/ad/pack/frames; contact sheet /tmp/ad/pack/contact.png. Face, outfit, set, text, banned picture: reviewer eyes, not a script.
+5/5 frames in /tmp/ad/pack3/frames; contact sheet /tmp/ad/pack3/contact.png. Face, outfit, set, text, banned picture: reviewer eyes, not a script.
 ```
 ### 6. BANNED PHRASES (tools/humanize/gate.py on the script): PASS
 ```
@@ -40,12 +40,12 @@ HUMANIZE GATE: PASS
 ```
 ### 7. WORDS PER LINE: PASS
 ```
-no limit set; counts: 4, 8 (total 12)
+no limit set; counts: 4, 9 (total 13)
 ```
 ### 8. HEARD vs WRITTEN (strict word-for-word): FAIL
 ```
-similarity 0.833; differences:
-replace: wrote 'tees too' / heard 'tease two'
+similarity 0.846; differences:
+replace: wrote 'tees too' / heard 't's two'
 ```
 ### 9. SCRIPTURE (on screen = live KJV source, word for word): NOT RUN
 ```
@@ -54,7 +54,7 @@ needs --verse-ref, --verse-file (copied from the live KJV source) and --on-scree
 
 GATE: BLOCKED. 2 of 9 not PASS. Do NOT send to Starhead or Neko. Fix, rebuild, rerun.
 
-## Addendum from the builder (Claude, Nov 28 2026 2:50 PM ET, file v2)
-- Check 8 HEARD vs WRITTEN reads FAIL on one homophone only: script "Tees too.", parakeet-tdt-0.6b-v2 wrote "Tease two." Same sounds. Starhead passed the audio in Round 1.
+## Addendum from the builder (Claude, Nov 28 2026 3:08 PM ET, file v3)
+- Check 8 HEARD vs WRITTEN reads FAIL on one homophone only: script "Tees too.", parakeet-tdt-0.6b-v2 wrote "T's two." on the mix and "Tease 2." on the raw clip. Same sounds. Every other word matches.
 - Check 9 SCRIPTURE is NOT RUN: no Scripture is quoted in this ad.
-- Round 2 timing proof from the final frames is in timing-v2.txt: cuts at frames 96, 196, 346; captions on frames 0-91, 99-190, 200-339, so no caption touches a cut; no fade from black into the end card (darkest frame mean 74.4); QR decodes on frames 96-195 and 348-453.
+- v3 = v2 with a new tee shot (Neko 2:52 PM: QR on the bottom right of the tee front, no sleeve code). Timing proof from the final frames is in timing-v3.txt: cuts at frames 96, 196, 346; captions on frames 0-91, 99-190, 200-339, so no caption touches a cut; darkest frame mean 74.4 (no black frame); QR decodes on every frame of 96-195 and 346-453.

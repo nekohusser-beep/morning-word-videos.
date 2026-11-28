@@ -1,5 +1,5 @@
-# PROOF PACK for BlessedPrayers-Hoodie-Tee-Commercial-v1.mp4
-built Nov 28 2026 02:27 PM ET | sha256 4caa09d554b9f7a4... | 13569756 bytes
+# PROOF PACK for BlessedPrayers-Hoodie-Tee-Commercial-v2.mp4
+built Nov 28 2026 02:46 PM ET | sha256 49d7ddda64391a9d... | 13421697 bytes
 
 | # | Check | Result |
 |---|---|---|
@@ -16,11 +16,11 @@ built Nov 28 2026 02:27 PM ET | sha256 4caa09d554b9f7a4... | 13569756 bytes
 ## Raw evidence
 ### 1. FILE (has video and audio, vertical, longer than 1s): PASS
 ```
-duration 15.21s | video h264 1080x1920 | audio aac 48000 Hz
+duration 15.15s | video h264 1080x1920 | audio aac 48000 Hz
 ```
 ### 2. LOUDNESS (-14 LUFS +/-2, true peak at or under -1 dB): PASS
 ```
-integrated -14.44 LUFS | true peak -2.86 dBTP | LRA 19.90
+integrated -14.23 LUFS | true peak -2.86 dBTP | LRA 20.00
 ```
 ### 3. BLACK FRAMES (none in the middle of the video): PASS
 ```
@@ -54,8 +54,7 @@ needs --verse-ref, --verse-file (copied from the live KJV source) and --on-scree
 
 GATE: BLOCKED. 2 of 9 not PASS. Do NOT send to Starhead or Neko. Fix, rebuild, rerun.
 
-## Addendum from the builder (Claude, Nov 28 2026 2:30 PM ET)
-- Check 8 HEARD vs WRITTEN reads FAIL on one homophone only: the script line is "Tees too." and parakeet-tdt-0.6b-v2 (run on this machine) wrote "Tease two." Same sounds, different spelling. Every other word matches. Starhead: listen at 7.0-8.0 s.
-- Check 9 SCRIPTURE is NOT RUN because no Scripture is quoted in this ad. The only words are "Have a blessed day." and the product lines.
-- Extra check not in proof.py: the QR code in the FINAL file was decoded with zxing-cpp on every 3rd frame. It reads https://www.youtube.com/channel/UCaKI8Xsi-MHu78UnJTY1xpg from 3.2 s to 6.5 s (hoodie back) and 11.6 s to 15.1 s (end card). The small sleeve QR in the tee shot is too small to decode in the video; it is shown for placement.
-- Frame read (step 2d) was not run: the on-screen words are rendered from the fixed strings in shown.txt.
+## Addendum from the builder (Claude, Nov 28 2026 2:50 PM ET, file v2)
+- Check 8 HEARD vs WRITTEN reads FAIL on one homophone only: script "Tees too.", parakeet-tdt-0.6b-v2 wrote "Tease two." Same sounds. Starhead passed the audio in Round 1.
+- Check 9 SCRIPTURE is NOT RUN: no Scripture is quoted in this ad.
+- Round 2 timing proof from the final frames is in timing-v2.txt: cuts at frames 96, 196, 346; captions on frames 0-91, 99-190, 200-339, so no caption touches a cut; no fade from black into the end card (darkest frame mean 74.4); QR decodes on frames 96-195 and 348-453.

@@ -1,0 +1,6 @@
+frames 454 at 30 fps = 15.133 s; darkest frame mean 74.4 (no black frame); cuts at frames [96, 196, 346]
+caption on, shot 1 (frames 0-95): [(0, 91)]
+caption on, shot 2 (frames 96-195): [(99, 190)]
+caption on, shot 3 (frames 196-345): [(200, 339)]
+caption pixels on the first 3 frames of shot 2 / shot 3 / end card bands: [3881, 4071, 4183] [148, 168, 168] [10354, 10389, 10390]
+QR decodes (zxing, every 3rd frame): frames 96-195 and 348-453

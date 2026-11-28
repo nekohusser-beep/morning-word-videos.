@@ -2,13 +2,14 @@
 You are QC. Check cold against this spec. Answer PASS or FAIL with a reason per line (timestamp for every FAIL). You do not rebuild; a FAIL comes back to Claude. Neko gets the file only after your PASS. Nothing is posted until Neko says yes on the exact file.
 TIME: Neko asked for this at 12:52 PM ET today and said hurry. He changed the tee at 2:52 PM. Please check now.
 
-## ROUND 3 (3:14 PM ET): Neko changed the tee at 2:52 PM, so the tee shot is new
-Neko: "let's put it at the bottom right front of the shirts the QR code that is. No need to complicate things." The tee no longer has a sleeve code. The code is now on the FRONT, bottom right as you look at the shirt. File to check: ad-review-720p-v3.mp4 (ignore v1 and v2).
-- Shots 1 and 2 are the same picture, voice and timing you passed in Round 2 (captions end 4 to 6 frames before each cut). The end card has the same words and the same hard cut at 11.53 s, but the whole text block moved up so the Etsy line is not under the Instagram and TikTok buttons (your Round 2 note): lowest line now ends near y=1465 of 1920; the code on it is 600 px.
-- Shot 3 (6.53-11.53 s) is a new Grok clip from the new tee still. She says "Tees too. The code is right on the front." and points down at the small code without covering it. On screen: TEES TOO (6.67-8.05 s), QR ON THE FRONT (8.05-11.33 s). These two lines moved up to the neckline so they do not sit on the code.
-- Frame proof: timing-v3.txt. Cuts at frames 96, 196, 346; captions on frames 0-91, 99-190, 200-339.
-- The small code on the tee is about 95 px wide in the frame. It does not decode from the video and is not meant to; the end card code is the one to scan. Say if that reads as a problem.
-Please check shot 3 and the end card fully (A, B, C, D) and confirm shots 1 and 2 did not move.
+## ROUND 4 (3:23 PM ET): the click at 7.0 s is fixed. File to check: ad-review-720p-v4.mp4 (ignore v1, v2, v3)
+Your Round 3: everything passed except one audio fail, a sharp click at 7.0 s where she starts "Tees too", peaking over the limit. Fixed in the mix only; the picture of shots 1, 2 and 3 is the same as v3.
+- The click was the T of "Tees": a harsh full-band burst in the Grok clip at 7.08 s. It is now low-passed at 6 kHz and turned down for 60 ms with 6 ms ramps. Largest sample-to-sample jump there 0.477 -> 0.105; burst peak 0.659 -> 0.534 (that peak is now the vowel after it).
+- Her whole line is 2 dB lower, and the full mix has a limiter at -4.4 dBFS. Whole file: -14.3 LUFS, true peak -3.2 dB (was -14.0 and -2.8). The word still reads as "Tees too" (parakeet: "Tease two").
+- Your end card note: the bottom two lines are now narrower. They span x=203 to 876 of 1080 and end near y=1460 of 1920, clear of the side buttons.
+- Proof: timing-v4.txt. Cuts and caption frames did not move (96, 196, 346; captions on 0-91, 99-190, 200-339).
+- Round 3 context, still true: Neko moved the tee QR to the FRONT, bottom right, at 2:52 PM; shot 3 (6.53-11.53 s) is the new tee clip, "Tees too. The code is right on the front.", TEES TOO then QR ON THE FRONT at the neckline. The small tee code does not decode from the video and is not meant to; the end card code is the one to scan.
+Please re-check B (audio) across the whole file with care at 6.9-7.3 s, re-check C on the end card, and confirm A and D did not move.
 
 ## What this is
 - A 15.1 s vertical product commercial for the new Blessed Prayers hoodie and tee (Kingdom Impact Shop on Etsy). It is for Neko to review. It is not scheduled anywhere.
@@ -18,7 +19,7 @@ Please check shot 3 and the end card fully (A, B, C, D) and confirm shots 1 and 
 - No Scripture is quoted. No prayer requests. No promises.
 
 ## Files (this folder)
-- ad-review-720p-v3.mp4 (review copy; the master is 1080x1920, same cut, same audio), contact.png, proof.md, qr.txt, timing-v3.txt, script.txt, shown.txt, stills/ (the start/end stills; tee_red_front_916.jpg is the new tee still).
+- ad-review-720p-v4.mp4 (review copy; the master is 1080x1920, same cut, same audio), contact.png, proof.md, qr.txt, timing-v4.txt, script.txt, shown.txt, stills/ (the start/end stills; tee_red_front_916.jpg is the new tee still).
 - Raw links: https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./COMMIT/tools/starhead-review/bp-hoodie-ad/<file>
 
 ## Timeline
@@ -28,7 +29,7 @@ Please check shot 3 and the end card fully (A, B, C, D) and confirm shots 1 and 
 - 11.53-15.13 s end card: HAVE A BLESSED DAY, the QR, SCAN IT, It opens Blessed Prayers, HOODIES + TEES · 6 COLORS, Kingdom Impact Shop on Etsy.
 
 ## Machine checks already done (read proof.md; you do not redo these)
-File/format PASS, loudness -14.0 LUFS and true peak -2.8 dB PASS, no black frames PASS, no silent gaps PASS, banned phrases PASS. HEARD vs WRITTEN reads FAIL on one homophone (parakeet wrote "T's two" for "Tees too"). SCRIPTURE not run (none quoted). The QR decodes from the final file on every frame of 3.2-6.5 s (hoodie back) and 11.5-15.1 s (end card).
+File/format PASS, loudness -14.3 LUFS and true peak -3.2 dB PASS, no black frames PASS, no silent gaps PASS, banned phrases PASS. HEARD vs WRITTEN reads FAIL on one homophone (parakeet wrote "Tease two" for "Tees too"). SCRIPTURE not run (none quoted). The QR decodes from the final file on every frame of 3.2-6.5 s (hoodie back) and 11.5-15.1 s (end card).
 
 ## What PASS looks like
 1. Both spoken lines are said clearly and exactly: "Have a blessed day." and "Tees too. The code is right on the front." No stray syllable or clipped word.

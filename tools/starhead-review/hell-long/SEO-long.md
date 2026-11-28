@@ -10,7 +10,7 @@
 
 ## Description (paste as is)
 ```
-What did Jesus do in hell for three days? A lot of preachers say he was tortured there to pay for your sins. I went looking for that verse in the King James Bible, and this video reads every passage on the subject slowly, one verse at a time.
+What did Jesus do in hell for three days? A lot of preachers say he was tortured there to pay for your sins. I went looking for that verse in the King James Bible, and this video reads the key passages on the subject slowly, one verse at a time.
 
 Along the way we open Acts 17 and the Bereans, who checked what Paul said against the Scriptures. We read Jonah's three days in Matthew 12, and the moment Jesus said it is finished while he was still on the cross. We look at the promise he made the thief, why the King James uses the English word hell for more than one place, and what Peter said about a soul that was not left there.
 

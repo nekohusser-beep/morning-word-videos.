@@ -1,0 +1,26 @@
+name: mirror-resemble-enhance
+# Copies the open-source Resemble Enhance weights (MIT, huggingface.co/ResembleAI/resemble-enhance, enhancer_stage2)
+# into a draft release of this repo, because the cloud workspace cannot reach Hugging Face. No audio of anyone goes here.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  mirror:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Download weights
+        run: |
+          set -e
+          B=https://huggingface.co/ResembleAI/resemble-enhance/resolve/main/enhancer_stage2
+          curl -fsSL --retry 3 -o hparams.yaml "$B/hparams.yaml?download=true"
+          curl -fsSL --retry 3 -o latest "$B/ds/G/latest?download=true"
+          curl -fsSL --retry 3 -o mp_rank_00_model_states.pt "$B/ds/G/default/mp_rank_00_model_states.pt?download=true"
+          ls -la; sha256sum hparams.yaml latest mp_rank_00_model_states.pt | tee SHA256SUMS
+      - name: Draft release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release delete resemble-enhance-weights -y -R "$GITHUB_REPOSITORY" 2>/dev/null || true
+          gh release create resemble-enhance-weights -R "$GITHUB_REPOSITORY" --draft --title "Resemble Enhance weights (MIT mirror)" --notes "enhancer_stage2 from huggingface.co/ResembleAI/resemble-enhance" hparams.yaml latest mp_rank_00_model_states.pt SHA256SUMS

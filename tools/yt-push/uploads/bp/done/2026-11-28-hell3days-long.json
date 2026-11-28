@@ -29,5 +29,10 @@
  "publish_at_utc": "2026-11-28T22:00:00Z",
  "made_for_kids": false,
  "synthetic": true,
- "iqvid_source": "IQ Vid prepost run on this video (kingdom-brain tools/iqvid/prepost.py), keyword 'what did jesus do in hell'; title A score 91; 0 to fix"
+ "iqvid_source": "IQ Vid prepost run on this video (kingdom-brain tools/iqvid/prepost.py), keyword 'what did jesus do in hell'; title A score 91; 0 to fix",
+ "result": {
+  "time_utc": "2026-11-28T16:51:37",
+  "video_id": "3aGbyBlb32g",
+  "result": "uploaded; goes public 2026-11-28T22:00:00Z"
+ }
 }

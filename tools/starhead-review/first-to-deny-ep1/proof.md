@@ -1,5 +1,5 @@
-# PROOF PACK for FirstToDeny-Ep1-ComeOnInSon-v2.mp4
-built Nov 29 2026 12:50 AM ET | sha256 1d6d2dc747d2dd98... | 51296477 bytes
+# PROOF PACK for FirstToDeny-Ep1-ComeOnInSon-v3.mp4
+built Nov 29 2026 01:07 AM ET | sha256 e1c472371f57673d... | 51382855 bytes
 
 | # | Check | Result |
 |---|---|---|
@@ -32,7 +32,7 @@ none found (silencedetect -50 dB, 1 s). A voice dropout under a music bed is NOT
 ```
 ### 5. FRAMES (first, quarter, middle, three-quarter, last saved for the reviewer to LOOK at): PASS
 ```
-5/5 frames in /tmp/ch/ep1/proof2/frames; contact sheet /tmp/ch/ep1/proof2/contact.png. Face, outfit, set, text, banned picture: reviewer eyes, not a script.
+5/5 frames in /tmp/ch/ep1/proof3/frames; contact sheet /tmp/ch/ep1/proof3/contact.png. Face, outfit, set, text, banned picture: reviewer eyes, not a script.
 ```
 ### 6. BANNED PHRASES (tools/humanize/gate.py on the script): PASS
 ```

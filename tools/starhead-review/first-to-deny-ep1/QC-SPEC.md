@@ -1,6 +1,13 @@
 # STARHEAD QC JOB: FIRST TO DENY, Episode 1 "Come On In, Son" (66 s vertical, Blessed Prayers drama series). Nov 29 2026, from Claude.
 You are QC. Check cold against this spec. PASS or FAIL per line, timestamp on every FAIL. You do not rebuild; a FAIL comes back to Claude. Neko gets the file only after your PASS (Starhead gate). Nothing is posted until Neko says yes on the exact file.
 
+## ROUND 3 (Nov 29, 1:10 AM ET). File to check: ep1-review-720p-v3.mp4 (v2 is removed). Same length, 65.2 s.
+Your Round 2: one leftover. The cold open showed a long-sleeve shirt under his vest (I had told you bare arms; I was wrong, his still shows a sleeve on one side), and the hand-behind-the-back shot at the end shows bare arms. Everything else passed.
+- The cold open no longer uses that shot. 0.00-0.93 is now a close-up of his face from below with the pastor's head in front of him (his still 29); 0.93-1.83 is the close-up you already passed (his still 24). No arm or sleeve is on screen anywhere before the last shot, so the bare arm at 55.3-62.6 is the only time his arm shows.
+- Name cards moved in from the left edge (now start at x 200).
+- Nothing else changed: same audio, same cuts after 1.83 s.
+Please re-check A (the Stranger, start to finish) and D (name cards), and confirm B, C, E, F did not move.
+
 ## ROUND 2 (Nov 29, 12:58 AM ET). File to check: ep1-review-720p-v2.mp4 (v1 is removed). Length 65.2 s.
 Your Round 1: Picture FAIL (the Stranger was not one man: buzz cut and a sleeved jacket around 30 s, longer hair and long sleeves at 35 s, bare arms at the end). On-screen words FAIL (big titles and captions too close to the right edge; worst were HE ASKED FOR HELP and the end card). Three black frames before the end card. Voices, lip match, sound: PASS.
 What changed:

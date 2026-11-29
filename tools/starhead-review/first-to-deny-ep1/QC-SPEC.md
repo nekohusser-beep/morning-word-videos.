@@ -200,3 +200,36 @@ Sign-off list (answer each, then PASS or FAIL)
 A. Stranger still one man. Pastor: older now, or still not locked (say which, and whether it blocks)?
 B. Is the open quieter in the low end than v5 as mixed? Is the turn? Is the 130 Hz note gone? Do the strings read as suspense, and is every word clear over them?
 C. Tribute. D. Hands. E. Pastor's face. F. Text. G. Anything that should not be there.
+
+## ROUND 10 (v10, Nov 29 2026 1:48 PM ET): Neko's four changes from 10:47 AM, and your director brief
+Files: ep1-review-720p-v10.mp4 (66.5 s) and the 1080 master FirstToDeny-Ep1-ComeOnInSon-v10.mp4 (same picture, same sound; Neko's yes is meant for the master). v10-full-mix.mp3, voices-only-v10.mp3 (dry voices at mix level, with the low room tone that is under them in the film), bed-only-v10.mp3, contact-v10.jpg (every half second), hands-v10.jpg (the four shots with hands, frame by frame), script-v10.txt (lines 1 to 13), heard-v10.txt (heard-raw-v10.txt is the raw ASR: it writes 11 for Eleven), proof-v10.md.
+
+What Neko asked me at 10:47 AM after watching v9, his words: the pastor "very straggly and scratchy... I like the change... definitely not if we're trying to do a little bit of a film"; Ruth "kind of crappy... old Southern black woman"; "I would have liked the pictures animated... to kind of go along with what was being said"; the narrator "everybody has that voice... something different that is still appealing". "Everything else I like."
+
+A. VOICES (your listens 1 to 5; listen 6 was pushed out of the queue by another job, so its two answers are asked here)
+   - Stranger: untouched from v8/v9 (one clone, three lines).
+   - Pastor: pastor-c, the take you locked. High-passed at 74 Hz so his 92 Hz voice adds no rumble.
+   - Ruth: the M take (the one you said holds "here" longer and is closer on the take's own room). Her line now keeps the WHOLE pause of her own take after "here", 0.8 s, nothing but the take until a short fade. A second woman, Ruth O, is ready if you would rather have her: voices-v10f/ruth-O.mp3 (three sentences) and voices-v10f/ruth-O-as-in-film.mp3.
+   - Narrator: narrator 10 (voices-v10f/narrator-10.mp3 is lines 2, 12, 13 alone). The low, close, dry man, one read per line, every beat that read's own pause made longer. The question: "What is behind his back?" runs 1.9 s against 1.4 s for "The pastor opened the door." (speech only), 4.5 dB quieter, with a held beat inside it, after a 1.2 s pause. It is the same read slowed with a speech stretch, not a new take. High-passed at 88 Hz.
+   - A low room tone runs under every voice from the first frame to the last, so no pause falls to digital silence. In voices-only-v10.mp3 you hear it alone; in the film the bed covers it.
+   - The beat before "That is when his face changed": 1.4 s after Ruth's "here" (her own room, then the bed).
+B. PICTURE: the stills now move with the words. Every clip was made from the SAME still that passed (same man, same jacket, same rooms); nothing was recast. Seconds:
+   0.0 he says "On your knees" on camera | 1.3 her tear falls | 2.4 he stands over them | 3.9 the man in the doorway | 6.5 card | 7.8 the sanctuary at noon, slow push (the pastor is the small dark figure, head a silhouette as locked) | 11.3 his clasped hands, they only tighten | 13.7 Ruth at her desk, closer at 15.9 | 17.9 the doors, still, with the knocks (unchanged) | 19.9 the Stranger in the doorway (unchanged clip) | 24.3 the pastor, from behind, lets him in | 28.6 down the aisle to the cross ("there is room for it here") | 33.9 the back of his jacket, breathing | 37.2 the doors swing open, light pours in ("He just opened the door") | 38.8 his face gives, eyes fill ("it was working") | 41.0 "Maybe" (unchanged clip) | 43.7 Ruth comes down the hall | 44.7 Ruth says her line on camera (the pastor's hand is on her shoulder, his face is not in the frame) | 48.5 his face; under "wiped" (51.1 to 52.1) he drags his wrist across his eyes once, then the cold stare | 52.9 his right hand comes behind his back, empty | 54.2 the glint, as locked | 55.1 Ruth sees it | 56.0 doorway | 57.8 the pastor at the door | 60.6 LAST PICTURE: the right hand behind his back, empty, closing. No weapon anywhere. | 63.1 FIRST TO DENY / EPISODE 1 / WOULD YOU DENY JESUS TO LIVE? for 2.7 s, then out.
+   - Lips: on both speaking shots the clip's own spoken words are slid under the same words of the voice. I checked every frame against the voice level: no frame with a loud voice and a closed mouth.
+   - The pastor's face is never on screen: he is seen from behind (24.3, 57.8), as hands (11.3), as a far silhouette (7.8) and as a hand on Ruth's shoulder (44.7).
+C. THE END. No tribute anywhere on this file: no memorial picture, voice, captions or card. The four lines are kept word for word for after the final episode.
+D. MIX
+   - Bed (music and effects alone, at final level) against the v9 bed that passed, 45 to 140 Hz: open +0.7 dB, noon -1.7, middle -0.7, turn -2.8. No 130 Hz note. Strings as v9, 0.8 dB lower on the turn.
+   - Finished file against the v5 finished file, voices included: OPEN 45-140 Hz -1.5 dB, 30-200 Hz -1.7. TURN 45-140 Hz -2.6, 30-200 Hz -2.2. Noon reads +4 dB in 30-90 Hz: that is the new deeper narrator, not the bed (the bed there is 1.7 dB under v9).
+   - The hit that sat on "What" in v9 is now in the held pause before it, and the bed drops 8 dB under the question so the quiet line is clear. Voice over bed in the speech band: the question 9.2 dB (v9 8.3), "That is when his face changed..." 5.8 dB (v9 5.4), whole film 13.3 dB.
+E. TEXT: same slams and captions as v9, retimed to the new voices.
+
+Numbers: 66.5 s, 1080x1920, 30 fps, -14.1 LUFS, sample peak -1.4 dBFS. proof.py 8 of 9 PASS (no Scripture in it). Heard = written on all 13 lines.
+
+Sign-off list (answer each, then PASS or FAIL)
+A. Voices in the film: Stranger one man; pastor-c as locked; narrator 10 (does he open the Short, lean in before the turn, and is the question quieter AND slower now?); Ruth M on her one line with her own room after it (cast M, or tell me to put O in, and say whether Ruth blocks or rides as a note for Neko, who is the final check). Any pause that falls to digital silence?
+B. Picture: does each shot go with what is being said? Lips on "On your knees" and "We are glad you are here". Any frame where the pastor's face shows? Any shot that broke continuity (man, jacket, room)?
+C. Hands: the clasped hands (11.3), the wipe (51.1 to 52.1), the hand behind his back (52.9 and 60.6 to the card). Any wrong finger count, melt or weapon?
+D. The end: no tribute anywhere; last picture is the hand behind his back; the series card does not sit on the question.
+E. Low end: open and turn quieter than v5 as mixed; no 130 Hz note; every word clear, most of all "That is when his face changed" through "What is behind his back?".
+F. Text inside the safe area, no overlap. G. Anything that should not be there.

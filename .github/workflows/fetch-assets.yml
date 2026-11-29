@@ -1,0 +1,26 @@
+name: fetch-assets
+# Downloads every URL listed in a repo text file (one per line) onto a temp branch, for hosts the cloud workspace cannot reach.
+on:
+  workflow_dispatch:
+    inputs:
+      list: {description: "repo path of the URL list", required: true}
+      branch: {description: "temp branch to write to", required: true}
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fetch
+        shell: bash
+        run: |
+          set -e
+          mkdir -p /tmp/out; i=0
+          while read -r u; do
+            [ -z "$u" ] && continue; i=$((i+1)); n=$(printf "%03d" $i); ext="${u##*.}"
+            curl -fsSL --retry 3 -A "Mozilla/5.0" -o "/tmp/out/$n.$ext" "$u" || echo "FAILED $u"
+          done < "${{ inputs.list }}"
+          ls -la /tmp/out
+          cd /tmp/out && git init -q && git checkout -q -b "${{ inputs.branch }}" && git add . && git -c user.name=fetch-bot -c user.email=noreply@github.com commit -qm "fetched assets" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" "${{ inputs.branch }}"

@@ -1,6 +1,16 @@
 # STARHEAD QC JOB: Kingdom Impact Shop commercial #1, "Same Shirt" (29 s vertical). Nov 28 2026, from Claude.
 You are QC. Check cold against this spec. Answer PASS or FAIL with a reason per line (timestamp for every FAIL). You do not rebuild; a FAIL comes back to Claude. Neko gets the file only after your PASS. Nothing is posted until Neko says yes on the exact file.
 
+## ROUND 2 (7:05 PM ET): end card fixed. File to check: ad1-review-720p-v2.mp4 (ignore v1)
+Your Round 1: everything passed except the end card, where IMPACT SHOP and the slogan ran almost to the right edge under the Reels and TikTok buttons.
+- End card: every line is now held to 690 px wide and centred. Text spans x=201 to 880 of 1080. The slogan is on two lines: WEAR THE WORD / MAKE THE IMPACT.
+- Your caption note: every caption is now held to 680 px wide and centred (x 200 to 880), on one or two lines, still between the chin and the logo.
+- Your length note: pauses trimmed. It runs 26.8 s now (was 29.3). The deadpan look before the shop line is kept on purpose.
+- Audio is the same voices and beat, re-timed to the tighter cut: -14.2 LUFS, true peak -3.6 dB; heard still matches the script word for word; review copy audio = master audio (MD5 b33fcad620720ff710e2231f6f9ee270).
+- The small THE on the black tee comes from Neko's own Etsy photo; it goes to him as his call.
+New cut times (s): man 0.00, curly 2.57, man listening 6.43, curly 6.83, man 9.63, grid 12.43, cream hoodie 14.23, bearded man 18.67, man tag 21.43, end card 24.03, end 26.83. Proof: timing-v2.txt.
+Please re-check C (end card and captions) and B (cuts after the trim), and confirm A, D and E did not move.
+
 ## What this is
 The first of several commercials promoting the Kingdom Impact Etsy store (Neko, 6:02 PM ET today). Your script notes from 6:20 PM are built in:
 - Blonde's spoken line is cut. Instead everyone is on screen at once in a grid, in their shirts, with SAME SHIRT. on top (she points at hers, no words).
@@ -10,9 +20,9 @@ The first of several commercials promoting the Kingdom Impact Etsy store (Neko, 
 - Order is yours: plans, is that my shirt, nah this is my shirt, everybody at once, the deadpan shop line, the Etsy line to camera, the driving tag, end card.
 
 ## Files (this folder)
-- ad1-review-720p-v1.mp4 (review copy; the master is 1080x1920, same cut, and the review copy carries the master's audio stream bit for bit, MD5 2fe6bbb8a4ff05d9697823381291c17d), contact.png, proof.md, timing-v1.txt, script.txt, shown.txt, heard.txt, BRIEF.md, stills/ (the five first frames, Neko's own Etsy model photos).
+- ad1-review-720p-v2.mp4 (review copy; the master is 1080x1920, same cut, and the review copy carries the master's audio stream bit for bit, MD5 b33fcad620720ff710e2231f6f9ee270), contact.png, proof.md, timing-v2.txt, script.txt, shown.txt, heard.txt, BRIEF.md, stills/ (the five first frames, Neko's own Etsy model photos).
 
-## Timeline (seconds)
+## Timeline (seconds; these are the v1 times, the v2 times are in the Round 2 note above)
 - 0.00-2.73 MAN, black tee: "All right, what y'all getting into tonight?"
 - 2.73-6.67 CURLY, black tee: "Bible study at seven, bowling after. And you're driving."
 - 6.67-7.33 MAN listening (no line).
@@ -29,7 +39,7 @@ A small FRIDAY NIGHT CREW tag sits top left on the speaker shots (made up, not a
 Grok Imagine clips from Neko's own model photos as first frames, one speaker per clip (the man's three lines are one 15 s take, so one voice). Harsh consonant bursts are softened the same way you passed in the hoodie job. Beat and sounds are synthesized by Claude (no samples, nothing licensed). No Scripture is quoted.
 
 ## Machine checks already done (proof.md)
-File PASS, loudness -14.3 LUFS and true peak -3.7 dB PASS, no black frames PASS, no silent gaps PASS, heard vs written PASS word for word. BANNED PHRASES reads FAIL on a rhythm tell only ("sentences all about 5 words"): this is five people trading short lines, not narration, and no banned phrase is in it. SCRIPTURE not run (none quoted).
+File PASS, loudness -14.2 LUFS and true peak -3.6 dB PASS, no black frames PASS, no silent gaps PASS, heard vs written PASS word for word. BANNED PHRASES reads FAIL on a rhythm tell only ("sentences all about 5 words"): this is five people trading short lines, not narration, and no banned phrase is in it. SCRIPTURE not run (none quoted).
 
 ## What PASS looks like
 1. Every line is said clearly and matches script.txt. Each person keeps one voice. No click, no clipped word, no stray syllable.

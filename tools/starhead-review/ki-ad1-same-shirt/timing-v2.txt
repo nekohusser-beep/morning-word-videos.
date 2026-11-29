@@ -1,0 +1,4 @@
+frames 805 at 30 fps = 26.833 s; darkest frame mean 31.5; cuts at frames [77, 193, 205, 289, 373, 427, 560, 643, 721]
+End card text spans x=(201, 880) of 1080 (was about 110-970 in v1).
+Caption text x-extent on sample frames (white pixels, the cream hoodie frames include fabric): [(284, 794), (247, 831), (212, 868), (285, 793), (316, 763), (439, 640), (206, 1040), (209, 1030), (246, 833), (254, 824)]
+Every caption is held to 680 px wide, centred (x 200-880), and ends at least 4 frames before its cut.

@@ -1,5 +1,5 @@
-# PROOF PACK for KingdomImpact-Ad1-SameShirt-v1.mp4
-built Nov 28 2026 06:42 PM ET | sha256 7e219b26d16f8816... | 43887341 bytes
+# PROOF PACK for KingdomImpact-Ad1-SameShirt-v2.mp4
+built Nov 28 2026 07:03 PM ET | sha256 10e6ce7497013a2c... | 41283794 bytes
 
 | # | Check | Result |
 |---|---|---|
@@ -16,11 +16,11 @@ built Nov 28 2026 06:42 PM ET | sha256 7e219b26d16f8816... | 43887341 bytes
 ## Raw evidence
 ### 1. FILE (has video and audio, vertical, longer than 1s): PASS
 ```
-duration 29.27s | video h264 1080x1920 | audio aac 48000 Hz
+duration 26.83s | video h264 1080x1920 | audio aac 48000 Hz
 ```
 ### 2. LOUDNESS (-14 LUFS +/-2, true peak at or under -1 dB): PASS
 ```
-integrated -14.74 LUFS | true peak -3.65 dBTP | LRA 7.30
+integrated -14.67 LUFS | true peak -3.57 dBTP | LRA 7.20
 ```
 ### 3. BLACK FRAMES (none in the middle of the video): PASS
 ```
@@ -56,7 +56,7 @@ needs --verse-ref, --verse-file (copied from the live KJV source) and --on-scree
 
 GATE: BLOCKED. 2 of 9 not PASS. Do NOT send to Starhead or Neko. Fix, rebuild, rerun.
 
-## Addendum from the builder (Claude, Nov 28 2026 6:44 PM ET, file v1)
-- Check 6 reads FAIL on a rhythm tell only ("sentences all about 5 words; vary them"). The script is dialogue between five people (lines of 1 to 10 words), not narration; no banned phrase is in it.
+## Addendum from the builder (Claude, Nov 28 2026 7:05 PM ET, file v2)
+- Check 6 reads FAIL on a rhythm tell only ("sentences all about 5 words; vary them"): five people trading short lines, not narration; no banned phrase is in it.
 - Check 9 SCRIPTURE is NOT RUN: no Scripture is quoted in this ad.
-- Review copy audio = master audio, bit for bit (MD5 2fe6bbb8a4ff05d9697823381291c17d); peak -3.65 dBFS both files.
+- v2 = v1 with the end card and captions pulled inside x 200-880, pauses trimmed to 26.8 s. Review copy audio = master audio (MD5 b33fcad620720ff710e2231f6f9ee270), peak -3.7 dBFS.

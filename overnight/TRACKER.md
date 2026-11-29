@@ -604,3 +604,5 @@ Oct 31 2026 6:15 AM ET: J-006 DONE (YouTube Short 2QVNmnGV2Nw refreshed to SEO v
 - Nov 29 2026 12:58 PM ET: OpenArt Director review closed on Neko's word: no purchase, First to Deny stays on the free builder. $0. Finish List TOOL-OADIR done.
 - Nov 29 2026 1:14 PM ET: lip-sync generator hunt. Job handed to Lumi 1:02 PM, answered 1:09 PM, top pick checked (HeyGen Avatar 6 Turbo, Hedra Character 3 second). Nothing run, $0. Finish List TOOL-LIPSYNC.
 - Nov 29 2026 2:30 PM ET: FIRST TO DENY Ep 2 closing beat (7 s): the Stranger on still 24 lip-synced to his cloned voice with Nodaro OmniHuman 2.0 on 270 free credits (Neko 1:32 PM: free allowances go on real footage). Ep 1 v9 look; proof 8/9 (no Scripture), -14.0 LUFS, heard = written; Starhead R1 PASS 2:26 PM; MP4 sent to Neko. Review pack tools/starhead-review/first-to-deny-ep2 (5504f76), his lines tools/first-to-deny/ep2-audio (2784fe5). Nodaro.ai mark on the free shot. Nothing posted, $0. Tracker rows FD2, LS1. Finish List FTD-EP2-END, TOOL-LIPSYNC.
+
+- Nov 29 2026 4:17 PM ET: First to Deny Ep 1 v10c, Starhead PASS R12, sent to Neko.

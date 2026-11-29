@@ -1,0 +1,50 @@
+[
+ {
+  "name": "c1a",
+  "spk": "C",
+  "text": "On your knees. Both of you.",
+  "ref": "ref/voices/ftd-cal2.wav",
+  "exag": 0.7,
+  "takes": 4
+ },
+ {
+  "name": "c1b",
+  "spk": "C",
+  "text": "On your knees! Both of you!",
+  "ref": "ref/voices/ftd-cal2.wav",
+  "exag": 0.9,
+  "takes": 4
+ },
+ {
+  "name": "c3a",
+  "spk": "C",
+  "text": "I asked him if he would stay. He said, maybe.",
+  "ref": "ref/voices/ftd-cal2.wav",
+  "exag": 0.5,
+  "takes": 3
+ },
+ {
+  "name": "c3b",
+  "spk": "C",
+  "text": "Maybe.",
+  "ref": "ref/voices/ftd-cal2.wav",
+  "exag": 0.5,
+  "takes": 4
+ },
+ {
+  "name": "c3c",
+  "spk": "C",
+  "text": "Maybe... Maybe.",
+  "ref": "ref/voices/ftd-cal2.wav",
+  "exag": 0.5,
+  "takes": 3
+ },
+ {
+  "name": "c2",
+  "spk": "C",
+  "text": "I need help. I saw the cross from the road. I didn't know where else to go.",
+  "ref": "ref/voices/ftd-cal2.wav",
+  "exag": 0.5,
+  "takes": 2
+ }
+]

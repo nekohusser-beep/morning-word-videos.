@@ -20,6 +20,8 @@ from buffer import gql, ORG, CHANNELS, POST_FIELDS  # noqa: E402
 ET = ZoneInfo("America/New_York")
 CAP = int(os.environ.get("CAP", "10"))
 LOW = int(os.environ.get("LOW", "3"))
+YT_JOBS = "tools/yt-push/uploads/bp"  # YouTube cards go by yt-push, not Buffer (see yt_job)
+YT_AHEAD = dt.timedelta(days=int(os.environ.get("YT_AHEAD_DAYS", "3")))
 EXTRA = "queue/channels.json"  # optional extra channels, e.g. {"facebook": "<buffer channel id>"}
 if os.path.exists(EXTRA):
     CHANNELS.update(json.load(open(EXTRA)))
@@ -59,6 +61,23 @@ def post(name, item, c):
     return r["post"]["id"]
 
 
+def yt_job(f, item, c):
+    """Nov 28 2026 fix: Buffer allows only 2 YouTube posts a day on this channel and counts our own
+    uploads (long videos, extra Shorts) toward it, so cards kept failing with 'daily posting limit'.
+    YouTube cards now become yt-push upload jobs (yt-upload.yml uploads them private with publishAt)."""
+    import re
+    utc = dt.datetime.fromisoformat(item["due"]).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:00Z")
+    base = os.path.basename(f)[:-5]
+    job = {"video_url": c.get("video", item["video"]), "title": c.get("title") or c["text"].splitlines()[0][:100],
+           "description": c["text"], "tags": [t.lower() for t in re.findall(r"#(\w+)", c["text"]) if t.lower() != "shorts"],
+           "category_id": "22", "language": "en", "publish_at_utc": utc, "made_for_kids": False, "synthetic": True,
+           "iqvid_source": "queue card %s (IQ Vid ran before queue/ready)" % base}
+    os.makedirs(YT_JOBS, exist_ok=True)
+    out = os.path.join(YT_JOBS, "%s-%s.json" % (utc[:10], base))
+    json.dump(job, open(out, "w"), ensure_ascii=False, indent=1)
+    return "yt-push:" + os.path.basename(out)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -66,7 +85,7 @@ def main():
     for d in ("queue/ready", "queue/posted", "queue/stale"):
         os.makedirs(d, exist_ok=True)
     now = dt.datetime.now(ET)
-    room = {n: CAP - scheduled(i) for n, i in CHANNELS.items()}
+    room = {n: CAP - scheduled(i) for n, i in CHANNELS.items() if n != "youtube"}
     print("room per channel:", room)
     files = []
     for f in glob.glob("queue/ready/*.json"):
@@ -81,7 +100,18 @@ def main():
             continue
         done = it.setdefault("posted", {})
         for name, c in it["channels"].items():
-            if name in done or name not in CHANNELS or room.get(name, 0) <= 0:
+            if name in done:
+                continue
+            if name == "youtube":
+                if due - now > YT_AHEAD:
+                    continue
+                if a.dry_run:
+                    print("WOULD QUEUE yt-push", os.path.basename(f), it["due"])
+                else:
+                    done[name] = yt_job(f, it, c)
+                    print("QUEUED yt-push", os.path.basename(f), it["due"], done[name])
+                continue
+            if name not in CHANNELS or room.get(name, 0) <= 0:
                 continue
             if a.dry_run:
                 print("WOULD POST", name, os.path.basename(f), it["due"])
@@ -94,7 +124,7 @@ def main():
                     continue
             room[name] -= 1
         if not a.dry_run:
-            want = [n for n in it["channels"] if n in CHANNELS]
+            want = [n for n in it["channels"] if n in CHANNELS or n == "youtube"]
             if all(n in done for n in want):
                 json.dump(it, open(f.replace("queue/ready/", "queue/posted/"), "w"), indent=1)
                 os.remove(f)

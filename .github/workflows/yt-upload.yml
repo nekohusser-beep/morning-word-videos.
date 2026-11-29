@@ -50,8 +50,15 @@ jobs:
         run: |
           mkdir -p reports/yt-push
           OUT="reports/yt-push/run-${{ github.run_id }}-$YTP_PROFILE-$MODE.txt"
-          python3 -u tools/yt-push/yt_push.py "$MODE" 2>&1 | tee "$OUT"
-          exit "${PIPESTATUS[0]}"
+          # Push and the daily run do every channel (Nov 28 2026: bp card jobs sat unrun when only bigskip ran).
+          if [ -n "${{ inputs.profile }}" ]; then PROFILES="$YTP_PROFILE"; else PROFILES="bp bigskip"; fi
+          rc=0
+          for p in $PROFILES; do
+            echo "=== profile $p ===" | tee -a "$OUT"
+            YTP_PROFILE=$p python3 -u tools/yt-push/yt_push.py "$MODE" 2>&1 | tee -a "$OUT"
+            [ "${PIPESTATUS[0]}" = "0" ] || rc=1
+          done
+          exit $rc
       - name: Scrub and commit the report
         if: always()
         shell: bash

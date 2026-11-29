@@ -1,0 +1,20 @@
+[
+ {
+  "name": "d1_old3",
+  "spk": "D",
+  "text": "Then you came to the right place, son. Come on in.",
+  "ref": "ref/voices/ftd-davis-old3.wav",
+  "exag": 0.45,
+  "cfg": 0.35,
+  "takes": 4
+ },
+ {
+  "name": "d2_old3",
+  "spk": "D",
+  "text": "Whatever you did, whatever was done to you, there is room for it here.",
+  "ref": "ref/voices/ftd-davis-old3.wav",
+  "exag": 0.45,
+  "cfg": 0.35,
+  "takes": 4
+ }
+]

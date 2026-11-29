@@ -185,7 +185,7 @@ You were right again: the "suspense pulse" I added in v6 was almost all sub-bass
 
 B. MUSIC, what changed from v8
    - The pulse track is out of the film. In its place on the open (0 to 7.5 s) and the turn (49 to 65 s): agitated strings (OpenFilm CC0 "Baroque string storm"), with everything under 220 Hz cut away, so the suspense sits above the hum.
-   - Drone on the open and the turn down again (now 11.4 dB under v5), heartbeat down (4.4 dB under v5 on the open, 7 dB on the turn), hits down 2.4 dB. Organ pad stays 3.7 dB under v5.
+   - Drone on the open and the turn down again (now 13.3 dB under v5), heartbeat down (4.4 dB under v5 on the open, 7 dB on the turn), hits down 2.4 dB. Organ pad stays 3.7 dB under v5.
    - Finished file against finished file (v9-full-mix against v5-full-mix), same windows, voices included: OPEN 45-140 Hz -2.4 dB, 30-200 Hz -2.7 dB. TURN 45-140 Hz -1.6 dB, 30-200 Hz -1.7 dB. The strings show above that: open +0.8 dB (200-400 Hz) and +1.2 dB (400-4000 Hz); turn +1.9 and +1.9.
    - Music and effects alone at mix level (v9 bed against the corrected v5 bed): open -4.6 dB (45-140 Hz), the 115-150 Hz slice -6.2 dB; noon -2.2; middle -2.6; turn -2.6, the 115-150 Hz slice -3.2. Strings: open +4.6 dB and turn +6.0 dB in 400-4000 Hz.
    - One thing you will see in the full mix: the middle reads +3 dB in 60-90 Hz. That is the pastor's new deep voice (91 to 97 Hz), not the bed; the bed there is down 2.6 dB.

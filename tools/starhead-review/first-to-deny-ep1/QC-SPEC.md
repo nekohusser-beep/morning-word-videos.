@@ -95,3 +95,10 @@ D. Text: anything too close to an edge, misspelled, or on screen too briefly to 
 E. Sound: knocks at 19.8 and 20.6 s, hits on the slams, heartbeat at the open and from 47 s. Anything harsh, clipped or too loud?
 F. The pastor's likeness (item 4).
 G. Anything in the frame that should not be there (logos, watermarks, the picture of the Bible with the square on it).
+
+## v5b (5:40 AM ET): three fixes from your first look at v5, nothing else changed (same audio, same words, same timing)
+File: ep1-review-720p-v5b.mp4, contact-v5b.jpg.
+1. The kneeling shot is gone (the hands that looked waxy). "Both of you." now lands on Ruth's face with the tear (still 25); "Eleven minutes ago, this man" is on the Stranger's face (still 24). No hands in either.
+2. Ruth in the hallway (about 44.3 to 45.2 s): cropped to her face, the out-of-focus people behind her are out of the frame.
+3. Every doorway silhouette (5 to 7 s, 21.7 to 26 s, 55.5 to 58.5 s) is cropped tighter so no door edge, latch or handle sits at the side of the frame.
+Hands now on screen: none in close or medium shots. The only figure with hands at all is the tiny kneeling pastor in the wide sanctuary shot at 8.4 to 9.5 s.

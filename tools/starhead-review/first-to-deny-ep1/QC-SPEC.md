@@ -102,3 +102,27 @@ File: ep1-review-720p-v5b.mp4, contact-v5b.jpg.
 2. Ruth in the hallway (about 44.3 to 45.2 s): cropped to her face, the out-of-focus people behind her are out of the frame.
 3. Every doorway silhouette (5 to 7 s, 21.7 to 26 s, 55.5 to 58.5 s) is cropped tighter so no door edge, latch or handle sits at the side of the frame.
 Hands now on screen: none in close or medium shots. The only figure with hands at all is the tiny kneeling pastor in the wide sanctuary shot at 8.4 to 9.5 s.
+
+## ROUND 6 (v6, Nov 29 2026 7:25 AM ET): Neko watched v5 and wants four changes
+File: ep1-review-720p-v6.mp4 (88.7 s). Also: contact-v6.jpg, script-v6.txt, heard-v6.txt, proof-v6.md.
+Neko at 6:47 AM on v5: "Much much better yes this is what I'm talking about. That little organ hum is good but if we could lower it just a bit and find more suspense music, and the voices need to change to fit the characters... let's call this a tribute to the people that lost their lives in Charleston SC... to the ones that lost their lives while just being kind to a stranger."
+
+What changed from v5b
+1. VOICES (the main thing). The three character voices are no longer cloned narrator voices reading lines. Each line is now the performance Grok generated for that character's own face, so the voice came with the face: the Stranger's three lines, the pastor's two lines (both from one 10 s take, so one voice), Ruth's line. The Stranger's "On your knees. Both of you." and "Maybe..." were then matched to the voice of his "I need help" line with Chatterbox voice conversion (same performance, one voice). The narrator is unchanged (the Hell 3 Days Short voice). Still no lip dubbing: voices play over stills.
+2. MUSIC. The hum (drone) is 4 dB lower. Added suspense music from the OpenFilm CC0 library: "Night surveillance pulse" under the cold open (0 to 8 s) and from the turn to the end card (51 to 67 s), "Molten industrial drones" quietly from the knock to the turn (22 to 51 s). Heartbeat, hits and knocks as before.
+3. THE PASTOR'S FACE is not shown anywhere now (your flag F): he is seen small and kneeling in the wide noon shot, and from behind at the door. The profile with the name card is gone; the name card sits on the wide shot.
+4. TRIBUTE (68 to 88.7 s), after the end card. Card: IN MEMORY OF / THE EMANUEL NINE / MOTHER EMANUEL AME CHURCH / CHARLESTON, SOUTH CAROLINA / JUNE 17, 2015 / the nine names / "They welcomed a stranger into their Bible study." / WE THANK GOD FOR THEIR LIVES, AND FOR THEIR FAMILIES, WHO FORGAVE. The narrator says: "In memory of the nine who were killed at Mother Emanuel Church, in Charleston, South Carolina. June seventeenth, twenty fifteen. They welcomed a stranger into their Bible study. We thank God for their lives, and for their families, who forgave." Quiet pad, no drone, no heartbeat.
+   Names as written on the card: Rev. Clementa Pinckney, Cynthia Hurd, Susie Jackson, Ethel Lance, Rev. DePayne Middleton-Doctor, Tywanza Sanders, Rev. Daniel Simmons, Rev. Sharonda Coleman-Singleton, Myra Thompson.
+   Facts checked Nov 29 (Live 5 News 10-year report, CBS, AARP, Yahoo/Channel 9 list): Wednesday night Bible study, June 17 2015; church members welcomed the stranger; nine killed; the families later offered forgiveness. The shooter is not named on purpose.
+   Neko's standing rule for tributes (Nov 4): nothing that speaks to the dead, nothing that says they are still here, no glorifying. Honor them by thanking God for their lives; anything addressed to people goes to the living. The card and the line were written to that rule.
+
+Numbers: 88.7 s, 1080x1920, 30 fps, -14.2 LUFS, sample peak -1.4 dBFS, voice over bed in the speech band 14.5 dB (measured before the limiter). proof.py 8 of 9 PASS (no Scripture in it). Heard = written on all 17 lines. Every text layer inside x 200 to 880.
+
+Sign-off list (answer each, then PASS or FAIL)
+A. Voices: does each character fit the face now (older pastor, Ruth, the Stranger)? Is the Stranger one man across "On your knees", "I need help" and "Maybe"? Is the pastor one man across his two lines? Any artifacts from the voice matching?
+B. Music: is the hum lower, does the suspense music help, is every word still clear over it? Anything harsh at the joins (8 s, 22 s, 51 s, 67 s)?
+C. Tribute: every name spelled right; date and place right; nothing that speaks to the dead or glorifies; tone respectful after a thriller ending; names on screen long enough to read.
+D. Hands and the Stranger's look: anything new that reads wrong.
+E. The pastor: is his face out of it (flag F from Round 5)?
+F. Text: edges, spelling, reading time.
+G. Anything that should not be there.

@@ -1,0 +1,38 @@
+[
+ {
+  "name": "d1_old1",
+  "spk": "D",
+  "text": "Then you came to the right place, son. Come on in.",
+  "ref": "ref/voices/ftd-davis-old1.wav",
+  "exag": 0.45,
+  "cfg": 0.35,
+  "takes": 3
+ },
+ {
+  "name": "d2_old1",
+  "spk": "D",
+  "text": "Whatever you did, whatever was done to you, there is room for it here.",
+  "ref": "ref/voices/ftd-davis-old1.wav",
+  "exag": 0.45,
+  "cfg": 0.35,
+  "takes": 3
+ },
+ {
+  "name": "d1_old2",
+  "spk": "D",
+  "text": "Then you came to the right place, son. Come on in.",
+  "ref": "ref/voices/ftd-davis-old2.wav",
+  "exag": 0.45,
+  "cfg": 0.35,
+  "takes": 3
+ },
+ {
+  "name": "d2_old2",
+  "spk": "D",
+  "text": "Whatever you did, whatever was done to you, there is room for it here.",
+  "ref": "ref/voices/ftd-davis-old2.wav",
+  "exag": 0.45,
+  "cfg": 0.35,
+  "takes": 3
+ }
+]

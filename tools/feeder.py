@@ -16,6 +16,8 @@ import argparse, datetime as dt, glob, json, os, shutil, sys
 from zoneinfo import ZoneInfo
 sys.path.insert(0, os.path.dirname(__file__))
 from buffer import gql, ORG, CHANNELS, POST_FIELDS  # noqa: E402
+sys.path.insert(0, os.path.join(os.path.dirname(__file__), "social-pack"))
+from captions import adapt_card  # noqa: E402  TikTok/Instagram captions (Nov 29 2026)
 
 ET = ZoneInfo("America/New_York")
 CAP = int(os.environ.get("CAP", "10"))
@@ -51,7 +53,7 @@ def meta_for(name, c):
 
 
 def post(name, item, c):
-    inp = {"channelId": CHANNELS[name], "text": c["text"], "schedulingType": "automatic",
+    inp = {"channelId": CHANNELS[name], "text": c["text"].rstrip("\u200b"), "schedulingType": "automatic",
            "mode": "customScheduled", "dueAt": item["due"],
            "assets": [{"video": {"url": c.get("video", item["video"])}}], "metadata": meta_for(name, c)}
     d = gql("mutation($i: CreatePostInput!) { createPost(input: $i) { " + POST_FIELDS + " } }", {"i": inp})
@@ -98,6 +100,7 @@ def main():
             if not a.dry_run:
                 shutil.move(f, f.replace("queue/ready/", "queue/stale/"))
             continue
+        adapt_card(it)
         done = it.setdefault("posted", {})
         for name, c in it["channels"].items():
             if name in done:

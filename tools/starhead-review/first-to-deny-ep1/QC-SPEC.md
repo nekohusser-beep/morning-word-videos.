@@ -259,3 +259,15 @@ E. Low end and clarity, most of all lines 12 and 13; "Noon" clear.
 F. Text in the safe area, no overlap. G. Anything that should not be there.
 
 Answer format: first line "S- First to Deny R11", then VERDICT: PASS or FAIL, then A to G one line each, then fixes in order. Review only, do not rebuild.
+
+## ROUND 12 (v10c, Nov 29 2026 3:55 PM ET): your R11 P1, a new locked narrator read. THIS REPLACES ROUND 11.
+Files (v10c in the name): ep1-review-720p-v10c.mp4 and the 1080 master FirstToDeny-Ep1-ComeOnInSon-v10c.mp4 (66.53 s, sha256 9b69cad8590f50ca7eeabbd9bbb5cc9264fa6b343f90c65107d1904292230553; both carry the same audio stream, md5 402fe507093ec8cff5913dc0f185f3c5), v10c-full-mix.mp3, voices-only-v10c.mp3, bed-only-v10c.mp3, contact, hands, lips-knees, lips-ruth sheets, script, heard, heard-raw, proof (its header names the build file v10; the sha is this master). Round 11 files are out.
+
+A. NARRATOR 13, a NEW read. No line of narrator 3 to 10 is in the film. One new voice blend (same low, close, dry older-man design, median pitch 93 Hz against nine's 95), one read per line, every line read fresh. Correlation of each line against nine is 0.02 or less: it is not nine with EQ.
+   Line 13 in the same new read: "He came asking for help." 1.32 s | "The pastor opened the door." 1.41 s | pause 1.29 s (the read's own pause lengthened with its own room; nine was 1.00) | "What is behind his back?" 2.05 s, 9.2 dB under the door line. The bed drops further under the question, so it is quieter and still clear: voice over bed 10.5 dB on the question (R11 8.3), 5.7 on the door line, 6.4 on line 12.
+   "Noon" keeps its beat in the new read.
+B. Ruth O: her take's own room now holds the whole gap after "here" to line 12 (the room tone stays out of that gap). Reverb throw on "here" as R11.
+C. Nothing else changed: Stranger, pastor-c, clips, captions (retimed), bed, end. Times move about +0.3 to +0.6 s from R11 (new read lengths): noon card 8.1, Ruth 45.0, line 12 48.5 (wiped 51.0, hand 52.7), line 13 55.9, question 60.5, series card 63.1.
+D. NUMBERS: -14.1 LUFS, true peak -1.4 dBFS (ebur128 on both files). proof.py 8 of 9 (no Scripture). Heard = written, 13 of 13. Low end vs v5: OPEN 45-140 Hz -2.0 dB, TURN -3.6. No 130 Hz note.
+
+Sign-offs A to G as Round 11. Answer: first line "S- First to Deny R12", VERDICT, A to G, fixes. Review only, nothing posts.

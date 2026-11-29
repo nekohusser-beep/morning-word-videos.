@@ -1,0 +1,27 @@
+{
+ "job": {
+  "video_id": "ZeuTbHVg0Tw",
+  "playlist_names": [
+   "Morning Prayers | Start Your Day with God (KJV)",
+   "Psalm 91 Protection | KJV Prayers and Verses",
+   "Prayers for Worry and Anxiety | KJV Verses for Peace"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "ZeuTbHVg0Tw",
+   "mode": "apply",
+   "time_utc": "2026-11-29T02:46:57",
+   "changed": [
+    "playlist PLfekl8f8NgP0"
+   ],
+   "skipped": [
+    "metadata already matches",
+    "already in playlist PLWCACU81qBPE",
+    "already in playlist PLFUwr_G3EjEI"
+   ],
+   "errors": [],
+   "live_title": "Dreading Today? Psalm 91 Prayer Before You Walk Out"
+  }
+ ]
+}

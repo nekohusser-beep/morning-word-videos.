@@ -1,19 +1,33 @@
 {
- "ZeuTbHVg0Tw-ps91-thumb.json": [
+ "ZeuTbHVg0Tw-202611282155.json": [
   {
    "video_id": "ZeuTbHVg0Tw",
    "mode": "apply",
-   "time_utc": "2026-11-28T19:33:18",
+   "time_utc": "2026-11-29T02:46:57",
    "changed": [
-    "playlist PLFUwr_G3EjEI",
-    "playlist PLWCACU81qBPE",
-    "thumbnail"
+    "playlist PLfekl8f8NgP0"
    ],
    "skipped": [
-    "metadata already matches"
+    "metadata already matches",
+    "already in playlist PLWCACU81qBPE",
+    "already in playlist PLFUwr_G3EjEI"
    ],
    "errors": [],
    "live_title": "Dreading Today? Psalm 91 Prayer Before You Walk Out"
+  }
+ ],
+ "cDf43Y1b5WU-202611282155.json": [
+  {
+   "video_id": "cDf43Y1b5WU",
+   "mode": "apply",
+   "time_utc": "2026-11-29T02:47:01",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer Today | Psalm 56:3 KJV",
+   "rollback": "reports/yt-push/rollback/cDf43Y1b5WU-20261129-024701.json"
   }
  ]
 }

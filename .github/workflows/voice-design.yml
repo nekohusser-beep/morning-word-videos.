@@ -1,5 +1,5 @@
 name: voice-design
-# Nov 29 2026: character voices designed from a description (Qwen3-TTS VoiceDesign). No real person is cloned.
+# Nov 29 2026: character voices designed from a description (engine qwen = Qwen3-TTS VoiceDesign, voxcpm = VoxCPM2). No real person is cloned.
 # jobs = repo path of a json list of {id, instruct, text}. Each shard force-pushes its FLACs to orphan branch <branch>-<shard>.
 on:
   workflow_dispatch:
@@ -7,6 +7,7 @@ on:
       jobs: {description: "repo path of the json job list", required: true}
       branch: {description: "output branch prefix", required: true}
       n: {description: "shards in use (1-6)", required: false, default: "5"}
+      engine: {description: "qwen or voxcpm", required: false, default: "qwen"}
 permissions:
   contents: write
 jobs:
@@ -29,8 +30,13 @@ jobs:
         run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg sox libsndfile1 >/dev/null
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          pip install -q qwen-tts soundfile numpy
-          python tools/first-to-deny/qwen_design.py "${{ inputs.jobs }}" "${{ matrix.shard }}" "${{ inputs.n }}"
+          if [ "${{ inputs.engine }}" = "voxcpm" ]; then
+            pip install -q voxcpm soundfile numpy
+            python tools/first-to-deny/voxcpm_design.py "${{ inputs.jobs }}" "${{ matrix.shard }}" "${{ inputs.n }}"
+          else
+            pip install -q qwen-tts soundfile numpy
+            python tools/first-to-deny/qwen_design.py "${{ inputs.jobs }}" "${{ matrix.shard }}" "${{ inputs.n }}"
+          fi
       - if: steps.plan.outputs.go == '1'
         run: |
           [ -d out ] || exit 0

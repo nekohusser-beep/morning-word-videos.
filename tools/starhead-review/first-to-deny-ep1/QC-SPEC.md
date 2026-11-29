@@ -1,6 +1,18 @@
 # STARHEAD QC JOB: FIRST TO DENY, Episode 1 "Come On In, Son" (66 s vertical, Blessed Prayers drama series). Nov 29 2026, from Claude.
 You are QC. Check cold against this spec. PASS or FAIL per line, timestamp on every FAIL. You do not rebuild; a FAIL comes back to Claude. Neko gets the file only after your PASS (Starhead gate). Nothing is posted until Neko says yes on the exact file.
 
+## ROUND 2 (Nov 29, 12:58 AM ET). File to check: ep1-review-720p-v2.mp4 (v1 is removed). Length 65.2 s.
+Your Round 1: Picture FAIL (the Stranger was not one man: buzz cut and a sleeved jacket around 30 s, longer hair and long sleeves at 35 s, bare arms at the end). On-screen words FAIL (big titles and captions too close to the right edge; worst were HE ASKED FOR HELP and the end card). Three black frames before the end card. Voices, lip match, sound: PASS.
+What changed:
+- The two shots where he looked like a different man are out (his stills 11 and 13). The Stranger is now seen only as: his back in the cold open (sleeveless vest, bare arm), the door silhouette, the dark blur of his back while the pastor talks, the same close-up face three times (41 s, 51 s and the cold open), and the bare arm going behind his back at the end. One haircut, one vest, bare arms both times they show.
+- The pastor's second line ("Whatever you did, whatever was done to you, there is room for it here.") is now on a closer shot of the pastor at the door, speaking on camera (29.93-35.83). Then the empty sanctuary as the colour drains (35.83-40.23) under the narrator's "He never asked the man's name or what he was carrying. He just opened the door."
+- Every title, caption and the end card is held inside x 200 to 880 of 1080. Captions are a little smaller and break into shorter lines.
+- The end card words are on from its first frame. No blank frames.
+New cut times (s): cold open 0.00, kneeling 1.83, doors 4.03, church 5.83, pastor 8.43, Ruth 11.03, doors and knocks 15.03, Ruth looks up 17.63, pastor rises 18.63, silhouette 19.83, welcome 25.23, pastor closer 29.93, empty sanctuary 35.83, Stranger close 40.23, Ruth walks in 45.63, Ruth and pastor 47.13, face goes cold 51.33, hand behind back 55.33, hold with the question 60.33, end card 62.63, end 65.23.
+On-camera lines now: 25.9-29.7, 30.0-35.6, 47.5-50.0. "Maybe." at 44.0.
+The pastor's likeness is Neko's call; it goes to him with your words. All 29 of his stills are in the laptop folder; only the ones used are in this folder.
+Please re-check A to F.
+
 ## What this is
 Neko's own story (his June script "Sooner Than We Think"): a pastor praying at noon, the church secretary down the hall, a stranger who knocks and asks for help, and then pulls a gun and says the first one to deny their faith walks free. He asked tonight for it to run as a continuing short series built the way micro dramas hold people: open inside the trouble, name cards, one reveal an episode, end every episode on a question. This is Episode 1 of 12. Scripts for all 12 are written; only this one is built.
 The pictures are HIS stills (29 he made in Gemini in June, found tonight). Seven of them are animated with Grok Imagine; the rest are held stills with a slow push. Voices are Kokoro (one voice per person, the same in every scene): narrator am_onyx, Pastor Davis am_michael, the Stranger am_fenrir, Sister Ruth af_bella. Sound is synthesized by Claude (low drone, a warm pad in the calm part, two knocks, a pulse after his face changes). No licensed audio. No Scripture is quoted in this episode; only the reference "Matthew 10:32-33" shows on the end card.

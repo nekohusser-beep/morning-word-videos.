@@ -1,0 +1,39 @@
+name: voice-design
+# Nov 29 2026: character voices designed from a description (Qwen3-TTS VoiceDesign). No real person is cloned.
+# jobs = repo path of a json list of {id, instruct, text}. Each shard force-pushes its FLACs to orphan branch <branch>-<shard>.
+on:
+  workflow_dispatch:
+    inputs:
+      jobs: {description: "repo path of the json job list", required: true}
+      branch: {description: "output branch prefix", required: true}
+      n: {description: "shards in use (1-6)", required: false, default: "5"}
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        run: |
+          if [ "${{ matrix.shard }}" -lt "${{ inputs.n }}" ]; then echo "go=1" >> "$GITHUB_OUTPUT"; else echo "go=0" >> "$GITHUB_OUTPUT"; fi
+      - if: steps.plan.outputs.go == '1'
+        uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - if: steps.plan.outputs.go == '1'
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg sox libsndfile1 >/dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts soundfile numpy
+          python tools/first-to-deny/qwen_design.py "${{ inputs.jobs }}" "${{ matrix.shard }}" "${{ inputs.n }}"
+      - if: steps.plan.outputs.go == '1'
+        run: |
+          [ -d out ] || exit 0
+          cd out && git init -q && git checkout -q --orphan o && git add -A
+          git -c user.name=runner -c user.email=runner@users.noreply.github.com commit -q -m "voice-design ${{ inputs.branch }} shard ${{ matrix.shard }}"
+          git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" HEAD:refs/heads/${{ inputs.branch }}-${{ matrix.shard }}

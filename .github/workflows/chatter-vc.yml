@@ -1,0 +1,36 @@
+name: chatter-vc
+# Nov 29 2026: voice conversion with Chatterbox (keeps the performance, swaps the voice to a reference clip).
+# jobs = "src.wav>ref.wav>name" pairs separated by commas (repo paths). Output FLACs go to an orphan branch.
+on:
+  workflow_dispatch:
+    inputs:
+      jobs: {description: "src>ref>name, comma separated", required: true}
+      branch: {description: "output branch", required: true}
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q chatterbox-tts soundfile
+      - env: {JOBS: "${{ inputs.jobs }}"}
+        run: |
+          python - <<'PY'
+          import os, soundfile as sf
+          from chatterbox.vc import ChatterboxVC
+          m = ChatterboxVC.from_pretrained(device="cpu")
+          os.makedirs("out", exist_ok=True)
+          for j in os.environ["JOBS"].split(","):
+              src, ref, name = [x.strip() for x in j.split(">")]
+              w = m.generate(src, target_voice_path=ref)
+              a = w.squeeze(0).numpy(); sf.write(f"out/{name}.flac", a, m.sr, format="FLAC")
+              print("done", name, f"{len(a) / m.sr:.2f}s", flush=True)
+          PY
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          cd out && git init -q && git checkout -q -b o && git add . && git -c user.name=voice-bot -c user.email=noreply@github.com commit -qm "chatter-vc ${{ github.run_id }}"
+          for i in 1 2 3 4; do git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "o:refs/heads/${{ inputs.branch }}" && break; sleep 5; done

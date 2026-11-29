@@ -1,0 +1,26 @@
+[
+ {
+  "id": "nvA1",
+  "instruct": "A low, close, gravelly American man in his fifties, speaking quietly and intensely right at the microphone, tense and controlled, a suspense thriller narrator with a tight pace",
+  "text": "Eleven minutes ago, this man knocked on a church door and asked for help. That is when his face changed. He wiped it once, hard. And his right hand went behind his back. He came asking for help. The pastor opened the door. What is behind his back?",
+  "seed": 10
+ },
+ {
+  "id": "nvA2",
+  "instruct": "A low, close, gravelly American man in his fifties, speaking quietly and intensely right at the microphone, tense and controlled, a suspense thriller narrator with a tight pace",
+  "text": "Eleven minutes ago, this man knocked on a church door and asked for help. That is when his face changed. He wiped it once, hard. And his right hand went behind his back. He came asking for help. The pastor opened the door. What is behind his back?",
+  "seed": 17
+ },
+ {
+  "id": "nvB1",
+  "instruct": "A deep, dark, smooth Black American man in his forties, intimate and close to the microphone, calm but urgent, a true crime narrator with a tight pace and quiet menace",
+  "text": "Eleven minutes ago, this man knocked on a church door and asked for help. That is when his face changed. He wiped it once, hard. And his right hand went behind his back. He came asking for help. The pastor opened the door. What is behind his back?",
+  "seed": 10
+ },
+ {
+  "id": "nvB2",
+  "instruct": "A deep, dark, smooth Black American man in his forties, intimate and close to the microphone, calm but urgent, a true crime narrator with a tight pace and quiet menace",
+  "text": "Eleven minutes ago, this man knocked on a church door and asked for help. That is when his face changed. He wiped it once, hard. And his right hand went behind his back. He came asking for help. The pastor opened the door. What is behind his back?",
+  "seed": 17
+ }
+]

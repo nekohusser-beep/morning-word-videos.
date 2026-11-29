@@ -71,3 +71,27 @@ A. Picture (every shot).  B. Voices and lip match.  C. Sound and mix.  D. On-scr
 
 ## Answer format
 One line each A to F, then PASS/FAIL for the whole job. For each FAIL: timestamp, what you saw or heard, the fix. If you cannot open a file, say which one; do not guess.
+
+## ROUND 5 (v5, Nov 29 2026 5:12 AM ET): rebuilt after Neko watched v4
+File: ep1-review-720p-v5.mp4 (same cut as the 1080x1920 master, 63.5 s). Also here: script-v5.txt, heard-v5.txt, proof-v5.md, contact-v5.jpg.
+Neko on v4 (3:55 AM, after your Round 4 PASS): "The voices are definitely off." The narrator sounded like "a pilot teaser"; he wants "what we did with In Hell for 3 days, that dramatic scenery, that engaging thing." The hand when the Stranger wipes his face "looks off." When he reaches behind his back "there is a whole lot of fumbling and the hands look off." "I know that could not have been QA'd."
+So a PASS has to mean you LOOKED at every hand and LISTENED to every voice. Please do both, full size, sound on.
+
+What changed
+1. Look: built with the Hell 3 Days Short kit (tools/trend-hell3days): ember field, Anton slams at the top that change with the words, flashes and a small shake on the hits, his stills moving slowly inside a 1080x1350 window with soft edges. No boxed picture, no talking-head lip dubbing.
+2. Hands: stills 17 (face wipe) and 18 (hand behind the back) are OUT, and so are the two clips made from them. Both stills had a bad hand before any motion (17: a hand entering from the wrong side; 18: two hands on one side). The turn is now told with his face going cold (still 14, then 29), the back of the jacket (still 28), the glint (still 19) and Ruth's eyes (still 20). The only hands on screen: the pastor's and Ruth's hands resting on their knees in the kneeling shot (still 23, about 2.4 to 5.2 s). No close-up of any hand anywhere. Please check that shot and tell me if any hand anywhere reads wrong.
+3. Voices (all new): narrator = Kokoro am_michael, the Hell 3 Days Short voice. Pastor Davis = Neko's own pick M1 (ref/voices/M1-gentle-pastor-male.mp3), Ruth = his pick F6 (ref/voices/F6-velvet-female-narrator.mp3), the Stranger = a new reference (ref/voices/ftd-cal.wav, the voice Grok gave that face). The three are Chatterbox clones of those references (table-read.yml). Nobody's lips are dubbed: lines play over stills. One moving mouth: "Maybe..." at 43.4 s (clip from still 14), the word is placed on the mouth.
+4. The pastor's face: fewer front-on close-ups (profile, back, kneeling). You said in Round 1 he reads as a well-known actor. That is still Neko's call before anything posts; say if it still reads that way in v5.
+5. Words: unchanged from the Ep 1 script except two on-screen slams that are not spoken: "RUTH SAW IT." (54 s) and the end card "FIRST TO DENY / EPISODE 1 / WOULD YOU DENY JESUS TO LIVE?". No Scripture is shown or spoken in this episode.
+
+Numbers (measured on the master): 63.5 s, 1080x1920, 30 fps. Loudness -14.4 LUFS, sample peak -1.4 dBFS. Voice over the bed in the speech band: 15.6 dB. proof.py: 8 of 9 PASS, Scripture NOT RUN (none in the episode). Heard vs written: word for word, every line (parakeet on the final mix, line by line).
+Text: every slam and caption inside x 200 to 880 (ink measured). Captions on every spoken line except where the same words are already the slam at the top.
+
+Sign-off list (answer each, then PASS or FAIL)
+A. Hands: any hand that looks wrong, anywhere? (kneeling shot 2.4 to 5.2 s is the only one)
+B. Voices: do the pastor, Ruth and the Stranger each sound like one person all the way through, and do they fit the faces? Is the narrator clear over the bed?
+C. The Stranger: one man in every shot (stills 29, 24, 14, the doorway silhouette, jacket back)? Any sleeve or arm that contradicts another shot?
+D. Text: anything too close to an edge, misspelled, or on screen too briefly to read?
+E. Sound: knocks at 19.8 and 20.6 s, hits on the slams, heartbeat at the open and from 47 s. Anything harsh, clipped or too loud?
+F. The pastor's likeness (item 4).
+G. Anything in the frame that should not be there (logos, watermarks, the picture of the Bible with the square on it).

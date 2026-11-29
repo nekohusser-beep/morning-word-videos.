@@ -1,6 +1,16 @@
 # STARHEAD QC JOB: Kingdom Impact Shop commercials #2 and #3 (vertical, about 23 s each). Nov 28 2026 late, from Claude.
 You are QC. Check cold against this spec. PASS or FAIL per line, with a timestamp on every FAIL. You do not rebuild; a FAIL comes back to Claude. Neko gets a file only after your PASS. Nothing is posted until Neko says yes on the exact file.
 
+## ROUND 2 (Nov 29, 12:20 AM ET). Files to check: ad2-review-720p-v2.mp4 and ad3-review-720p-v2.mp4 (v1 files are removed)
+Your Round 1: both failed on one thing, the reused phone shot still had the old end card fading in before the cut back (#2 at 13.4 s, #3 at 12.6 s). Everything else passed.
+- Phone shot: trimmed to 2.67 s, ends before that fade starts, and now fades to black over its last 0.2 s. Then a clean cut back to the person. New times: #2 phone 10.90-13.57, #3 phone 10.70-13.37.
+- Your note on #2 (the phone in her hand had an upside-down call screen and a garbled name): the blonde's take is redone with no phone in frame at all. She looks down below the frame after "Hold on." Two words changed because she says them that way: "Where did you get that hoodie?" and "Okay. It is in my cart." Captions and script match.
+- Your note on #3 (nobody said the shop name out loud): the wife's take is redone and she now says it: "It is not our hoodie. I am getting you your own. Kingdom Impact Shop." One take, so one voice for all her lines.
+- Lengths: #2 23.2 s, #3 24.3 s. Loudness #2 -14.2 LUFS / true peak -3.7, #3 -14.3 / -3.8.
+New cut times #2: blonde 0.00, cream hoodie 3.30, blonde "Hold on" 7.80, phone 10.90, blonde 13.57, cream 16.27, blonde 17.97, end card 20.17, end 23.17.
+New cut times #3: wife 0.00, husband 2.50, wife 4.80, phone 10.70, husband 13.37, wife 15.07, husband 18.07, wife "Fine" 20.17, end card 21.27, end 24.27.
+Machine checks are the same story as Round 1: #3 heard = written word for word; #2 differs only by "where/wear" and "10/ten". Please re-check A to E on both, with eyes on the two cuts around the phone shot and the two redone takes (mouths, hands, logo).
+
 ## What these are
 Two more in the series promoting Neko's Etsy store. His rule for every one (8:26 PM tonight, "kind of corny, but it works, keep that up"): (1) somebody goes to the shop online, (2) the URL is on screen, (3) the models are not all wearing the same thing. Same build as #1 (your PASS): Grok Imagine clips from his own Etsy model photos, one take per person so each keeps one voice, captions word for word, a synthesized beat, the phone shot and URL from #1 v4 (your PASS 9:10 PM).
 

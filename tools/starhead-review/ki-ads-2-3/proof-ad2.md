@@ -1,5 +1,5 @@
-# PROOF PACK for KingdomImpact-Ad2-WhereDidYouGetThat-v1.mp4
-built Nov 28 2026 11:36 PM ET | sha256 6ef6dd21d3d8de41... | 32232072 bytes
+# PROOF PACK for KingdomImpact-Ad2-WhereDidYouGetThat-v2.mp4
+built Nov 29 2026 12:15 AM ET | sha256 f93bf8ac3d5cb1e3... | 33338062 bytes
 
 | # | Check | Result |
 |---|---|---|
@@ -16,11 +16,11 @@ built Nov 28 2026 11:36 PM ET | sha256 6ef6dd21d3d8de41... | 32232072 bytes
 ## Raw evidence
 ### 1. FILE (has video and audio, vertical, longer than 1s): PASS
 ```
-duration 22.63s | video h264 1080x1920 | audio aac 48000 Hz
+duration 23.17s | video h264 1080x1920 | audio aac 48000 Hz
 ```
 ### 2. LOUDNESS (-14 LUFS +/-2, true peak at or under -1 dB): PASS
 ```
-integrated -14.55 LUFS | true peak -3.76 dBTP | LRA 5.90
+integrated -14.74 LUFS | true peak -3.74 dBTP | LRA 7.10
 ```
 ### 3. BLACK FRAMES (none in the middle of the video): PASS
 ```
@@ -32,7 +32,7 @@ none found (silencedetect -50 dB, 1 s). A voice dropout under a music bed is NOT
 ```
 ### 5. FRAMES (first, quarter, middle, three-quarter, last saved for the reviewer to LOOK at): PASS
 ```
-5/5 frames in /tmp/kiad/ad2/proof/frames; contact sheet /tmp/kiad/ad2/proof/contact.png. Face, outfit, set, text, banned picture: reviewer eyes, not a script.
+5/5 frames in /tmp/kiad/ad2/proof2/frames; contact sheet /tmp/kiad/ad2/proof2/contact.png. Face, outfit, set, text, banned picture: reviewer eyes, not a script.
 ```
 ### 6. BANNED PHRASES (tools/humanize/gate.py on the script): FAIL
 ```
@@ -43,11 +43,11 @@ Fix: rewrite with the humanizer skill (tools/content-skills/ootto/skills/humaniz
 ```
 ### 7. WORDS PER LINE: PASS
 ```
-no limit set; counts: 10, 12, 2, 5, 4, 7 (total 40)
+no limit set; counts: 11, 12, 2, 6, 4, 7 (total 42)
 ```
 ### 8. HEARD vs WRITTEN (strict word-for-word): FAIL
 ```
-similarity 0.950; differences:
+similarity 0.952; differences:
 replace: wrote 'wear' / heard 'where'
 replace: wrote 'ten' / heard '10'
 ```

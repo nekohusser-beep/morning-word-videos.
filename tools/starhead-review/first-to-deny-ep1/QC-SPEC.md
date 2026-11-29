@@ -126,3 +126,32 @@ D. Hands and the Stranger's look: anything new that reads wrong.
 E. The pastor: is his face out of it (flag F from Round 5)?
 F. Text: edges, spelling, reading time.
 G. Anything that should not be there.
+
+## ROUND 7 (v7, Nov 29 2026 8:12 AM ET): every Round 6 fail fixed
+File: ep1-review-720p-v7.mp4 (89.6 s). Also: contact-v7.jpg, script-v7.txt, heard-v7.txt (heard-raw-v7.txt = the raw ASR; it writes "Emmanuel" and "June 17th, 2015" for the same spoken words), proof-v7.md, and voices-only-v7.mp3 = every spoken line with no music or effects, same timing as the video, so you can listen to the voices alone.
+
+What changed from v6 (your Round 6 letters)
+A. VOICES.
+   - The Stranger is now ONE take. All three of his lines were generated together in a single 15 s Grok take from his own face (still 14), in this order: "I need help. I saw the cross from the road. I didn't know where else to go." / "Maybe." / "On your knees. Both of you." No voice conversion anywhere now; the three lines are cut straight from that one recording. "Maybe" is a breath of a word as he lifts his head (it is whispered, so it has no pitch to lock). In the video: "On your knees. Both of you." 0.0 to 2.7 s; "I need help..." 22.5 to 27.3 s; "Maybe." 47.4 to 48.1 s.
+   - "Maybe" picture: it is the same take, so the mouth is his. He is head down through "You could see it on his face", then looks up on the word.
+   - The pastor is a new single 15 s take (both lines in one recording, one voice), asked for as a man in his seventies: deep, slow, gravelly, weathered Southern. "Then you came to the right place, son. Come on in." 27.8 to 31.9 s; "Whatever you did, whatever was done to you, there is room for it here." 32.2 to 37.4 s. Measured against the last take: pitch 121 and 108 Hz (was 116 and 146), darker (centroid 1570 and 1270 Hz, was 1650 and 1390), and slower.
+   - Ruth and the narrator are unchanged.
+B. MUSIC. The hum is now also down on the open and on the turn (another 2.9 dB off those two zones; the noon and middle were already down). Suspense tracks unchanged.
+C. TRIBUTE.
+   - The forgiveness line is OUT of the card and the narration. New last line, card and narrator: "We thank God for their lives and their kindness, and we pray for their families." (Neko's own words for the dedication were "while just being kind to a stranger"; the prayer goes to the living.)
+   - The picture under the names is now the EMPTY sanctuary with the cross (still 12). No people under the names.
+   - Names, date, place unchanged.
+E. THE PASTOR'S FACE. In the wide noon shot his bowed head is now a dark silhouette against the lit wall, and the second half of that line cuts to his praying hands (still 3, cropped left of his face). No frame shows his face.
+F. TEXT. A caption can no longer overlap the next one (the "ON HIS FACE." / "MAYBE..." flicker is gone). Tribute lines re-spaced; all text inside x 200 to 880.
+
+Numbers: 89.6 s, 1080x1920, 30 fps, -14.2 LUFS, sample peak -1.4 dBFS, voice over bed in the speech band 14.8 dB. proof.py 8 of 9 PASS (no Scripture in it). Heard = written on all 17 lines (checked line by line on the final mix).
+The 1080 master is 42 MB and stays out of the repo; the 720 review copy is the same cut.
+
+Sign-off list (answer each, then PASS or FAIL)
+A. Voices: is the Stranger one man across all three lines, with no robotic "Maybe"? Does the pastor sound like an older pastor now, one man across both lines? Ruth and narrator still right?
+B. Music: hum lower on the open too; every word clear.
+C. Tribute: the new last line (fact, tone, his rule); the empty sanctuary under the names; names, date, place.
+D. Hands: the praying hands (13.3 to 15.3 s) and anything else that reads wrong.
+E. The pastor's face: out everywhere?
+F. Text: edges, spelling, no overlaps, reading time.
+G. Anything that should not be there.

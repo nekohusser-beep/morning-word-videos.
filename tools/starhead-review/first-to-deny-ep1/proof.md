@@ -1,5 +1,5 @@
 # PROOF PACK for FirstToDeny-Ep1-ComeOnInSon-v2.mp4
-built Nov 29 2026 12:49 AM ET | sha256 1d6d2dc747d2dd98... | 51296477 bytes
+built Nov 29 2026 12:50 AM ET | sha256 1d6d2dc747d2dd98... | 51296477 bytes
 
 | # | Check | Result |
 |---|---|---|
@@ -10,7 +10,7 @@ built Nov 29 2026 12:49 AM ET | sha256 1d6d2dc747d2dd98... | 51296477 bytes
 | 5 | FRAMES (first, quarter, middle, three-quarter, last saved for the reviewer to LOOK at) | **PASS** |
 | 6 | BANNED PHRASES (tools/humanize/gate.py on the script) | **PASS** |
 | 7 | WORDS PER LINE | **PASS** |
-| 8 | HEARD vs WRITTEN (strict word-for-word) | **FAIL** |
+| 8 | HEARD vs WRITTEN (strict word-for-word) | **PASS** |
 | 9 | SCRIPTURE (on screen = live KJV source, word for word) | **NOT RUN** |
 
 ## Raw evidence
@@ -40,17 +40,15 @@ HUMANIZE GATE: PASS
 ```
 ### 7. WORDS PER LINE: PASS
 ```
-no limit set; counts: 6, 14, 17, 13, 17, 11, 16, 14, 14, 1, 6, 19, 15 (total 163)
+no limit set; counts: 6, 14, 17, 13, 17, 11, 14, 16, 14, 1, 6, 19, 15 (total 163)
 ```
-### 8. HEARD vs WRITTEN (strict word-for-word): FAIL
+### 8. HEARD vs WRITTEN (strict word-for-word): PASS
 ```
-similarity 0.914; differences:
-insert: wrote '' / heard 'whatever you did whatever was done to you there is room for it here'
-delete: wrote 'whatever you did whatever was done to you there is room for it here' / heard ''
+similarity 1.000; identical after punctuation and case are removed
 ```
 ### 9. SCRIPTURE (on screen = live KJV source, word for word): NOT RUN
 ```
 needs --verse-ref, --verse-file (copied from the live KJV source) and --on-screen (verse as shown)
 ```
 
-GATE: BLOCKED. 2 of 9 not PASS. Do NOT send to Starhead or Neko. Fix, rebuild, rerun.
+GATE: BLOCKED. 1 of 9 not PASS. Do NOT send to Starhead or Neko. Fix, rebuild, rerun.

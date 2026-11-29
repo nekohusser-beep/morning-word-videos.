@@ -1,203 +1,203 @@
 {
  "geo": "US",
- "made_utc": "2026-11-28T18:30:42",
+ "made_utc": "2026-11-29T01:40:49",
  "items": [
   {
-   "query": "kansas state vs iowa state",
+   "query": "elimination chamber 2027",
+   "traffic": "500+",
+   "pubDate": "Sat, 28 Nov 2026 17:20:00 -0800",
+   "news": [
+    {
+     "title": "Prudential Center Makes Overt Hint About Hosting WWE PLE",
+     "source": "Wrestling Inc."
+    },
+    {
+     "title": "WWE Elimination Chamber 2027 Location Revealed",
+     "source": "Wrestling News Source"
+    },
+    {
+     "title": "Newark Arena Teases WWE Elimination Chamber 2027",
+     "source": "NewsBreak: Local News & Alerts"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "california vs minnesota",
+   "traffic": "200+",
+   "pubDate": "Sat, 28 Nov 2026 17:20:00 -0800",
+   "news": [
+    {
+     "title": "Gophers Set to Play Cal Saturday in Pentagon Match Up",
+     "source": "University of Minnesota Athletics"
+    },
+    {
+     "title": "Minnesota Golden Gophers play the California Golden Bears",
+     "source": "FOX Sports"
+    },
+    {
+     "title": "Cal vs Minnesota Men's Basketball Preview and Prediction",
+     "source": "247Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "sharks vs avalanche",
    "traffic": "2000+",
-   "pubDate": "Sat, 28 Nov 2026 10:10:00 -0800",
+   "pubDate": "Sat, 28 Nov 2026 17:10:00 -0800",
    "news": [
     {
-     "title": "How to watch Iowa State vs Kansas State football on Saturday, time, TV",
-     "source": "The Des Moines Register"
+     "title": "Saturday Showdown with the Sharks",
+     "source": "NHL.com"
     },
     {
-     "title": "Iowa State Football vs. Kansas State: 3 Bold Predictions for Farmageddon",
+     "title": "Open Thread: Colorado Avalanche vs. San Jose Sharks (7:00 p.m. MT)",
      "source": "Yahoo Sports"
     },
     {
-     "title": "Iowa State football vs. Kansas State: Score updates and highlights from Senior Day",
-     "source": "KCCI"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "coastal carolina vs james madison",
-   "traffic": "1000+",
-   "pubDate": "Sat, 28 Nov 2026 10:10:00 -0800",
-   "news": [
-    {
-     "title": "How to watch Coastal Carolina vs James Madison: Live stream NCAA College Football, TV channel",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Coastal Carolina vs James Madison Prediction, Picks & Odds | 28 Nov 2026",
-     "source": "Sportsgambler"
-    },
-    {
-     "title": "Ryan Beard, Coastal Carolina football embracing opportunity in season finale at JMU",
-     "source": "Daily News-Record"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "grambling st vs southern u",
-   "traffic": "500+",
-   "pubDate": "Sat, 28 Nov 2026 10:10:00 -0800",
-   "news": [
-    {
-     "title": "Bayou Classic TV broadcast changes due to Macy's parade postponement",
-     "source": "WWLTV.com"
-    },
-    {
-     "title": "Bayou Classic returns Saturday for its 53rd year",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "NOPD warns against unauthorized rideshare drivers during Bayou Classic weekend",
-     "source": "WDSU"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "nolan james jr",
-   "traffic": "200+",
-   "pubDate": "Sat, 28 Nov 2026 10:10:00 -0800",
-   "news": [
-    {
-     "title": "Notre Dame Has an All-Purpose Star in Running Back Nolan James Jr.",
+     "title": "Avalanche Face Sharks With Another Major Lineup Change",
      "source": "Sports Illustrated"
-    },
-    {
-     "title": "RB Nolan James Jr. keeps proving his value to Notre Dame's offense",
-     "source": "On3"
-    },
-    {
-     "title": "Nolan James Jr. Looking to Stay Hot in Regular Season Finale - College Football News | Fantasy CFB",
-     "source": "RotoBaller"
     }
    ],
    "hook": false
   },
   {
-   "query": "ucf vs colorado",
-   "traffic": "5000+",
-   "pubDate": "Sat, 28 Nov 2026 10:00:00 -0800",
-   "news": [
-    {
-     "title": "CU Buffs vs. UCF football: How to watch, keys to the game, odds, staff predictions",
-     "source": "The Denver Post"
-    },
-    {
-     "title": "Colorado Buffaloes vs. UCF Knights Final Prediction",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Where to watch UCF vs Colorado today: Time, TV channel for Week 13",
-     "source": "The Coloradoan"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "chrisean rock",
-   "traffic": "500+",
-   "pubDate": "Sat, 28 Nov 2026 10:00:00 -0800",
-   "news": [
-    {
-     "title": "Chrisean Rock Reveals She's Pregnant By Blueface Again",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Baby On Board! Chrisean Rock Shakes Up The Internet After Revealing She's Pregnant During Livestream (VIDEO)",
-     "source": "The Shade Room"
-    },
-    {
-     "title": "Chrisean Rock Reveals She\u2019s Pregnant With Her Second Child",
-     "source": "TMZ"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "killington world cup",
-   "traffic": "200+",
-   "pubDate": "Sat, 28 Nov 2026 10:00:00 -0800",
-   "news": [
-    {
-     "title": "Mikaela Shiffrin channels Killington triumphs over trauma in return to ski hill where she crashed",
-     "source": "The Boston Globe"
-    },
-    {
-     "title": "FIS World Cup returns to Killington amid foggy, wet weather",
-     "source": "WCAX"
-    },
-    {
-     "title": "Stifel Killington Cup: How to watch Mikaela Shiffrin at Alpine skiing World Cup",
-     "source": "NBC Sports"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "lax earthquake",
+   "query": "nevada vs unlv",
    "traffic": "1000+",
-   "pubDate": "Sat, 28 Nov 2026 09:50:00 -0800",
+   "pubDate": "Sat, 28 Nov 2026 17:10:00 -0800",
    "news": [
     {
-     "title": "California Records Separate Earthquakes as LAX Fire Emerges",
-     "source": "Demokratis.co.id"
+     "title": "Nevada football versus UNLV: Three keys to victory and a prediction",
+     "source": "Nevada Sports Net"
     },
     {
-     "title": "Small Earthquakes Shake Two California Areas in November",
-     "source": "cwibc.co.id"
+     "title": "GAME 12: Cannon On The Line Saturday At Allegiant",
+     "source": "University of Nevada Las Vegas Athletics"
     },
     {
-     "title": "California Records 4.7 and 2.1 Magnitude Earthquakes",
-     "source": "bsinews.id"
+     "title": "How to watch UNLV vs. UNR: TV channel, time, radio for Rebels Week 13 matchup",
+     "source": "Las Vegas Review-Journal"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "rockstar",
+   "traffic": "1000+",
+   "pubDate": "Sat, 28 Nov 2026 17:10:00 -0800",
+   "news": [
+    {
+     "title": "GTA 6: The AI race to clone the world's biggest video game for PC",
+     "source": "BBC"
+    },
+    {
+     "title": "Unofficial 'GTA 6' PC port makes rapid progress",
+     "source": "Mashable"
+    },
+    {
+     "title": "We Got GTA 6 Online Before GTA 6 Online",
+     "source": "TechPowerUp"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "ducks vs kings",
+   "traffic": "500+",
+   "pubDate": "Sat, 28 Nov 2026 17:10:00 -0800",
+   "news": [
+    {
+     "title": "Zuccarello scores twice, Kings defeat Ducks",
+     "source": "NHL.com"
+    },
+    {
+     "title": "FINAL \u2013 Kings 5, Ducks 3 \u2013 Lee, Zuccarello, Laviolette",
+     "source": "LA Kings Insider"
+    },
+    {
+     "title": "Kings vs. Ducks highlights",
+     "source": "Los Angeles Times"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "chad lowe",
+   "traffic": "5000+",
+   "pubDate": "Sat, 28 Nov 2026 17:10:00 -0800",
+   "news": [
+    {
+     "title": "Chad Lowe\u2019s Daughter Fiona Makes a Posthumous Cameo Alongside Sister Mabel in Chris Pratt\u2019s New Movie",
+     "source": "People.com"
+    },
+    {
+     "title": "Chad Lowe\u2019s daughter Fiona makes poignant cameo in Chris Pratt\u2019s new movie 2 months after her death at 13",
+     "source": "Page Six"
+    },
+    {
+     "title": "Chad Lowe\u2019s daughter's poignant film cameo two months after tragic death at 13",
+     "source": "The Mirror"
     }
    ],
    "hook": true
   },
   {
-   "query": "lehigh football",
+   "query": "toluca fc",
    "traffic": "500+",
-   "pubDate": "Sat, 28 Nov 2026 09:50:00 -0800",
+   "pubDate": "Sat, 28 Nov 2026 17:10:00 -0800",
    "news": [
     {
-     "title": "Lehigh Faces Albany Behind Yoder in FCS Playoff Opener",
-     "source": "cwibc.co.id"
+     "title": "Toluca enfrentar\u00e1 en la Copa Intercontinental al Palmeiras, ganador de la Libertadores",
+     "source": "Sports Illustrated"
     },
     {
-     "title": "UAlbany football ready to 'let it rip' as underdog at Lehigh in FCS playoffs",
-     "source": "Yahoo Sports"
+     "title": "\u00a1Choque de gigantes por el Derbi de las Am\u00e9ricas! El poderoso rival de Sudam\u00e9rica que enfrentar\u00e1 Toluca en la Copa Intercontinental",
+     "source": "R\u00e9cord"
     },
     {
-     "title": "FCS PLAYOFFS ROUND ONE PREVIEW: Hidden History Gives UAlbany/Lehigh Playoff Game Extra Juice",
-     "source": "College Sports Journal"
+     "title": "\u00a1Diablos, nos vemos en Catar! -",
+     "source": "AD Noticias"
     }
    ],
    "hook": false
   },
   {
-   "query": "lax",
-   "traffic": "500+",
-   "pubDate": "Sat, 28 Nov 2026 09:50:00 -0800",
+   "query": "dan lanning",
+   "traffic": "200+",
+   "pubDate": "Sat, 28 Nov 2026 17:10:00 -0800",
    "news": [
     {
-     "title": "Traveler says a Los Angeles airport bar added 20% to his $120.25 tab, then asked him to tip again: \u2018It\u2019s just taking advantage of travelers\u2019",
+     "title": "Dan Lanning learns that coaching can be a delicate balancing act",
+     "source": "Ducks Wire"
+    },
+    {
+     "title": "Michigan State football seeing future in DT Derrick Simmons, young QBs",
+     "source": "Detroit Free Press"
+    },
+    {
+     "title": "How Oregon Ducks Compare to the Nation's Elite Defenses",
+     "source": "Sports Illustrated"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "karen read trial",
+   "traffic": "1000+",
+   "pubDate": "Sat, 28 Nov 2026 17:10:00 -0800",
+   "news": [
+    {
+     "title": "The Bizarre True Story Behind Netflix\u2019s \u2018The Trials Of Karen Read\u2019\u2014Where Is She Now?",
+     "source": "Forbes"
+    },
+    {
+     "title": "\u2018I\u2019m just disgusted\u2019: John O\u2019Keefe\u2019s niece opens up about Karen Read in new Netflix doc",
+     "source": "Boston.com"
+    },
+    {
+     "title": "Netflix's New Crime Series Officially Becomes No. 1 TV Show Just One Day After Release",
      "source": "Yahoo"
-    },
-    {
-     "title": "LAX Bar Adds 20 Percent Gratuity to Traveler's Bill",
-     "source": "Demokratis.co.id"
-    },
-    {
-     "title": "US airport diners could be asked to tip TWICE under little-known policy that added $24 to traveler\u2019s drinks bill",
-     "source": "The Sun"
     }
    ],
    "hook": false

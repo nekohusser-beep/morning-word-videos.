@@ -50,7 +50,7 @@ def ease_out_back(x,s=1.7): x-=1; return 1+(s+1)*x**3+s*x**2
 def text_c(d,y,txt,f,fill,stroke=0,sf=(0,0,0)):
     w=d.textlength(txt,font=f); d.text(((W-w)/2,y),txt,font=f,fill=fill,stroke_width=stroke,stroke_fill=sf)
 CAPS=[(11.5,13.6,'KINGDOM IMPACT SHOP'),(13.7,14.95,'WE WEAR THE WORD'),(15.0,16.15,'FAITH ON EVERY SHIRT'),(16.2,17.75,'LET YOUR VOICE BE HEARD'),
-(17.8,19.6,'KINGDOM IMPACT SHOP'),(19.6,20.95,'ON ETSY'),(21.0,21.75,'WEAR THE WORD'),(21.8,22.95,'MAKE THE IMPACT'),(23.0,24.1,'COME ON, COME ON')]
+(17.8,19.6,'KINGDOM IMPACT SHOP'),(19.6,20.95,'ETSY DOT COM'),(21.0,21.75,'WEAR THE WORD'),(21.8,22.95,'MAKE THE IMPACT'),(23.0,24.1,'COME ON, COME ON')]
 T_IN=4.41
 END=24.17
 STEP=2*BEAT
@@ -103,8 +103,8 @@ def frame(t):
         sx=abs(math.cos((1-a)*math.pi*2))
         if s>0.05:
             tl=Image.new('RGBA',(W,500),(0,0,0,0)); td=ImageDraw.Draw(tl)
-            td.text((W/2,170),'KINGDOM',font=FB(150),fill=GOLD,anchor='mm',stroke_width=4,stroke_fill=(40,25,0))
-            td.text((W/2,320),'IMPACT SHOP',font=FB(110),fill=(255,255,255),anchor='mm',stroke_width=4,stroke_fill=(0,0,0))
+            td.text((W/2,170),'KINGDOM',font=FB(128),fill=GOLD,anchor='mm',stroke_width=4,stroke_fill=(40,25,0))
+            td.text((W/2,320),'IMPACT SHOP',font=FB(94),fill=(255,255,255),anchor='mm',stroke_width=4,stroke_fill=(0,0,0))
             tl=tl.resize((max(2,int(W*s*max(sx,0.03))),max(2,int(500*s))))
             fr.paste(tl,((W-tl.width)//2,880-tl.height//2),tl)
         if t>2.2: text_c(d,1180,'Faith-made goods, books & tees',FM(40),(220,220,220))

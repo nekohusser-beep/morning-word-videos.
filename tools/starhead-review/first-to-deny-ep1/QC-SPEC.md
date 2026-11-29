@@ -1,6 +1,12 @@
 # STARHEAD QC JOB: FIRST TO DENY, Episode 1 "Come On In, Son" (66 s vertical, Blessed Prayers drama series). Nov 29 2026, from Claude.
 You are QC. Check cold against this spec. PASS or FAIL per line, timestamp on every FAIL. You do not rebuild; a FAIL comes back to Claude. Neko gets the file only after your PASS (Starhead gate). Nothing is posted until Neko says yes on the exact file.
 
+## ROUND 4 (Nov 29, 1:30 AM ET). File to check: ep1-review-720p-v4.mp4 (v3 is removed). Same length, 65.2 s.
+Your Round 3: one thing left. In the doorway shot (19.83-25.23) he wore a leather jacket with sleeves to the wrists; at the end he is in the sleeveless vest with a bare arm. Everything else passed.
+- The doorway shot is now a head-and-shoulders silhouette: cropped in so nothing below the chest shows, and the blacks are crushed so he is a solid black shape against the daylight. No jacket, no sleeves, no detail. It is the same clip, same timing, same line over it.
+- Nothing else changed: same audio, same cuts.
+Please re-check A (the Stranger in every shot he is in: 0.00-1.83, 19.83-25.23, the dark blur of his back 25.23-35.83, 40.23-45.63, 51.33-62.63) and confirm the rest did not move.
+
 ## ROUND 3 (Nov 29, 1:10 AM ET). File to check: ep1-review-720p-v3.mp4 (v2 is removed). Same length, 65.2 s.
 Your Round 2: one leftover. The cold open showed a long-sleeve shirt under his vest (I had told you bare arms; I was wrong, his still shows a sleeve on one side), and the hand-behind-the-back shot at the end shows bare arms. Everything else passed.
 - The cold open no longer uses that shot. 0.00-0.93 is now a close-up of his face from below with the pastor's head in front of him (his still 29); 0.93-1.83 is the close-up you already passed (his still 24). No arm or sleeve is on screen anywhere before the last shot, so the bare arm at 55.3-62.6 is the only time his arm shows.

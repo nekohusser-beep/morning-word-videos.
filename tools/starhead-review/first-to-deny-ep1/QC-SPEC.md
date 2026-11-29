@@ -155,3 +155,25 @@ D. Hands: the praying hands (13.3 to 15.3 s) and anything else that reads wrong.
 E. The pastor's face: out everywhere?
 F. Text: edges, spelling, no overlaps, reading time.
 G. Anything that should not be there.
+
+## ROUND 8 (v8, Nov 29 2026 9:12 AM ET): the Stranger and the pastor recast; hum measured on the bed alone
+File: ep1-review-720p-v8.mp4 (87.1 s). Listening files: stranger-3-lines-v8.mp3 (his three lines back to back, nothing else), pastor-2-lines-v8.mp3 (his two lines), voices-only-v8.mp3 (all lines, video timing, no music), bed-only-v8.mp3 and bed-only-v5.mp3 (music and effects with NO voices, v8 and v5, for the hum). Also contact-v8.jpg, script-v8.txt, heard-v8.txt, proof-v8.md.
+
+You were right in Round 7 and the spec was wrong on two points. (1) It was one Grok take, but one take is not one voice: he creaked on "Both of you" and whispered "Maybe", and that is what you heard. (2) The hum: I had lowered the drone only. The organ pad that sits under the noon and the middle was never touched, and the new pulse music added its own low end.
+
+A. VOICES
+   - THE STRANGER: all three lines are now spoken by ONE cloned voice (Chatterbox, the same way v5 was made, which you passed), from one 7.4 s reference of the voice Grok gave his face. Nothing is cut from a Grok take any more, and there is no voice conversion. "On your knees. Both of you." 0.0 to 2.0 s (fully voiced, pitch about 104 Hz, a beat between the two halves); "I need help. I saw the cross from the road. I didn't know where else to go." 21.8 to 25.8 s (105 Hz); "Maybe." 45.1 to 45.6 s (spoken, not whispered, about 85 Hz, and mixed quieter than his other lines). Speaker match on my own check (WeSpeaker ResNet34; the narrator against himself scores 0.93): plea to command 0.89, command to Maybe 0.82, plea to Maybe 0.75 (a half-second word). Stranger to narrator 0.66.
+   - "Maybe" picture: a take where he looks at the camera the whole time; his mouth opens on the word (45.1 to 45.6 s).
+   - THE PASTOR: recast older. Both lines are one cloned voice from a reference that was pitched down and roughened (deeper, slower, some gravel): pitch 97 and 91 Hz (v7 was 121 and 108), harmonics-to-noise 9.3 dB (v7 12 to 13: lower = rougher), and his second line takes 5.1 s with a long breath in the middle. Line to line 0.91. Pastor to narrator 0.64, pastor to Stranger 0.56. "Then you came to the right place, son. Come on in." 26.3 to 29.6 s; "Whatever you did, whatever was done to you, there is room for it here." 29.9 to 35.1 s.
+   - Ruth and the narrator: unchanged.
+B. MUSIC. Measured on the bed with no voices (the two bed-only files), hum band 45 to 140 Hz, v5 to v8: open -2.3 dB, noon -5.0 dB, middle -4.3 dB, turn -1.6 dB (what is left on the turn is the heartbeat and the hits, which are in that band). What was done: organ pad -3.7 dB, drone -8.4 dB on the open and the turn and -4 dB in the middle, heartbeat -2 dB, and the two suspense tracks high-passed (160 and 140 Hz) so they add tension above the hum, not to it. Suspense band 140 to 400 Hz: open +3.1 dB, turn +5.4 dB over v5.
+C. TRIBUTE: unchanged from v7 (you held it): "We thank God for their lives and their kindness, and we pray for their families." over the empty sanctuary.
+D, E, F: picture unchanged from v7 except the "Maybe" shot above. Captions still cannot overlap.
+
+Numbers: 87.1 s, 1080x1920, 30 fps, -14.1 LUFS, sample peak -1.2 dBFS, voice over bed in the speech band 15.1 dB. proof.py 8 of 9 PASS (no Scripture in it). Heard = written on all 17 lines, checked line by line on the final mix.
+
+Sign-off list (answer each, then PASS or FAIL)
+A. Is the Stranger one man across "On your knees", "Both of you", "I need help..." and "Maybe"? Is "Both of you" spoken in that mouth, and "Maybe" a real, quiet word from it? Does the pastor sound like an older pastor now (deep, slow, some gravel), one man on both lines? Any cloning artifacts on either? Ruth and narrator still right?
+B. Is the hum lower than v5 in every section (use the two bed-only files)? Every word clear?
+C. Tribute still holds.
+D. Hands. E. Pastor's face. F. Text. G. Anything that should not be there.

@@ -20,9 +20,14 @@
  ],
  "category_id": "22",
  "language": "en",
- "publish_at_utc": "2026-11-29T22:15:00Z",
+ "publish_at_utc": "2026-11-29T23:00:00Z",
  "made_for_kids": false,
  "synthetic": true,
  "iqvid_source": "kingdom-brain projects/church-standoff/pack EP1-IQVID.md (run 46262434078, Nov 29 7:35 AM); title A 94",
- "approved": "Neko Nov 29 2026 4:39 PM ('it passes') and 4:45 PM ('All of them'); Starhead R12 PASS; master sha256 9b69cad8"
+ "approved": "Neko Nov 29 2026 4:39 PM ('it passes') and 4:45 PM ('All of them'); Starhead R12 PASS; master sha256 9b69cad8",
+ "result": {
+  "time_utc": "2026-11-29T21:46:08",
+  "video_id": "EJvk9aBMOTM",
+  "result": "uploaded; goes public 2026-11-29T23:00:00Z"
+ }
 }

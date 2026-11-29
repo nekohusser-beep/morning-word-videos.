@@ -177,3 +177,26 @@ A. Is the Stranger one man across "On your knees", "Both of you", "I need help..
 B. Is the hum lower than v5 in every section (use the two bed-only files)? Every word clear?
 C. Tribute still holds.
 D. Hands. E. Pastor's face. F. Text. G. Anything that should not be there.
+
+## ROUND 9 (v9, Nov 29 2026 10:04 AM ET): the hum, measured against the v5 mix as it was heard
+File: ep1-review-720p-v9.mp4 (87.1 s). For the hum: v5-full-mix.mp3 and v9-full-mix.mp3 are the audio of the two finished files, untouched (v5 -14.4 LUFS, v9 -14.2). bed-only-v9.mp3 and bed-only-v5-at-mix-level.mp3 are the music and effects alone; the v5 one is now 1.7 dB lower than the file I gave you in Round 8, by your correction. Also voices-only-v9.mp3, pastor-2-lines-v9.mp3, stranger-3-lines-v8.mp3 (unchanged, still in the folder), contact-v9.jpg, script-v9.txt, heard-v9.txt (heard-raw-v9.txt is the raw ASR: it writes 11, Emmanuel and June 17th, 2015 for the same spoken words), proof-v9.md.
+
+You were right again: the "suspense pulse" I added in v6 was almost all sub-bass (its energy sits under 100 Hz, with the 130 Hz note on top), so it WAS hum. It is gone.
+
+B. MUSIC, what changed from v8
+   - The pulse track is out of the film. In its place on the open (0 to 7.5 s) and the turn (49 to 65 s): agitated strings (OpenFilm CC0 "Baroque string storm"), with everything under 220 Hz cut away, so the suspense sits above the hum.
+   - Drone on the open and the turn down again (now 11.4 dB under v5), heartbeat down (4.4 dB under v5 on the open, 7 dB on the turn), hits down 2.4 dB. Organ pad stays 3.7 dB under v5.
+   - Finished file against finished file (v9-full-mix against v5-full-mix), same windows, voices included: OPEN 45-140 Hz -2.4 dB, 30-200 Hz -2.7 dB. TURN 45-140 Hz -1.6 dB, 30-200 Hz -1.7 dB. The strings show above that: open +0.8 dB (200-400 Hz) and +1.2 dB (400-4000 Hz); turn +1.9 and +1.9.
+   - Music and effects alone at mix level (v9 bed against the corrected v5 bed): open -4.6 dB (45-140 Hz), the 115-150 Hz slice -6.2 dB; noon -2.2; middle -2.6; turn -2.6, the 115-150 Hz slice -3.2. Strings: open +4.6 dB and turn +6.0 dB in 400-4000 Hz.
+   - One thing you will see in the full mix: the middle reads +3 dB in 60-90 Hz. That is the pastor's new deep voice (91 to 97 Hz), not the bed; the bed there is down 2.6 dB.
+   - Voice over bed in the speech band: 15.6 dB.
+A. VOICES. The Stranger is untouched from v8 (you called him fixed). The pastor, your two notes: the long dead pause in his second line is cut from 1.03 s to 0.42 s, and both lines are 8 % slower (pitch kept): line one 3.6 s, line two 4.9 s. Still one voice (line to line 0.89), pitch 97 and 91 Hz.
+   The blink: yes, he blinks as he starts "Maybe" (clip frames at 45.05 to 45.15 s); my "looks at the camera the whole time" was loose. There is no cut there: the shot runs from 43.1 s to 45.9 s.
+C to F: picture, tribute, captions as v8. Timing moved by under 0.3 s after the pastor's lines.
+
+Numbers: 87.1 s, 1080x1920, 30 fps, -14.2 LUFS, sample peak -1.3 dBFS. proof.py 8 of 9 PASS (no Scripture in it). Heard = written on all 17 lines.
+
+Sign-off list (answer each, then PASS or FAIL)
+A. Stranger still one man. Pastor: older now, or still not locked (say which, and whether it blocks)?
+B. Is the open quieter in the low end than v5 as mixed? Is the turn? Is the 130 Hz note gone? Do the strings read as suspense, and is every word clear over them?
+C. Tribute. D. Hands. E. Pastor's face. F. Text. G. Anything that should not be there.

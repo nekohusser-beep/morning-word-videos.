@@ -233,3 +233,31 @@ C. Hands: the clasped hands (11.3), the wipe (51.1 to 52.1), the hand behind his
 D. The end: no tribute anywhere; last picture is the hand behind his back; the series card does not sit on the question.
 E. Low end: open and turn quieter than v5 as mixed; no 130 Hz note; every word clear, most of all "That is when his face changed" through "What is behind his back?".
 F. Text inside the safe area, no overlap. G. Anything that should not be there.
+
+## ROUND 11 (v10b, Nov 29 2026 2:15 PM ET): Round 10 with the cast you gave in listen 6. THIS REPLACES ROUND 10.
+Why a new round: your listen 6 answer and my Round 10 crossed. Round 10 carried Ruth M and narrator 10. Listen 6 said: cast O and do not use M; narrator 10 is not locked (a different performance, not a stretch of nine; the door line changed; an extra sound in the pause). v10b is built to that answer. If you already checked Round 10: the clips, captions, bed and ending are the same build; what is new is in section A, and the film is 1.0 s shorter.
+
+Files: ep1-review-720p-v10b.mp4 (65.5 s) and the 1080 master FirstToDeny-Ep1-ComeOnInSon-v10b.mp4 (same picture, same sound; sha256 3dc75b62acd38439a2c1387ed9abeb17a5db49e258ebb16751209aad78890e10; Neko's yes is meant for the master). v10b-full-mix.mp3, voices-only-v10b.mp3 (dry voices at mix level with the low room tone that is under them), bed-only-v10b.mp3, contact-v10b.jpg (every 1.5 s), hands-v10b.jpg (the hand shots), lips-knees-v10b.jpg and lips-ruth-v10b.jpg (both speaking shots, every second frame, with the voice level printed on each frame), script-v10b.txt, heard-v10b.txt (heard-raw-v10b.txt is the raw ASR: it writes 11 for Eleven), proof-v10b.md. The Round 10 files are out of the folder.
+
+A. WHAT CHANGED FROM ROUND 10
+   1. Ruth is O, your cast. Nothing is pasted after her: the line runs on her own take through "here" and 0.56 s of the take's own room, a 0.10 s fade, then the bed. "That is when his face changed" starts 1.2 s after her last sound.
+   2. Narrator 11. Lines 2 to 12 and the first two sentences of line 13 are narrator NINE's reads, untouched ("He came asking for help. The pastor opened the door." is nine's door line again). Only "What is behind his back?" is worked: the SAME read, stretched with a speech stretch (pitch kept) and turned down. Measured on the dry voice: "The pastor opened the door." 1.43 s | pause 1.01 s (the read's own pause made longer with its own room, nothing inserted; the hit sits inside it) | "What is behind his back?" 1.93 s (nine: about 1.5 s), 5.6 dB under the door line.
+   3. Ruth's mouth is re-timed to O word by word, by the loudness of her take: we / are / glad / you / are / here each sit on the same word of the clip. See lips-ruth-v10b.jpg: every voiced frame has an open mouth; "here" is said through her smile and the mouth closes as the word dies. "On your knees" is unchanged (lips-knees-v10b.jpg).
+   Not changed: Stranger (one clone, three lines), pastor-c as you locked him, every clip, every caption and slam (retimed), the bed, the room tone under all voices, the ending.
+
+B. PICTURE, seconds: 0.0 he says "On your knees" on camera | 1.3 her tear falls | 2.5 he stands over them | 4.0 the man in the doorway | 6.5 card | 7.8 the sanctuary at noon (the pastor is the small dark figure) | 10.9 his clasped hands | 13.3 Ruth at her desk, closer at 15.6 | 17.5 the doors and the knocks | 19.5 the Stranger in the doorway | 24.0 the pastor, from behind, lets him in | 28.3 down the aisle to the cross | 33.5 the back of his jacket | 36.8 the doors swing open | 38.5 his face gives | 40.6 "Maybe" | 43.3 Ruth comes down the hall | 44.3 Ruth says her line on camera | 47.9 his face; one hard wipe under "wiped" (50.3) | 52.0 his right hand goes behind his back | 53.3 "BEHIND HIS BACK." on the dark glint | 54.3 Ruth saw it | 55.3 the man in the doorway | 57.0 the pastor opened the door | 59.6 the hand behind his back, the question on it | 62.1 series card | 65.5 out.
+   The pastor's face is never on screen. No tribute anywhere on this file (the four lines are kept word for word for after the final episode).
+
+C. NUMBERS: 65.53 s, 1080x1920, 30 fps, -14.2 LUFS, sample peak -1.3 dBFS. proof.py 8 of 9 PASS (no Scripture in it). Heard = written on all 13 lines.
+   Low end, finished file against the v5 finished file: OPEN 45-140 Hz -1.6 dB, 30-200 Hz -1.8. TURN 45-140 Hz -2.8, 30-200 Hz -2.3. No 130 Hz note.
+   Voice over bed, 300 to 3400 Hz, on voiced frames: the question 8.7 dB | "That is when his face changed..." 6.1 dB | Ruth 13.2 dB.
+
+Sign-off list (answer each, then PASS or FAIL)
+A. Voices in the film: Stranger one man; pastor-c as locked; Ruth O with her own room after "here"; narrator 11 (is the question slower AND quieter now, in nine's read, without dragging; is the door line nine's again; is the pause clean?). Any pause that falls to digital silence, any join that sounds pasted?
+B. Picture: does each shot go with what is being said? Lips on "On your knees" and "We are glad you are here" (any frame with a loud voice and a closed mouth?). Any frame where the pastor's face shows? Any break in continuity (man, jacket, room)?
+C. Hands: the clasped hands (10.9), the wipe (50.3 to 51.3), the hand behind his back (52.0 and 59.6 to the card). Any wrong finger count, melt or weapon?
+D. The end: no tribute anywhere; last picture is the hand behind his back; the series card does not sit on the question.
+E. Low end: open and turn quieter than v5 as mixed; no 130 Hz note; every word clear, most of all "That is when his face changed" through "What is behind his back?".
+F. Text inside the safe area, no overlap. G. Anything that should not be there.
+
+Answer format: first line "S- First to Deny R11", then VERDICT: PASS or FAIL, then A to G one line each, then fixes in order. Review only, do not rebuild.

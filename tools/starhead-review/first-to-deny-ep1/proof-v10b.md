@@ -1,5 +1,5 @@
 # PROOF PACK for FirstToDeny-Ep1-ComeOnInSon-v10.mp4
-built Nov 29 2026 01:43 PM ET | sha256 7388a01aa1898a66... | 31058956 bytes
+built Nov 29 2026 02:10 PM ET | sha256 3dc75b62acd38439... | 30613331 bytes
 
 | # | Check | Result |
 |---|---|---|
@@ -16,11 +16,11 @@ built Nov 29 2026 01:43 PM ET | sha256 7388a01aa1898a66... | 31058956 bytes
 ## Raw evidence
 ### 1. FILE (has video and audio, vertical, longer than 1s): PASS
 ```
-duration 66.53s | video h264 1080x1920 | audio aac 48000 Hz
+duration 65.53s | video h264 1080x1920 | audio aac 48000 Hz
 ```
 ### 2. LOUDNESS (-14 LUFS +/-2, true peak at or under -1 dB): PASS
 ```
-integrated -14.26 LUFS | true peak -1.41 dBTP | LRA 3.90
+integrated -14.31 LUFS | true peak -1.29 dBTP | LRA 3.10
 ```
 ### 3. BLACK FRAMES (none in the middle of the video): PASS
 ```

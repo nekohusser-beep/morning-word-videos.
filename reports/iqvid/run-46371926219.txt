@@ -1,0 +1,42 @@
+=== KEYWORDS: no phone at work ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+no phone at work                       | 41 medium    |    8.1K |   61.9K |  60% |  50%
+no phone at work no work at home       | 46 medium    |   21.3K |      5K |  80% |  20%
+no phone jobs work from home           | 48 medium    |    6.6K |   15.6K |  70% |  60%
+no phone remote work                   | 45 medium    |    4.9K |   17.4K |  30% |  60%
+no phones at work                      | 33 low       |   19.5K |    1.2K |  10% |  40%
+no phones in rehab                     | 30 low       |     975 |    6.1K |  90% |  80%
+how not to answer the phone at work    | 35 low       |   69.6K |     370 |  20% |  30%
+when you have no phone                 | 51 medium    |    1.2M |  131.6K |   0% |  10%
+MATCHING (5): no phone at work no work at home | no phone jobs work from home | no phone remote work | no phone work from home | veronica no phone at work
+QUESTIONS (2): how not to answer the phone at work | when you have no phone
+RELATED (8): no phones at work | no phones in rehab | no cell phones in rehab | no phones for a day | no phone benefits | no phone policy | non phone work at home jobs | no phone in bed
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: boss calls after work ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+boss calls after work                  | 28 low       |     661 |   31.2K |  10% |  80%
+when boss calls on day off             | 39 low       |   66.5K |    4.8K |  10% |  20%
+how to talk to hr about your boss      | 34 low       |   23.2K |    7.6K |   0% |  10%
+when boss shouts at you                | 37 low       |   30.6K |   27.3K |  10% |  30%
+MATCHING (0): 
+QUESTIONS (3): when boss calls on day off | how to talk to hr about your boss | when boss shouts at you
+RELATED (4): employee goes off on boss | boss calls you on your day off | boss take your message | boss and employee flirting
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: manager texting after hours ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+manager texting after hours            | 24 low       |     325 |    3.1K |   0% |  70%
+how to respond to job offer over phone | 30 low       |     10K |     858 |  10% |  50%
+MATCHING (0): 
+QUESTIONS (1): how to respond to job offer over phone
+RELATED (6): follow up message after interview | waiting to hear back after final interview | first message after no contact | matthew hussey texting after ghosting | matthew hussey texting after first date | ghosted by recruiter after interview
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: work life balance funny ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+work life balance funny                | 39 low       |  152.2K |   12.3K |  20% |  20%
+work life balance funny video          | 40 medium    |  448.9K |    3.1K |   0% |  10%
+work life balance humor                | 39 low       |    216K |   17.8K |   0% |  10%
+work life balance comedy               | 32 low       |     14K |    1.5K |  10% |  40%
+MATCHING (2): work life balance funny video | funny video on work life balance
+QUESTIONS (0): 
+RELATED (2): work life balance humor | work life balance comedy
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

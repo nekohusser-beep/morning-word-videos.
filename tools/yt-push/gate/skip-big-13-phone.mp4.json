@@ -1,0 +1,10 @@
+{
+ "video": "adhd/stack/skip-big-13-phone.mp4",
+ "sha256": "2f66b002189b180cb07c3b39eda7c450b6755bd83816dcefc3a896da7375f7ed",
+ "voice_gate": "PASS",
+ "qa": "PASS",
+ "starhead": "",
+ "qa_report": "reports/skip-qa/2026-11-30-phone-v4.md",
+ "neko_ok": "Nov 30 2026 ~3:20 AM ET: 'I like that one' (watched this exact file in chat)",
+ "qa_note": "v4 report; v5 only moved the call bubble 30 px right and ended the AT WORK card at the first cut (QA notes 1-2)"
+}

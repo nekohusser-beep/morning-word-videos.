@@ -18,4 +18,4 @@ Named API endpoints: 2
  - predict(image, api_name="/lambda") -> upload_the_image_for_editing
     Parameters:
      - [Image] image: dict
-c_call2 11 black-forest-labs/FLUX.1-Kontext-Dev /tmp/gradio/cc2c0156ea0afc5f36f12c8dd707e36e668714272e753502a0ed9a70ebe2d7fd/image.webp
+c_call3 11 black-forest-labs/FLUX.1-Kontext-Dev /tmp/gradio/7a40244b5c7e6b2649c64bd8762d22e2e2b5c762e76964aa44162aabcdab9c7b/image.webp

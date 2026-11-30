@@ -166,7 +166,7 @@ def top(img, tt):
 
 def frame(n):
     tt = n / FPS
-    i = line_at(tt); li = i if i is not None else last_line(tt)
+    _tl = tt + cfg.get("cut_lead", 0.0); i = line_at(_tl); li = i if i is not None else last_line(_tl)   # cut_lead: cut a few frames before the voice (QA Nov 30)
     scene = SCENE_OF[li]
     p = min(1.0, (tt - starts[li]) / max(1.0, durs[li]))
     who = lines[li]["kind"]

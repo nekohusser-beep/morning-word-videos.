@@ -60,3 +60,30 @@ def fix_c1():
     Image.fromarray(a.astype("uint8")).save("art/C.jpg", quality=95)
 if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "c1":
     fix_c1(); load("art/b_fix_11.webp").save("art/B.jpg", quality=95)
+
+def night_call_c():
+    """QA fix: Dre's 11 PM call reads as night + a visible call (call screen on his phone, 11 P.M. tag)."""
+    import numpy as np
+    im = Image.open("art/C.jpg").convert("RGB"); a = np.asarray(im).astype(float)
+    hsv = np.asarray(im.convert("HSV")).astype(int)
+    from scipy.ndimage import label, binary_dilation
+    edge = binary_dilation(a.mean(-1) < 90, iterations=2)
+    lab, n = label(~edge); H, W = lab.shape
+    border = set(np.unique(np.concatenate([lab[0], lab[-1], lab[:, 0], lab[:, -1]]))) - {0}
+    wall = np.isin(lab, list(border)) & (hsv[..., 1] > 12)          # every open area touching the frame edge = room
+    wall = binary_dilation(wall, iterations=2) & ~(a.mean(-1) < 90)
+    a[wall] = a[wall] * np.array([0.42, 0.44, 0.58])               # beige wall/floor -> dark night room
+    im = Image.fromarray(np.clip(a, 0, 255).astype("uint8")); d = ImageDraw.Draw(im)
+    from PIL import ImageFont
+    F = lambda n: ImageFont.truetype("/usr/share/fonts/truetype/google-fonts/Poppins-Bold.ttf", n)
+    # "calling Skip" bubble beside the phone (QA v3: a screen pasted on the tilted phone read as a sticker)
+    d.rounded_rectangle([40, 985, 380, 1055], 35, fill=(24, 150, 80), outline=(0, 0, 0), width=5)
+    d.polygon([(150, 1052), (190, 1052), (165, 1085)], fill=(24, 150, 80), outline=(0, 0, 0))
+    d.line([(150, 1052), (190, 1052)], fill=(24, 150, 80), width=7)
+    d.text((210, 1020), "CALLING SKIP...", font=F(34), fill="white", anchor="mm")
+    # 11 P.M. tag under the clock
+    d.rounded_rectangle([452, 520, 692, 600], 14, fill=(220, 30, 40))
+    d.text((572, 560), "11 P.M.", font=F(48), fill="white", anchor="mm")
+    im.save("art/C_night.jpg", quality=95)
+if __name__ == "__main__" and len(sys.argv) > 1 and sys.argv[1] == "night":
+    night_call_c()

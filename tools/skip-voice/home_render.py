@@ -28,8 +28,11 @@ for i in range(NL):
     subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{EP}/final/u{i:03d}.wav", "-ar", str(SR), "-ac", "1", f"{tmp}/r.wav"], check=True)
     a, _ = sf.read(f"{tmp}/r.wav")
     nz = np.where(np.abs(a) > 0.01)[0]
-    a = a[max(0, nz[0] - (0 if i == 0 else 400)):nz[-1] + 2000]
-    mp = cfg.get("max_pause")                   # optional: shorten any silence inside a line to this many seconds (no dead air mid-line)
+    if str(i) in cfg.get("hold", {}):           # hold: a silent beat of fixed length (e.g. a ringtone plays over it, mixed later)
+        a = np.zeros(int(SR * cfg["hold"][str(i)]))
+    else:
+        a = a[max(0, nz[0] - (0 if i == 0 else 400)):nz[-1] + 2000]
+    mp = None if str(i) in cfg.get("hold", {}) else cfg.get("max_pause")                   # optional: shorten any silence inside a line to this many seconds (no dead air mid-line)
     if mp:
         q = np.abs(a) > 0.012; idx = np.where(q)[0]; keep = np.ones(len(a), bool)
         for u, v in zip(idx[:-1], idx[1:]):

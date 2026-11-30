@@ -1,7 +1,23 @@
-{
- "segments": [
-  "No phone at work. Got it.",
-  "Sorry, Dre. No phone at work means no work on my phone.",
-  "Off the clock. Goodnight, Dre."
- ]
-}
+[
+ {
+  "kind": "skip",
+  "text": "No phone at work. Got it.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 1
+ },
+ {
+  "kind": "skip",
+  "text": "Sorry, Dre. No phone at work means no work on my phone.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 3
+ },
+ {
+  "kind": "skip",
+  "text": "Off the clock. Goodnight, Dre.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 5
+ }
+]

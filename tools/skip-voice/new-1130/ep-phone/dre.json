@@ -1,7 +1,23 @@
-{
- "segments": [
-  "New rule, Skip. No phones on the clock. Lock it up.",
-  "Skip! The truck is here and nobody's picking up! I need you in, now!",
-  "You're on the phone right now!"
- ]
-}
+[
+ {
+  "kind": "dre",
+  "text": "New rule, Skip. No phones on the clock. Lock it up.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 0
+ },
+ {
+  "kind": "dre",
+  "text": "Skip! The truck is here and nobody's picking up! I need you in, now!",
+  "para_end": true,
+  "in_line": false,
+  "idx": 2
+ },
+ {
+  "kind": "dre",
+  "text": "You're on the phone right now!",
+  "para_end": true,
+  "in_line": false,
+  "idx": 4
+ }
+]

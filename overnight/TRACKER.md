@@ -607,3 +607,5 @@ Oct 31 2026 6:15 AM ET: J-006 DONE (YouTube Short 2QVNmnGV2Nw refreshed to SEO v
 
 - Nov 29 2026 4:17 PM ET: First to Deny Ep 1 v10c, Starhead PASS R12, sent to Neko.
 - Nov 29 2026 9:10 PM ET: [BIG SKIP] Neko reviewed all 7 unposted cuts: only skip-big-09-blackfriday-free is good (neko_ok in gate; Starhead still blank). Rejected: Hablas v8 (Dre dives after the dog passed), Black Friday v1, Leftovers, One Thing (voices on wrong characters), Two Weeks (bald Dre), Not Now (makes no sense). Their hold jobs moved to hold/bigskip/rejected. Order: no more home-made jokes; copy proven competitor concepts. IQ Vid outliers run started on coworker / couple animated lanes.
+
+- Nov 29 2026 8:44 PM ET: Studio readout sent (Chrome f61acaa4 / "Browser 2"). Today 565 vs yday 1,472; subs 2,792 (+112/28d); 28d 26.6K views, 165.5 h. Flagged double Night Prayers Nov 30 + Dec 1 and ADHD Short in BP top content.

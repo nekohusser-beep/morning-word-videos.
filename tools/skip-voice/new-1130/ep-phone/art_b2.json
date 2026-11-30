@@ -1,0 +1,9 @@
+{
+ "ref": "tools/skip-voice/new-1130/ep-phone/art/b_home_11.webp",
+ "seeds": [
+  11
+ ],
+ "edits": {
+  "b_fix": "Keep everything exactly the same: same man, same face, same blue hair, same orange hoodie, same couch, lamp and window. Change only one thing: remove the second phone from his lowered hand on the right side of the picture; that hand now rests empty and open on the couch armrest. He keeps the one phone held to his ear. Only one phone in the picture. No text anywhere."
+ }
+}

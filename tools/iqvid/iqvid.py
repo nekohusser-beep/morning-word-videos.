@@ -170,10 +170,25 @@ def parse_lockup(l):
                 chid=cid.group(1) if cid else "", live=False, short=False)
 
 
+def parse_shorts(l):
+    """Shorts shelf item (shortsLockupViewModel / reelItemRenderer): id, title, views."""
+    blob = json.dumps(l)
+    vid = re.search(r'"videoId":\s*"([\w-]{11})"', blob)
+    om = l.get("overlayMetadata") or {}
+    title = (om.get("primaryText") or {}).get("content") or txt(l.get("headline")) or ""
+    vt = (om.get("secondaryText") or {}).get("content") or txt(l.get("viewCountText")) or ""
+    if not vt:
+        m = re.search(r'([\d.,]+[KMB]?) views', l.get("accessibilityText", "") or blob)
+        vt = m.group(0) if m else ""
+    return dict(id=vid.group(1) if vid else None, title=title, views=num(vt), age=None, dur=None,
+                ch="", chid="", live=False, short=True)
+
+
 def rows_from(data):
     rows, seen = [], set()
-    for k, v in walk(data, {"videoRenderer", "lockupViewModel", "gridVideoRenderer"}):
-        r = parse_lockup(v) if k == "lockupViewModel" else parse_vr(v)
+    for k, v in walk(data, {"videoRenderer", "lockupViewModel", "gridVideoRenderer", "shortsLockupViewModel", "reelItemRenderer"}):
+        r = (parse_lockup(v) if k == "lockupViewModel" else
+             parse_shorts(v) if k in ("shortsLockupViewModel", "reelItemRenderer") else parse_vr(v))
         if r and r.get("id") and r.get("title") and r["id"] not in seen:
             seen.add(r["id"])
             rows.append(r)
@@ -470,6 +485,31 @@ def mode_out(queries, a):
     return dict(mode="out", items=out), lines
 
 
+def mode_shorts(queries, a):
+    """Proven Shorts: top Shorts by real views for each query (search Shorts filter + Shorts shelves)."""
+    out, lines = [], []
+    for topic in queries:
+        qs = [topic] + [k for k in expand(topic, deep=False)][:a.extra]
+        pool = OrderedDict()
+        for q in qs:
+            for sp in ("EgIQCQ%3D%3D", "EgIQAQ%3D%3D"):
+                try:
+                    rows, _ = serp(q, pages=a.pages, sp=sp)
+                except Exception:  # noqa
+                    rows = []
+                for r in rows:
+                    if r["views"] and (r["short"] or (r["dur"] and r["dur"] <= 180)):
+                        pool.setdefault(r["id"], r)
+                time.sleep(0.4)
+        cand = sorted(pool.values(), key=lambda r: -(r["views"] or 0))
+        out.append(dict(topic=topic, queries=qs, shorts=cand[:a.top]))
+        lines.append("=== PROVEN SHORTS: %s (searched: %s) ===" % (topic, "; ".join(qs)))
+        lines.append("views | title [channel] link")
+        for r in cand[:a.top]:
+            lines.append("%7s | %s [%s] https://youtube.com/shorts/%s" % (fmt(r["views"]), r["title"][:100], r["ch"][:28], r["id"]))
+    return dict(mode="shorts", items=out), lines
+
+
 def mode_debug(queries, a):
     """Dump the raw shape of what YouTube sent, to fix the parser when the page layout changes."""
     res, lines = [], []
@@ -554,7 +594,7 @@ def velocity(result, state_path):
 
 def main():
     p = argparse.ArgumentParser()
-    p.add_argument("mode", choices=["kw", "out", "batch", "rank", "debug"])
+    p.add_argument("mode", choices=["kw", "out", "batch", "rank", "debug", "shorts"])
     p.add_argument("query")
     p.add_argument("--out", default="iqvid-run")
     p.add_argument("--n", type=int, default=9, help="kw: autocomplete phrases to measure")
@@ -567,7 +607,7 @@ def main():
     p.add_argument("--recent", choices=["", "today", "week", "month"], default="", help="out: only videos uploaded in this window (trend scan)")
     a = p.parse_args()
     queries = [q.strip() for q in a.query.split("|") if q.strip()]
-    result, lines = {"kw": mode_kw, "out": mode_out, "batch": mode_batch, "rank": mode_rank, "debug": mode_debug}[a.mode](queries, a)
+    result, lines = {"kw": mode_kw, "out": mode_out, "batch": mode_batch, "rank": mode_rank, "debug": mode_debug, "shorts": mode_shorts}[a.mode](queries, a)
     vel = velocity(result, os.path.join(os.path.dirname(a.out) or ".", "seen.json"))
     if vel:
         lines += ["MOVING NOW (real views/hour since our last look):"] + vel

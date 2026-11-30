@@ -2,7 +2,7 @@ name: iqvid
 on:
   workflow_dispatch:
     inputs:
-      mode: {description: "kw | out | batch", required: true, default: "kw"}
+      mode: {description: "kw | out | batch | shorts", required: true, default: "kw"}
       query: {description: "queries separated by |", required: true}
       opts: {description: "extra flags, e.g. --n 12 --top 30", required: false, default: ""}
 permissions:

@@ -1,0 +1,51 @@
+[
+ {
+  "kind": "dre",
+  "text": "New rule, Skip. No phones on the clock. Lock it up.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 0
+ },
+ {
+  "kind": "skip",
+  "text": "No phone at work. Got it.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 1
+ },
+ {
+  "kind": "dre",
+  "text": "Skip! The truck is here and nobody's picking up! I need you in, now!",
+  "para_end": true,
+  "in_line": false,
+  "idx": 2
+ },
+ {
+  "kind": "skip",
+  "text": "",
+  "para_end": true,
+  "in_line": false,
+  "idx": 3
+ },
+ {
+  "kind": "skip",
+  "text": "No phone at work means no work on my phone.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 4
+ },
+ {
+  "kind": "dre",
+  "text": "Skip! Pick up!",
+  "para_end": true,
+  "in_line": false,
+  "idx": 5
+ },
+ {
+  "kind": "skip",
+  "text": "Off the clock. Goodnight, Dre.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 6
+ }
+]

@@ -1,0 +1,28 @@
+=== KEYWORDS: psalm 34:4 ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+psalm 34:4                             | 25 low       |    1.6K |      19 | 100% | 100%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: psalm 61:2 ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+psalm 61:2                             | 21 low       |   11.5K |     185 |  40% |  40%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: psalm 90:14 ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+psalm 90:14                            | 17 very low  |     250 |      32 |  90% | 100%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: matthew 6:33 ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+matthew 6:33                           | 40 medium    |  139.3K |    6.9K | 100% |  10%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

@@ -1,58 +1,86 @@
 {
- "Jo7cHjXDU3s-202611292155.json": [
+ "4avBumSEVkg-202611302155.json": [
   {
-   "video_id": "Jo7cHjXDU3s",
+   "video_id": "4avBumSEVkg",
    "mode": "apply",
-   "time_utc": "2026-11-30T02:51:52",
+   "time_utc": "2026-12-01T02:48:10",
    "changed": [
     "tags"
    ],
    "skipped": [],
    "errors": [],
-   "live_title": "Morning Prayer for Today | Psalm 59:16 KJV",
-   "rollback": "reports/yt-push/rollback/Jo7cHjXDU3s-20261130-025152.json"
+   "live_title": "Good Morning Bible Verse | Matthew 6:33 KJV",
+   "rollback": "reports/yt-push/rollback/4avBumSEVkg-20261201-024810.json"
   }
  ],
- "PoMlLoUADA0-202611292155.json": [
+ "728y0gzXvCc-202611302155.json": [
   {
-   "video_id": "PoMlLoUADA0",
+   "video_id": "728y0gzXvCc",
    "mode": "apply",
-   "time_utc": "2026-11-30T02:52:02",
+   "time_utc": "2026-12-01T02:48:20",
    "changed": [
     "tags"
    ],
    "skipped": [],
    "errors": [],
-   "live_title": "Night Prayer Before Sleep | Psalm 57:1 KJV",
-   "rollback": "reports/yt-push/rollback/PoMlLoUADA0-20261130-025202.json"
+   "live_title": "Good Morning Bible Verse | Psalm 90:14 KJV",
+   "rollback": "reports/yt-push/rollback/728y0gzXvCc-20261201-024820.json"
   }
  ],
- "mvurBUtG-sQ-202611292155.json": [
+ "AcXPoBYjW_M-202611302155.json": [
   {
-   "video_id": "mvurBUtG-sQ",
+   "video_id": "AcXPoBYjW_M",
    "mode": "apply",
-   "time_utc": "2026-11-30T02:52:11",
+   "time_utc": "2026-12-01T02:48:29",
    "changed": [
     "tags"
    ],
    "skipped": [],
    "errors": [],
-   "live_title": "Night Prayer Today | Psalm 42:8 KJV",
-   "rollback": "reports/yt-push/rollback/mvurBUtG-sQ-20261130-025211.json"
+   "live_title": "Good Morning Bible Verse | Matthew 6:33 KJV",
+   "rollback": "reports/yt-push/rollback/AcXPoBYjW_M-20261201-024829.json"
   }
  ],
- "wQEMp5tBBe8-202611292155.json": [
+ "ZWqFZQNzqWs-202611302155.json": [
   {
-   "video_id": "wQEMp5tBBe8",
+   "video_id": "ZWqFZQNzqWs",
    "mode": "apply",
-   "time_utc": "2026-11-30T02:52:21",
+   "time_utc": "2026-12-01T02:48:38",
    "changed": [
     "tags"
    ],
    "skipped": [],
    "errors": [],
-   "live_title": "Night Prayer Before Sleep | Psalm 57:1 KJV",
-   "rollback": "reports/yt-push/rollback/wQEMp5tBBe8-20261130-025221.json"
+   "live_title": "Night Prayer Today | Psalm 34:4 KJV",
+   "rollback": "reports/yt-push/rollback/ZWqFZQNzqWs-20261201-024838.json"
+  }
+ ],
+ "pWv3UNI2-DY-202611302155.json": [
+  {
+   "video_id": "pWv3UNI2-DY",
+   "mode": "apply",
+   "time_utc": "2026-12-01T02:48:47",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer Today | Psalm 61:2 KJV",
+   "rollback": "reports/yt-push/rollback/pWv3UNI2-DY-20261201-024847.json"
+  }
+ ],
+ "tf-DKYMXh4I-202611302155.json": [
+  {
+   "video_id": "tf-DKYMXh4I",
+   "mode": "apply",
+   "time_utc": "2026-12-01T02:48:56",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer Today | Psalm 61:2 KJV",
+   "rollback": "reports/yt-push/rollback/tf-DKYMXh4I-20261201-024856.json"
   }
  ]
 }

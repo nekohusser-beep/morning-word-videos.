@@ -1,72 +1,77 @@
 {
- "8km4TZ79c_o-202612012300.json": [
+ "8km4TZ79c_o-202612020950.json": [
   {
    "video_id": "8km4TZ79c_o",
    "mode": "apply",
-   "time_utc": "2026-12-02T04:03:46",
+   "time_utc": "2026-12-02T17:46:55",
    "changed": [
-    "tags"
+    "description",
+    "title"
    ],
    "skipped": [],
    "errors": [],
    "live_title": "Night Prayer Before Sleep | Psalm 62:1 KJV",
-   "rollback": "reports/yt-push/rollback/8km4TZ79c_o-20261202-040346.json"
+   "rollback": "reports/yt-push/rollback/8km4TZ79c_o-20261202-174655.json"
   }
  ],
- "9Vsad6MC7Z4-202612012300.json": [
+ "9Vsad6MC7Z4-202612020950.json": [
   {
    "video_id": "9Vsad6MC7Z4",
    "mode": "apply",
-   "time_utc": "2026-12-02T04:03:55",
+   "time_utc": "2026-12-02T17:47:04",
    "changed": [
-    "tags"
+    "description",
+    "title"
    ],
    "skipped": [],
    "errors": [],
    "live_title": "Morning Prayer for Today | Psalm 37:5 KJV",
-   "rollback": "reports/yt-push/rollback/9Vsad6MC7Z4-20261202-040355.json"
+   "rollback": "reports/yt-push/rollback/9Vsad6MC7Z4-20261202-174704.json"
   }
  ],
- "eghUlPAhw7Q-202612012300.json": [
+ "eghUlPAhw7Q-202612020950.json": [
   {
    "video_id": "eghUlPAhw7Q",
    "mode": "apply",
-   "time_utc": "2026-12-02T04:04:25",
+   "time_utc": "2026-12-02T17:47:14",
    "changed": [
-    "tags"
+    "description",
+    "title"
    ],
    "skipped": [],
    "errors": [],
    "live_title": "Night Prayer Before Sleep | Psalm 55:22 KJV",
-   "rollback": "reports/yt-push/rollback/eghUlPAhw7Q-20261202-040425.json"
+   "rollback": "reports/yt-push/rollback/eghUlPAhw7Q-20261202-174714.json"
   }
  ],
- "lQA03RzNp1w-202612012300.json": [
+ "lQA03RzNp1w-202612020950.json": [
   {
    "video_id": "lQA03RzNp1w",
    "mode": "apply",
-   "time_utc": "2026-12-02T04:04:34",
+   "time_utc": "2026-12-02T17:47:23",
    "changed": [
-    "tags"
+    "description",
+    "title"
    ],
    "skipped": [],
    "errors": [],
    "live_title": "Night Prayer Before Sleep | Psalm 62:1 KJV",
-   "rollback": "reports/yt-push/rollback/lQA03RzNp1w-20261202-040434.json"
+   "rollback": "reports/yt-push/rollback/lQA03RzNp1w-20261202-174723.json"
   }
  ],
- "weNOJGvNnvg-202612012300.json": [
+ "weNOJGvNnvg-202612020950.json": [
   {
    "video_id": "weNOJGvNnvg",
    "mode": "apply",
-   "time_utc": "2026-12-02T04:04:43",
+   "time_utc": "2026-12-02T17:47:33",
    "changed": [
-    "tags"
+    "description",
+    "title"
    ],
    "skipped": [],
    "errors": [],
    "live_title": "Morning Prayer for Today | Psalm 37:5 KJV",
-   "rollback": "reports/yt-push/rollback/weNOJGvNnvg-20261202-040443.json"
+   "rollback": "reports/yt-push/rollback/weNOJGvNnvg-20261202-174733.json"
   }
  ]
 }

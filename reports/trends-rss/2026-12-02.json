@@ -1,203 +1,203 @@
 {
  "geo": "US",
- "made_utc": "2026-12-02T08:18:31",
+ "made_utc": "2026-12-02T16:28:00",
  "items": [
   {
-   "query": "spotify wrapped 2026 release time",
+   "query": "leverkusen vs rb leipzig",
+   "traffic": "1000+",
+   "pubDate": "Wed, 2 Dec 2026 08:10:00 -0800",
+   "news": [
+    {
+     "title": "Kleinste G\u00e4stekulisse in Leverkusen seit knapp zwei Jahren",
+     "source": "Die falsche 9"
+    },
+    {
+     "title": "\"Heute\"-Ticker \u2013 Live ab 18 Uhr: Pokal-Kracher f\u00fcr \u00d6FB-Stars",
+     "source": "Heute"
+    },
+    {
+     "title": "Castello Lukeba vor Comeback bei RB Leipzig - Blaswich bei Bayer im Tor",
+     "source": "Sky.de"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "take-two gta 6 github dmca",
    "traffic": "500+",
-   "pubDate": "Tue, 1 Dec 2026 23:30:00 -0800",
+   "pubDate": "Wed, 2 Dec 2026 08:00:00 -0800",
    "news": [
     {
-     "title": "When Is Spotify Wrapped 2026 Coming Out? Here\u2019s The Likely Release Date",
-     "source": "Forbes"
+     "title": "GTA 6: The AI race to clone the world's biggest video game for PC",
+     "source": "BBC"
     },
     {
-     "title": "Spotify Wrapped 2026 Release: When Is It Coming Out? Spotify Says It \u2018Drops Soon\u2019",
-     "source": "IMDb"
+     "title": "Unofficial 'GTA 6' PC port makes rapid progress",
+     "source": "Mashable"
     },
     {
-     "title": "Spotify Wrapped 2026 Odds and Predictions: Top Artists, Songs, Release Date",
-     "source": "Time Magazine"
+     "title": "GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline",
+     "source": "IGN"
     }
    ],
    "hook": false
   },
   {
-   "query": "radio",
-   "traffic": "100+",
-   "pubDate": "Tue, 1 Dec 2026 23:30:00 -0800",
+   "query": "senate democrats",
+   "traffic": "20000+",
+   "pubDate": "Wed, 2 Dec 2026 07:50:00 -0800",
    "news": [
     {
-     "title": "Meghan Markle to Host Festive Radio Show After Revealing Station Was One of the Things She Missed Most About U.K.",
-     "source": "People.com"
+     "title": "Young people furious after Democrats pick Schumer as majority leader: \u2018A vote for the status quo\u2019",
+     "source": "The Guardian"
     },
     {
-     "title": "MEGHAN, DUCHESS OF SUSSEX TO HOST MAGIC RADIO FESTIVE SHOW",
-     "source": "Bauer Media"
+     "title": "Fetterman: Van Hollen \u2018got his rear end shoved up sideways\u2019",
+     "source": "The Hill"
     },
     {
-     "title": "Duchess Meghan to host her first-ever radio show",
-     "source": "USA Today"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "seismic wave",
-   "traffic": "100+",
-   "pubDate": "Tue, 1 Dec 2026 23:20:00 -0800",
-   "news": [
-    {
-     "title": "Scientists Discover How Tiny Tremors May Trigger Earthquakes Thousands of Miles Away",
-     "source": "SciTechDaily"
-    },
-    {
-     "title": "\u2018Groundshaking\u2019 new study transforms our knowledge of remotely triggered earthquakes",
-     "source": "The Brighter Side of News"
-    },
-    {
-     "title": "6.8-magnitude earthquake strikes southern Mexico",
+     "title": "Washington hasn\u2019t gotten the message from voters\u2019 pleas for change",
      "source": "CNN"
     }
    ],
    "hook": false
   },
   {
-   "query": "hunting wives season 3",
-   "traffic": "200+",
-   "pubDate": "Tue, 1 Dec 2026 23:20:00 -0800",
+   "query": "foo fighters tour 2027",
+   "traffic": "1000+",
+   "pubDate": "Wed, 2 Dec 2026 07:40:00 -0800",
    "news": [
     {
-     "title": "Dove Cameron Joins \u2018The Hunting Wives\u2019 Season 3",
-     "source": "Deadline"
+     "title": "Foo Fighters Announce 2027 North American \"Take Cover\" Tour",
+     "source": "Consequence of Sound"
     },
     {
-     "title": "\u2018The Hunting Wives\u2019 Casts Dove Cameron for Season 3",
+     "title": "Foo Fighters are teasing a 2027 Milwaukee concert with a Giving Tuesday donation",
+     "source": "OnMilwaukee"
+    },
+    {
+     "title": "Foo Fighters tour is coming to Pittsburgh's PNC Park",
+     "source": "WTAE"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "hollywood reporter taylor swift",
+   "traffic": "500+",
+   "pubDate": "Wed, 2 Dec 2026 07:40:00 -0800",
+   "news": [
+    {
+     "title": "Taylor Swift Gets Personal With Julia Roberts: \u201cI\u2019ll Live or Die by Being in Control\u201d",
      "source": "The Hollywood Reporter"
     },
     {
-     "title": "Dove Cameron\u2019s New Netflix TV Show Role Comes With an Erotic Twist",
-     "source": "Yahoo"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "floyd mayweather",
-   "traffic": "200+",
-   "pubDate": "Tue, 1 Dec 2026 23:10:00 -0800",
-   "news": [
-    {
-     "title": "Ex-business manager alleges Mayweather ordered attack as both file lawsuits",
-     "source": "ESPN"
-    },
-    {
-     "title": "Floyd Mayweather Jr. accused of ordering brutal attack on ex-adviser in federal racketeering lawsuit",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Jona Rechnitz accuses Floyd Mayweather of orchestrating violent assault",
-     "source": "The Real Deal"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "hltv",
-   "traffic": "200+",
-   "pubDate": "Tue, 1 Dec 2026 23:10:00 -0800",
-   "news": [
-    {
-     "title": "OG terminate CS2 contracts, pause division, HLTV reports",
-     "source": "Pley.gg"
-    },
-    {
-     "title": "OG Pause CS2 Division, HLTV Reports Citing Sources",
-     "source": "RG.org"
-    },
-    {
-     "title": "OG Terminates CS2 Contracts and Pauses Division",
-     "source": "SuaraGarut.ID"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "mortgage loan rates today",
-   "traffic": "500+",
-   "pubDate": "Tue, 1 Dec 2026 22:50:00 -0800",
-   "news": [
-    {
-     "title": "Mortgage Rates Jump Higher",
-     "source": "Mortgage News Daily"
-    },
-    {
-     "title": "Housing market outlook: Zillow says mortgage rates will stay above 7% until at least mid-2027",
-     "source": "Fortune"
-    },
-    {
-     "title": "Today\u2019s Mortgage Rates, December 1: 30-Year Rate Down 13 Basis Points",
-     "source": "Norada Real Estate Investments"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "singapore airlines",
-   "traffic": "200+",
-   "pubDate": "Tue, 1 Dec 2026 22:50:00 -0800",
-   "news": [
-    {
-     "title": "Singapore Airlines, Tata to Invest Over $3 Billion in Struggling Air India",
-     "source": "WSJ"
-    },
-    {
-     "title": "SIA to pump another $1.2 billion into struggling Air India",
-     "source": "The Straits Times"
-    },
-    {
-     "title": "Singapore Airlines says it approved up to $936 million in fresh funding for Air India",
-     "source": "Digg"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "salli newman",
-   "traffic": "100+",
-   "pubDate": "Tue, 1 Dec 2026 22:50:00 -0800",
-   "news": [
-    {
-     "title": "\u2018The Hunting Wives\u2019 Dedicates Season 2 Finale Episode to Salli Newman",
+     "title": "Taylor Swift Speaks Out About Her Wedding to Travis Kelce for the First Time, Slams \u2018Weird\u2019 AI Photos",
      "source": "People.com"
     },
     {
-     "title": "The Hunting Wives Season 2's Salli Newman Tribute Explained",
-     "source": "TVLine"
-    },
-    {
-     "title": "\u2018The Hunting Wives\u2019 Pays Tribute To Lionsgate Exec Salli Newman",
-     "source": "Deadline"
+     "title": "Taylor Swift on Playing \u2018Whack-a-Mole\u2019 Against AI: \u2018We Need Guardrails and Gatekeeping\u2019",
+     "source": "Rolling Stone"
     }
    ],
    "hook": false
   },
   {
-   "query": "yaroslav amosov",
-   "traffic": "200+",
-   "pubDate": "Tue, 1 Dec 2026 22:30:00 -0800",
+   "query": "brysen wright",
+   "traffic": "1000+",
+   "pubDate": "Wed, 2 Dec 2026 07:30:00 -0800",
    "news": [
     {
-     "title": "Ian Machado Garry Says Yaroslav Amosov Has a Padded Record",
-     "source": "Yahoo Sports"
+     "title": "Highlights: 5-Star Miami Commit Brysen Wright Goes OFF in Win Over Buchholz",
+     "source": "MaxPreps"
     },
     {
-     "title": "Ian Machado Garry defends himself over criticism for Islam Makhachev loss: \u2018I can respect someone and break their face\u2019",
-     "source": "MMA Fighting"
+     "title": "Live early signing day best moments, top news and more",
+     "source": "ESPN"
     },
     {
-     "title": "Ian Garry claims UFC blocked Michael Morales fight, mocks \u2018fairy princess\u2019 who wins interim strap",
-     "source": "MMA Mania"
+     "title": "College football recruiting rankings 2027: Top classes emerge during National Signing Day 2026",
+     "source": "CBS Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "jatori williams",
+   "traffic": "500+",
+   "pubDate": "Wed, 2 Dec 2026 07:30:00 -0800",
+   "news": [
+    {
+     "title": "Auburn suffers big Signing Day loss, Top247 OL Jatori Williams flips to FSU",
+     "source": "247Sports"
+    },
+    {
+     "title": "4-star OL Jatori Williams flips from Auburn to Florida State",
+     "source": "On3"
+    },
+    {
+     "title": "Glenn Schumann flips 4-star offensive lineman Jatori Williams",
+     "source": "Tallahassee Democrat"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "army basketball",
+   "traffic": "1000+",
+   "pubDate": "Wed, 2 Dec 2026 07:30:00 -0800",
+   "news": [
+    {
+     "title": "UMBC vs. Army prediction, odds, time: 2026 college basketball picks for Wednesday, Dec. 2 by proven model",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "Watt leads Army against UMBC after 24-point showing",
+     "source": "FOX Sports"
+    },
+    {
+     "title": "This Week in #RetrieverNation: 11/30-12/6",
+     "source": "UMBC Retrievers"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "italy",
+   "traffic": "200+",
+   "pubDate": "Wed, 2 Dec 2026 07:00:00 -0800",
+   "news": [
+    {
+     "title": "Lorenzo de' Medici's artworks reassembled 500 years after death in Florence exhibition",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Licensable picture: Exhibition in Florence showcases Lorenzo de' Medici's private art collection",
+     "source": "Reuters Connect"
+    },
+    {
+     "title": "Italy Il Magnifico 1492 Exhibition",
+     "source": "chronicleonline.com"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "airplane",
+   "traffic": "2000+",
+   "pubDate": "Wed, 2 Dec 2026 06:50:00 -0800",
+   "news": [
+    {
+     "title": "Supreme Court weighs seizure of Alaska pilot's plane over beer on board: \"Most dangerous six-pack in history\"",
+     "source": "CBS News"
+    },
+    {
+     "title": "Supreme Court weighs Alaska pilot's lawsuit over seized plane",
+     "source": "Fox News"
+    },
+    {
+     "title": "Supreme Court may allow Alaskan bush pilot whose plane was confiscated over a six-pack to continue his fight",
+     "source": "CNN"
     }
    ],
    "hook": false

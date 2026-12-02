@@ -1,201 +1,201 @@
 {
  "events": [
   {
-   "query": "spotify wrapped 2026 release time",
+   "query": "leverkusen vs rb leipzig",
+   "traffic": "1000+",
+   "pubDate": "Wed, 2 Dec 2026 08:10:00 -0800",
+   "news": [
+    {
+     "title": "Kleinste G\u00e4stekulisse in Leverkusen seit knapp zwei Jahren",
+     "source": "Die falsche 9"
+    },
+    {
+     "title": "\"Heute\"-Ticker \u2013 Live ab 18 Uhr: Pokal-Kracher f\u00fcr \u00d6FB-Stars",
+     "source": "Heute"
+    },
+    {
+     "title": "Castello Lukeba vor Comeback bei RB Leipzig - Blaswich bei Bayer im Tor",
+     "source": "Sky.de"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "take-two gta 6 github dmca",
    "traffic": "500+",
-   "pubDate": "Tue, 1 Dec 2026 23:30:00 -0800",
+   "pubDate": "Wed, 2 Dec 2026 08:00:00 -0800",
    "news": [
     {
-     "title": "When Is Spotify Wrapped 2026 Coming Out? Here\u2019s The Likely Release Date",
-     "source": "Forbes"
+     "title": "GTA 6: The AI race to clone the world's biggest video game for PC",
+     "source": "BBC"
     },
     {
-     "title": "Spotify Wrapped 2026 Release: When Is It Coming Out? Spotify Says It \u2018Drops Soon\u2019",
-     "source": "IMDb"
+     "title": "Unofficial 'GTA 6' PC port makes rapid progress",
+     "source": "Mashable"
     },
     {
-     "title": "Spotify Wrapped 2026 Odds and Predictions: Top Artists, Songs, Release Date",
-     "source": "Time Magazine"
+     "title": "GTA 6 PC Port Purge Intensifies as Take-Two Forces 7,900 GitHub Repositories Offline",
+     "source": "IGN"
     }
    ],
    "hook": false
   },
   {
-   "query": "radio",
-   "traffic": "100+",
-   "pubDate": "Tue, 1 Dec 2026 23:30:00 -0800",
+   "query": "senate democrats",
+   "traffic": "20000+",
+   "pubDate": "Wed, 2 Dec 2026 07:50:00 -0800",
    "news": [
     {
-     "title": "Meghan Markle to Host Festive Radio Show After Revealing Station Was One of the Things She Missed Most About U.K.",
-     "source": "People.com"
+     "title": "Young people furious after Democrats pick Schumer as majority leader: \u2018A vote for the status quo\u2019",
+     "source": "The Guardian"
     },
     {
-     "title": "MEGHAN, DUCHESS OF SUSSEX TO HOST MAGIC RADIO FESTIVE SHOW",
-     "source": "Bauer Media"
+     "title": "Fetterman: Van Hollen \u2018got his rear end shoved up sideways\u2019",
+     "source": "The Hill"
     },
     {
-     "title": "Duchess Meghan to host her first-ever radio show",
-     "source": "USA Today"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "seismic wave",
-   "traffic": "100+",
-   "pubDate": "Tue, 1 Dec 2026 23:20:00 -0800",
-   "news": [
-    {
-     "title": "Scientists Discover How Tiny Tremors May Trigger Earthquakes Thousands of Miles Away",
-     "source": "SciTechDaily"
-    },
-    {
-     "title": "\u2018Groundshaking\u2019 new study transforms our knowledge of remotely triggered earthquakes",
-     "source": "The Brighter Side of News"
-    },
-    {
-     "title": "6.8-magnitude earthquake strikes southern Mexico",
+     "title": "Washington hasn\u2019t gotten the message from voters\u2019 pleas for change",
      "source": "CNN"
     }
    ],
    "hook": false
   },
   {
-   "query": "hunting wives season 3",
-   "traffic": "200+",
-   "pubDate": "Tue, 1 Dec 2026 23:20:00 -0800",
+   "query": "foo fighters tour 2027",
+   "traffic": "1000+",
+   "pubDate": "Wed, 2 Dec 2026 07:40:00 -0800",
    "news": [
     {
-     "title": "Dove Cameron Joins \u2018The Hunting Wives\u2019 Season 3",
-     "source": "Deadline"
+     "title": "Foo Fighters Announce 2027 North American \"Take Cover\" Tour",
+     "source": "Consequence of Sound"
     },
     {
-     "title": "\u2018The Hunting Wives\u2019 Casts Dove Cameron for Season 3",
+     "title": "Foo Fighters are teasing a 2027 Milwaukee concert with a Giving Tuesday donation",
+     "source": "OnMilwaukee"
+    },
+    {
+     "title": "Foo Fighters tour is coming to Pittsburgh's PNC Park",
+     "source": "WTAE"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "hollywood reporter taylor swift",
+   "traffic": "500+",
+   "pubDate": "Wed, 2 Dec 2026 07:40:00 -0800",
+   "news": [
+    {
+     "title": "Taylor Swift Gets Personal With Julia Roberts: \u201cI\u2019ll Live or Die by Being in Control\u201d",
      "source": "The Hollywood Reporter"
     },
     {
-     "title": "Dove Cameron\u2019s New Netflix TV Show Role Comes With an Erotic Twist",
-     "source": "Yahoo"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "floyd mayweather",
-   "traffic": "200+",
-   "pubDate": "Tue, 1 Dec 2026 23:10:00 -0800",
-   "news": [
-    {
-     "title": "Ex-business manager alleges Mayweather ordered attack as both file lawsuits",
-     "source": "ESPN"
-    },
-    {
-     "title": "Floyd Mayweather Jr. accused of ordering brutal attack on ex-adviser in federal racketeering lawsuit",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Jona Rechnitz accuses Floyd Mayweather of orchestrating violent assault",
-     "source": "The Real Deal"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "hltv",
-   "traffic": "200+",
-   "pubDate": "Tue, 1 Dec 2026 23:10:00 -0800",
-   "news": [
-    {
-     "title": "OG terminate CS2 contracts, pause division, HLTV reports",
-     "source": "Pley.gg"
-    },
-    {
-     "title": "OG Pause CS2 Division, HLTV Reports Citing Sources",
-     "source": "RG.org"
-    },
-    {
-     "title": "OG Terminates CS2 Contracts and Pauses Division",
-     "source": "SuaraGarut.ID"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "mortgage loan rates today",
-   "traffic": "500+",
-   "pubDate": "Tue, 1 Dec 2026 22:50:00 -0800",
-   "news": [
-    {
-     "title": "Mortgage Rates Jump Higher",
-     "source": "Mortgage News Daily"
-    },
-    {
-     "title": "Housing market outlook: Zillow says mortgage rates will stay above 7% until at least mid-2027",
-     "source": "Fortune"
-    },
-    {
-     "title": "Today\u2019s Mortgage Rates, December 1: 30-Year Rate Down 13 Basis Points",
-     "source": "Norada Real Estate Investments"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "singapore airlines",
-   "traffic": "200+",
-   "pubDate": "Tue, 1 Dec 2026 22:50:00 -0800",
-   "news": [
-    {
-     "title": "Singapore Airlines, Tata to Invest Over $3 Billion in Struggling Air India",
-     "source": "WSJ"
-    },
-    {
-     "title": "SIA to pump another $1.2 billion into struggling Air India",
-     "source": "The Straits Times"
-    },
-    {
-     "title": "Singapore Airlines says it approved up to $936 million in fresh funding for Air India",
-     "source": "Digg"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "salli newman",
-   "traffic": "100+",
-   "pubDate": "Tue, 1 Dec 2026 22:50:00 -0800",
-   "news": [
-    {
-     "title": "\u2018The Hunting Wives\u2019 Dedicates Season 2 Finale Episode to Salli Newman",
+     "title": "Taylor Swift Speaks Out About Her Wedding to Travis Kelce for the First Time, Slams \u2018Weird\u2019 AI Photos",
      "source": "People.com"
     },
     {
-     "title": "The Hunting Wives Season 2's Salli Newman Tribute Explained",
-     "source": "TVLine"
-    },
-    {
-     "title": "\u2018The Hunting Wives\u2019 Pays Tribute To Lionsgate Exec Salli Newman",
-     "source": "Deadline"
+     "title": "Taylor Swift on Playing \u2018Whack-a-Mole\u2019 Against AI: \u2018We Need Guardrails and Gatekeeping\u2019",
+     "source": "Rolling Stone"
     }
    ],
    "hook": false
   },
   {
-   "query": "yaroslav amosov",
-   "traffic": "200+",
-   "pubDate": "Tue, 1 Dec 2026 22:30:00 -0800",
+   "query": "brysen wright",
+   "traffic": "1000+",
+   "pubDate": "Wed, 2 Dec 2026 07:30:00 -0800",
    "news": [
     {
-     "title": "Ian Machado Garry Says Yaroslav Amosov Has a Padded Record",
-     "source": "Yahoo Sports"
+     "title": "Highlights: 5-Star Miami Commit Brysen Wright Goes OFF in Win Over Buchholz",
+     "source": "MaxPreps"
     },
     {
-     "title": "Ian Machado Garry defends himself over criticism for Islam Makhachev loss: \u2018I can respect someone and break their face\u2019",
-     "source": "MMA Fighting"
+     "title": "Live early signing day best moments, top news and more",
+     "source": "ESPN"
     },
     {
-     "title": "Ian Garry claims UFC blocked Michael Morales fight, mocks \u2018fairy princess\u2019 who wins interim strap",
-     "source": "MMA Mania"
+     "title": "College football recruiting rankings 2027: Top classes emerge during National Signing Day 2026",
+     "source": "CBS Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "jatori williams",
+   "traffic": "500+",
+   "pubDate": "Wed, 2 Dec 2026 07:30:00 -0800",
+   "news": [
+    {
+     "title": "Auburn suffers big Signing Day loss, Top247 OL Jatori Williams flips to FSU",
+     "source": "247Sports"
+    },
+    {
+     "title": "4-star OL Jatori Williams flips from Auburn to Florida State",
+     "source": "On3"
+    },
+    {
+     "title": "Glenn Schumann flips 4-star offensive lineman Jatori Williams",
+     "source": "Tallahassee Democrat"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "army basketball",
+   "traffic": "1000+",
+   "pubDate": "Wed, 2 Dec 2026 07:30:00 -0800",
+   "news": [
+    {
+     "title": "UMBC vs. Army prediction, odds, time: 2026 college basketball picks for Wednesday, Dec. 2 by proven model",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "Watt leads Army against UMBC after 24-point showing",
+     "source": "FOX Sports"
+    },
+    {
+     "title": "This Week in #RetrieverNation: 11/30-12/6",
+     "source": "UMBC Retrievers"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "italy",
+   "traffic": "200+",
+   "pubDate": "Wed, 2 Dec 2026 07:00:00 -0800",
+   "news": [
+    {
+     "title": "Lorenzo de' Medici's artworks reassembled 500 years after death in Florence exhibition",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Licensable picture: Exhibition in Florence showcases Lorenzo de' Medici's private art collection",
+     "source": "Reuters Connect"
+    },
+    {
+     "title": "Italy Il Magnifico 1492 Exhibition",
+     "source": "chronicleonline.com"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "airplane",
+   "traffic": "2000+",
+   "pubDate": "Wed, 2 Dec 2026 06:50:00 -0800",
+   "news": [
+    {
+     "title": "Supreme Court weighs seizure of Alaska pilot's plane over beer on board: \"Most dangerous six-pack in history\"",
+     "source": "CBS News"
+    },
+    {
+     "title": "Supreme Court weighs Alaska pilot's lawsuit over seized plane",
+     "source": "Fox News"
+    },
+    {
+     "title": "Supreme Court may allow Alaskan bush pilot whose plane was confiscated over a six-pack to continue his fight",
+     "source": "CNN"
     }
    ],
    "hook": false
@@ -203,84 +203,84 @@
  ],
  "top": [
   {
+   "id": "1fFTWbl5_pQ",
+   "title": "POWERFUL PSALM 91 PRAYER TO BREAK CHAINS",
+   "views": 457782,
+   "age": 2.5,
+   "dur": 929,
+   "ch": "Bispo Bruno Leonardo",
+   "chid": "UCVNouUw3d3l5JYVCxhAQXKA",
+   "live": false,
+   "short": false,
+   "vpd": 183112.8,
+   "seed": "psalm 91 prayer"
+  },
+  {
+   "id": "vXt9zNRgiNs",
+   "title": "Invite the Holy Spirit to Lead You | Morning Prayer",
+   "views": 40000,
+   "age": 0.25,
+   "dur": 1062,
+   "ch": "Let's meditate on God's Word and pray together. You can support us through either of these options: Buymeacoffee:\u00a0...",
+   "chid": "UCDXAykwfYd5H0_ytED8aNDg",
+   "live": false,
+   "short": false,
+   "vpd": 80000.0,
+   "seed": "morning prayer"
+  },
+  {
    "id": "OKC5UvjU394",
    "title": "Psalm 23 \u2014 Begin Your Day Trusting the Good Shepherd | Morning Prayer",
-   "views": 76594,
-   "age": 0.92,
+   "views": 88000,
+   "age": 1.5,
    "dur": 1084,
-   "ch": "Grace Oasis",
+   "ch": "Let's meditate on God's Word and pray together. You can support us through either of these options: Buymeacoffee:\u00a0...",
    "chid": "UCDXAykwfYd5H0_ytED8aNDg",
    "live": false,
    "short": false,
-   "vpd": 83254.34782608696,
-   "seed": "morning prayer"
-  },
-  {
-   "id": "PSB2yTfxE9g",
-   "title": "Never Forget How Much God Loves You \u2014 John 3:16 | Morning Prayer",
-   "views": 87206,
-   "age": 1.5,
-   "dur": 990,
-   "ch": "Grace Oasis",
-   "chid": "UCDXAykwfYd5H0_ytED8aNDg",
-   "live": false,
-   "short": false,
-   "vpd": 58137.333333333336,
-   "seed": "morning prayer"
-  },
-  {
-   "id": "n3ZVsP9e7Lo",
-   "title": "Stop Trying To Control Everything and Turn Your Life Over To God | A Blessed Morning Prayer",
-   "views": 70064,
-   "age": 1.5,
-   "dur": 1233,
-   "ch": "Grace For Purpose Prayers",
-   "chid": "UCvu624igK22l4CVRn59pClA",
-   "live": false,
-   "short": false,
-   "vpd": 46709.333333333336,
+   "vpd": 58666.666666666664,
    "seed": "morning prayer"
   }
  ],
  "per": {
   "morning prayer": [
    {
+    "id": "vXt9zNRgiNs",
+    "title": "Invite the Holy Spirit to Lead You | Morning Prayer",
+    "views": 40000,
+    "age": 0.25,
+    "dur": 1062,
+    "ch": "Let's meditate on God's Word and pray together. You can support us through either of these options: Buymeacoffee:\u00a0...",
+    "chid": "UCDXAykwfYd5H0_ytED8aNDg",
+    "live": false,
+    "short": false,
+    "vpd": 80000.0,
+    "seed": "morning prayer"
+   },
+   {
     "id": "OKC5UvjU394",
     "title": "Psalm 23 \u2014 Begin Your Day Trusting the Good Shepherd | Morning Prayer",
-    "views": 76594,
-    "age": 0.92,
+    "views": 88000,
+    "age": 1.5,
     "dur": 1084,
-    "ch": "Grace Oasis",
+    "ch": "Let's meditate on God's Word and pray together. You can support us through either of these options: Buymeacoffee:\u00a0...",
     "chid": "UCDXAykwfYd5H0_ytED8aNDg",
     "live": false,
     "short": false,
-    "vpd": 83254.34782608696,
+    "vpd": 58666.666666666664,
     "seed": "morning prayer"
    },
    {
-    "id": "PSB2yTfxE9g",
-    "title": "Never Forget How Much God Loves You \u2014 John 3:16 | Morning Prayer",
-    "views": 87206,
-    "age": 1.5,
-    "dur": 990,
-    "ch": "Grace Oasis",
-    "chid": "UCDXAykwfYd5H0_ytED8aNDg",
-    "live": false,
-    "short": false,
-    "vpd": 58137.333333333336,
-    "seed": "morning prayer"
-   },
-   {
-    "id": "n3ZVsP9e7Lo",
-    "title": "Stop Trying To Control Everything and Turn Your Life Over To God | A Blessed Morning Prayer",
-    "views": 70064,
-    "age": 1.5,
-    "dur": 1233,
-    "ch": "Grace For Purpose Prayers",
+    "id": "3lhFUErPefM",
+    "title": "Lord Wherever You Lead Me I Will Follow | A Blessed Morning Prayer To Start Your Day",
+    "views": 28000,
+    "age": 0.25,
+    "dur": 1379,
+    "ch": "Be blessed as you meditate on God's word and listen to this inspirational morning devotional prayer. Grace For Purpose Prayer\u00a0...",
     "chid": "UCvu624igK22l4CVRn59pClA",
     "live": false,
     "short": false,
-    "vpd": 46709.333333333336,
+    "vpd": 56000.0,
     "seed": "morning prayer"
    }
   ],
@@ -288,81 +288,81 @@
    {
     "id": "Vg8B6_Xczro",
     "title": "God Loves You and He Is Always With You | A Prayer Before Sleep",
-    "views": 4834,
-    "age": 0.29,
+    "views": 6737,
+    "age": 0.62,
     "dur": 509,
     "ch": "Let Us Pray",
     "chid": "UCN0EKA_RiEzMBe1nBIgWnhA",
     "live": false,
     "short": false,
-    "vpd": 9668.0,
+    "vpd": 10866.129032258064,
     "seed": "night prayer before sleep"
    },
    {
     "id": "QiQVeLi8o1M",
     "title": "God Loves You and Watches Over You | Night Prayer Before Going to Bed",
-    "views": 11910,
+    "views": 12298,
     "age": 1.5,
     "dur": 575,
     "ch": "Prayer Today",
     "chid": "UC-f6jkWBr5TOPFys5QoFTQg",
     "live": false,
     "short": false,
-    "vpd": 7940.0,
+    "vpd": 8198.666666666666,
     "seed": "night prayer before sleep"
    },
    {
     "id": "5fSyhEfUsfo",
     "title": "Pray This Bedtime Prayer Before Sleep and Place Your Night in God's Hands",
-    "views": 8381,
+    "views": 8697,
     "age": 1.5,
     "dur": 572,
     "ch": "Let Us Pray",
     "chid": "UCN0EKA_RiEzMBe1nBIgWnhA",
     "live": false,
     "short": false,
-    "vpd": 5587.333333333333,
+    "vpd": 5798.0,
     "seed": "night prayer before sleep"
    }
   ],
   "bible verse of the day": [
    {
+    "id": "w9qSS5idMbc",
+    "title": "Verse of the Day | Psalm 89:15\u201316 [December 2, 2026]",
+    "views": 4327,
+    "age": 0.58,
+    "dur": 379,
+    "ch": "Daily Bible Verses and Prayers",
+    "chid": "UC7dDdE2PCBVbpM02SMhE5Pw",
+    "live": false,
+    "short": false,
+    "vpd": 7460.344827586207,
+    "seed": "bible verse of the day"
+   },
+   {
     "id": "oxdEEocXR44",
     "title": "Verse of the Day | Proverbs 16:9 [December 1, 2026]",
-    "views": 7192,
+    "views": 7530,
     "age": 1.5,
     "dur": 367,
     "ch": "Daily Bible Verses and Prayers",
     "chid": "UC7dDdE2PCBVbpM02SMhE5Pw",
     "live": false,
     "short": false,
-    "vpd": 4794.666666666667,
+    "vpd": 5020.0,
     "seed": "bible verse of the day"
    },
    {
-    "id": "Kb2rit69gIk",
-    "title": "What Does the Bible Say About Wealth and Material Possessions? | Verse of the Day",
-    "views": 5107,
-    "age": 1.5,
-    "dur": 189,
+    "id": "grvHJNjYby8",
+    "title": "Why Did Young Jesus Stay Behind in the Temple? | Verse of the Day",
+    "views": 2073,
+    "age": 0.33,
+    "dur": 204,
     "ch": "Daily Bible YouTube ",
     "chid": "UCYmFuWSwhHzAejbkCYoLrtw",
     "live": false,
     "short": false,
-    "vpd": 3404.6666666666665,
-    "seed": "bible verse of the day"
-   },
-   {
-    "id": "VUlfgTJ_Lts",
-    "title": "Verse of the Day | Matthew 28:20 [November 30, 2026]",
-    "views": 7449,
-    "age": 2.5,
-    "dur": 371,
-    "ch": "Daily Bible Verses and Prayers",
-    "chid": "UC7dDdE2PCBVbpM02SMhE5Pw",
-    "live": false,
-    "short": false,
-    "vpd": 2979.6,
+    "vpd": 4146.0,
     "seed": "bible verse of the day"
    }
   ],
@@ -370,141 +370,133 @@
    {
     "id": "Z7TJS0gpv5o",
     "title": "ME & GOD - Peaceful Worship Music for Anxiety Relief, Prayer and Inner Healing",
-    "views": 12274,
-    "age": 4.5,
+    "views": 12818,
+    "age": 5.5,
     "dur": 3959,
     "ch": "Blessed Moment",
     "chid": "UCh0Ij8LMzD3AjBHvNQ6y5dQ",
     "live": false,
     "short": false,
-    "vpd": 2727.5555555555557,
+    "vpd": 2330.5454545454545,
     "seed": "prayer for anxiety"
    },
    {
     "id": "0WvoipgULyA",
     "title": "Bring Your Anxious Thoughts to God Tonight | YOUR PEACE IS ENOUGH | Night Prayer",
-    "views": 3598,
+    "views": 3703,
     "age": 6.5,
     "dur": 1954,
     "ch": "Night\u2019s Grace",
     "chid": "UCo82xwugSjJIs8wsGQLqAhw",
     "live": false,
     "short": false,
-    "vpd": 553.5384615384615,
+    "vpd": 569.6923076923077,
     "seed": "prayer for anxiety"
    },
    {
     "id": "sMNITDMZQiM",
     "title": "Morning Prayer for Overthinking and Anxiety | Lord, Quiet My Anxious Thoughts",
-    "views": 1230,
-    "age": 4.5,
+    "views": 1235,
+    "age": 5.5,
     "dur": 5410,
     "ch": "Daily Prayer Of Christ",
     "chid": "UCrTDTg2KgSOe0tbPMV1GacA",
     "live": false,
     "short": false,
-    "vpd": 273.3333333333333,
+    "vpd": 224.54545454545453,
     "seed": "prayer for anxiety"
    }
   ],
   "good morning bible verse": [
    {
+    "id": "w9qSS5idMbc",
+    "title": "Verse of the Day | Psalm 89:15\u201316 [December 2, 2026]",
+    "views": 4327,
+    "age": 0.58,
+    "dur": 379,
+    "ch": "Daily Bible Verses and Prayers",
+    "chid": "UC7dDdE2PCBVbpM02SMhE5Pw",
+    "live": false,
+    "short": false,
+    "vpd": 7460.344827586207,
+    "seed": "good morning bible verse"
+   },
+   {
     "id": "sJKL5KzUVb8",
     "title": "Let God's Mercy Speak Over Your Life Today \ud83d\ude4f | Powerful Morning Prayer for Favor, Protection & Peace",
-    "views": 12186,
-    "age": 5.5,
+    "views": 12611,
+    "age": 6.5,
     "dur": 1880,
     "ch": "Living Hope Daily",
     "chid": "UCdm9KgiNOsxy3fvaSQeYoAQ",
     "live": false,
     "short": false,
-    "vpd": 2215.6363636363635,
+    "vpd": 1940.1538461538462,
     "seed": "good morning bible verse"
    },
    {
-    "id": "zUeyzPd-r1k",
-    "title": "Psalm 107:1 | Give Thanks For What You Already Have | Nov 26, 2026 | Thanksgiving Bible Devotional",
-    "views": 3064,
-    "age": 6.5,
-    "dur": 415,
-    "ch": "BLESSED BY HIS WORD",
-    "chid": "UCetU2VlOSupo4y9rTVjhE5A",
+    "id": "Zu7BrPwTwH4",
+    "title": "QUIET TIME WITH JESUS : Soft Worship Piano with Bible Verses and Winter Scenery for Morning Prayer",
+    "views": 525,
+    "age": 0.21,
+    "dur": 12105,
+    "ch": "Peace Inside",
+    "chid": "UCMHNh2T2mf41fqjLREV0A2g",
     "live": false,
     "short": false,
-    "vpd": 471.38461538461536,
-    "seed": "good morning bible verse"
-   },
-   {
-    "id": "PLmaVUZYJiM",
-    "title": "Good Good Morning (Lamentations 3:22-23) | Great Is Thy Faithfulness | Still Waters Worship",
-    "views": 270,
-    "age": 0.88,
-    "dur": 250,
-    "ch": "Still Waters Worship",
-    "chid": "UCdKT73wOG288tZTKAB4n1cw",
-    "live": false,
-    "short": false,
-    "vpd": 306.8181818181818,
+    "vpd": 1050.0,
     "seed": "good morning bible verse"
    }
   ],
   "psalm 91 prayer": [
    {
+    "id": "1fFTWbl5_pQ",
+    "title": "POWERFUL PSALM 91 PRAYER TO BREAK CHAINS",
+    "views": 457782,
+    "age": 2.5,
+    "dur": 929,
+    "ch": "Bispo Bruno Leonardo",
+    "chid": "UCVNouUw3d3l5JYVCxhAQXKA",
+    "live": false,
+    "short": false,
+    "vpd": 183112.8,
+    "seed": "psalm 91 prayer"
+   },
+   {
+    "id": "AGGp2W-itGo",
+    "title": "Prayer for Wednesday, December 2, 2026 | Morning Psalm 91 Catholic Prayer",
+    "views": 14850,
+    "age": 0.79,
+    "dur": 2333,
+    "ch": "Moments de Pri\u00e8re ",
+    "chid": "UCGwzLDhITehNbhROeNTxl6g",
+    "live": false,
+    "short": false,
+    "vpd": 18797.46835443038,
+    "seed": "psalm 91 prayer"
+   },
+   {
     "id": "G0FSYdSI-cI",
     "title": "PRAY PSALM 91 BEFORE YOU START YOUR DAY  | Morning Prayer & Worship For Protection And Blessings",
-    "views": 57236,
+    "views": 80973,
     "age": 4.5,
     "dur": 1760,
     "ch": "Heaven Hears You",
     "chid": "UChU7ufRWwDczuhUp1XR7s4w",
     "live": false,
     "short": false,
-    "vpd": 12719.111111111111,
-    "seed": "psalm 91 prayer"
-   },
-   {
-    "id": "nYoC6D2OFms",
-    "title": "PSALM 91 & PSALM 23 The Two Most Powerful Prayers In The Bible",
-    "views": 3793,
-    "age": 0.54,
-    "dur": 2421,
-    "ch": "Inspirational Prayers",
-    "chid": "UCg6RyDpfN47RF78R5sEnRjA",
-    "live": false,
-    "short": false,
-    "vpd": 7024.074074074074,
-    "seed": "psalm 91 prayer"
-   },
-   {
-    "id": "uH6eyLmPMQs",
-    "title": "PSALM 91 & PSALM 23 The Two Most Powerful Prayers In The Bible",
-    "views": 9709,
-    "age": 2.5,
-    "dur": 2657,
-    "ch": "Inspirational Prayers",
-    "chid": "UCg6RyDpfN47RF78R5sEnRjA",
-    "live": false,
-    "short": false,
-    "vpd": 3883.6,
+    "vpd": 17994.0,
     "seed": "psalm 91 prayer"
    }
   ]
  },
  "refs": [
   [
-   "Lamentations 3:22",
-   8
-  ],
-  [
    "Philippians 4:6",
    2
   ],
   [
-   "Proverbs 16:9",
-   2
-  ],
-  [
-   "John 3:16",
+   "Psalm 89:15",
    2
   ],
   [
@@ -512,12 +504,16 @@
    2
   ],
   [
-   "Psalm 107:1",
+   "Proverbs 16:9",
    2
   ],
   [
-   "Matthew 28:20",
-   2
+   "Psalm 23:1",
+   1
+  ],
+  [
+   "John 10:11",
+   1
   ],
   [
    "Psalm 94:19",
@@ -570,26 +566,29 @@
   [
    "Isaiah 55:8",
    1
+  ],
+  [
+   "Psalm 19:14",
+   1
   ]
  ],
  "desc": {
-  "0WvoipgULyA": "\ud83d\ude4fTitle: Bring Your Anxious Thoughts to God Tonight | YOUR PEACE IS ENOUGH | Night Prayer \ud83d\ude4fDescription: It\u2019s late, and you\u2019ve gone over tomorrow\u2019s meeting or the bills on the counter more times than you can count. Let\u2019s talk to God about what\u2019s keeping you up. In this night prayer, we\u2019ll turn to Philippians 4:6\u20137 and ask Jesus to help us leave those worries in His care. You\u2019re welcome to pray along or listen as you get comfortable and ready for sleep. YOUTUBE CHAPTERS: 00:00 Bring Your Anxious Thoughts to God Tonight 03:11 Turn to God's Word for Peace and Comfort 04:05 Receive the Peace of Jesus 05:43 Let God's Peace Guard Your Mind 07:24 Come to Jesus and Find Rest 08:23 God Gives His Beloved Sleep 09:43 Lie Down in Peace 10:48 Opening Prayer \u2013 Surrender Your Worries to God 11:37 Release Financial Worries and Trust God's Provision 13:14 Entrust Tomorrow's Work and Decisions to God 14:28 Stop Overthinking and Quiet Your Anxious Mind 15:52 Trust God's Guidance When the Future Is Uncertain 18:03 Release Past Regrets and Receive God's Forgiveness 19:04 Heal Hurtful Memories and Let Go of Bitterness 20:18 Holy Spirit, Comfort My Lonely Heart Tonight 21:16 Prayer for Physical Relief and Restful Sleep 22:41 Strengthen My Faith When I Struggle to Trust 23:34 Prayer for Healing and Those in Hospitals 24:51 Prayer for the Homeless and Those Without Shelter 26:08 Prayer for Those Facing Depression and Hopelessness 27:41 Entrust Those Who Are Suffering to God's Care 29:06 Final Night Pra",
-  "nYoC6D2OFms": "PSALM 91 & PSALM 23 The Two Most Powerful Prayers In The Bible \u25ba SUBSCRIBE! \ud83d\udc49 \u25ba LIKE! \ud83d\udc4d \u25ba COMMENT! \u25ba SHARE! \u25ba TURN ON THE NOTIFICATION BELL! \ud83d\udd14 Welcome to Inspirational Prayers, a channel dedicated to Christian prayers and devotions. Our mission is to inspire, motivate and most importantly educate ourselves in everything related to the kingdom of God. Helping people cultivate a deeper relationship with God through prayers. We understand that maintaining faith can be challenging, and we are committed to offering encouragement and motivation to help you remain steadfast on your spiritual path. Our prayers are rooted in the teachings of Jesus Christ as found in the Bible, as He is the sole source of peace, strength, and blessings in life, as well as our salvation. Please subscribe to our channel so you won't miss any of our content, which is filled with inspiring and devotional messages designed to lead and reinforce your faith. We recognize that faith is a very powerful tool for overcoming obstacles and achieving your goals, and we are here to help support your journey. Whether you are new to Christianity or have practiced for many years, we extend an invitation for you to join us. Our content is tailored to assist you in deepening your relationship with God and discovering daily inspiration. Let us pray together and bestow blessings upon each other throughout our spiritual journey. May the Lord bless you and safeguard you, and may His love and grace illuminate in all you do. Th",
-  "sMNITDMZQiM": "Morning prayer for overthinking and anxiety: Lord, quiet my anxious thoughts. A prayer to calm an anxious heart and renew your mind before the day begins, one thought at a time. \"In the multitude of my thoughts within me thy comforts delight my soul\" (Psalm 94, verse 19). Before your feet touch the floor your mind may already be running: the test result, the family, the bills, yesterday's words, the what-ifs. Pray with us and bring each thought to the Lord by name, and ask Him to quiet your mind, renew your thoughts with His word and keep your heart in His peace. Along the way you will hear about a man who strengthened himself in the LORD on the worst day of his life. Stay to the end to hear about a mother who searched anxiously, and the first words she heard when she found Him. Scripture focus: Psalm 94:19, Psalm 131:1-2, 2 Timothy 1:7, Psalm 56:3-4, Psalm 86:7, 1 Samuel 30:1-6, Romans 12:2, Ephesians 4:23, Philippians 4:8, 2 Corinthians 10:5, Colossians 3:2, Psalm 62:5, Isaiah 55:8-9, Psalm 19:14, Zephaniah 3:17, Isaiah 43:1, Hebrews 13:5-6, Proverbs 12:25, Psalm 119:165, Isaiah 35:4, Psalm 18:28, Psalm 13:5-6, Isaiah 54:10, 1 John 4:18, Joshua 1:9, Psalm 16:11, Luke 2:41-51, John 14:1-2, Philippians 4:9 \ud83d\udcd6 Get the eBook '40 Mornings With Jesus' \u2014 scan the QR code in the video or get it here: Type \"Lord, quiet my mind\" in the comments, and share this prayer with someone whose mind is tired with worry. Like and subscribe for a new morning prayer every day. SUBSCRIBE\u2764\ufe0f/@DailyP",
-  "PLmaVUZYJiM": "\u201cIt is of the LORD'S mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.\u201d \u2014 Lamentations 3:22-23 (KJV) Experience Good Good Morning by Still Waters Worship, an uplifting and heartfelt Christian morning worship song inspired by Lamentations 3:22-23, celebrating God's new mercies, His unfailing compassion, and the beautiful blessing of beginning another day in His presence. Every sunrise is an invitation to remember the goodness of God. Yesterday may have brought disappointment, uncertainty, or unexpected challenges. But today is another opportunity to seek the Lord, receive His mercy, and walk forward with renewed faith. His compassion never fails. His mercy is new every morning. His faithfulness remains through every season. In Lamentations 3:22-23, we discover a powerful declaration of hope spoken in the midst of sorrow and suffering. Even when circumstances seemed overwhelming, the writer remembered the steadfast mercy and faithfulness of the Lord. What a beautiful reminder that our hope is not dependent on perfect circumstances but on the unchanging character of God. \u201cGood Good Morning\u201d is a joyful declaration of gratitude and an invitation to begin each day with prayer, praise, and confidence in God's faithful love. Before the worries of the day fill your mind, turn your heart toward Jesus. Before the responsibilities of life demand your attention, remember the One whose compassion never fails. You may",
-  "G0FSYdSI-cI": "What if you began every morning by reminding your heart that the Almighty God is your refuge, your fortress and your everlasting place of safety? Before the demands of the day take over, before you face unfamiliar situations, before you step out into the world, come into God\u2019s presence and pray through the powerful promises of Psalm 91. Welcome to this powerful Morning Prayer and Worship, inspired entirely by Psalm 91 (KJV). This is a time to surrender your fears, strengthen your faith, seek God\u2019s covering and declare His Word over every area of your life. Psalm 91 reminds us that we are not called to live under the shadow of fear. We are invited to dwell in the secret place of the Most High and rest under the shadow of the Almighty. As you listen, don\u2019t just let these words play in the background. Pray along. Worship. Believe God\u2019s promises. Let every declaration become an expression of your faith. \ud83d\ude4f WHAT WE ARE PRAYING FOR TODAY 1. DWELLING IN GOD\u2019S PRESENCE \u2014 PSALM 91:1\u20132 Father, draw us closer to You. Teach us to make You our dwelling place, our refuge and our fortress. Let our confidence remain in You. 2. DELIVERANCE FROM HIDDEN DANGERS \u2014 PSALM 91:3\u20138 Lord, deliver us from the snare of the fowler, from unseen dangers and from every fear that seeks to disturb our peace. Let Your truth be our shield and buckler. 3. DIVINE COVERING OVER OUR HOMES \u2014 PSALM 91:9\u201313 Father, let Your covering rest upon our households. We commit our children, spouses, loved ones and everything co",
-  "n3ZVsP9e7Lo": "Be blessed as you meditate on God's word and listen to this inspirational morning devotional prayer. \ud83d\udcdaGrace For Purpose Prayer Book available on Amazon: SUBSCRIBE to Grace for Purpose for more! \u00a9 2026 Grace for Purpose Prayers",
-  "oxdEEocXR44": "Start your day with today\u2019s Bible verse and a peaceful Christian prayer to strengthen your faith, calm your heart, and draw you closer to God. In this Verse of the Day, we reflect on Proverbs 16:9 and allow God\u2019s Word to speak encouragement, wisdom, and hope into our daily lives. Whether you are beginning your morning, going through a difficult season, or simply needing a reminder of God\u2019s presence, this daily Bible verse and prayer is here to uplift your spirit and help you walk with the Lord today. Take a quiet moment to listen, reflect, and pray. May this Scripture remind you that God is near, His Word is true, and His love never fails. If these daily Bible verses and prayers have been a blessing to you, you are always welcome to join our community as we continue seeking God together each day. God bless you always. \ud83d\ude4f\u2764\ufe0f \"Where Every Day Begins with the Word of God.\" \ud83d\udce2 Follow us for more inspiration: \ud83d\udd39SHOP: \ud83d\udd39MEMBER: \ud83d\udd39FACEBOOK: \ud83d\udd39YOUTUBE : Music: \u201cPEACE - Deep Instrumental Worship\u201d by Deep Instrumental/David Lastra Source:",
-  "Z7TJS0gpv5o": "Sometimes all you need is a quiet moment alone with God. Let these peaceful instrumental worship melodies accompany your prayers, Bible reading, personal reflection, and moments of spiritual renewal. When worries, anxiety, or uncertainty weigh on your heart, take time to surrender your burdens and rest in His loving presence. May every note remind you that you are never alone, that God's grace is sufficient, and that His love offers comfort, hope, and peace through every season of life.",
   "OKC5UvjU394": "Let\u2019s meditate on God\u2019s Word and pray together. You can support us through either of these options: Buymeacoffee: Patreon: \ud83d\udcd6 Bible References: Psalm 23:1\u20136 Philippians 4:6\u20137 John 10:11 \u00a9 Grace Oasis Ministry 2026",
-  "PSB2yTfxE9g": "Let\u2019s meditate on God\u2019s Word and pray together. You can support us through either of these options: Buymeacoffee: Patreon: \ud83d\udcd6 Bible References: John 3:16 Romans 5:8 1 John 3:1 1 John 4:9\u201310 John 3:17 1 John 4:11 Romans 8:38\u201339 Lamentations 3:22\u201323 \u00a9 Grace Oasis Ministry 2026",
-  "uH6eyLmPMQs": "PSALM 91 & PSALM 23 The Two Most Powerful Prayers In The Bible \u25ba SUBSCRIBE! \ud83d\udc49 \u25ba LIKE! \ud83d\udc4d \u25ba COMMENT! \u25ba SHARE! \u25ba TURN ON THE NOTIFICATION BELL! \ud83d\udd14 Welcome to Inspirational Prayers, a channel dedicated to Christian prayers and devotions. Our mission is to inspire, motivate and most importantly educate ourselves in everything related to the kingdom of God. Helping people cultivate a deeper relationship with God through prayers. We understand that maintaining faith can be challenging, and we are committed to offering encouragement and motivation to help you remain steadfast on your spiritual path. Our prayers are rooted in the teachings of Jesus Christ as found in the Bible, as He is the sole source of peace, strength, and blessings in life, as well as our salvation. Please subscribe to our channel so you won't miss any of our content, which is filled with inspiring and devotional messages designed to lead and reinforce your faith. We recognize that faith is a very powerful tool for overcoming obstacles and achieving your goals, and we are here to help support your journey. Whether you are new to Christianity or have practiced for many years, we extend an invitation for you to join us. Our content is tailored to assist you in deepening your relationship with God and discovering daily inspiration. Let us pray together and bestow blessings upon each other throughout our spiritual journey. May the Lord bless you and safeguard you, and may His love and grace illuminate in all you do. Th",
+  "w9qSS5idMbc": "Start your day with today\u2019s Bible verse and a peaceful Christian prayer to strengthen your faith, calm your heart, and draw you closer to God. In this Verse of the Day, we reflect on Psalm 89:15\u201316 and allow God\u2019s Word to speak encouragement, wisdom, and hope into our daily lives. Whether you are beginning your morning, going through a difficult season, or simply needing a reminder of God\u2019s presence, this daily Bible verse and prayer is here to uplift your spirit and help you walk with the Lord today. Take a quiet moment to listen, reflect, and pray. May this Scripture remind you that God is near, His Word is true, and His love never fails. If these daily Bible verses and prayers have been a blessing to you, you are always welcome to join our community as we continue seeking God together each day. God bless you always. \ud83d\ude4f\u2764\ufe0f \"Where Every Day Begins with the Word of God.\" \ud83d\udce2 Follow us for more inspiration: \ud83d\udd39SHOP: \ud83d\udd39MEMBER: \ud83d\udd39FACEBOOK: \ud83d\udd39YOUTUBE : Music: \u201cPEACE - Deep Instrumental Worship\u201d by Deep Instrumental/David Lastra Source:",
+  "3lhFUErPefM": "Be blessed as you meditate on God's word and listen to this inspirational morning devotional prayer. \ud83d\udcdaGrace For Purpose Prayer Book available on Amazon: SUBSCRIBE to Grace for Purpose for more! \u00a9 2026 Grace for Purpose Prayers",
+  "sMNITDMZQiM": "Morning prayer for overthinking and anxiety: Lord, quiet my anxious thoughts. A prayer to calm an anxious heart and renew your mind before the day begins, one thought at a time. \"In the multitude of my thoughts within me thy comforts delight my soul\" (Psalm 94, verse 19). Before your feet touch the floor your mind may already be running: the test result, the family, the bills, yesterday's words, the what-ifs. Pray with us and bring each thought to the Lord by name, and ask Him to quiet your mind, renew your thoughts with His word and keep your heart in His peace. Along the way you will hear about a man who strengthened himself in the LORD on the worst day of his life. Stay to the end to hear about a mother who searched anxiously, and the first words she heard when she found Him. Scripture focus: Psalm 94:19, Psalm 131:1-2, 2 Timothy 1:7, Psalm 56:3-4, Psalm 86:7, 1 Samuel 30:1-6, Romans 12:2, Ephesians 4:23, Philippians 4:8, 2 Corinthians 10:5, Colossians 3:2, Psalm 62:5, Isaiah 55:8-9, Psalm 19:14, Zephaniah 3:17, Isaiah 43:1, Hebrews 13:5-6, Proverbs 12:25, Psalm 119:165, Isaiah 35:4, Psalm 18:28, Psalm 13:5-6, Isaiah 54:10, 1 John 4:18, Joshua 1:9, Psalm 16:11, Luke 2:41-51, John 14:1-2, Philippians 4:9 \ud83d\udcd6 Get the eBook '40 Mornings With Jesus' \u2014 scan the QR code in the video or get it here: Type \"Lord, quiet my mind\" in the comments, and share this prayer with someone whose mind is tired with worry. Like and subscribe for a new morning prayer every day. SUBSCRIBE\u2764\ufe0f/@DailyP",
+  "5fSyhEfUsfo": "Pray This Bedtime Prayer Before Sleep and Place Your Night in God's Hands Before you close your eyes tonight, take a few moments to pray and ask God to watch over you and your family. This powerful bedtime prayer is for anyone who wants to feel safe, let go of fear, and rest peacefully in God's presence. Whatever happened today, you don't have to carry your worries into the night. Place everything in God's hands and trust Him to guide, protect, and strengthen you. Let this prayer remind you that God is always with you, even in the quietest moments of the night. Pray along with me and may the Lord bless your home with peace, protection, and a restful night. God bless you. The audio quality in this video has been enhanced with A.I. technology to help you feel calmer in your spirit and sense God's presence beside you at all times. God bless you. Your Queries:- Let's pray together let\u2019s pray together. lets pray together night prayer evening prayer morning prayer bedtime prayer Night prayer before going to bed catholic jesus powerful prayer Daily jesus prayer daily jesus prayers daily jesus devotional",
+  "G0FSYdSI-cI": "What if you began every morning by reminding your heart that the Almighty God is your refuge, your fortress and your everlasting place of safety? Before the demands of the day take over, before you face unfamiliar situations, before you step out into the world, come into God\u2019s presence and pray through the powerful promises of Psalm 91. Welcome to this powerful Morning Prayer and Worship, inspired entirely by Psalm 91 (KJV). This is a time to surrender your fears, strengthen your faith, seek God\u2019s covering and declare His Word over every area of your life. Psalm 91 reminds us that we are not called to live under the shadow of fear. We are invited to dwell in the secret place of the Most High and rest under the shadow of the Almighty. As you listen, don\u2019t just let these words play in the background. Pray along. Worship. Believe God\u2019s promises. Let every declaration become an expression of your faith. \ud83d\ude4f WHAT WE ARE PRAYING FOR TODAY 1. DWELLING IN GOD\u2019S PRESENCE \u2014 PSALM 91:1\u20132 Father, draw us closer to You. Teach us to make You our dwelling place, our refuge and our fortress. Let our confidence remain in You. 2. DELIVERANCE FROM HIDDEN DANGERS \u2014 PSALM 91:3\u20138 Lord, deliver us from the snare of the fowler, from unseen dangers and from every fear that seeks to disturb our peace. Let Your truth be our shield and buckler. 3. DIVINE COVERING OVER OUR HOMES \u2014 PSALM 91:9\u201313 Father, let Your covering rest upon our households. We commit our children, spouses, loved ones and everything co",
+  "AGGp2W-itGo": "Pri\u00e8re de Sauvegarde Divine pour le Mercredi 02 Decembre 2026 | Psaume 91 du matin pri\u00e8re catholique Septembre 2026 | Psaume 91 Joignez-vous \u00e0 cette pri\u00e8re puissante, ancr\u00e9e dans le Psaume 91, pour demander la protection divine . Que cette journ\u00e9e soit marqu\u00e9e par la s\u00e9curit\u00e9, la paix et la b\u00e9n\u00e9diction.",
+  "vXt9zNRgiNs": "Let\u2019s meditate on God\u2019s Word and pray together. You can support us through either of these options: Buymeacoffee: Patreon: \ud83d\udcd6 Bible References: Psalm 143:10 Romans 8:14 John 16:13 Acts 16:6\u201310 Galatians 5:16 Galatians 5:22\u201323 Romans 8:26 \u00a9 Grace Oasis Ministry 2026",
+  "0WvoipgULyA": "\ud83d\ude4fTitle: Bring Your Anxious Thoughts to God Tonight | YOUR PEACE IS ENOUGH | Night Prayer \ud83d\ude4fDescription: It\u2019s late, and you\u2019ve gone over tomorrow\u2019s meeting or the bills on the counter more times than you can count. Let\u2019s talk to God about what\u2019s keeping you up. In this night prayer, we\u2019ll turn to Philippians 4:6\u20137 and ask Jesus to help us leave those worries in His care. You\u2019re welcome to pray along or listen as you get comfortable and ready for sleep. YOUTUBE CHAPTERS: 00:00 Bring Your Anxious Thoughts to God Tonight 03:11 Turn to God's Word for Peace and Comfort 04:05 Receive the Peace of Jesus 05:43 Let God's Peace Guard Your Mind 07:24 Come to Jesus and Find Rest 08:23 God Gives His Beloved Sleep 09:43 Lie Down in Peace 10:48 Opening Prayer \u2013 Surrender Your Worries to God 11:37 Release Financial Worries and Trust God's Provision 13:14 Entrust Tomorrow's Work and Decisions to God 14:28 Stop Overthinking and Quiet Your Anxious Mind 15:52 Trust God's Guidance When the Future Is Uncertain 18:03 Release Past Regrets and Receive God's Forgiveness 19:04 Heal Hurtful Memories and Let Go of Bitterness 20:18 Holy Spirit, Comfort My Lonely Heart Tonight 21:16 Prayer for Physical Relief and Restful Sleep 22:41 Strengthen My Faith When I Struggle to Trust 23:34 Prayer for Healing and Those in Hospitals 24:51 Prayer for the Homeless and Those Without Shelter 26:08 Prayer for Those Facing Depression and Hopelessness 27:41 Entrust Those Who Are Suffering to God's Care 29:06 Final Night Pra",
+  "1fFTWbl5_pQ": "",
+  "Zu7BrPwTwH4": "QUIET TIME WITH JESUS : Soft Worship Piano with Bible Verses and Winter Scenery for Morning Prayer \u2744\ufe0f\ud83c\udfb9 Spend a quiet moment with God as soft worship piano, comforting Bible verses, and peaceful winter scenery bring the warmth of Christmas into your day. Snow rests on evergreen branches, a stream winds between snowy banks, and Christmas lights glow among the trees as evening falls. Take a moment to settle in and let the gentle piano accompany you as you pray, read Scripture, or rest. The instrumental worship piano stays soft and steady, so you can keep it playing while you read a chapter of the Bible, write in your journal, or spend a few minutes reflecting on the day. It\u2019s gentle enough to leave on in the background while you study, work, or go about your evening at home. If you have only a few minutes, you can still pause with a verse and bring whatever is on your heart before God. \ud83c\udf32 The scenery follows the quieter side of the season. Snow-covered pines frame views of the mountains, water moves past stones at the edge of the stream, and warm lights shine against the blue of a winter evening. The touches of Christmas feel especially warm in the stillness of the landscape, like seeing the first lights come on during a walk just before dark. \u201cMay the God of hope fill you with all joy and peace as you trust in him, so that you may overflow with hope by the power of the Holy Spirit.\u201d \u2014 Romans 15:13 (NIV) \ud83d\udd6f\ufe0f During a busy Christmas season, even a short time set aside for prayer ca",
+  "grvHJNjYby8": "Verse Of The Day YouTube Welcome to our daily Bible verse series! Each day, we highlight a powerful verse from Scripture to inspire and uplift your spirit. \ud83d\ude4f\u2728 Join us as we explore the wisdom of the Bible, reflect on its message, and find encouragement for your daily life. Don\u2019t forget to like, comment, and subscribe to stay updated with your daily dose of divine inspiration. \ud83c\udf1f Music: deeper instrumental worship daily bible verse, verse of the day, bible verse, daily bible verses, bible verses, bible verse of the day, bible verse for today, bible verse audio, verse by verse, bible verse today, today bible verse, bible, today's verse, verse, todays verse, best bible verses, audio bible verses, daily bible audio, bible scriptures, daily bible reading, daily bible study, bible verse of the day today, bible verses for the day, word of the day, god's word today, prayers, daily devotional, prayer, morning prayer, bible, morning devotion, god's word, scriptures, bible quotes, bible quote, bible, audio bible, holy bible, bible study, the bible, bible text, study bible, bible audio, bible words, bible verses of the day Thank you for watching and God bless!",
+  "Z7TJS0gpv5o": "Sometimes all you need is a quiet moment alone with God. Let these peaceful instrumental worship melodies accompany your prayers, Bible reading, personal reflection, and moments of spiritual renewal. When worries, anxiety, or uncertainty weigh on your heart, take time to surrender your burdens and rest in His loving presence. May every note remind you that you are never alone, that God's grace is sufficient, and that His love offers comfort, hope, and peace through every season of life.",
+  "QiQVeLi8o1M": "God loves you, watches over you, and wants you to rest tonight in His unfailing love. End your day with this powerful night prayer before going to bed and find comfort in God's presence, protection, and peace. As you prepare to sleep, take a moment to thank the Lord for His faithfulness and place your worries, fears, and burdens in His loving hands. May this bedtime prayer remind you that you are deeply loved, never forgotten, and always precious in God's eyes. Invite God's peace into your heart and ask Him to watch over you, protect your family, and surround your home with His divine protection throughout the night. Let His love quiet your thoughts and give you peaceful sleep. If you are searching for a night prayer for protection, a bedtime prayer for peaceful sleep, or an evening prayer to feel God's love, pray along with us. Good night, and God bless you.\u2764\ufe0f If this prayer touched your heart, please LIKE, SHARE, and SUBSCRIBE\ud83d\ude4f \ud83d\udd14 Subscribe here \ud83d\udc47 -------------------------------------------- -------------------------------------------- \u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac Click here to watch more Prayer Videos:- \u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac Other Query:-- evening prayer night prayer prayer before sleep bedtime prayer Christian sleep prayer powerful Christian prayer prayer today prayer",
   "Vg8B6_Xczro": "God Loves You and He Is Always With You | A Prayer Before Sleep Before you fall asleep tonight, take a moment to remember how much God loves you. No matter what happened today, no matter what mistakes you made or what difficulties you're facing, God's love for you has not changed. You are not forgotten, you are not alone, and you never have to earn His love. This prayer before sleep will help you let go of the worries of today, find comfort in God's promises, and rest with a peaceful heart. Let these words remind you that even in your quietest and loneliest moments, God is always near. Pray along with me tonight, open your heart to His love, and allow His presence to bring you peace. May you fall asleep knowing that you are deeply loved by God. God bless you. Your Queries:- Let's pray together let\u2019s pray together. lets pray together night prayer evening prayer morning prayer bedtime prayer Night prayer before going to bed catholic jesus powerful prayer Daily jesus prayer daily jesus prayers daily jesus devotional",
   "sJKL5KzUVb8": "Let God's Mercy Speak Over Your Life Today \ud83d\ude4f | Powerful Morning Prayer for Favor, Protection & Peace Before the world asks anything of you, give God the first word of this day. Begin this morning in His presence, with a heart that seeks Him before your plans, your worries, and your fears, and let His mercy meet you right where you are. Whatever mistakes you carry, whatever regrets are weighing on your heart, God's mercy speaks louder. He has never given up on you, He has never stopped loving you, and He is already working behind the scenes, even when everything seems silent. Today, let us come before Him with open hands. Let us surrender our family, our health, our finances, our work, and our future, and ask Him to go before us with His mercy, His wisdom, and His protection. \ud83d\udcd6 SCRIPTURE FOR TODAY \"He does not deal with us according to our sins, nor repay us according to our iniquities.\" \u2014 Psalm 103:10 (ESV) This verse reminds us that God meets us with compassion, not condemnation. No matter what yesterday looked like, His mercy is fresh and waiting for you this morning. \ud83d\ude4f IN THIS POWERFUL MORNING PRAYER, WE ASK GOD FOR: - The grace to put Him first in every plan and decision - Fresh mercy and forgiveness for every mistake and regret - His peace over anxious thoughts and a renewed mind - Protection over our families, homes, and travels - Guidance and open doors in His perfect timing - Healing and strength for our bodies and hearts - Provision and wisdom for our work and financ",
-  "Kb2rit69gIk": "Verse Of The Day YouTube Welcome to our daily Bible verse series! Each day, we highlight a powerful verse from Scripture to inspire and uplift your spirit. \ud83d\ude4f\u2728 Join us as we explore the wisdom of the Bible, reflect on its message, and find encouragement for your daily life. Don\u2019t forget to like, comment, and subscribe to stay updated with your daily dose of divine inspiration. \ud83c\udf1f Music: deeper instrumental worship daily bible verse, verse of the day, bible verse, daily bible verses, bible verses, bible verse of the day, bible verse for today, bible verse audio, verse by verse, bible verse today, today bible verse, bible, today's verse, verse, todays verse, best bible verses, audio bible verses, daily bible audio, bible scriptures, daily bible reading, daily bible study, bible verse of the day today, bible verses for the day, word of the day, god's word today, prayers, daily devotional, prayer, morning prayer, bible, morning devotion, god's word, scriptures, bible quotes, bible quote, bible, audio bible, holy bible, bible study, the bible, bible text, study bible, bible audio, bible words, bible verses of the day Thank you for watching and God bless!",
-  "zUeyzPd-r1k": "\"Count Your Blessings, Celebrate His Goodness\" : Are you so focused on what you are waiting for that you have forgotten to thank God for what you already have? This Thanksgiving, take a moment to recognise God's goodness, celebrate His blessings, and remember His faithfulness in every season of life. In this inspiring daily Bible devotional, we explore Psalm 107:1 (NLT) and discover why gratitude is such an important part of our walk with God. God's goodness is not measured by how much we possess or how perfectly our lives unfold. His unfailing love, daily provision, protection, and constant presence are blessings worth celebrating. This message will encourage you to: 1) Recognise God's goodness in everyday life. 2) Appreciate the blessings you sometimes take for granted. 3) Trust God's provision even during difficult seasons. 4) Develop a grateful heart instead of focusing on what is missing. 5) Remember God's faithfulness through every circumstance. Remember, gratitude doesn't mean life is perfect. It means recognising that God remains good even when life is difficult. Don't wait for tomorrow's blessings before thanking Him for today's gifts. Verse Of The Day: \"Give thanks to the Lord, for he is good! His faithful love endures forever.\" Blessed By His Word \u2014 Helping you grow in faith, one Scripture at a time. YOUTUBE CHANNEL : \"Blessed By His Word\" is a YouTube channel that focuses on spreading the word of Christ and providing spiritual guidance to its viewers. Please \"Subs",
-  "VUlfgTJ_Lts": "Start your day with today\u2019s Bible verse and a peaceful Christian prayer to strengthen your faith, calm your heart, and draw you closer to God. In this Verse of the Day, we reflect on Matthew 28:20 and allow God\u2019s Word to speak encouragement, wisdom, and hope into our daily lives. Whether you are beginning your morning, going through a difficult season, or simply needing a reminder of God\u2019s presence, this daily Bible verse and prayer is here to uplift your spirit and help you walk with the Lord today. Take a quiet moment to listen, reflect, and pray. May this Scripture remind you that God is near, His Word is true, and His love never fails. If these daily Bible verses and prayers have been a blessing to you, you are always welcome to join our community as we continue seeking God together each day. God bless you always. \ud83d\ude4f\u2764\ufe0f \"Where Every Day Begins with the Word of God.\" \ud83d\udce2 Follow us for more inspiration: \ud83d\udd39SHOP: \ud83d\udd39MEMBER: \ud83d\udd39FACEBOOK: \ud83d\udd39YOUTUBE : Music: \u201cPEACE - Deep Instrumental Worship\u201d by Deep Instrumental/David Lastra Source: CHAPTERS: Verse of the Day - 00:05 Thoughts on Today's Verse - 00:18 Prayer - 04:45 Closing Line - 06:01",
-  "5fSyhEfUsfo": "Pray This Bedtime Prayer Before Sleep and Place Your Night in God's Hands Before you close your eyes tonight, take a few moments to pray and ask God to watch over you and your family. This powerful bedtime prayer is for anyone who wants to feel safe, let go of fear, and rest peacefully in God's presence. Whatever happened today, you don't have to carry your worries into the night. Place everything in God's hands and trust Him to guide, protect, and strengthen you. Let this prayer remind you that God is always with you, even in the quietest moments of the night. Pray along with me and may the Lord bless your home with peace, protection, and a restful night. God bless you. The audio quality in this video has been enhanced with A.I. technology to help you feel calmer in your spirit and sense God's presence beside you at all times. God bless you. Your Queries:- Let's pray together let\u2019s pray together. lets pray together night prayer evening prayer morning prayer bedtime prayer Night prayer before going to bed catholic jesus powerful prayer Daily jesus prayer daily jesus prayers daily jesus devotional",
-  "QiQVeLi8o1M": "God loves you, watches over you, and wants you to rest tonight in His unfailing love. End your day with this powerful night prayer before going to bed and find comfort in God's presence, protection, and peace. As you prepare to sleep, take a moment to thank the Lord for His faithfulness and place your worries, fears, and burdens in His loving hands. May this bedtime prayer remind you that you are deeply loved, never forgotten, and always precious in God's eyes. Invite God's peace into your heart and ask Him to watch over you, protect your family, and surround your home with His divine protection throughout the night. Let His love quiet your thoughts and give you peaceful sleep. If you are searching for a night prayer for protection, a bedtime prayer for peaceful sleep, or an evening prayer to feel God's love, pray along with us. Good night, and God bless you.\u2764\ufe0f If this prayer touched your heart, please LIKE, SHARE, and SUBSCRIBE\ud83d\ude4f \ud83d\udd14 Subscribe here \ud83d\udc47 -------------------------------------------- -------------------------------------------- \u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac Click here to watch more Prayer Videos:- \u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac\u25ac Other Query:-- evening prayer night prayer prayer before sleep bedtime prayer Christian sleep prayer powerful Christian prayer prayer today prayer"
+  "oxdEEocXR44": "Start your day with today\u2019s Bible verse and a peaceful Christian prayer to strengthen your faith, calm your heart, and draw you closer to God. In this Verse of the Day, we reflect on Proverbs 16:9 and allow God\u2019s Word to speak encouragement, wisdom, and hope into our daily lives. Whether you are beginning your morning, going through a difficult season, or simply needing a reminder of God\u2019s presence, this daily Bible verse and prayer is here to uplift your spirit and help you walk with the Lord today. Take a quiet moment to listen, reflect, and pray. May this Scripture remind you that God is near, His Word is true, and His love never fails. If these daily Bible verses and prayers have been a blessing to you, you are always welcome to join our community as we continue seeking God together each day. God bless you always. \ud83d\ude4f\u2764\ufe0f \"Where Every Day Begins with the Word of God.\" \ud83d\udce2 Follow us for more inspiration: \ud83d\udd39SHOP: \ud83d\udd39MEMBER: \ud83d\udd39FACEBOOK: \ud83d\udd39YOUTUBE : Music: \u201cPEACE - Deep Instrumental Worship\u201d by Deep Instrumental/David Lastra Source:"
  }
 }

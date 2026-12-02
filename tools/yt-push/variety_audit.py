@@ -76,7 +76,6 @@ def load():
             if v.get("kind") != "short":
                 continue
             out.append(item("youtube", v["id"], v.get("title"), "", when(v.get("publish_at_utc") or v.get("published_utc"))))
-    seen_titles = {(i["title"], i["at"].date() if i["at"] else None) for i in out}
     for f in sorted(glob.glob(os.path.join(REPO, "tools/yt-push/uploads/bp/*.json"))):
         try:
             j = json.load(open(f, encoding="utf-8"))
@@ -95,8 +94,9 @@ def load():
         at = when(j.get("publish_at_utc"))
         if not at or NOW - at > VERSE_WINDOW:
             continue
-        if (j.get("title"), at.date()) in seen_titles:
-            continue  # already counted from the live list
+        vid = (j.get("result") or {}).get("video_id")
+        if vid and any(i["src"] == "youtube" and i["ref"] == vid for i in out):
+            continue  # the same upload, already counted from the live list
         out.append(item("uploaded", os.path.basename(f), j.get("title"), j.get("description"), at))
     for f in sorted(glob.glob(os.path.join(REPO, "queue/ready/*.json"))):
         try:

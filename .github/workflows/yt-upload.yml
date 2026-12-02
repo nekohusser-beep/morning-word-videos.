@@ -45,6 +45,16 @@ jobs:
             reports/yt-push
       - name: Install
         run: pip install -q cryptography
+      - name: Variety gate (no doubles to YouTube)
+        if: env.MODE == 'upload'
+        shell: bash
+        run: |
+          # Neko Dec 2 2026: never the same card twice. A bp job that repeats what is already on YouTube moves to
+          # tools/yt-push/hold/bp/ before the upload runs.
+          python3 tools/yt-push/variety_audit.py --fix || true
+          git config user.name "variety-audit-bot" && git config user.email "noreply@github.com"
+          git add -A tools/yt-push/uploads tools/yt-push/hold 2>/dev/null
+          git diff --cached --quiet || { git commit -q -m "variety gate: held duplicate upload job(s)"; for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 5; done; }
       - name: Run
         shell: bash
         run: |

@@ -23,6 +23,14 @@ jobs:
           CAP: ${{ vars.BUFFER_CAP || '10' }}
         run: |
           if [ "${{ inputs.dry_run }}" = "true" ]; then python3 tools/feeder.py --dry-run; else python3 tools/feeder.py; fi
+      - name: Variety audit (delete Buffer YouTube copies of yt-push cards)
+        if: inputs.dry_run != 'true'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          python3 tools/yt-push/variety_audit.py --fix --report "reports/variety-audit/$(date -u +%F)-feeder.md" || \
+            { [ -n "$NTFY_TOPIC" ] && curl -s -H "Priority: high" -H "Tags: warning" -d "$(cat variety_alert.txt)" "https://ntfy.sh/$NTFY_TOPIC"; true; }
       - if: hashFiles('low_stock.txt') != ''
         env: {NTFY_TOPIC: "${{ secrets.NTFY_TOPIC }}"}
         run: |
@@ -30,7 +38,7 @@ jobs:
       - if: inputs.dry_run != 'true'
         run: |
           git config user.name "feeder-bot" && git config user.email "noreply@github.com"
-          git add -A queue
+          git add -A queue reports/variety-audit tools/yt-push/hold tools/yt-push/uploads
           git diff --cached --quiet && exit 0
           git commit -m "feeder: queue update $(date -u +%F)"
           for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 7; done

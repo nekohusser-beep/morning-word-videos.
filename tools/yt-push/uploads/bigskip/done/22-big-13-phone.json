@@ -21,5 +21,10 @@
  "publish_at_utc": "2026-12-03T17:00:00Z",
  "made_for_kids": false,
  "synthetic": true,
- "iqvid_source": "tools/skip-engine/eps/big-13-phone.json"
+ "iqvid_source": "tools/skip-engine/eps/big-13-phone.json",
+ "result": {
+  "time_utc": "2026-12-03T00:58:30",
+  "video_id": "AWpjoVUo7rM",
+  "result": "uploaded; goes public 2026-12-03T17:00:00Z"
+ }
 }

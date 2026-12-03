@@ -96,7 +96,10 @@ def split_verse(t):
 start = datetime.date(2026, 11, 19); os.makedirs('eps', exist_ok=True); man = []
 for i, (ref, opener, line, prayer) in enumerate(MORNING):
     d = start + datetime.timedelta(days=i); t = verse(ref); parts = split_verse(t); clips = itertools.cycle(MC[i % 12:] + MC[:i % 12])
-    L = [{'say': opener, 'big': 'Good morning.', 'small': opener.replace('Good morning. ', ''), 'clip': next(clips), 'ss': 0.5}]
+    # Dec 3 2026 (Neko: do for mornings what works at night): no greeting on frame 1. Open on the tension,
+    # spoken and on screen, exactly like the night cards (FIRST 3 SECONDS rule).
+    opener = re.sub(r'^Good morning\.\s*', '', opener)
+    L = [{'say': opener, 'big': opener.split('?')[0].split('.')[0], 'small': '', 'clip': next(clips), 'ss': 0.5}]
     for j, p in enumerate(parts):
         last = j == len(parts) - 1
         L.append({'say': p + (' ' + spoken(ref) + '.' if last else ''), 'big': p, 'small': shown(ref) if last else '', 'clip': next(clips), 'ss': 0.5})

@@ -12,3 +12,9 @@ Footage list (m-* morning, n-* night): lake, birds, forest, waterfall, eagle / s
 - Prove every new fix by ear-machine, not Whisper: voice the line, 16 kHz mono wav into the repo, run phonemes.yml, read the phones from the draft release `inbox` (asset phones-<run>.json). Whisper writes the word it expects and hid all five Bible-word errors.
 - Fixed so far: goest, hast, strengtheneth, Zephaniah, commune (verb), wind down, tear them down, live like, use the time, read slowly.
 - A card that is already scheduled in Buffer keeps its old file until the post's video link is set again (same link with ?v=2 forces Buffer to fetch the new file; check durationMs changed).
+
+## Morning = night formula (Neko, Dec 2 2026: "do the same with the daytime ones")
+Night cards win (Restless Tonight Ps 62:1 860, Night Ps 56:3 540, Ps 42:8 428) and mornings lag (37-172) because the night card opens on the viewer's pain and the title leads with it; the morning card opened on "Good morning." (frame-1 greeting) under a generic "Good Morning Bible Verse" title.
+- Title: "<Pain question>? Morning Prayer for Today | <ref> KJV" (or "... Morning Prayer for Fear / Anxiety / Strength / Before Work / Guidance"). IQ Vid Dec 3: "morning prayer for today" 208K views/day landing on the top 10.
+- Description line 1 = the pain line, no "Good morning."
+- Script: no greeting. The opener is the tension, spoken and big on screen (batch.py / week_dec18.py fixed Dec 3). Cards Dec 5-24 were rendered before this fix and still say "Good morning." aloud; re-render them through the Starhead gate to apply it.

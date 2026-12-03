@@ -29,7 +29,10 @@ NC = ['n-moon0.mp4','n-moon2.mp4','n-stars2.mp4','n-candle1.mp4','n-moon1.mp4','
 start = datetime.date(2026, 12, 18)
 for i, (ref, opener, line, prayer) in enumerate(MORNING):
     d = start + datetime.timedelta(days=i); t = verse(ref); parts = split_verse(t); k = (i + 29) % 12; clips = itertools.cycle(MC[k:] + MC[:k])
-    L = [{'say': opener, 'big': 'Good morning.', 'small': opener.replace('Good morning. ', ''), 'clip': next(clips), 'ss': 0.5}]
+    # Dec 3 2026 (Neko: do for mornings what works at night): no greeting on frame 1. Open on the tension,
+    # spoken and on screen, exactly like the night cards (FIRST 3 SECONDS rule).
+    opener = re.sub(r'^Good morning\.\s*', '', opener)
+    L = [{'say': opener, 'big': opener.split('?')[0].split('.')[0], 'small': '', 'clip': next(clips), 'ss': 0.5}]
     for j, p in enumerate(parts):
         last = j == len(parts) - 1
         L.append({'say': p + (' ' + spoken(ref) + '.' if last else ''), 'big': p, 'small': shown(ref) if last else '', 'clip': next(clips), 'ss': 0.5})

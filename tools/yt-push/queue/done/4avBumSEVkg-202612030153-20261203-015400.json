@@ -1,0 +1,22 @@
+{
+ "job": {
+  "video_id": "4avBumSEVkg",
+  "privacy": "private"
+ },
+ "results": [
+  {
+   "video_id": "4avBumSEVkg",
+   "mode": "apply",
+   "time_utc": "2026-12-03T01:53:48",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Good Morning Bible Verse | Matthew 6:33 KJV",
+   "rollback": "reports/yt-push/rollback/4avBumSEVkg-20261203-015348.json"
+  }
+ ]
+}

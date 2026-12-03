@@ -1,77 +1,98 @@
 {
- "8km4TZ79c_o-202612020950.json": [
+ "4avBumSEVkg-202612030153.json": [
   {
-   "video_id": "8km4TZ79c_o",
+   "video_id": "4avBumSEVkg",
    "mode": "apply",
-   "time_utc": "2026-12-02T17:46:55",
+   "time_utc": "2026-12-03T01:53:48",
    "changed": [
-    "description",
-    "title"
+    "privacy -> private, schedule cleared"
    ],
-   "skipped": [],
+   "skipped": [
+    "metadata already matches"
+   ],
    "errors": [],
-   "live_title": "Night Prayer Before Sleep | Psalm 62:1 KJV",
-   "rollback": "reports/yt-push/rollback/8km4TZ79c_o-20261202-174655.json"
+   "live_title": "Good Morning Bible Verse | Matthew 6:33 KJV",
+   "rollback": "reports/yt-push/rollback/4avBumSEVkg-20261203-015348.json"
   }
  ],
- "9Vsad6MC7Z4-202612020950.json": [
+ "Oo5ETAE92wg-202612030153.json": [
   {
-   "video_id": "9Vsad6MC7Z4",
+   "video_id": "Oo5ETAE92wg",
    "mode": "apply",
-   "time_utc": "2026-12-02T17:47:04",
+   "time_utc": "2026-12-03T01:53:51",
    "changed": [
-    "description",
-    "title"
+    "privacy -> private, schedule cleared"
    ],
-   "skipped": [],
+   "skipped": [
+    "metadata already matches"
+   ],
    "errors": [],
-   "live_title": "Morning Prayer for Today | Psalm 37:5 KJV",
-   "rollback": "reports/yt-push/rollback/9Vsad6MC7Z4-20261202-174704.json"
+   "live_title": "Good Morning Bible Verse | Psalm 121:1-2 KJV",
+   "rollback": "reports/yt-push/rollback/Oo5ETAE92wg-20261203-015351.json"
   }
  ],
- "eghUlPAhw7Q-202612020950.json": [
-  {
-   "video_id": "eghUlPAhw7Q",
-   "mode": "apply",
-   "time_utc": "2026-12-02T17:47:14",
-   "changed": [
-    "description",
-    "title"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "Night Prayer Before Sleep | Psalm 55:22 KJV",
-   "rollback": "reports/yt-push/rollback/eghUlPAhw7Q-20261202-174714.json"
-  }
- ],
- "lQA03RzNp1w-202612020950.json": [
+ "lQA03RzNp1w-202612030153.json": [
   {
    "video_id": "lQA03RzNp1w",
    "mode": "apply",
-   "time_utc": "2026-12-02T17:47:23",
+   "time_utc": "2026-12-03T01:53:53",
    "changed": [
-    "description",
-    "title"
+    "privacy -> private, schedule cleared"
    ],
-   "skipped": [],
+   "skipped": [
+    "metadata already matches"
+   ],
    "errors": [],
-   "live_title": "Night Prayer Before Sleep | Psalm 62:1 KJV",
-   "rollback": "reports/yt-push/rollback/lQA03RzNp1w-20261202-174723.json"
+   "live_title": "Waiting on God Tonight? Prayer Before Sleep | Psalm 62:1",
+   "rollback": "reports/yt-push/rollback/lQA03RzNp1w-20261203-015353.json"
   }
  ],
- "weNOJGvNnvg-202612020950.json": [
+ "pWv3UNI2-DY-202612030153.json": [
+  {
+   "video_id": "pWv3UNI2-DY",
+   "mode": "apply",
+   "time_utc": "2026-12-03T01:53:55",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Night Prayer Today | Psalm 61:2 KJV",
+   "rollback": "reports/yt-push/rollback/pWv3UNI2-DY-20261203-015355.json"
+  }
+ ],
+ "wQEMp5tBBe8-202612030153.json": [
+  {
+   "video_id": "wQEMp5tBBe8",
+   "mode": "apply",
+   "time_utc": "2026-12-03T01:53:57",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Night Prayer Before Sleep | Psalm 57:1 KJV",
+   "rollback": "reports/yt-push/rollback/wQEMp5tBBe8-20261203-015357.json"
+  }
+ ],
+ "weNOJGvNnvg-202612030153.json": [
   {
    "video_id": "weNOJGvNnvg",
    "mode": "apply",
-   "time_utc": "2026-12-02T17:47:33",
+   "time_utc": "2026-12-03T01:53:59",
    "changed": [
-    "description",
-    "title"
+    "privacy -> private, schedule cleared"
    ],
-   "skipped": [],
+   "skipped": [
+    "metadata already matches"
+   ],
    "errors": [],
-   "live_title": "Morning Prayer for Today | Psalm 37:5 KJV",
-   "rollback": "reports/yt-push/rollback/weNOJGvNnvg-20261202-174733.json"
+   "live_title": "Making Plans Today? Pray This First | Psalm 37:5 KJV",
+   "rollback": "reports/yt-push/rollback/weNOJGvNnvg-20261203-015359.json"
   }
  ]
 }

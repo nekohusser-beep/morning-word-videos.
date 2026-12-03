@@ -13,5 +13,10 @@
  "publish_at_utc": "2026-12-06T10:00:00Z",
  "made_for_kids": false,
  "synthetic": true,
- "iqvid_source": "queue card Blessed-Morning-2026-12-06 (IQ Vid ran before queue/ready)"
+ "iqvid_source": "queue card Blessed-Morning-2026-12-06 (IQ Vid ran before queue/ready)",
+ "result": {
+  "time_utc": "2026-12-03T16:40:13",
+  "video_id": "L9GJbPinmSQ",
+  "result": "uploaded; goes public 2026-12-06T10:00:00Z"
+ }
 }

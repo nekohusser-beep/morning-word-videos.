@@ -1,206 +1,202 @@
 {
  "geo": "US",
- "made_utc": "2026-12-03T12:56:37",
+ "made_utc": "2026-12-03T20:47:32",
  "items": [
   {
-   "query": "kandi burruss",
-   "traffic": "200+",
-   "pubDate": "Thu, 3 Dec 2026 04:40:00 -0800",
+   "query": "tornado watch",
+   "traffic": "5000+",
+   "pubDate": "Thu, 3 Dec 2026 12:30:00 -0800",
    "news": [
     {
-     "title": "Oop! #KandiBurruss is opening up about why she and #ToddTucker separated \ud83d\udc40! (\ud83c\udfa5: @rcuncensored) \u270d\ud83c\udffe: #TSRStaffSt",
-     "source": "Instagram"
+     "title": "Lakes Area could be under tornado watch later Thursday",
+     "source": "12newsnow.com"
     },
     {
-     "title": "A Courtside Scheme That Todd Set Up? Kandi Alleges All-Star Game Betrayal Led To Marital Meltdown, Todd Claps Back\u2014\u2018She Wants To Control The Narrative\u2019",
-     "source": "Bossip"
-    },
-    {
-     "title": "Kandi Burruss Gets Vulnerable About Her Divorce In New Six-Part Docuseries",
-     "source": "www.essence.com"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "rockstar gta vi",
-   "traffic": "500+",
-   "pubDate": "Thu, 3 Dec 2026 04:40:00 -0800",
-   "news": [
-    {
-     "title": "Rockstar Employees Rejected Union Over 'GTA VI' Bonuses, Tensions With Organizers, Bad Timing",
-     "source": "Bloomberg.com"
-    },
-    {
-     "title": "Rockstar employees share thoughts on unsuccessful union recognition vote",
-     "source": "Game Developer"
-    },
-    {
-     "title": "Rockstar devs reportedly feared their GTA 6 bonuses would be at risk if union vote succeeded",
-     "source": "Yahoo"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "christmas music",
-   "traffic": "200+",
-   "pubDate": "Thu, 3 Dec 2026 04:40:00 -0800",
-   "news": [
-    {
-     "title": "How AOC\u2019s Christmas song choice split and confused MAGA",
-     "source": "The Independent"
-    },
-    {
-     "title": "Fox News' Tomi Lahren Faces Backlash Over Comment About AOC's Favorite Christmas Song",
-     "source": "TV Insider"
-    },
-    {
-     "title": "Conservatives clash after critics attack AOC for picking a Spanish Nativity carol",
-     "source": "The Independent"
+     "title": "Rare Flood and Tornado Threat",
+     "source": "WeatherBug"
     }
    ],
    "hook": true
   },
   {
-   "query": "attack submarine",
-   "traffic": "200+",
-   "pubDate": "Thu, 3 Dec 2026 04:40:00 -0800",
-   "news": [
-    {
-     "title": "US pushes to arm its largest attack submarine fleet with nuclear missiles as Africa defends its 30-year-old nuclear-free zone",
-     "source": "Business Insider Africa"
-    },
-    {
-     "title": "US Navy pushes ahead with submarine-launched nuclear cruise missile programme",
-     "source": "South China Morning Post"
-    },
-    {
-     "title": "Raytheon Taps Anduril For Nuclear Missile Work As AI-Era Startups Challenge Defense Primes",
-     "source": "Benzinga"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "laes stock",
-   "traffic": "100+",
-   "pubDate": "Thu, 3 Dec 2026 04:40:00 -0800",
-   "news": [
-    {
-     "title": "SEALSQ Stock Soars 80% and Arqit Jumps 22% as AI Encryption Fears Spread",
-     "source": "TipRanks"
-    },
-    {
-     "title": "LAES Extends Weekly Gain to 119% Amid Record Options Activity | Options Income Daily",
-     "source": "Moomoo"
-    },
-    {
-     "title": "Why SEALSQ Shares Are Surging On Monday?",
-     "source": "TradingView"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "lexi thomas",
+   "query": "new twitch ceo",
    "traffic": "500+",
-   "pubDate": "Thu, 3 Dec 2026 04:30:00 -0800",
+   "pubDate": "Thu, 3 Dec 2026 12:30:00 -0800",
    "news": [
     {
-     "title": "Maryland woman accused of faking cancer faces felony theft charges",
-     "source": "ABC News - Breaking News, Latest News and Videos"
-    },
-    {
-     "title": "\u2018She\u2019s just diabolical\u2019: Lexi Thomas\u2019 ex-friends pack court in cancer fraud case",
-     "source": "WTOP News"
-    },
-    {
-     "title": "Maryland woman indicted in alleged GoFundMe cancer scam case faces April trial",
-     "source": "WBFF"
-    }
-   ],
-   "hook": true
-  },
-  {
-   "query": "what is the latest news on the strait of hormuz oil tanker attacks?",
-   "traffic": "200+",
-   "pubDate": "Thu, 3 Dec 2026 04:30:00 -0800",
-   "news": [
-    {
-     "title": "Iran is testing the limits of Trump\u2019s blockade, but struggling to break through",
-     "source": "The Washington Post"
-    },
-    {
-     "title": "Iran says US naval blockade is worse than military conflict",
-     "source": "Al Jazeera"
-    },
-    {
-     "title": "Iran will soon carry out plans to counter US blockade, Guards' navy official says",
+     "title": "Twitch CEO Dan Clancy to step down after nearly four years in top role",
      "source": "Reuters"
+    },
+    {
+     "title": "Amazon's Twitch CEO plans to leave livestreaming site after nearly four years",
+     "source": "CNBC"
+    },
+    {
+     "title": "Twitch CEO Dan Clancy to Exit Livestream Platform",
+     "source": "The Hollywood Reporter"
     }
    ],
    "hook": false
   },
   {
-   "query": "crwd stock",
+   "query": "amorebieta - osasuna",
    "traffic": "200+",
-   "pubDate": "Thu, 3 Dec 2026 04:30:00 -0800",
+   "pubDate": "Thu, 3 Dec 2026 12:30:00 -0800",
    "news": [
     {
-     "title": "Why Is CrowdStrike Stock Surging Today?",
-     "source": "Yahoo Finance"
+     "title": "Amorebieta - Osasuna, en directo hoy en v\u00eddeo el partido de la Copa del Rey",
+     "source": "RTVE.es"
     },
     {
-     "title": "At AWS re:Invent, CrowdStrike Connects Build to Runtime to Secure the Cloud AI Runs On",
-     "source": "CrowdStrike.com"
+     "title": "Motociclismo con la periodista navarra Izaskun Ruiz tras la retirada de Marc Marquez",
+     "source": "Cadena SER"
     },
     {
-     "title": "CrowdStrike Soars 10% in a Week, Palo Alto Up 12%, as Kurtz Calls AI Agents \u201cthe New Apex Predator\u201d",
-     "source": "TIKR.com"
+     "title": "Memorias de Arrasate, Herrera y Mor\u00e1n",
+     "source": "Diario AS"
     }
    ],
    "hook": false
   },
   {
-   "query": "9news",
-   "traffic": "100+",
-   "pubDate": "Thu, 3 Dec 2026 04:30:00 -0800",
+   "query": "game awards 2026",
+   "traffic": "500+",
+   "pubDate": "Thu, 3 Dec 2026 12:20:00 -0800",
    "news": [
     {
-     "title": "CSU Marching Band\u2019s Parade of Lights preview set for Dec. 4",
-     "source": "Colorado State University News"
+     "title": "The Witcher 4 Reveal Teased for The Game Awards 2026",
+     "source": "IGN"
     },
     {
-     "title": "RTD will modify or suspend downtown bus routes for Parade of Lights",
-     "source": "Denver Gazette"
+     "title": "Geoff Keighley teases a Witcher appearance at The Game Awards",
+     "source": "PC Gamer"
     },
     {
-     "title": "RTD helps customers navigate downtown Dec. 5 during the 9News Parade of Lights",
-     "source": "RTD-Denver"
+     "title": "The Witcher 4 Fans Might Want To Tune In To The Game Awards Next Week",
+     "source": "GameSpot"
     }
    ],
    "hook": false
   },
   {
-   "query": "berlin marathon 2027",
-   "traffic": "100+",
-   "pubDate": "Thu, 3 Dec 2026 04:30:00 -0800",
+   "query": "earthquake now near me",
+   "traffic": "500+",
+   "pubDate": "Thu, 3 Dec 2026 12:10:00 -0800",
    "news": [
     {
-     "title": "Krause und Ruppert beim GENERALI BERLINER HALBMARATHON / BERLIN SUMMER HALF neu im SCC EVENTS Portfolio",
-     "source": "GENERALI BERLINER HALBMARATHON"
+     "title": "Earthquake Swarm Rocks California",
+     "source": "Newsweek"
     },
     {
-     "title": "Gl\u00fcck gehabt? Berlin Marathon gibt Verlosungsergebnisse bekannt",
-     "source": "Marathon 4 you"
+     "title": "Earthquake rattles Central Coast; fundraiser for SLO teen. Today\u2019s top stories",
+     "source": "San Luis Obispo Tribune"
     },
     {
-     "title": "Zehn Jahre: Adidas verl\u00e4ngert mit Traditionsrennen",
-     "source": "T-Online"
+     "title": "Seismic activity on Nov. 22: Earthquake close to Pinnacles, CA detected - magnitude 2.8",
+     "source": "Sacramento Bee"
     }
    ],
    "hook": false
+  },
+  {
+   "query": "animal attack",
+   "traffic": "200+",
+   "pubDate": "Thu, 3 Dec 2026 12:10:00 -0800",
+   "news": [
+    {
+     "title": "Owners and dog breed identified in fatal Campbell County dog attack",
+     "source": "WDBJ7"
+    },
+    {
+     "title": "Investigators identify two killed in attack by their own dogs in Campbell County",
+     "source": "WSET"
+    },
+    {
+     "title": "Campbell County Sheriff\u2019s Office names victims in deadly dog attack",
+     "source": "WSLS"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "earthquake now los angeles",
+   "traffic": "10000+",
+   "pubDate": "Thu, 3 Dec 2026 12:00:00 -0800",
+   "news": [
+    {
+     "title": "Aquarium of the Pacific shows how fish reacted to 5.0 earthquake",
+     "source": "Popular Science"
+    },
+    {
+     "title": "A preliminary 3.7-magnitude earthquake strikes near Manhattan Beach",
+     "source": "CBS News"
+    },
+    {
+     "title": "Watch: Flight aborts landing at LAX due to earthquake",
+     "source": "BBC"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "la earthquake now",
+   "traffic": "10000+",
+   "pubDate": "Thu, 3 Dec 2026 12:00:00 -0800",
+   "news": [
+    {
+     "title": "Over 2 billion gallons of water saved during L.A.'s torrential downpour, officials say",
+     "source": "Yahoo"
+    },
+    {
+     "title": "\u2018Ready to throw in the towel.' L.A. restaurants face flooding and closures due to powerful storm",
+     "source": "Los Angeles Times"
+    },
+    {
+     "title": "How much rain was that? Records broken Long Beach and Lancaster",
+     "source": "LAist"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "real ja\u00e9n vs valencia",
+   "traffic": "500+",
+   "pubDate": "Thu, 3 Dec 2026 11:50:00 -0800",
+   "news": [
+    {
+     "title": "Aguirre advierte sobre el peligro de que Valencia sea eliminado de la Copa",
+     "source": "ESPN Deportes"
+    },
+    {
+     "title": "El Valencia llega a Ja\u00e9n con dos horas de retraso por la niebla y altera su planificaci\u00f3n antes del duelo de Copa",
+     "source": "MARCA"
+    },
+    {
+     "title": "Un partido, dos escudos y el coraz\u00f3n dividido ante la visita del Valencia a Ja\u00e9n",
+     "source": "www.diariojaen.es"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "newfoundland",
+   "traffic": "500+",
+   "pubDate": "Thu, 3 Dec 2026 11:50:00 -0800",
+   "news": [
+    {
+     "title": "Michael James Corbin Obituary | Hoskins Funeral Home | Grand Falls-Windsor, Newfoundland and Labrador",
+     "source": "Tribute Archive"
+    },
+    {
+     "title": "Their mom drank a chemical in N.L. long-term care then died. The family wants accountability",
+     "source": "CBC"
+    },
+    {
+     "title": "N.L. family goes public about mother's death after she drank chemical in a care home",
+     "source": "CBC"
+    }
+   ],
+   "hook": true
   }
  ]
 }

@@ -951,6 +951,9 @@ def gate_block(job):
     except Exception as e:
         return "gate record unreadable: %s" % e
     for k in ("voice_gate", "qa", "starhead"):      # starhead = his QC verdict (tools/skip-voice/STARHEAD-QC.md), Neko Nov 26 2026
+        # Neko can waive Starhead for one file: "starhead": "WAIVED", "starhead_waiver": "<date + his words>" (Dec 2 2026)
+        if k == "starhead" and g.get(k) == "WAIVED" and str(g.get("starhead_waiver") or "").strip():
+            continue
         if g.get(k) != "PASS":
             return "%s is %r, not PASS" % (k, g.get(k))
     if not str(g.get("neko_ok") or "").strip():

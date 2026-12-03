@@ -1,0 +1,6 @@
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+
+JlU2k7adZ84 | Morning Prayer for Today | Psalm 23:1 KJV
+  title: ('Morning Prayer for Today | Psalm 23:1 KJV', "Worried There Won't Be Enough? Morning Prayer for Today | Psalm 23:1 KJV")
+  description: (348, 365)
+  APPLIED + verified: description, title

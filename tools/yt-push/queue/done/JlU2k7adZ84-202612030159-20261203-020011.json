@@ -1,0 +1,22 @@
+{
+ "job": {
+  "video_id": "JlU2k7adZ84",
+  "title": "Worried There Won't Be Enough? Morning Prayer for Today | Psalm 23:1 KJV",
+  "description": "Worried there won't be enough? Start the day with this one.\n\n\"The LORD is my shepherd; I shall not want.\" Psalm 23:1 (KJV)\n\nA sheep doesn't plan the route. It follows the shepherd.\n\nHave a blessed day. Type amen, and send this to somebody starting their day.\n\nNarration: AI-generated voice. The Word is real.\n\n#MorningPrayer #BibleVerse #KJV #BlessedPrayers #shorts"
+ },
+ "results": [
+  {
+   "video_id": "JlU2k7adZ84",
+   "mode": "apply",
+   "time_utc": "2026-12-03T02:00:01",
+   "changed": [
+    "description",
+    "title"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Morning Prayer for Today | Psalm 23:1 KJV",
+   "rollback": "reports/yt-push/rollback/JlU2k7adZ84-20261203-020001.json"
+  }
+ ]
+}

@@ -4,9 +4,9 @@
  "kjv": "And whatsoever ye do in word or deed, do all in the name of the Lord Jesus, giving thanks to God and the Father by him.",
  "lines": [
   {
-   "say": "Good morning. Before the day gets busy, hear this.",
-   "big": "Good morning.",
-   "small": "Before the day gets busy, hear this.",
+   "say": "Busy day ahead? Hear this first.",
+   "big": "Busy day ahead?",
+   "small": "",
    "clip": "m-lake1.mp4",
    "ss": 0.5
   },

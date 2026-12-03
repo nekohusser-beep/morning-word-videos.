@@ -4,9 +4,9 @@
  "kjv": "When thou passest through the waters, I will be with thee; and through the rivers, they shall not overflow thee: when thou walkest through the fire, thou shalt not be burned; neither shall the flame kindle upon thee.",
  "lines": [
   {
-   "say": "Good morning. Walking into a hard week? This is for you.",
-   "big": "Good morning.",
-   "small": "Walking into a hard week? This is for you.",
+   "say": "Walking into a hard week? This is for you.",
+   "big": "Walking into a hard week?",
+   "small": "",
    "clip": "m-forest0.mp4",
    "ss": 0.5
   },

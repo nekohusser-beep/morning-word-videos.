@@ -4,9 +4,9 @@
  "kjv": "I will instruct thee and teach thee in the way which thou shalt go: I will guide thee with mine eye.",
  "lines": [
   {
-   "say": "Good morning. Got a decision to make today? Hear this.",
-   "big": "Good morning.",
-   "small": "Got a decision to make today? Hear this.",
+   "say": "Got a decision to make today? Hear this.",
+   "big": "Got a decision to make today?",
+   "small": "",
    "clip": "m-birds0.mp4",
    "ss": 0.5
   },

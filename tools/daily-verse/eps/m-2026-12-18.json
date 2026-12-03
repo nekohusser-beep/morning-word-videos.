@@ -4,9 +4,9 @@
  "kjv": "Commit thy works unto the LORD, and thy thoughts shall be established.",
  "lines": [
   {
-   "say": "Good morning. Got a lot on your plate today? Hand it over first.",
-   "big": "Good morning.",
-   "small": "Got a lot on your plate today? Hand it over first.",
+   "say": "Got a lot on your plate today? Hand it over first.",
+   "big": "Got a lot on your plate today?",
+   "small": "",
    "clip": "m-lake2.mp4",
    "ss": 0.5
   },

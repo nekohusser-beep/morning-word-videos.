@@ -4,9 +4,9 @@
  "kjv": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.",
  "lines": [
   {
-   "say": "Good morning. Christmas is three days out. Hear who it's about.",
-   "big": "Good morning.",
-   "small": "Christmas is three days out. Hear who it's about.",
+   "say": "Holidays too loud already? Hear who Christmas is about.",
+   "big": "Holidays too loud already?",
+   "small": "",
    "clip": "m-water0.mp4",
    "ss": 0.5
   },

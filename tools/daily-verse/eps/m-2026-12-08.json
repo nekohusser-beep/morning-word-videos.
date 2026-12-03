@@ -4,9 +4,9 @@
  "kjv": "And whatsoever ye do, do it heartily, as to the Lord, and not unto men;",
  "lines": [
   {
-   "say": "Good morning. Heading to work? Take this with you.",
-   "big": "Good morning.",
-   "small": "Heading to work? Take this with you.",
+   "say": "Heading to work? Take this with you.",
+   "big": "Heading to work?",
+   "small": "",
    "clip": "m-lake1.mp4",
    "ss": 0.5
   },

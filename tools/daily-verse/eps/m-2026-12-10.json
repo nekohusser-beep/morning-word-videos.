@@ -4,9 +4,9 @@
  "kjv": "Then he said unto them, Go your way, eat the fat, and drink the sweet, and send portions unto them for whom nothing is prepared: for this day is holy unto our LORD: neither be ye sorry; for the joy of the LORD is your strength.",
  "lines": [
   {
-   "say": "Good morning. Feeling weak already? This is for you.",
-   "big": "Good morning.",
-   "small": "Feeling weak already? This is for you.",
+   "say": "Feeling weak already? This is for you.",
+   "big": "Feeling weak already?",
+   "small": "",
    "clip": "m-water0.mp4",
    "ss": 0.5
   },

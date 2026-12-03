@@ -4,9 +4,9 @@
  "kjv": "And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people. For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
  "lines": [
   {
-   "say": "Good morning. Holidays feel heavy this year? Hear what the angel said.",
-   "big": "Good morning.",
-   "small": "Holidays feel heavy this year? Hear what the angel said.",
+   "say": "Holidays feel heavy this year? Hear what the angel said.",
+   "big": "Holidays feel heavy this year?",
+   "small": "",
    "clip": "m-eagle1.mp4",
    "ss": 0.5
   },

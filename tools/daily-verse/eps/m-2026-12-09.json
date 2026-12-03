@@ -4,9 +4,9 @@
  "kjv": "The LORD is my light and my salvation; whom shall I fear? the LORD is the strength of my life; of whom shall I be afraid?",
  "lines": [
   {
-   "say": "Good morning. Afraid of something today? Read this first.",
-   "big": "Good morning.",
-   "small": "Afraid of something today? Read this first.",
+   "say": "Afraid of something today? Read this first.",
+   "big": "Afraid of something today?",
+   "small": "",
    "clip": "m-forest0.mp4",
    "ss": 0.5
   },

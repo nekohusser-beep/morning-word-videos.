@@ -4,9 +4,9 @@
  "kjv": "For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning.",
  "lines": [
   {
-   "say": "Good morning. If last night was a long night, hear this.",
-   "big": "Good morning.",
-   "small": "If last night was a long night, hear this.",
+   "say": "Rough night? Hear this before the day starts.",
+   "big": "Rough night?",
+   "small": "",
    "clip": "m-eagle0.mp4",
    "ss": 0.5
   },

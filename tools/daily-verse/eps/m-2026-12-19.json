@@ -4,9 +4,9 @@
  "kjv": "If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.",
  "lines": [
   {
-   "say": "Good morning. Don't know what to do about something? Ask.",
-   "big": "Good morning.",
-   "small": "Don't know what to do about something? Ask.",
+   "say": "Don't know what to do about something? Ask.",
+   "big": "Don't know what to do about something?",
+   "small": "",
    "clip": "m-birds1.mp4",
    "ss": 0.5
   },

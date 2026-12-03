@@ -4,9 +4,9 @@
  "kjv": "I have set the LORD always before me: because he is at my right hand, I shall not be moved.",
  "lines": [
   {
-   "say": "Good morning. Keep this one in front of you all day.",
-   "big": "Good morning.",
-   "small": "Keep this one in front of you all day.",
+   "say": "Feel shaky today? Keep this one in front of you all day.",
+   "big": "Feel shaky today?",
+   "small": "",
    "clip": "m-eagle1.mp4",
    "ss": 0.5
   },

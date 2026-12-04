@@ -18,6 +18,9 @@ Named API endpoints: 2
  - predict(image, api_name="/lambda") -> upload_the_image_for_editing
     Parameters:
      - [Image] image: dict
+a_tix 11 black-forest-labs/FLUX.1-Kontext-Dev /tmp/gradio/bfcecf62260788fd8aa8439e91c43f1c0ab935d5388c3d0366809a065b59eeb7/image.webp
+a_cash 11 black-forest-labs/FLUX.1-Kontext-Dev /tmp/gradio/0c1da8b14e0339b616f57d6d3814cf219d584ad98836ef81b228dc1b61a8e213/image.webp
+d_door 11 black-forest-labs/FLUX.1-Kontext-Dev /tmp/gradio/7b809fd06cc302aa7129b0bdf14827ff5cdbfe484895c50f98adbc90579ddd8d/image.webp
 FAIL black-forest-labs/FLUX.1-Kontext-Dev 0 AppError('You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
 FAIL black-forest-labs/FLUX.1-Kontext-Dev 1 AppError('You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
 Loaded as API: https://qwen-qwen-image-edit.hf.space
@@ -37,21 +40,6 @@ Named API endpoints: 1
     Returns:
      - [Image] result: dict(path: str | None (Path to a local file), url: str | None (Publicly available url or base64 encoded image), size: int | None (Size of image in bytes), orig_name: str | None (Original filename), mime_type: str | None (mime type of image), is_stream: bool (Can always be set to False), meta: dict(str, Any)) 
      - [Slider] seed: float (numeric value between 0 and 2147483
-FAIL Qwen/Qwen-Image-Edit 0 AppError('You have exceeded your ZeroGPU quota (240s requested vs. -120s left). Try again in 0:00:00. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
-FAIL Qwen/Qwen-Image-Edit 1 AppError('You have exceeded your ZeroGPU quota (240s requested vs. -120s left). Try again in 0:00:00. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
-a_tix 11 None None
-FAIL black-forest-labs/FLUX.1-Kontext-Dev 0 AppError('You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
-FAIL black-forest-labs/FLUX.1-Kontext-Dev 1 AppError('You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
-FAIL Qwen/Qwen-Image-Edit 0 AppError('You have exceeded your ZeroGPU quota (240s requested vs. -120s left). Try again in 0:00:00. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
-FAIL Qwen/Qwen-Image-Edit 1 AppError('You have exceeded your ZeroGPU quota (240s requested vs. -120s left). Try again in 0:00:00. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
-a_cash 11 None None
-FAIL black-forest-labs/FLUX.1-Kontext-Dev 0 AppError('You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
-FAIL black-forest-labs/FLUX.1-Kontext-Dev 1 AppError('You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
-FAIL Qwen/Qwen-Image-Edit 0 AppError('You have exceeded your ZeroGPU quota (240s requested vs. -120s left). Try again in 0:00:00. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
-FAIL Qwen/Qwen-Image-Edit 1 AppError('You have exceeded your ZeroGPU quota (240s requested vs. -120s left). Try again in 0:00:00. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
-d_door 11 None None
-FAIL black-forest-labs/FLUX.1-Kontext-Dev 0 AppError('You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
-FAIL black-forest-labs/FLUX.1-Kontext-Dev 1 AppError('You have exceeded your ZeroGPU runs limit. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
 FAIL Qwen/Qwen-Image-Edit 0 AppError('You have exceeded your ZeroGPU quota (240s requested vs. -120s left). Try again in 0:00:00. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
 FAIL Qwen/Qwen-Image-Edit 1 AppError('You have exceeded your ZeroGPU quota (240s requested vs. -120s left). Try again in 0:00:00. Authenticate with a Hugging Face token for more quota - https://huggingface.co/settings/tokens')
 f_crowd 11 None None

@@ -1,0 +1,16 @@
+[
+ {
+  "kind": "dre",
+  "text": "Forty dollars, baby.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 2
+ },
+ {
+  "kind": "dre",
+  "text": "That's the convenience fee.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 7
+ }
+]

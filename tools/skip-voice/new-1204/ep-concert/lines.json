@@ -1,0 +1,72 @@
+[
+ {
+  "kind": "dre",
+  "text": "Skip! Mike J, live, Friday night. I got us tickets.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 0
+ },
+ {
+  "kind": "skip",
+  "text": "For real? How much?",
+  "para_end": true,
+  "in_line": false,
+  "idx": 1
+ },
+ {
+  "kind": "dre",
+  "text": "Forty.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 2
+ },
+ {
+  "kind": "skip",
+  "text": "Dre. You still owe me forty.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 3
+ },
+ {
+  "kind": "dre",
+  "text": "Right. So we're even. And now you owe me forty.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 4
+ },
+ {
+  "kind": "skip",
+  "text": "That's not how math works.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 5
+ },
+ {
+  "kind": "skip",
+  "text": "Dre. The ticket says free.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 6
+ },
+ {
+  "kind": "dre",
+  "text": "Convenience fee.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 7
+ },
+ {
+  "kind": "skip",
+  "text": "Okay. Worth it.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 8
+ },
+ {
+  "kind": "narr",
+  "text": "Will Skip ever get his forty back? Or will Dre find a way to owe him eighty?",
+  "para_end": true,
+  "in_line": false,
+  "idx": 9
+ }
+]

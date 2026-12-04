@@ -1,0 +1,30 @@
+[
+ {
+  "kind": "dre",
+  "text": "Skip! Mike J, live, Friday night. I got us tickets.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 0
+ },
+ {
+  "kind": "dre",
+  "text": "Forty.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 2
+ },
+ {
+  "kind": "dre",
+  "text": "Right. So we're even. And now you owe me forty.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 4
+ },
+ {
+  "kind": "dre",
+  "text": "Convenience fee.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 7
+ }
+]

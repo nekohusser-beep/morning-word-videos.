@@ -207,8 +207,15 @@ def frame(n):
     elif i is not None: draw_mouth(img, scene, who, float(np.clip(env[n] if n < len(env) else 0, 0, 1)))
     img = img.crop((int(cx - cw / 2), int(cy - ch / 2), int(cx + cw / 2), int(cy + ch / 2))).resize((W, H), Image.BILINEAR)
     if tt > TOTAL - END + 0.3 and cfg.get("end_card"):
-        ov = Image.new("RGBA", (W, H), (0, 0, 0, 150)); img = Image.alpha_composite(img.convert("RGBA"), ov).convert("RGB")
+        if not cfg.get("end_image"):
+            ov = Image.new("RGBA", (W, H), (0, 0, 0, 150)); img = Image.alpha_composite(img.convert("RGBA"), ov).convert("RGB")
         d = ImageDraw.Draw(img)
+        if cfg.get("end_image"):                    # promo card end (e.g. DistroKid Spotify/Apple Music card), slow push-in
+            pe = (tt - (TOTAL - END + 0.3)) / max(0.1, END - 0.3); zz = 1.0 + 0.06 * pe
+            ei = Image.open(os.path.join(EP, cfg["end_image"])).convert("RGB").resize((int(W * zz), int(H * zz)), Image.LANCZOS)
+            ox, oy = (ei.width - W) // 2, (ei.height - H) // 2; img = ei.crop((ox, oy, ox + W, oy + H)); d = ImageDraw.Draw(img)
+            for k_, (l_, sz_, col_) in enumerate(cfg.get("end_image_text", [])): text_c(d, 150 + k_ * 115, l_, ImageFont.truetype(FB, sz_), fill=tuple(col_))
+            return img
         if cfg.get("end_lines"):
             for k_, (l_, sz_, col_) in enumerate(cfg["end_lines"]): text_c(d, cfg.get("end_y", 820) + k_ * 110, l_, ImageFont.truetype(FB, sz_), fill=tuple(col_))
             return img

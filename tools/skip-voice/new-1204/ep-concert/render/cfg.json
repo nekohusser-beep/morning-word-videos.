@@ -235,7 +235,7 @@
  "cap_fit": true,
  "mouth_max": 0.6,
  "frame_align": true,
- "end": 3.0,
+ "end": 4.3,
  "bed": 0.006,
  "mouth_gate": 0.16,
  "max_pause": 0.35,
@@ -256,5 +256,26 @@
   "2": 1660,
   "0": 1660
  },
- "song_pre": 0.0
+ "song_pre": 0.0,
+ "end_image": "art/promo_card.jpg",
+ "end_image_text": [
+  [
+   "STREAM IT NOW",
+   96,
+   [
+    255,
+    225,
+    40
+   ]
+  ],
+  [
+   "SEARCH \"MIKE J\"",
+   64,
+   [
+    255,
+    255,
+    255
+   ]
+  ]
+ ]
 }

@@ -1,0 +1,11 @@
+{
+ "video": "adhd/stack/skip-big-14-concert.mp4",
+ "sha256": "78383b3eec3786edb284377167c9be47416b8283eaea062260f850246968bd2a",
+ "voice_gate": "PASS",
+ "qa": "PASS",
+ "starhead": "WAIVED",
+ "qa_report": "reports/skip-qa/2026-12-04-concert-v3.md",
+ "neko_ok": "Dec 4 2026 ~6:15 AM ET: Neko watched v3 (promo-card end) and said post it today",
+ "voice_note": "gate.py crashed on the narrator line (voice_gate.py has no 'narr' bar). Scored by hand Dec 4 ~8:20 AM ET, render/final vs lock refs: Dre 0.782-0.845 (bar 0.78), Skip 0.856-0.897 (bar 0.85), narrator u010 0.940 (bar 0.75); song slot has no voice.",
+ "starhead_waiver": "Dec 4 2026 ~8 AM ET: Neko 'Wave starhead' (reply to morning note pick SK-MJ2), this file only"
+}

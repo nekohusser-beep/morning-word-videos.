@@ -1,0 +1,68 @@
+=== KEYWORDS: coworker owes me money ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+coworker owes me money                 | 11 very low  |   19.2K |    4.6K |   0% |  50%
+friend owes me money                   | 31 low       |   53.1K |     781 |  30% |  20%
+friend owes me money and won't pay     | 36 low       |   64.3K |     390 |  20% |  10%
+fake friend owes me money              | 31 low       |  110.1K |   13.3K |   0% |  20%
+my friend owes me money                | 32 low       |     78K |    9.7K |  30% |  20%
+coworker taking credit for my work     | 24 low       |     283 |      23 |  40% |  90%
+coworker yelled at me                  | 21 low       |    559K |    9.4K |   0% |  10%
+coworker threatened by me              | 26 low       |   61.9K |    2.2K |  10% |  40%
+how to deal with someone that owes you | 29 low       |   43.5K |     379 |   0% |  30%
+when someone owe you money             | 35 low       |   98.8K |   10.4K |  30% |  20%
+what to do if someone owes you money a | 27 low       |   38.2K |     321 |   0% |  40%
+MATCHING (0): 
+QUESTIONS (9): how to deal with someone that owes you money | when someone owe you money | what to do if someone owes you money and won't pay | when people owe you money | when they owe you money | when coworker undermines you | when coworkers gang up on you | how to handle a coworker who thinks they are your boss | how to deal with someone who owes you money
+RELATED (13): friend owes me money | friend owes me money and won't pay | fake friend owes me money | my friend owes me money | coworker taking credit for my work | coworker yelled at me | coworker threatened by me | if someone is not returning your money | people who owe you money | someone owes me money and won't pay what can i do | coworker acting like my boss | anybody who owes me money | ex owes me money
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: friend owes me money skit ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+friend owes me money skit              | 35 low       |  350.2K |   14.6K |   0% |   0%
+friend owes me money                   | 30 low       |   38.6K |     279 |  40% |  30%
+friend owes me money and won't pay     | 36 low       |   64.3K |     390 |  20% |  10%
+when a friend owes you money           | 33 low       |  185.6K |   11.9K |  20% |  10%
+when your friend owes you money        | 35 low       |  285.4K |   12.1K |  30% |  30%
+MATCHING (0): 
+QUESTIONS (2): when a friend owes you money | when your friend owes you money
+RELATED (4): friend owes me money | friend owes me money and won't pay | that one friend that owes you money | you are fake friend owes me money
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: concert tickets prank ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+concert tickets prank                  | 43 medium    |  574.1K |   34.5K |   0% |  10%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (3): concert tickets surprise compilation | concert tickets surprise | concert ticket surprise compilation
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: when your friend buys concert tickets ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+when your friend buys concert tickets  | 41 medium    |   23.7K |   14.8K |   0% |  50%
+when your friend forgets the blankets  | 13 very low  |     722 |      82 |  10% |  80%
+how to surprise someone with concert t | 27 low       |   36.3K |    5.6K |   0% |  30%
+MATCHING (0): 
+QUESTIONS (2): when your friend forgets the blankets | how to surprise someone with concert tickets
+RELATED (4): trying to get concert tickets | buy concert tickets with me | trying to get tickets | surprising my girlfriend with concert tickets
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: mike j you got me messed up ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+mike j you got me messed up            | 50 medium    |  846.8K |  973.7K |  20% |  30%
+you got me messed up                   | 51 medium    |    539K |   16.1K |  30% |  20%
+mike teezy go crazy                    | 17 very low  |   41.2K |     364 |  30% |  30%
+mike dash e you got it                 | 30 low       |    9.3K |     130 |  10% |  50%
+who you gonna call missy elliott       | 32 low       |    6.9K |   34.5K |  60% |  60%
+who you got me                         | 57 medium    |    4.4K |   92.2K |  20% |  60%
+MATCHING (0): 
+QUESTIONS (2): who you gonna call missy elliott | who you got me
+RELATED (22): you got me messed up | mike teezy go crazy | mike dash e you got it | you don't work you don't eat mike jones | i got this drank in my cup and i can't stop jiggin | j squeeze i got money | baby you got me you got me you got me woah | mohead ain't dead ft. level | dino btw freestyle part 2 | lil mista get up off me | mike jones u ballin | you got me going crazy you turn me on | you got me crazy turn me on | mmh jrock you know | ro james you got me messed up | racked up ready get ya mind right | mike never tried to rap like pac | you got me going crazy turn it up | you got me messed up song | u got me messed up | mmm freestyle part 2 | mike jones missy elliott
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: coworker scam skit ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+coworker scam skit                     | 41 medium    |    3.9M |   38.6K |   0% |   0%
+coworker skit                          | 41 medium    |  124.2K |  163.2K |  40% |  40%
+coworkers arguing                      | 38 low       |  207.3K |   13.7K |  10% |  20%
+how to complain about a coworker       | 22 low       |   72.1K |    2.4K |   0% |  10%
+how to handle fraud calls              | 41 medium    |  452.2K |   10.8K |   0% |  30%
+why are coworkers so fake              | 26 low       |  173.4K |    3.9K |   0% |  20%
+MATCHING (0): 
+QUESTIONS (6): how to complain about a coworker | how to handle fraud calls | why are coworkers so fake | when coworkers ignore you | when coworker undermines you | how to deal with online scams
+RELATED (14): coworker skit | coworkers arguing | coworker threatened by me | coworker complains about everything | work scam | coworkers who think they are your boss | coworkers that think they're the boss | if someone fraud with you | fake customer support replies | dealing with scam calls | coworker stealing food | coworker stealing food revenge | coworkers flirting at work | coworker argument
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

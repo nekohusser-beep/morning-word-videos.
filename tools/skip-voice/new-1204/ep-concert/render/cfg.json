@@ -194,7 +194,7 @@
   "10": 0.3
  },
  "hold": {
-  "8": 3.6
+  "8": 4.2
  },
  "end_lines": [
   [
@@ -246,14 +246,15 @@
   "s": 22,
   "f": 30
  },
- "bpm": 92,
+ "bpm": 89,
  "song": "song/clean.mp3",
  "song_line": 8,
  "song_off": 0,
- "song_gain": 0.16,
- "duck": 0.3,
+ "song_gain": 0.17,
+ "duck": 0.28,
  "cap_y_line": {
   "2": 1660,
   "0": 1660
- }
+ },
+ "song_pre": 0.0
 }

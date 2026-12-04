@@ -1,0 +1,55 @@
+=== KEYWORDS: weapons in the bible ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+weapons in the bible                   | 38 low       |   54.3K |  323.3K |  50% |  30%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: deadliest weapons in the bible ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+deadliest weapons in the bible         | 42 medium    |    1.5M |    399K |  10% |  30%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (4): weapons from the bible | weapons in the bible | deadliest weapons in history | deadliest weapons in the world
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: samson jawbone ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+samson jawbone                         | 22 low       |      8K |    2.8K |  80% |  60%
+samson jawbone scene                   |  7 very low  |    5.3K |     796 |  10% |  60%
+samson jawbone of a donkey             | 16 very low  |    2.5K |      30 |  70% |  90%
+samson use jawbone                     | 11 very low  |      4K |      59 |   0% |  80%
+samson and delilah jawbone             | 18 very low  |  158.3K |    8.1K |  10% |  30%
+samson fight with jawbone              | 21 low       |   98.3K |    3.7K |  10% |  40%
+who was samson in the bible            | 34 low       |   70.6K |      1K |   0% |  20%
+who is samson                          | 35 low       |  129.7K |   13.6K |   0% |  10%
+MATCHING (8): samson jawbone scene | samson jawbone of a donkey | samson use jawbone | samson and delilah jawbone | samson fight with jawbone | samson and the jawbone | samson donkey jawbone | samson kills 1000 with jawbone
+QUESTIONS (2): who was samson in the bible | who is samson
+RELATED (5): about samson in bible | samsonu | samson prophet | samson scene | samson battle
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: david and goliath sling ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+david and goliath sling                | 35 low       |    1.7M |   63.8K |  30% |   0%
+david and goliath slingshot            | 29 low       |    1.7M |   65.3K |  20% |   0%
+david and goliath sling weapon         | 28 low       |    1.4M |   58.5K |   0% |   0%
+david and goliath slingshot scene      | 25 low       |  627.8K |   38.6K |   0% |  10%
+david and goliath slingshot test       | 19 very low  |    845K |   52.6K |   0% |   0%
+david and goliath slingshot craft      | 13 very low  |   27.7K |     865 |  20% |  40%
+david and goliath rock sling           | 24 low       |  859.5K |   36.1K |   0% |   0%
+diy david and goliath sling            | 14 very low  |     46K |     760 |  20% |  30%
+david and goliath shepherd's sling     | 26 low       |    573K |   24.5K |   0% |   0%
+how david killed goliath slingshot     | 24 low       |  623.3K |   44.9K |   0% |  10%
+how to make a david and goliath slings | 23 low       |  298.9K |    2.1K |  20% |  10%
+how to make a david and goliath sling  | 24 low       |  212.2K |    1.4K |  30% |  10%
+MATCHING (7): david and goliath sling weapon | david and goliath rock sling | diy david and goliath sling | david and goliath shepherd's sling | david and goliath type sling | how to make a david and goliath sling | sling david used to kill goliath
+QUESTIONS (4): how david killed goliath slingshot | how to make a david and goliath slingshot | how to make a david and goliath sling | how to use a david and goliath slingshot
+RELATED (5): david and goliath slingshot | david and goliath slingshot scene | david and goliath slingshot test | david and goliath slingshot craft | david and goliath style slingshot
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: jael tent peg ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+jael tent peg                          | 17 very low  |     285 |      41 | 100% |  80%
+jali batch                             | 29 low       |   16.5K |     814 | 100% |  30%
+how to tie tent stakes                 | 20 low       |   60.4K |    1.2K |   0% |  20%
+MATCHING (0): 
+QUESTIONS (1): how to tie tent stakes
+RELATED (9): jali batch | tent peg for sand | tent peg diy | tent peg knot | tent peg | jail bait and tackle outdoors | tent pegs how to use | javik and tali | jade 38
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

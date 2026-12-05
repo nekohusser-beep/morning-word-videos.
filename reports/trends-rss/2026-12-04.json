@@ -1,203 +1,203 @@
 {
  "geo": "US",
- "made_utc": "2026-12-04T19:29:47",
+ "made_utc": "2026-12-05T02:42:32",
  "items": [
   {
-   "query": "toulouse - psg",
+   "query": "social security 3.6 percent raise",
+   "traffic": "200+",
+   "pubDate": "Fri, 4 Dec 2026 18:20:00 -0800",
+   "news": [
+    {
+     "title": "Why Your 2027 Social Security Raise Could Cost You More in Taxes Than You Think",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "When does Social Security\u2019s new benefit increase start? Why some people get more money this month",
+     "source": "AL.com"
+    },
+    {
+     "title": "For the First Time in 4 Years, Up to 35 Million Social Security Retirees Will Receive a Rare \"Bonus,\" Courtesy of President Donald Trump",
+     "source": "The Motley Fool"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "kraken vs ducks",
    "traffic": "2000+",
-   "pubDate": "Fri, 4 Dec 2026 11:10:00 -0800",
+   "pubDate": "Fri, 4 Dec 2026 18:10:00 -0800",
    "news": [
     {
-     "title": "Le PSG avec Demb\u00e9l\u00e9 et Nuno Mendes titulaires \u00e0 Toulouse, Oppong pr\u00e9f\u00e9r\u00e9 \u00e0 Russell-Rowe",
-     "source": "L'\u00c9quipe"
+     "title": "Seattle Kraken vs Anaheim Ducks Prediction, Picks & Odds | 04 Dec 2026",
+     "source": "Sportsgambler"
     },
     {
-     "title": "Sports - Le PSG vise une 10e victoire cons\u00e9cutive en Ligue 1 \u00e0 Toulouse",
-     "source": "France 24"
-    },
-    {
-     "title": "Toulouse : Le plan d'Askou pour contrecarrer le PSG : Sports - Orange",
-     "source": "Sports - Orange"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "bolonia - roma",
-   "traffic": "500+",
-   "pubDate": "Fri, 4 Dec 2026 11:10:00 -0800",
-   "news": [
-    {
-     "title": "La Roma visita al Bologna con el liderato de la Serie A a su alcance",
-     "source": "https://fomoera.com/"
-    },
-    {
-     "title": "Palladino elogia a Gasperini: \u00abHa cambiado el f\u00fatbol como Sacchi, Capello y Guardiola\u00bb",
-     "source": "Planeta Roma"
-    },
-    {
-     "title": "Serie A, Bolonia-Roma en directo: cr\u00f3nica, goles, jugadas destacadas, alineaciones oficiales y ficha del partido",
-     "source": "Goal.com"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "toulouse vs psg",
-   "traffic": "5000+",
-   "pubDate": "Fri, 4 Dec 2026 11:00:00 -0800",
-   "news": [
-    {
-     "title": "Toulouse FC vs Paris Saint-Germain Live Stream: How to Watch French Ligue 1 in Canada (Dec. 4, 2026)",
-     "source": "Fubo"
-    },
-    {
-     "title": "Luis Enrique Has a Double Date With PSG History",
-     "source": "beIN SPORTS"
-    },
-    {
-     "title": "French Championship: Matchweek 13 to kick off",
-     "source": "NEWS.am Sport - \u0531\u0574\u0565\u0576\u0568\u055d \u057d\u057a\u0578\u0580\u057f\u056b \u0574\u0561\u057d\u056b\u0576"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "bologna vs roma",
-   "traffic": "1000+",
-   "pubDate": "Fri, 4 Dec 2026 11:00:00 -0800",
-   "news": [
-    {
-     "title": "Bologna vs Roma: Italian Serie A stats & head-to-head",
-     "source": "BBC"
-    },
-    {
-     "title": "Roma\u2019s Scudetto Push Continues With a Tricky Trip to Bologna",
-     "source": "Chiesa Di Totti"
-    },
-    {
-     "title": "Serie A: predicted line-ups for matchday 14",
-     "source": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "irs federal scholarship tax credit 2027",
-   "traffic": "1000+",
-   "pubDate": "Fri, 4 Dec 2026 10:50:00 -0800",
-   "news": [
-    {
-     "title": "Bowser opts D.C. into federal school voucher-like program",
-     "source": "The Washington Post"
-    },
-    {
-     "title": "The IRS just announced new details about a $3,400 tax break coming in 2027",
-     "source": "Fast Company"
-    },
-    {
-     "title": "D.C. Mayor Muriel Bowser opts nation\u2019s capital into federal education tax credit",
-     "source": "Jewish Insider"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "millennium prize problems status update",
-   "traffic": "500+",
-   "pubDate": "Fri, 4 Dec 2026 10:50:00 -0800",
-   "news": [
-    {
-     "title": "Humanity Has Reached Its Upper Bound in Math",
-     "source": "The Atlantic"
-    },
-    {
-     "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
-     "source": "WIRED"
-    },
-    {
-     "title": "What Are Authors For?",
-     "source": "Boston Review"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "bayern vs paderborn",
-   "traffic": "5000+",
-   "pubDate": "Fri, 4 Dec 2026 10:40:00 -0800",
-   "news": [
-    {
-     "title": "FC Bayern \u2013 SC Paderborn: Aufstellung da! Vincent Kompany nimmt Star raus",
-     "source": "BILD"
-    },
-    {
-     "title": "FC Bayern - SC Paderborn live: Ulreich muss im Tor ran \u2013 Bayern mit nur 13 Profis im Kader",
-     "source": "WELT"
-    },
-    {
-     "title": "Bundesliga live: Kommt Bayern gegen Paderborn wieder in die Spur?",
-     "source": "Express"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "andy dalton",
-   "traffic": "500+",
-   "pubDate": "Fri, 4 Dec 2026 10:40:00 -0800",
-   "news": [
-    {
-     "title": "Penix (back) questionable to play vs. Lions",
-     "source": "NBC Sports"
-    },
-    {
-     "title": "Falcons QB Michael Penix suffers injury, questionable vs. Lions",
-     "source": "Pride Of Detroit"
-    },
-    {
-     "title": "With Michael Penix Jr. questionable, Andy Dalton could start for Falcons vs. Lions",
-     "source": "The New York Times"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "democrats election",
-   "traffic": "2000+",
-   "pubDate": "Fri, 4 Dec 2026 10:40:00 -0800",
-   "news": [
-    {
-     "title": "Democrats Reach 260 House Seats as Jake Johnson Wins Minnesota Recount",
+     "title": "How to watch Kraken vs. Ducks: TV channel and streaming options for December 4",
      "source": "The New York Times"
     },
     {
-     "title": "Democrat Jake Johnson wins Minnesota U.S. House district following recount, flipping GOP-held seat",
-     "source": "PBS"
-    },
-    {
-     "title": "Democrats just secured 260 House seats. Here\u2019s what that historic majority means",
-     "source": "CNN"
+     "title": "Brandon Montour December 4 Preview vs. the Ducks",
+     "source": "Rip City Radio 620 Portland"
     }
    ],
    "hook": false
   },
   {
-   "query": "federal bureau of investigation",
+   "query": "adem bona",
    "traffic": "500+",
-   "pubDate": "Fri, 4 Dec 2026 10:40:00 -0800",
+   "pubDate": "Fri, 4 Dec 2026 18:10:00 -0800",
    "news": [
     {
-     "title": "Scammers spoofing FBI phone numbers to target Blair County residents, Sheriff warns",
-     "source": "WTAJ"
+     "title": "Adem Bona looked finished with the 76ers until he challenged Nikola Jokic",
+     "source": "The Sixer Sense"
     },
     {
-     "title": "FBI San Diego Warns of Ongoing FBI Agent Impersonation Scams",
-     "source": "Van Nuys News Press"
+     "title": "Sixers mailbag: Adem Bona's ideal role and most valuable tradable draft picks",
+     "source": "PhillyVoice"
     },
     {
-     "title": "Impostor calls prompt residents to withdraw cash and meet couriers at pharmacies",
-     "source": "WXLV"
+     "title": "Joel Embiid Won in Big Way in 76ers' Last Game Without Even Playing",
+     "source": "Yahoo Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "andrew wiggins",
+   "traffic": "200+",
+   "pubDate": "Fri, 4 Dec 2026 18:10:00 -0800",
+   "news": [
+    {
+     "title": "Andrew Wiggins\u2019 Decline Has Created A $64 Million Problem For The Miami Heat",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Andrew Wiggins News: Rough season continues",
+     "source": "RotoWire"
+    },
+    {
+     "title": "Andrew Wiggins is playing his way out of the rotation (and off the Heat)",
+     "source": "All U Can Heat"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "tatum paxley",
+   "traffic": "200+",
+   "pubDate": "Fri, 4 Dec 2026 18:10:00 -0800",
+   "news": [
+    {
+     "title": "SmackDown preview, Dec. 4, 2026: Cody Rhodes to address the turbulent events from Survivor Series",
+     "source": "WWE"
+    },
+    {
+     "title": "WWE SmackDown Live Updates, Results and Highlights After Survivor Series WarGames 2026",
+     "source": "Bleacher Report"
+    },
+    {
+     "title": "WWE SmackDown results, live updates and grades for Dec. 4 as Cody Rhodes addresses Survivor Series loss",
+     "source": "CBS Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "corey kispert",
+   "traffic": "200+",
+   "pubDate": "Fri, 4 Dec 2026 18:10:00 -0800",
+   "news": [
+    {
+     "title": "An NBA veteran tried everything to clear his mind. Then he said two words we can\u2019t print",
+     "source": "The New York Times"
+    },
+    {
+     "title": "The Hawks player who\u2019s finally \u2018free\u2019 by embracing \u2018f**k it\u2019 mentality",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Hawks news: The Atlanta player who's finally 'free' by embracing 'f**k it' mentality",
+     "source": "ClutchPoints"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "jude law",
+   "traffic": "500+",
+   "pubDate": "Fri, 4 Dec 2026 18:10:00 -0800",
+   "news": [
+    {
+     "title": "Michael Caine Movies Ranked by Tomatometer",
+     "source": "Rotten Tomatoes"
+    },
+    {
+     "title": "Michael Caine Dies: Oscar-Winning Star Of \u2018Hannah And Her Sisters\u2019, \u2018Alfie\u2019 And Batman Franchise Was 93",
+     "source": "Deadline"
+    },
+    {
+     "title": "Michael Caine\u2019s Top 12 Performances",
+     "source": "The Hollywood Reporter"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "the beekeeper 2 jason statham",
+   "traffic": "500+",
+   "pubDate": "Fri, 4 Dec 2026 18:00:00 -0800",
+   "news": [
+    {
+     "title": "Jason Statham Officially Returns to the Hive in First Look at \u2018The Beekeeper 2\u2019",
+     "source": "Collider"
+    },
+    {
+     "title": "Jason Statham's 'John Wick Meets Taken' Action Thriller Sequel Unleashes New Look Ahead of 2027 Debut",
+     "source": "MovieWeb"
+    },
+    {
+     "title": "The Beekeeper 2 Reveals First Look Ahead of 2027 Release",
+     "source": "Limapagi"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "iona basketball",
+   "traffic": "500+",
+   "pubDate": "Fri, 4 Dec 2026 18:00:00 -0800",
+   "news": [
+    {
+     "title": "Quinnipiac vs Iona Prediction, Picks & Odds | 04 Dec 2026",
+     "source": "Sportsgambler"
+    },
+    {
+     "title": "Quinnipiac Bobcats vs Iona Gaels Prediction, 12/4/2026 College Basketball Picks, Best Bets & Odds",
+     "source": "Doc's Sports"
+    },
+    {
+     "title": "Quinnipiac vs Iona Prediction (Dec 4): Iona 62% \u2014 Odds & Live Score",
+     "source": "AccuScore"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "arnold schwarzenegger",
+   "traffic": "2000+",
+   "pubDate": "Fri, 4 Dec 2026 18:00:00 -0800",
+   "news": [
+    {
+     "title": "Arnold Schwarzenegger Thinks Alan Ritchson Could Beat Him at Bodybuilding",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Arnold Schwarzenegger Says Alan Ritchson Could Have 'Easily' Beaten Him to Bodybuilding Titles \u2013 Here\u2019s Why",
+     "source": "Men's Health"
+    },
+    {
+     "title": "What Arnold Schwarzenegger Told Alan Ritchson That Had \u2018Reacher\u2019 Star in Disbelief",
+     "source": "Men's Journal"
     }
    ],
    "hook": false

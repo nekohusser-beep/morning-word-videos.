@@ -1,6 +1,18 @@
 {
- "made_utc": "2026-12-05T03:51:42.864370Z",
+ "made_utc": "2026-12-05T18:25:29.828644Z",
  "videos": [
+  {
+   "id": "nKVIVNo0dtA",
+   "title": "Rough Night? Morning Prayer for Today | Psalm 30:5 KJV",
+   "published_utc": "2026-12-05T10:00:24Z",
+   "publish_at_utc": null,
+   "privacy": "public",
+   "kind": "short",
+   "seconds": 31,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 4
+  },
   {
    "id": "z1l6h0g1IHw",
    "title": "Night Prayer Today | Psalm 91:1 KJV",
@@ -86,18 +98,6 @@
    "tag_count": 4
   },
   {
-   "id": "nKVIVNo0dtA",
-   "title": "Rough Night? Morning Prayer for Today | Psalm 30:5 KJV",
-   "published_utc": "2026-12-03T16:40:06Z",
-   "publish_at_utc": "2026-12-05T10:00:00Z",
-   "privacy": "private",
-   "kind": "short",
-   "seconds": 31,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 4
-  },
-  {
    "id": "JlU2k7adZ84",
    "title": "Worried There Won't Be Enough? Morning Prayer for Today | Psalm 23:1 KJV",
    "published_utc": "2026-12-03T10:00:19Z",
@@ -117,30 +117,6 @@
    "privacy": "public",
    "kind": "short",
    "seconds": 33,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 14
-  },
-  {
-   "id": "Oo5ETAE92wg",
-   "title": "Good Morning Bible Verse | Psalm 121:1-2 KJV",
-   "published_utc": "2026-12-02T10:18:29Z",
-   "publish_at_utc": null,
-   "privacy": "private",
-   "kind": "short",
-   "seconds": 35,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 14
-  },
-  {
-   "id": "UJrL4HIvLPA",
-   "title": "Good Morning Bible Verse | Psalm 121:1-2 KJV",
-   "published_utc": "2026-12-02T10:00:02Z",
-   "publish_at_utc": null,
-   "privacy": "public",
-   "kind": "short",
-   "seconds": 35,
    "categoryId": "22",
    "language": "en",
    "tag_count": 14

@@ -1,0 +1,206 @@
+{
+ "geo": "US",
+ "made_utc": "2026-12-06T18:55:31",
+ "items": [
+  {
+   "query": "samaje perine",
+   "traffic": "2000+",
+   "pubDate": "Sun, 6 Dec 2026 10:40:00 -0800",
+   "news": [
+    {
+     "title": "Dylan Sampson's 17-yard TD run comes on Browns' first play from scrimmage vs. Bengals",
+     "source": "NFL.com"
+    },
+    {
+     "title": "Quincy Williams forces Samaje Perine to fumble inside Bengals' 20-yard line for Browns' takeaway",
+     "source": "Cleveland Browns"
+    },
+    {
+     "title": "Browns score TD after Bengals fumble, lead 7-0",
+     "source": "NBC Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "wsfa weather",
+   "traffic": "200000+",
+   "pubDate": "Sun, 6 Dec 2026 10:40:00 -0800",
+   "news": [
+    {
+     "title": "LIVE UPDATES \ud83d\udd34: Latest warnings, watches, and damage across North Alabama",
+     "source": "WAFF"
+    },
+    {
+     "title": "LIVE NOW: Tornado watch issued as strong tornadoes, damaging winds threaten Alabama",
+     "source": "WBMA"
+    },
+    {
+     "title": "Tracking Sunday's Storm Alert Weather Day",
+     "source": "Local 3 News"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "jaxson dart",
+   "traffic": "500+",
+   "pubDate": "Sun, 6 Dec 2026 10:40:00 -0800",
+   "news": [
+    {
+     "title": "Dart (knee) getting \u2018back to normalish\u2019",
+     "source": "NBC Sports"
+    },
+    {
+     "title": "If this video Jaxson Dart's model girlfriend made him dance in is any indication, his recovery is going well",
+     "source": "Fox News"
+    },
+    {
+     "title": "Jaxson Dart already ramping up for Giants \u2014 two months removed from MCL surgery",
+     "source": "New York Post"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "kalani sitake",
+   "traffic": "1000+",
+   "pubDate": "Sun, 6 Dec 2026 10:40:00 -0800",
+   "news": [
+    {
+     "title": "Where will BYU land? Final College Football Playoff prediction",
+     "source": "KSL Sports"
+    },
+    {
+     "title": "Utah earns first-round bye, BYU secures home game in College Football Playoff",
+     "source": "KUTV"
+    },
+    {
+     "title": "Projecting BYU's Final CFP Seed After Championship Saturday",
+     "source": "Sports Illustrated"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "corliss waitman",
+   "traffic": "200+",
+   "pubDate": "Sun, 6 Dec 2026 10:40:00 -0800",
+   "news": [
+    {
+     "title": "From 9 NFL stops to steadying the 49ers, punter Corliss Waitman has found his footing - The Athletic",
+     "source": "The New York Times"
+    },
+    {
+     "title": "49ers (wisely) avoided a reunion by signing punter Corliss Waitman and it has paid off",
+     "source": "Niner Noise"
+    },
+    {
+     "title": "How Corliss Waitman has become the 49ers\u2019 secret weapon",
+     "source": "Niners Nation"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "fenway bowl",
+   "traffic": "200+",
+   "pubDate": "Sun, 6 Dec 2026 10:40:00 -0800",
+   "news": [
+    {
+     "title": "BREAKING: UNC Placed in Duke\u2019s Mayo Bowl on Dec. 26",
+     "source": "247Sports"
+    },
+    {
+     "title": "UNC Football: Bowl game possibilities",
+     "source": "Tar Heel Blog"
+    },
+    {
+     "title": "North Carolina Headed to Duke's Mayo Bowl",
+     "source": "On3"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "malik mustapha",
+   "traffic": "200+",
+   "pubDate": "Sun, 6 Dec 2026 10:40:00 -0800",
+   "news": [
+    {
+     "title": "49ers' Malik Mustapha: Exits game with forearm injury",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "49ers starting safety suffers injury on first drive vs. Giants",
+     "source": "Niners Wire"
+    },
+    {
+     "title": "Malik Mustapha Injury: Exits game with forearm injury",
+     "source": "RotoWire"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "matt nagy",
+   "traffic": "200+",
+   "pubDate": "Sun, 6 Dec 2026 10:40:00 -0800",
+   "news": [
+    {
+     "title": "Giants want to get Isaiah Likely more involved as defenses adjust",
+     "source": "New York Post"
+    },
+    {
+     "title": "Matt Nagy: Malik Nabers, Isaiah Likely Still the Heart of Giants' Offense",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "Isaiah Likely - Fantasy Football Fallers, Bust Candidates for Week 13 (2026)? - NFL News",
+     "source": "RotoBaller"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "drake london",
+   "traffic": "5000+",
+   "pubDate": "Sun, 6 Dec 2026 10:30:00 -0800",
+   "news": [
+    {
+     "title": "Drake London evaluated for injury in first quarter of Falcons vs. Lions",
+     "source": "The Falcoholic"
+    },
+    {
+     "title": "Drake London injury update: Latest news on Falcons WR\u2019s status in Week 13 game",
+     "source": "The Big Lead"
+    },
+    {
+     "title": "Fantasy football Week 13 inactives: Who's in and who's out?",
+     "source": "ESPN"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "jameis winston",
+   "traffic": "2000+",
+   "pubDate": "Sun, 6 Dec 2026 10:30:00 -0800",
+   "news": [
+    {
+     "title": "Who let Jameis out? How Winston became Giants' designated sneaker \u2014 and why he's kept that job from J.J. McCarthy",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "John Harbaugh Explains Why Giants Keep Going for It on Fourth Down",
+     "source": "Yardbarker"
+    },
+    {
+     "title": "New York Giants rising to the occasion on fourth down this season",
+     "source": "Giants Wire"
+    }
+   ],
+   "hook": false
+  }
+ ]
+}

@@ -1,6 +1,18 @@
 {
- "made_utc": "2026-12-06T03:32:14.114556Z",
+ "made_utc": "2026-12-06T14:06:51.401248Z",
  "videos": [
+  {
+   "id": "L9GJbPinmSQ",
+   "title": "Afraid You'll Say the Wrong Thing? Morning Prayer | Psalm 19:14 KJV",
+   "published_utc": "2026-12-06T10:00:39Z",
+   "publish_at_utc": null,
+   "privacy": "public",
+   "kind": "short",
+   "seconds": 33,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 4
+  },
   {
    "id": "ydtmgbVw_kQ",
    "title": "Night Prayer Before Sleep | Psalm 91:4-5 KJV",
@@ -108,30 +120,6 @@
    "categoryId": "22",
    "language": "en",
    "tag_count": 14
-  },
-  {
-   "id": "L9GJbPinmSQ",
-   "title": "Afraid You'll Say the Wrong Thing? Morning Prayer | Psalm 19:14 KJV",
-   "published_utc": "2026-12-03T16:40:13Z",
-   "publish_at_utc": "2026-12-06T10:00:00Z",
-   "privacy": "private",
-   "kind": "short",
-   "seconds": 33,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 4
-  },
-  {
-   "id": "JlU2k7adZ84",
-   "title": "Worried There Won't Be Enough? Morning Prayer for Today | Psalm 23:1 KJV",
-   "published_utc": "2026-12-03T10:00:19Z",
-   "publish_at_utc": null,
-   "privacy": "public",
-   "kind": "short",
-   "seconds": 25,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 15
   }
  ],
  "playlists": {

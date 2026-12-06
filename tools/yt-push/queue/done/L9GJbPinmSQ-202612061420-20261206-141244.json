@@ -1,0 +1,33 @@
+{
+ "job": {
+  "video_id": "L9GJbPinmSQ",
+  "tags": [
+   "psalm 19:14",
+   "psalm 19 14",
+   "let the words of my mouth",
+   "let the words of my mouth and the meditation of my heart",
+   "prayer for the words i say",
+   "morning prayer for today",
+   "short morning prayer for today",
+   "good morning prayer for today",
+   "kjv bible verses",
+   "kjv",
+   "bible verse of the day",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "L9GJbPinmSQ",
+   "mode": "apply",
+   "time_utc": "2026-12-06T14:12:17",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Afraid You'll Say the Wrong Thing? Morning Prayer | Psalm 19:14 KJV",
+   "rollback": "reports/yt-push/rollback/L9GJbPinmSQ-20261206-141217.json"
+  }
+ ]
+}

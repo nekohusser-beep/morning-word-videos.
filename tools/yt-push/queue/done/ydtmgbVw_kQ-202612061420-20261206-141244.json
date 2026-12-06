@@ -1,0 +1,39 @@
+{
+ "job": {
+  "video_id": "ydtmgbVw_kQ",
+  "tags": [
+   "psalm 91:4-5",
+   "psalm 91 4-5",
+   "psalm 91:4",
+   "he shall cover thee with his feathers",
+   "thou shalt not be afraid for the terror by night",
+   "night prayer before sleep",
+   "night prayer before sleep christian",
+   "psalm 91 night prayer",
+   "sleep scriptures",
+   "bible verses for sleep",
+   "bedtime scripture for deep sleep",
+   "scripture for sleep",
+   "bible verse for sleep",
+   "bedtime prayer",
+   "night prayer",
+   "kjv bible verses",
+   "kjv",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "ydtmgbVw_kQ",
+   "mode": "apply",
+   "time_utc": "2026-12-06T14:12:35",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer Before Sleep | Psalm 91:4-5 KJV",
+   "rollback": "reports/yt-push/rollback/ydtmgbVw_kQ-20261206-141235.json"
+  }
+ ]
+}

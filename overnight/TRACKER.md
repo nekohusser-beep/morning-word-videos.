@@ -655,3 +655,4 @@ Oct 31 2026 6:15 AM ET: J-006 DONE (YouTube Short 2QVNmnGV2Nw refreshed to SEO v
 - Dec 5 2026 7:35 AM ET: [MORNING NOTE] sent; need-you picks: TJ-8, SYS-3, FRH-PREVIEW1 (NEED YOU tab still blank because of SYS-3; picked from Finish List status 'Need you')
 - 2026-12-05 10:05 ET: [KI-PUSH daily] Nothing posted. Due today: Pinterest nekohusser KI-Holiday-Gifts-Showcase (draft ready in Pin drafts). Not published: this cloud run has no Chrome (old laptop not reachable). Facebook/TikTok rows not this task's job.
 - Dec 6 2026 7:36 AM ET: [MORNING NOTE] sent; need-you picks: TJ-8, FRH-PREVIEW1, SYS-3 (NEED YOU tab still blank because of SYS-3; picked from Finish List status 'Need you')
+- Dec 6 2026 9:07 AM ET: [STUDIO READOUT] sent via Chrome 60ddb643 (Browser 1, Windows; f61acaa4 not connected). Today 142 / yday 480; 28d 30.0K views, 170.6 hrs, 2,818 subs (+139). Psalm 19:14 morning Short 0 views at 4h.

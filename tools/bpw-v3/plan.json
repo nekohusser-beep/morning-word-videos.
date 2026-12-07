@@ -1,0 +1,343 @@
+{
+ "note": "BP-Weapons v3 edit plan on the v2 timeline (seconds, v2 times). Gemini Dec 7 list + Claude 1-fps check. 'replace' needs clips/<ID>.mp4 (Flow, see FLOW-PROMPTS.md). 'move' re-uses v2 footage. 'cut_av' removes audio+video (stutters). Captions are re-drawn from the ASR words in every changed window.",
+ "cut_av": "auto: doubled words from transcript (king king, locked locks, against against) + any listed here",
+ "ops": [
+  {
+   "op": "replace",
+   "start": 13.0,
+   "end": 16.0,
+   "clip": "V01"
+  },
+  {
+   "op": "move",
+   "src": [
+    23.0,
+    23.9
+   ],
+   "start": 23.0,
+   "end": 25.0,
+   "why": "jar/trumpet men bleed into the scourge shot: hold the scourge shot from 23.0"
+  },
+  {
+   "op": "replace",
+   "start": 26.0,
+   "end": 32.5,
+   "clip": "V02"
+  },
+  {
+   "op": "replace",
+   "start": 52.0,
+   "end": 56.5,
+   "clip": "V03"
+  },
+  {
+   "op": "replace",
+   "start": 57.0,
+   "end": 64.5,
+   "clip": "V04"
+  },
+  {
+   "op": "move",
+   "src": [
+    64.5,
+    67.0
+   ],
+   "start": 64.5,
+   "end": 71.0,
+   "why": "ox goad sparks/smoke 1:08-1:13: hard cut at 1:07, stretch the clean part"
+  },
+  {
+   "op": "replace",
+   "start": 74.0,
+   "end": 82.5,
+   "clip": "V05"
+  },
+  {
+   "op": "replace",
+   "start": 83.0,
+   "end": 89.5,
+   "clip": "V06"
+  },
+  {
+   "op": "replace",
+   "start": 90.0,
+   "end": 92.5,
+   "clip": "V07"
+  },
+  {
+   "op": "move",
+   "src": [
+    93.0,
+    101.0
+   ],
+   "start": 105.0,
+   "end": 110.5,
+   "why": "marching Philistines go under 'kept Israel unarmed on purpose'; covers the goad->hoe morph at 1:45"
+  },
+  {
+   "op": "move",
+   "src": [
+    112.0,
+    119.0
+   ],
+   "start": 120.0,
+   "end": 124.5,
+   "why": "forge: cut before the plate-armor arm enters"
+  },
+  {
+   "op": "move",
+   "src": [
+    136.0,
+    140.5
+   ],
+   "start": 124.5,
+   "end": 130.5,
+   "why": "Saul and Jonathan sword shot goes to 2:04-2:10"
+  },
+  {
+   "op": "replace",
+   "start": 168.0,
+   "end": 180.0,
+   "why": "modern farm silo + buildings on the horizon and a blob at 2:58: replace, not regrade",
+   "clip": "V30"
+  },
+  {
+   "op": "resync",
+   "start": 200.0,
+   "end": 270.0,
+   "why": "Deborah/Barak 3:30-4:00, cut grey clouds 3:48-3:52, rain battle + chariots + Sisera on foot 4:05-4:18, Jael meets Sisera 4:20-4:30, Sisera asleep 4:38-4:45: built from the clip map once the ASR sentence times are in"
+  },
+  {
+   "op": "move",
+   "src": [
+    298.0,
+    308.0
+   ],
+   "start": 298.0,
+   "end": 308.0,
+   "why": "daylight camp peg shot over 'so he died' (night scene): use the night tent close-ups 289-297 stretched instead",
+   "alt_src": [
+    289.0,
+    297.0
+   ]
+  },
+  {
+   "op": "replace",
+   "start": 341.0,
+   "end": 350.5,
+   "clip": "V08"
+  },
+  {
+   "op": "replace",
+   "start": 363.0,
+   "end": 378.5,
+   "clip": "V09"
+  },
+  {
+   "op": "replace",
+   "start": 379.0,
+   "end": 390.5,
+   "clip": "V01",
+   "clip_in": 0.0
+  },
+  {
+   "op": "move",
+   "src": [
+    448.0,
+    455.0
+   ],
+   "start": 485.0,
+   "end": 495.0,
+   "why": "servants with the key go under 'found the doors locked'"
+  },
+  {
+   "op": "replace",
+   "start": 460.0,
+   "end": 477.5,
+   "clip": "V10"
+  },
+  {
+   "op": "move",
+   "src": [
+    478.0,
+    489.0
+   ],
+   "start": 498.0,
+   "end": 508.0,
+   "why": "Ehud rallying Israel goes under 'blowing a trumpet in the hill country'"
+  },
+  {
+   "op": "replace",
+   "start": 502.0,
+   "end": 524.5,
+   "clip": "V11"
+  },
+  {
+   "op": "move",
+   "src": [
+    601.0,
+    612.0
+   ],
+   "start": 595.0,
+   "end": 600.0,
+   "why": "bleached skull goes under 'a dried out skull is brittle'; Samson standing over the field under 'made up a little song'"
+  },
+  {
+   "op": "replace",
+   "start": 632.0,
+   "end": 642.5,
+   "clip": "V12"
+  },
+  {
+   "op": "replace",
+   "start": 655.0,
+   "end": 667.5,
+   "clip": "V13"
+  },
+  {
+   "op": "resync",
+   "start": 720.0,
+   "end": 770.0,
+   "why": "water test to 12:30 ('one more test at the water'), lamp-in-jar to 12:50 ('empty pitchers and lamps')"
+  },
+  {
+   "op": "replace",
+   "start": 766.0,
+   "end": 778.5,
+   "clip": "V14"
+  },
+  {
+   "op": "replace",
+   "start": 803.0,
+   "end": 811.5,
+   "clip": "V15"
+  },
+  {
+   "op": "replace",
+   "start": 822.0,
+   "end": 827.5,
+   "clip": "V16"
+  },
+  {
+   "op": "replace",
+   "start": 839.0,
+   "end": 857.0,
+   "clip": "V17"
+  },
+  {
+   "op": "replace",
+   "start": 875.0,
+   "end": 880.5,
+   "clip": "V18"
+  },
+  {
+   "op": "replace",
+   "start": 883.0,
+   "end": 896.5,
+   "clip": "V19"
+  },
+  {
+   "op": "resync",
+   "start": 960.0,
+   "end": 1000.0,
+   "why": "Saul's armor on David to 16:20, five stones to 16:33"
+  },
+  {
+   "op": "replace",
+   "start": 977.0,
+   "end": 987.5,
+   "clip": "V20"
+  },
+  {
+   "op": "replace",
+   "start": 1024.0,
+   "end": 1027.5,
+   "clip": "V03",
+   "clip_in": 3.0
+  },
+  {
+   "op": "replace",
+   "start": 1080.0,
+   "end": 1096.5,
+   "clip": "V21"
+  },
+  {
+   "op": "replace",
+   "start": 1191.0,
+   "end": 1203.5,
+   "clip": "V22"
+  },
+  {
+   "op": "replace",
+   "start": 1226.0,
+   "end": 1238.5,
+   "clip": "V23"
+  },
+  {
+   "op": "replace",
+   "start": 1296.0,
+   "end": 1305.5,
+   "clip": "V24"
+  },
+  {
+   "op": "replace",
+   "start": 1327.0,
+   "end": 1330.5,
+   "clip": "V25"
+  },
+  {
+   "op": "replace",
+   "start": 1379.0,
+   "end": 1396.5,
+   "clip": "V26"
+  },
+  {
+   "op": "replace",
+   "start": 1397.0,
+   "end": 1403.5,
+   "clip": "V27"
+  },
+  {
+   "op": "replace",
+   "start": 1404.0,
+   "end": 1414.5,
+   "clip": "V28"
+  },
+  {
+   "op": "replace",
+   "start": 1423.0,
+   "end": 1434.7,
+   "clip": "V29"
+  },
+  {
+   "op": "fade_music",
+   "start": 1432.0,
+   "end": 1434.7
+  }
+ ],
+ "verify_captions": [
+  [
+   178,
+   "plain tool"
+  ],
+  [
+   850,
+   "win"
+  ],
+  [
+   1366,
+   "pole"
+  ]
+ ],
+ "audio_fixes": [
+  {
+   "at": 852.6,
+   "what": "narration says 'wind' where the script says 'win' (transcript hears 'wind'; caption is right). Re-voice that one line with voice C (Kokoro, free) and swap it in."
+  }
+ ],
+ "not_found": [
+  "king king (5:59), locked locks (7:59), against against (22:00): not in the transcript and word timings are normal; one ear check on the phone before cutting anything",
+  "18:41 stray numbers: none read aloud",
+  "captions 'plain tool' (3:01), 'pole' (22:48): already right on screen"
+ ]
+}

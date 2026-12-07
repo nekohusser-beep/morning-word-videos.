@@ -1,0 +1,36 @@
+{
+ "job": {
+  "video_id": "8AYFQZW4jeY",
+  "tags": [
+   "psalm 94:19",
+   "psalm 94 19",
+   "in the multitude of my thoughts within me",
+   "thy comforts delight my soul",
+   "night prayer before sleep",
+   "night prayer today",
+   "prayer for anxious thoughts at night",
+   "prayer for overthinking and anxiety",
+   "prayer for anxiety before bed",
+   "bible verses for sleep",
+   "bedtime prayer",
+   "night prayer",
+   "kjv bible verses",
+   "kjv",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "8AYFQZW4jeY",
+   "mode": "apply",
+   "time_utc": "2026-12-07T02:44:31",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer Today | Psalm 94:19 KJV",
+   "rollback": "reports/yt-push/rollback/8AYFQZW4jeY-20261207-024431.json"
+  }
+ ]
+}

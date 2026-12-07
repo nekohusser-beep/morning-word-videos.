@@ -1,44 +1,16 @@
 {
- "L9GJbPinmSQ-202612061420.json": [
+ "8AYFQZW4jeY-202612070244.json": [
   {
-   "video_id": "L9GJbPinmSQ",
+   "video_id": "8AYFQZW4jeY",
    "mode": "apply",
-   "time_utc": "2026-12-06T14:12:17",
+   "time_utc": "2026-12-07T02:44:31",
    "changed": [
     "tags"
    ],
    "skipped": [],
    "errors": [],
-   "live_title": "Afraid You'll Say the Wrong Thing? Morning Prayer | Psalm 19:14 KJV",
-   "rollback": "reports/yt-push/rollback/L9GJbPinmSQ-20261206-141217.json"
-  }
- ],
- "nKVIVNo0dtA-202612061420.json": [
-  {
-   "video_id": "nKVIVNo0dtA",
-   "mode": "apply",
-   "time_utc": "2026-12-06T14:12:26",
-   "changed": [
-    "tags"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "Rough Night? Morning Prayer for Today | Psalm 30:5 KJV",
-   "rollback": "reports/yt-push/rollback/nKVIVNo0dtA-20261206-141226.json"
-  }
- ],
- "ydtmgbVw_kQ-202612061420.json": [
-  {
-   "video_id": "ydtmgbVw_kQ",
-   "mode": "apply",
-   "time_utc": "2026-12-06T14:12:35",
-   "changed": [
-    "tags"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "Night Prayer Before Sleep | Psalm 91:4-5 KJV",
-   "rollback": "reports/yt-push/rollback/ydtmgbVw_kQ-20261206-141235.json"
+   "live_title": "Night Prayer Today | Psalm 94:19 KJV",
+   "rollback": "reports/yt-push/rollback/8AYFQZW4jeY-20261207-024431.json"
   }
  ]
 }

@@ -8,8 +8,8 @@ on:
   workflow_dispatch:
     inputs:
       model:
-        description: "jaredpalmer/kev-0.8b (fast on CPU) or jaredpalmer/kev-4b"
-        default: "jaredpalmer/kev-0.8b"
+        description: "jaredpalmer/kev-4b (default, more accurate) or jaredpalmer/kev-0.8b (faster)"
+        default: "jaredpalmer/kev-4b"
 permissions:
   contents: write
 concurrency: { group: kev-triage, cancel-in-progress: false }
@@ -19,12 +19,14 @@ jobs:
     timeout-minutes: 90
     env:
       KEV_COMMIT: 0588f85f17efe63b02b759afce26e2a40e5fad52
-      KEV_MODEL: ${{ inputs.model || 'jaredpalmer/kev-0.8b' }}
+      KEV_MODEL: ${{ inputs.model || 'jaredpalmer/kev-4b' }}
       HF_HUB_DISABLE_TELEMETRY: "1"
+      KEV_DTYPE: bf16
     steps:
       - uses: actions/checkout@v4
         with: { fetch-depth: 2 }
       - uses: astral-sh/setup-uv@v5
+        with: { enable-cache: false }
       - name: Install Kev (pinned, from source)
         run: |
           git clone https://github.com/jaredpalmer/kev.git /tmp/kev && cd /tmp/kev && git checkout "$KEV_COMMIT"

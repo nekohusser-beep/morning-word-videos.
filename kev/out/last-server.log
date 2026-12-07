@@ -1,17 +1,18 @@
-Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Fetching 9 files:  11%|█         | 1/9 [00:00<00:00,  9.04it/s]Fetching 9 files:  78%|███████▊  | 7/9 [00:01<00:00,  5.42it/s]Fetching 9 files:  89%|████████▉ | 8/9 [00:01<00:00,  5.55it/s]Fetching 9 files: 100%|██████████| 9/9 [00:01<00:00,  4.95it/s]Fetching 9 files: 100%|██████████| 9/9 [00:01<00:00,  5.24it/s]
-Loading weights:   0%|          | 0/320 [00:00<?, ?it/s]Loading weights:   0%|          | 1/320 [00:00<01:59,  2.66it/s]Loading weights: 100%|██████████| 320/320 [00:00<00:00, 834.04it/s]
-INFO:     Started server process [2418]
+Fetching 13 files:   0%|          | 0/13 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 13 files:  15%|█▌        | 2/13 [00:00<00:00, 19.95it/s]Fetching 13 files:  77%|███████▋  | 10/13 [00:00<00:00, 46.08it/s]Fetching 13 files: 100%|██████████| 13/13 [00:01<00:00,  7.23it/s]
+Fetching 2 files:   0%|          | 0/2 [00:00<?, ?it/s]Fetching 2 files:  50%|█████     | 1/2 [00:39<00:39, 39.99s/it]Fetching 2 files: 100%|██████████| 2/2 [00:49<00:00, 22.12s/it]Fetching 2 files: 100%|██████████| 2/2 [00:49<00:00, 24.80s/it]
+Loading weights:   0%|          | 0/426 [00:00<?, ?it/s]Loading weights: 100%|██████████| 426/426 [00:00<00:00, 7248.66it/s]
+INFO:     Started server process [2360]
 INFO:     Waiting for application startup.
 INFO:     Application startup complete.
 INFO:     Uvicorn running on http://127.0.0.1:8009 (Press CTRL+C to quit)
-serving jaredpalmer/kev-0.8b (/home/runner/.cache/huggingface/hub/models--jaredpalmer--kev-0.8b/snapshots/bf75a6a8848ea6960ff2ed108d9ed44c2941174f) on cpu via torch (float32) 127.0.0.1:8009; states over 65,536 tokens refused (422)
-INFO:     127.0.0.1:52494 - "POST /v1/systemone HTTP/1.1" 422 Unprocessable Content
+serving jaredpalmer/kev-4b (/home/runner/.cache/huggingface/hub/models--jaredpalmer--kev-4b/snapshots/6cfce5c2fa4b4bd64026336ab649c5ca78857d52) on cpu via torch (bfloat16) 127.0.0.1:8009; states over 65,536 tokens refused (422)
+INFO:     127.0.0.1:51454 - "POST /v1/systemone HTTP/1.1" 422 Unprocessable Content
 [transformers] `causal_conv1d_fn` is falling back to its reference PyTorch implementation because `causal_conv1d` is not installed. This is correct but much slower; install `causal_conv1d` for the optimized kernel.
 [transformers] `chunk_gated_delta_rule` is falling back to its reference PyTorch implementation because `flash-linear-attention` is not installed. This is correct but much slower; install `flash-linear-attention` for the optimized kernel.
-INFO:     127.0.0.1:52508 - "POST /v1/systemone HTTP/1.1" 200 OK
-INFO:     127.0.0.1:60550 - "POST /v1/systemone HTTP/1.1" 200 OK
-INFO:     127.0.0.1:60556 - "POST /v1/systemone HTTP/1.1" 200 OK
-INFO:     127.0.0.1:60566 - "POST /v1/systemone HTTP/1.1" 200 OK
-INFO:     127.0.0.1:60574 - "POST /v1/systemone HTTP/1.1" 200 OK
-INFO:     127.0.0.1:60582 - "POST /v1/systemone HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51468 - "POST /v1/systemone HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59962 - "POST /v1/systemone HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59972 - "POST /v1/systemone HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59980 - "POST /v1/systemone HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45350 - "POST /v1/systemone HTTP/1.1" 200 OK
+INFO:     127.0.0.1:45366 - "POST /v1/systemone HTTP/1.1" 200 OK

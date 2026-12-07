@@ -1,203 +1,199 @@
 {
  "geo": "US",
- "made_utc": "2026-12-06T18:55:31",
+ "made_utc": "2026-12-07T02:06:56",
  "items": [
   {
-   "query": "samaje perine",
-   "traffic": "2000+",
-   "pubDate": "Sun, 6 Dec 2026 10:40:00 -0800",
+   "query": "anthony davis",
+   "traffic": "1000+",
+   "pubDate": "Sun, 6 Dec 2026 17:50:00 -0800",
    "news": [
     {
-     "title": "Dylan Sampson's 17-yard TD run comes on Browns' first play from scrimmage vs. Bengals",
-     "source": "NFL.com"
+     "title": "Five NBA blockbuster trades that shouldn't wait for February",
+     "source": "ESPN"
     },
     {
-     "title": "Quincy Williams forces Samaje Perine to fumble inside Bengals' 20-yard line for Browns' takeaway",
-     "source": "Cleveland Browns"
+     "title": "Potential Warriors trade package for Anthony Davis revealed",
+     "source": "BasketNews.com"
     },
     {
-     "title": "Browns score TD after Bengals fumble, lead 7-0",
-     "source": "NBC Sports"
+     "title": "Anthony Davis Trade Eyed by Blazers Insider amid Latest NBA Rumors on Star's Wizards Future",
+     "source": "Bleacher Report"
     }
    ],
    "hook": false
   },
   {
-   "query": "wsfa weather",
-   "traffic": "200000+",
-   "pubDate": "Sun, 6 Dec 2026 10:40:00 -0800",
+   "query": "chivas vs monterrey where to watch",
+   "traffic": "200+",
+   "pubDate": "Sun, 6 Dec 2026 17:50:00 -0800",
    "news": [
     {
-     "title": "LIVE UPDATES \ud83d\udd34: Latest warnings, watches, and damage across North Alabama",
-     "source": "WAFF"
+     "title": "Chivas Draw Away Against Rayados and Hold the Advantage Heading Into the Decisive Match at AKRON",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "LIVE NOW: Tornado watch issued as strong tornadoes, damaging winds threaten Alabama",
-     "source": "WBMA"
+     "title": "Monterrey vs. Guadalajara - Final Score - December 03, 2026",
+     "source": "FOX Sports"
     },
     {
-     "title": "Tracking Sunday's Storm Alert Weather Day",
-     "source": "Local 3 News"
+     "title": "Almeyda says he spent his best years at Chivas before Akron return with Monterrey",
+     "source": "\u61c2\u7403\u5e1d"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "man with the bag cast",
+   "traffic": "500+",
+   "pubDate": "Sun, 6 Dec 2026 17:50:00 -0800",
+   "news": [
+    {
+     "title": "Muscles and Merriment: A Talk With Arnold Schwarzenegger and Alan Ritchson",
+     "source": "The New York Times"
+    },
+    {
+     "title": "The Man With the Bag review \u2013 Amazon\u2019s Arnie Santa movie comes up empty",
+     "source": "The Guardian"
+    },
+    {
+     "title": "'The Man With the Bag' Review: Arnold Schwarzenegger Christmas Comedy",
+     "source": "The Hollywood Reporter"
     }
    ],
    "hook": true
   },
   {
-   "query": "jaxson dart",
-   "traffic": "500+",
-   "pubDate": "Sun, 6 Dec 2026 10:40:00 -0800",
+   "query": "marvin harrison jr.",
+   "traffic": "2000+",
+   "pubDate": "Sun, 6 Dec 2026 17:40:00 -0800",
    "news": [
     {
-     "title": "Dart (knee) getting \u2018back to normalish\u2019",
+     "title": "Steelers inactives for Week 13 vs. Houston",
+     "source": "Steelers.com"
+    },
+    {
+     "title": "Sunday Night Football: Michael Pittman, Marvin Harrison Jr. both active for Steelers-Texans",
      "source": "NBC Sports"
     },
     {
-     "title": "If this video Jaxson Dart's model girlfriend made him dance in is any indication, his recovery is going well",
-     "source": "Fox News"
-    },
-    {
-     "title": "Jaxson Dart already ramping up for Giants \u2014 two months removed from MCL surgery",
-     "source": "New York Post"
+     "title": "Inactives: Steelers vs. Texans, 8:20 p.m.",
+     "source": "DK Pittsburgh Sports"
     }
    ],
    "hook": false
   },
   {
-   "query": "kalani sitake",
+   "query": "knicks game",
    "traffic": "1000+",
-   "pubDate": "Sun, 6 Dec 2026 10:40:00 -0800",
+   "pubDate": "Sun, 6 Dec 2026 17:40:00 -0800",
    "news": [
     {
-     "title": "Where will BYU land? Final College Football Playoff prediction",
-     "source": "KSL Sports"
-    },
-    {
-     "title": "Utah earns first-round bye, BYU secures home game in College Football Playoff",
-     "source": "KUTV"
-    },
-    {
-     "title": "Projecting BYU's Final CFP Seed After Championship Saturday",
-     "source": "Sports Illustrated"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "corliss waitman",
-   "traffic": "200+",
-   "pubDate": "Sun, 6 Dec 2026 10:40:00 -0800",
-   "news": [
-    {
-     "title": "From 9 NFL stops to steadying the 49ers, punter Corliss Waitman has found his footing - The Athletic",
-     "source": "The New York Times"
-    },
-    {
-     "title": "49ers (wisely) avoided a reunion by signing punter Corliss Waitman and it has paid off",
-     "source": "Niner Noise"
-    },
-    {
-     "title": "How Corliss Waitman has become the 49ers\u2019 secret weapon",
-     "source": "Niners Nation"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "fenway bowl",
-   "traffic": "200+",
-   "pubDate": "Sun, 6 Dec 2026 10:40:00 -0800",
-   "news": [
-    {
-     "title": "BREAKING: UNC Placed in Duke\u2019s Mayo Bowl on Dec. 26",
-     "source": "247Sports"
-    },
-    {
-     "title": "UNC Football: Bowl game possibilities",
-     "source": "Tar Heel Blog"
-    },
-    {
-     "title": "North Carolina Headed to Duke's Mayo Bowl",
-     "source": "On3"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "malik mustapha",
-   "traffic": "200+",
-   "pubDate": "Sun, 6 Dec 2026 10:40:00 -0800",
-   "news": [
-    {
-     "title": "49ers' Malik Mustapha: Exits game with forearm injury",
-     "source": "CBS Sports"
-    },
-    {
-     "title": "49ers starting safety suffers injury on first drive vs. Giants",
-     "source": "Niners Wire"
-    },
-    {
-     "title": "Malik Mustapha Injury: Exits game with forearm injury",
-     "source": "RotoWire"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "matt nagy",
-   "traffic": "200+",
-   "pubDate": "Sun, 6 Dec 2026 10:40:00 -0800",
-   "news": [
-    {
-     "title": "Giants want to get Isaiah Likely more involved as defenses adjust",
-     "source": "New York Post"
-    },
-    {
-     "title": "Matt Nagy: Malik Nabers, Isaiah Likely Still the Heart of Giants' Offense",
-     "source": "Sports Illustrated"
-    },
-    {
-     "title": "Isaiah Likely - Fantasy Football Fallers, Bust Candidates for Week 13 (2026)? - NFL News",
-     "source": "RotoBaller"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "drake london",
-   "traffic": "5000+",
-   "pubDate": "Sun, 6 Dec 2026 10:30:00 -0800",
-   "news": [
-    {
-     "title": "Drake London evaluated for injury in first quarter of Falcons vs. Lions",
-     "source": "The Falcoholic"
-    },
-    {
-     "title": "Drake London injury update: Latest news on Falcons WR\u2019s status in Week 13 game",
-     "source": "The Big Lead"
-    },
-    {
-     "title": "Fantasy football Week 13 inactives: Who's in and who's out?",
+     "title": "Wizards vs. Knicks (Dec 6, 2026) Pregame",
      "source": "ESPN"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "jameis winston",
-   "traffic": "2000+",
-   "pubDate": "Sun, 6 Dec 2026 10:30:00 -0800",
-   "news": [
+    },
     {
-     "title": "Who let Jameis out? How Winston became Giants' designated sneaker \u2014 and why he's kept that job from J.J. McCarthy",
+     "title": "Is OG Anunoby Playing Today Against the Wizards? Knicks Announce Injury News",
      "source": "Yahoo Sports"
     },
     {
-     "title": "John Harbaugh Explains Why Giants Keep Going for It on Fourth Down",
+     "title": "Wizards at Knicks Gamethread",
+     "source": "Bullets Forever"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "jaquan brisker",
+   "traffic": "500+",
+   "pubDate": "Sun, 6 Dec 2026 17:40:00 -0800",
+   "news": [
+    {
+     "title": "Steelers Adjusting Jaquan Brisker's Role To Limit Surprising Man Coverage Struggles",
      "source": "Yardbarker"
     },
     {
-     "title": "New York Giants rising to the occasion on fourth down this season",
-     "source": "Giants Wire"
+     "title": "Texans WR Knocked Out of Game after Huge Hit",
+     "source": "Steelers Now"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "brandon ingram",
+   "traffic": "500+",
+   "pubDate": "Sun, 6 Dec 2026 17:40:00 -0800",
+   "news": [
+    {
+     "title": "Vikings Sign WR Dayton Wade to Practice Squad",
+     "source": "Vikings.com"
+    },
+    {
+     "title": "Vikings Signed WR Dayton Wade To Practice Squad",
+     "source": "NFLTradeRumors.co"
+    },
+    {
+     "title": "Tristan Vukcevic (hip) without timetable to return",
+     "source": "FantasyPros"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "trey lyles",
+   "traffic": "200+",
+   "pubDate": "Sun, 6 Dec 2026 17:40:00 -0800",
+   "news": [
+    {
+     "title": "Timberwolves' Trey Lyles: Drawing first start Sunday",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "Trey Lyles News: Drawing first start Sunday",
+     "source": "RotoWire"
+    },
+    {
+     "title": "Ousmane Dieng posts six boards, six helpers",
+     "source": "NBC Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "holidaze movie",
+   "traffic": "1000+",
+   "pubDate": "Sun, 6 Dec 2026 17:30:00 -0800",
+   "news": [
+    {
+     "title": "Netflix's New Christmas Rom-Com Hits No. 1 Just 2 Days After Release",
+     "source": "Yahoo"
+    },
+    {
+     "title": "In a Holidaze review \u2013 Netflix\u2019s time-loop Christmas romcom is a surprise winner",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Audiences Officially Deliver Their Verdict on Netflix's New 107-Minute \"Groundhog Day Rip-Off\"",
+     "source": "MovieWeb"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "roman reigns",
+   "traffic": "500+",
+   "pubDate": "Sun, 6 Dec 2026 17:30:00 -0800",
+   "news": [
+    {
+     "title": "The Fall of WWE's Roman Reigns Has Begun",
+     "source": "Bleacher Report"
+    },
+    {
+     "title": "Full Raw highlights: Nov. 30, 2026",
+     "source": "WWE"
+    },
+    {
+     "title": "4 Stars Roman Reigns Could Turn to For Help Against 946 With The Bloodline Sidelined, Including Oba Femi",
+     "source": "NewsBreak: Local News & Alerts"
     }
    ],
    "hook": false

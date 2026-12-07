@@ -1,6 +1,42 @@
 {
- "made_utc": "2026-12-06T18:13:35.533274Z",
+ "made_utc": "2026-12-07T02:38:57.065172Z",
  "videos": [
+  {
+   "id": "8AYFQZW4jeY",
+   "title": "Night Prayer Today | Psalm 94:19 KJV",
+   "published_utc": "2026-12-07T00:30:15Z",
+   "publish_at_utc": null,
+   "privacy": "public",
+   "kind": "short",
+   "seconds": 32,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 4
+  },
+  {
+   "id": "-TxwUrxC8Ls",
+   "title": "Afraid of Something Today? Morning Prayer for Fear | Psalm 27:1 KJV",
+   "published_utc": "2026-12-06T21:55:55Z",
+   "publish_at_utc": "2026-12-09T10:00:00Z",
+   "privacy": "private",
+   "kind": "short",
+   "seconds": 32,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 4
+  },
+  {
+   "id": "GrRpuycCvDI",
+   "title": "Night Prayer Today | Psalm 107:29 KJV",
+   "published_utc": "2026-12-06T21:55:51Z",
+   "publish_at_utc": "2026-12-09T00:30:00Z",
+   "privacy": "private",
+   "kind": "short",
+   "seconds": 33,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 4
+  },
   {
    "id": "L9GJbPinmSQ",
    "title": "Afraid You'll Say the Wrong Thing? Morning Prayer | Psalm 19:14 KJV",
@@ -86,18 +122,6 @@
    "tag_count": 4
   },
   {
-   "id": "8AYFQZW4jeY",
-   "title": "Night Prayer Today | Psalm 94:19 KJV",
-   "published_utc": "2026-12-04T22:02:10Z",
-   "publish_at_utc": "2026-12-07T00:30:00Z",
-   "privacy": "private",
-   "kind": "short",
-   "seconds": 32,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 4
-  },
-  {
    "id": "024w9ovkJOY",
    "title": "Feeling Unloved? Morning Prayer for Today | Zephaniah 3:17 KJV",
    "published_utc": "2026-12-04T10:00:08Z",
@@ -108,18 +132,6 @@
    "categoryId": "22",
    "language": "en",
    "tag_count": 13
-  },
-  {
-   "id": "e8G3n6AJQMQ",
-   "title": "Night Prayer Before Sleep | Psalm 73:26 KJV",
-   "published_utc": "2026-12-04T00:30:39Z",
-   "publish_at_utc": null,
-   "privacy": "public",
-   "kind": "short",
-   "seconds": 33,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 14
   }
  ],
  "playlists": {

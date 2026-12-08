@@ -1,195 +1,203 @@
 {
  "geo": "US",
- "made_utc": "2026-12-08T06:57:36",
+ "made_utc": "2026-12-08T22:08:10",
  "items": [
   {
-   "query": "gta 6 playstation 5 neural rendering",
-   "traffic": "100+",
-   "pubDate": "Mon, 7 Dec 2026 22:40:00 -0800",
+   "query": "erling haaland",
+   "traffic": "1000+",
+   "pubDate": "Tue, 8 Dec 2026 13:50:00 -0800",
    "news": [
     {
-     "title": "PlayStation 6 will receive an analogue of NVIDIA DLSS 5 based on the Neural Arrays architecture.",
-     "source": "GameGPU"
+     "title": "\u2018Honestly\u2019\u2014Erling Haaland Reveals Reason Behind Viral Preseason Haircut",
+     "source": "Sports Illustrated"
     },
     {
-     "title": "AMD Plans to Bring FSR to More Radeon Generations, Neural Rendering in the Works",
-     "source": "TechPowerUp"
+     "title": "'What a time to be alive' - Haaland reveals all in 'best interview I've had'",
+     "source": "TNT Sports"
     },
     {
-     "title": "\u201cAnd we did it for love,\u201d says AMD\u2019s graphics chief on bringing FSR back to Radeon cards people already owned",
-     "source": "MIXED News"
+     "title": "Haaland Explains Haircut and Barcelona Plans",
+     "source": "cwibc.co.id"
     }
    ],
    "hook": false
   },
   {
-   "query": "lily collins",
-   "traffic": "200+",
-   "pubDate": "Mon, 7 Dec 2026 22:30:00 -0800",
-   "news": [
-    {
-     "title": "Gia Coppola to Direct Lily Collins as Audrey Hepburn in \u2018Breakfast at Tiffany\u2019s\u2019 Making-of Movie \u2018Golightly\u2019",
-     "source": "Variety"
-    },
-    {
-     "title": "Gia Coppola To Direct Lily Collins In \u2018Golightly\u2019 Film About Making Of \u2018Breakfast At Tiffany\u2019s\u2019",
-     "source": "Deadline"
-    },
-    {
-     "title": "Gia Coppola to Direct Lily Collins Film About 'Breakfast at Tiffany's'",
-     "source": "IndieWire"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "ron perlman",
-   "traffic": "100+",
-   "pubDate": "Mon, 7 Dec 2026 22:30:00 -0800",
-   "news": [
-    {
-     "title": "Ron Perlman Thinks Modern Male Lead Actors Are Too \"Ephemeral\": \"Now I'm Losing Parts to Timoth\u00e9e Chalamet\"",
-     "source": "Consequence of Sound"
-    },
-    {
-     "title": "Ron Perlman Says He's Losing Parts to Timoth\u00e9e Chalamet, Is Sick and Tired of Hollywood's Obsession with \"Ephemeral\" Men",
-     "source": "Barstool Sports"
-    },
-    {
-     "title": "'He Must Mean Effem': Ron Perlman's 'Ephemeral' Comment Divides Fans Behind Meaning As Hellboy Actor Said He Is Losing Roles To Timoth\u00e9e Chalamet",
-     "source": "Fashion Times UK"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "perijove",
+   "query": "new york",
    "traffic": "500+",
-   "pubDate": "Mon, 7 Dec 2026 22:20:00 -0800",
+   "pubDate": "Tue, 8 Dec 2026 13:50:00 -0800",
    "news": [
     {
-     "title": "The New PJ.2.1 \u2018Perijove\u2019 COVID Variant Is Spreading in 30 States. What Are the Symptoms?",
-     "source": "TODAY.com"
+     "title": "Opinion: New York City Should Collect Tax Debt, Not Generational Wealth",
+     "source": "City Limits"
     },
     {
-     "title": "New COVID variant? Mystery cold? Here's why you're sick right now",
-     "source": "Axios"
+     "title": "11 University Leaders Speak Before City Council on Campus Sexual Assault",
+     "source": "The New York Times"
     },
     {
-     "title": "What to know about PJ.2.1, the variant some media outlets call 'Canadian COVID'",
-     "source": "CBC"
+     "title": "Sexual Assaults Plague Our Campuses. New York City Is Holding Colleges to Account",
+     "source": "Rolling Stone"
     }
    ],
    "hook": false
   },
   {
-   "query": "bekir bozda\u011f",
+   "query": "meghan markle rome italy trip",
    "traffic": "200+",
-   "pubDate": "Mon, 7 Dec 2026 21:50:00 -0800",
+   "pubDate": "Tue, 8 Dec 2026 13:50:00 -0800",
    "news": [
     {
-     "title": "Son Dakika... Eski Adalet Bakan\u0131 Bekir Bozda\u011f hayat\u0131n\u0131 kaybetti",
-     "source": "Cumhuriyet"
-    },
-    {
-     "title": "Eski Adalet Bakan\u0131 Bekir Bozda\u011f hayat\u0131n\u0131 kaybetti",
-     "source": "DW.com"
-    },
-    {
-     "title": "K\u00fclt\u00fcr ve Turizm Bakan\u0131 Ersoy\u2019dan eski Bakan Bozda\u011f i\u00e7in ba\u015fsa\u011fl\u0131\u011f\u0131 mesaj\u0131",
-     "source": "Canl\u0131 Gaste"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "parenting",
-   "traffic": "200+",
-   "pubDate": "Mon, 7 Dec 2026 21:50:00 -0800",
-   "news": [
-    {
-     "title": "Teacher Blames This Parenting Trend For \u2018Ruining\u2019 Educators\u2019 Lives",
-     "source": "TODAY.com"
-    },
-    {
-     "title": "Teachers Challenge Gentle Parenting Over Classroom Behavior",
-     "source": "Demokratis.co.id"
-    },
-    {
-     "title": "Teachers Are Sharing Their Brutally Honest Thoughts On \"Gentle Parenting,\" And Yikes!",
-     "source": "BuzzFeed"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "rockstar games",
-   "traffic": "1000+",
-   "pubDate": "Mon, 7 Dec 2026 21:40:00 -0800",
-   "news": [
-    {
-     "title": "Rockstar Rejects Claims of Unlimited GTA 6 Development Budget",
-     "source": "Limapagi"
-    },
-    {
-     "title": "GTA 6 Boss Pushes Back on the Idea That Rockstar Had Unlimited Money",
-     "source": "GTA BOOM"
-    },
-    {
-     "title": "Rockstar Rejects Claims of Unlimited GTA 6 Budget",
-     "source": "Demokratis.co.id"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "miami vice",
-   "traffic": "200+",
-   "pubDate": "Mon, 7 Dec 2026 21:40:00 -0800",
-   "news": [
-    {
-     "title": "See cars from Saddam Hussein, last Shah of Iran in this vault",
-     "source": "Columbus Ledger-Enquirer"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "newjeans",
-   "traffic": "1000+",
-   "pubDate": "Mon, 7 Dec 2026 21:30:00 -0800",
-   "news": [
-    {
-     "title": "K-pop Girl Group NewJeans to Return As A Duo, Hybe Shares Updates on Remaining Members",
-     "source": "The Hollywood Reporter"
-    },
-    {
-     "title": "ADOR Releases Update On NewJeans\u2019 Future Plans",
-     "source": "Yahoo"
-    },
-    {
-     "title": "NewJeans shakeup: Haerin and Hyein to release new album in 2027, Minji to pursue acting, Hanni to go solo",
-     "source": "CNA"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "shameless",
-   "traffic": "200+",
-   "pubDate": "Mon, 7 Dec 2026 21:20:00 -0800",
-   "news": [
-    {
-     "title": "Shameless and The Fosters Star Elliot Fletcher Engaged: \u2018Forever Isn\u2019t Long Enough\u2019",
+     "title": "Meghan Markle Shops, Gets Private Museum Viewing During Girls\u2019 Day Out in Rome",
      "source": "People.com"
     },
     {
-     "title": "Elliot Fletcher Announces Engagement to Danielle Rae Wills",
-     "source": "cwibc.co.id"
+     "title": "All the Cool-Girl Outfits Duchess Meghan Wore During Her Girls\u2019 Trip to Rome",
+     "source": "Harper's BAZAAR"
     },
     {
-     "title": "\u2018Shameless' star Elliot Fletcher reveals major personal update",
-     "source": "Geo News"
+     "title": "Meghan Markle Steps Out in California Rich-Mom Look While Showing Off Larger-Than-Life Purchase",
+     "source": "Yahoo"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "efl championship",
+   "traffic": "200+",
+   "pubDate": "Tue, 8 Dec 2026 13:50:00 -0800",
+   "news": [
+    {
+     "title": "The no pros: The EFL managers without professional playing careers",
+     "source": "BBC"
+    },
+    {
+     "title": "Kim Hellberg leads EFL managers thriving without professional playing careers",
+     "source": "\u61c2\u7403\u5e1d"
+    },
+    {
+     "title": "Loanee reports: Serie A",
+     "source": "Yahoo Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "real madrid vs arsenal",
+   "traffic": "1000+",
+   "pubDate": "Tue, 8 Dec 2026 13:40:00 -0800",
+   "news": [
+    {
+     "title": "Jose Mourinho addresses Vinicius Junior status with Real Madrid: \"Not everything is under my control\"",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "Jos\u00e9 Mourinho doesn't rule out Vin\u00edcius J\u00fanior Real Madrid exit after Arsenal pursuit",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Real sweat on Mbappe for Arsenal trip in Champions League \u2013 all to know",
+     "source": "Al Jazeera"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "joe mixon",
+   "traffic": "500+",
+   "pubDate": "Tue, 8 Dec 2026 13:40:00 -0800",
+   "news": [
+    {
+     "title": "Seahawks host former Pro Bowl Texans, Bengals RB on free agent visit",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Joe Mixon Reportedly Works Out for Seahawks After Jadarian Price's Season-Ending Injury",
+     "source": "Bleacher Report"
+    },
+    {
+     "title": "Seahawks worked out Joe Mixon, again",
+     "source": "NBC Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "gme stock",
+   "traffic": "500+",
+   "pubDate": "Tue, 8 Dec 2026 13:40:00 -0800",
+   "news": [
+    {
+     "title": "GameStop (GME) Clears Legal Overhang, Is The Stock Fairly Valued?",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "GameStop Stock Ticks Higher Ahead of Q3 Earnings: What's Going On?",
+     "source": "Benzinga"
+    },
+    {
+     "title": "\u2018A Potential Inflection,\u2019 Says Top Analyst on GameStop Stock Ahead of Today\u2019s Earnings",
+     "source": "TipRanks"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "lululemon stock",
+   "traffic": "200+",
+   "pubDate": "Tue, 8 Dec 2026 13:40:00 -0800",
+   "news": [
+    {
+     "title": "Lululemon says it will exit footwear category, reports declining sales",
+     "source": "CNBC"
+    },
+    {
+     "title": "Lululemon stock falls on sales decline, downbeat guidance",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "Lululemon to Exit Footwear in New CEO\u2019s First Major Shift",
+     "source": "Bloomberg.com"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "tyrique stevenson",
+   "traffic": "2000+",
+   "pubDate": "Tue, 8 Dec 2026 13:30:00 -0800",
+   "news": [
+    {
+     "title": "Sources - Bears cutting former starting CB Tyrique Stevenson",
+     "source": "ESPN"
+    },
+    {
+     "title": "Chicago Bears to release CB Tyrique Stevenson",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Ben Johnson sounds off on Bears CB Tyrique Stevenson's benching",
+     "source": "Bears Wire"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "raphinha",
+   "traffic": "2000+",
+   "pubDate": "Tue, 8 Dec 2026 13:30:00 -0800",
+   "news": [
+    {
+     "title": "Rodri\u2019s Barcelona start and Man City legacy: \u2018He could dominate La Liga in his slippers\u2019 - The Athletic",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Is Rodri Barca's missing piece of Champions League jigsaw?",
+     "source": "BBC"
+    },
+    {
+     "title": "Erling Haaland 'unbelievable' but Raphinha the world's best No.9 - Barcelona boss",
+     "source": "ESPN"
     }
    ],
    "hook": false

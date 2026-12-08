@@ -1,6 +1,18 @@
 {
- "made_utc": "2026-12-08T07:54:28.207924Z",
+ "made_utc": "2026-12-08T21:35:13.703794Z",
  "videos": [
+  {
+   "id": "SyBjCjOq15U",
+   "title": "Dreading Work Today? Morning Prayer Before Work | Colossians 3:23 KJV",
+   "published_utc": "2026-12-08T10:00:00Z",
+   "publish_at_utc": null,
+   "privacy": "public",
+   "kind": "short",
+   "seconds": 30,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 4
+  },
   {
    "id": "ObcQ_mOjNAI",
    "title": "Feeling Weak Already? Morning Prayer for Strength | Nehemiah 8:10 KJV",
@@ -108,30 +120,6 @@
    "categoryId": "22",
    "language": "en",
    "tag_count": 18
-  },
-  {
-   "id": "SyBjCjOq15U",
-   "title": "Dreading Work Today? Morning Prayer Before Work | Colossians 3:23 KJV",
-   "published_utc": "2026-12-05T21:55:54Z",
-   "publish_at_utc": "2026-12-08T10:00:00Z",
-   "privacy": "private",
-   "kind": "short",
-   "seconds": 30,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 4
-  },
-  {
-   "id": "nKVIVNo0dtA",
-   "title": "Rough Night? Morning Prayer for Today | Psalm 30:5 KJV",
-   "published_utc": "2026-12-05T10:00:24Z",
-   "publish_at_utc": null,
-   "privacy": "public",
-   "kind": "short",
-   "seconds": 31,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 12
   }
  ],
  "playlists": {

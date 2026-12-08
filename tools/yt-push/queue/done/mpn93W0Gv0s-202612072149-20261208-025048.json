@@ -1,0 +1,35 @@
+{
+ "job": {
+  "video_id": "mpn93W0Gv0s",
+  "tags": [
+   "psalm 103:2-3",
+   "psalm 103 2 3",
+   "bless the lord o my soul and forget not all his benefits",
+   "who forgiveth all thine iniquities who healeth all thy diseases",
+   "night prayer before sleep",
+   "night prayer before sleep christian",
+   "night prayer today",
+   "thankful prayer before bed",
+   "bible verses for sleep",
+   "bedtime prayer",
+   "night prayer",
+   "kjv bible verses",
+   "kjv",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "mpn93W0Gv0s",
+   "mode": "apply",
+   "time_utc": "2026-12-08T02:50:19",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer Before Sleep | Psalm 103:2-3 KJV",
+   "rollback": "reports/yt-push/rollback/mpn93W0Gv0s-20261208-025019.json"
+  }
+ ]
+}

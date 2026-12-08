@@ -1,16 +1,30 @@
 {
- "8AYFQZW4jeY-202612070244.json": [
+ "cjup2QJN630-202612072149.json": [
   {
-   "video_id": "8AYFQZW4jeY",
+   "video_id": "cjup2QJN630",
    "mode": "apply",
-   "time_utc": "2026-12-07T02:44:31",
+   "time_utc": "2026-12-08T02:50:10",
    "changed": [
     "tags"
    ],
    "skipped": [],
    "errors": [],
-   "live_title": "Night Prayer Today | Psalm 94:19 KJV",
-   "rollback": "reports/yt-push/rollback/8AYFQZW4jeY-20261207-024431.json"
+   "live_title": "Can't Let Go of Yesterday? Morning Prayer | 2 Corinthians 5:17 KJV",
+   "rollback": "reports/yt-push/rollback/cjup2QJN630-20261208-025010.json"
+  }
+ ],
+ "mpn93W0Gv0s-202612072149.json": [
+  {
+   "video_id": "mpn93W0Gv0s",
+   "mode": "apply",
+   "time_utc": "2026-12-08T02:50:19",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer Before Sleep | Psalm 103:2-3 KJV",
+   "rollback": "reports/yt-push/rollback/mpn93W0Gv0s-20261208-025019.json"
   }
  ]
 }

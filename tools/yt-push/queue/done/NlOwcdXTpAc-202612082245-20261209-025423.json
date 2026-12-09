@@ -1,0 +1,23 @@
+{
+ "job": {
+  "video_id": "NlOwcdXTpAc",
+  "playlist_names": [
+   "Bible Verses for Sleep | KJV Scripture to Fall Asleep To"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "NlOwcdXTpAc",
+   "mode": "apply",
+   "time_utc": "2026-12-09T02:54:21",
+   "changed": [
+    "playlist PLHiUbYqrFBJs"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Psalm 23 Verse by Verse (KJV) | A Quiet Prayer for Comfort and Peace"
+  }
+ ]
+}

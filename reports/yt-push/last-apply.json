@@ -1,45 +1,17 @@
 {
- "GrRpuycCvDI-202612082200.json": [
-  {
-   "video_id": "GrRpuycCvDI",
-   "mode": "apply",
-   "time_utc": "2026-12-09T02:46:01",
-   "changed": [
-    "tags"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "Night Prayer Today | Psalm 107:29 KJV",
-   "rollback": "reports/yt-push/rollback/GrRpuycCvDI-20261209-024602.json"
-  }
- ],
- "NlOwcdXTpAc-202612082200.json": [
+ "NlOwcdXTpAc-202612082245.json": [
   {
    "video_id": "NlOwcdXTpAc",
    "mode": "apply",
-   "time_utc": "2026-12-09T02:46:11",
+   "time_utc": "2026-12-09T02:54:21",
    "changed": [
-    "tags",
-    "playlist PLfekl8f8NgP0"
+    "playlist PLHiUbYqrFBJs"
    ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "Psalm 23 Verse by Verse (KJV) | A Quiet Prayer for Comfort and Peace",
-   "rollback": "reports/yt-push/rollback/NlOwcdXTpAc-20261209-024611.json"
-  }
- ],
- "SyBjCjOq15U-202612082200.json": [
-  {
-   "video_id": "SyBjCjOq15U",
-   "mode": "apply",
-   "time_utc": "2026-12-09T02:46:21",
-   "changed": [
-    "tags"
+   "skipped": [
+    "metadata already matches"
    ],
-   "skipped": [],
    "errors": [],
-   "live_title": "Dreading Work Today? Morning Prayer Before Work | Colossians 3:23 KJV",
-   "rollback": "reports/yt-push/rollback/SyBjCjOq15U-20261209-024621.json"
+   "live_title": "Psalm 23 Verse by Verse (KJV) | A Quiet Prayer for Comfort and Peace"
   }
  ]
 }

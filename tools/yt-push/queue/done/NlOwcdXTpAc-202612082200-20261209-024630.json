@@ -1,0 +1,41 @@
+{
+ "job": {
+  "video_id": "NlOwcdXTpAc",
+  "tags": [
+   "psalm 23",
+   "psalm 23 kjv",
+   "psalm 23 kjv audio",
+   "psalm 23 verse by verse",
+   "psalm 23 prayer",
+   "psalm 23 prayer kjv",
+   "the lord is my shepherd",
+   "the lord is my shepherd psalm 23",
+   "the lord is my shepherd i shall not want",
+   "what does psalm 23 mean",
+   "how to pray psalm 23",
+   "psalm 23 king james version",
+   "prayer for comfort and peace",
+   "prayer for god's peace and comfort",
+   "kjv",
+   "blessed prayers"
+  ],
+  "playlist_names": [
+   "Prayers for Worry and Anxiety | KJV Verses for Peace"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "NlOwcdXTpAc",
+   "mode": "apply",
+   "time_utc": "2026-12-09T02:46:11",
+   "changed": [
+    "tags",
+    "playlist PLfekl8f8NgP0"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Psalm 23 Verse by Verse (KJV) | A Quiet Prayer for Comfort and Peace",
+   "rollback": "reports/yt-push/rollback/NlOwcdXTpAc-20261209-024611.json"
+  }
+ ]
+}

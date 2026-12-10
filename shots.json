@@ -30,6 +30,7 @@
   "desert_road4": "https://videos.pexels.com/video-files/8358326/8358326-hd_2048_1080_24fps.mp4",
   "desert_road5": "https://videos.pexels.com/video-files/11659178/11659178-hd_1920_1080_24fps.mp4",
   "desert_walkers": "https://videos.pexels.com/video-files/8470927/8470927-hd_1920_1080_30fps.mp4",
+  "door_lock_key": "https://videos.pexels.com/video-files/2070044/2070044-hd_1920_1080_25fps.mp4",
   "door_lock_woman": "https://videos.pexels.com/video-files/8293019/8293019-hd_1920_1080_30fps.mp4",
   "door_open_man": "https://videos.pexels.com/video-files/4101574/4101574-hd_1920_1080_25fps.mp4",
   "door_openclose": "https://videos.pexels.com/video-files/2108274/2108274-hd_1920_1080_25fps.mp4",
@@ -37,6 +38,7 @@
   "elder_hands_walk": "https://videos.pexels.com/video-files/5642693/5642693-hd_1920_1080_30fps.mp4",
   "fire2": "https://videos.pexels.com/video-files/5596913/5596913-hd_1920_1080_24fps.mp4",
   "fire4": "https://videos.pexels.com/video-files/11203341/11203341-hd_1920_1080_30fps.mp4",
+  "fired_pack": "https://videos.pexels.com/video-files/8135753/8135753-hd_1920_1080_25fps.mp4",
   "hosp_doors": "https://videos.pexels.com/video-files/3192916/3192916-hd_1920_1080_24fps.mp4",
   "hosp_hall1": "https://videos.pexels.com/video-files/5203510/5203510-hd_1920_1080_30fps.mp4",
   "hosp_wait1": "https://videos.pexels.com/video-files/6129927/6129927-hd_1920_1080_30fps.mp4",
@@ -45,13 +47,12 @@
   "hug_mother": "https://videos.pexels.com/video-files/6296661/6296661-hd_1920_1080_25fps.mp4",
   "lake_fog": "https://videos.pexels.com/video-files/6081600/6081600-hd_1920_1080_25fps.mp4",
   "man_leaves_woman": "https://videos.pexels.com/video-files/6654080/6654080-hd_1920_1080_25fps.mp4",
+  "man_paperwork": "https://videos.pexels.com/video-files/9464299/9464299-hd_2048_1080_30fps.mp4",
   "man_time": "https://videos.pexels.com/video-files/6944077/6944077-hd_2048_1080_25fps.mp4",
   "mancount": "https://videos.pexels.com/video-files/6700646/6700646-hd_1920_1080_25fps.mp4",
   "office_empty": "https://videos.pexels.com/video-files/8347237/8347237-hd_1920_1080_25fps.mp4",
-  "office_modern": "https://videos.pexels.com/video-files/5716999/5716999-hd_1920_1080_25fps.mp4",
   "patient_anx": "https://videos.pexels.com/video-files/6010764/6010764-hd_1920_1080_25fps.mp4",
   "phone_cry": "https://videos.pexels.com/video-files/6670431/6670431-hd_1920_1080_30fps.mp4",
-  "phonecalc": "https://videos.pexels.com/video-files/7735854/7735854-hd_1920_1080_25fps.mp4",
   "pray_man": "https://videos.pexels.com/video-files/8720440/8720440-hd_1920_1080_25fps.mp4",
   "rain_win1": "https://videos.pexels.com/video-files/5197762/5197762-hd_1920_1080_25fps.mp4",
   "rain_win2": "https://videos.pexels.com/video-files/6313013/6313013-hd_1920_1080_24fps.mp4",
@@ -81,6 +82,7 @@
   "walk_fog": "https://videos.pexels.com/video-files/11792115/11792115-hd_1920_1080_25fps.mp4",
   "walk_silh": "https://videos.pexels.com/video-files/4512217/4512217-hd_1920_1080_25fps.mp4",
   "waves1": "https://videos.pexels.com/video-files/856204/856204-hd_1920_1080_25fps.mp4",
+  "waves_crash": "https://videos.pexels.com/video-files/6193979/6193979-hd_1920_1080_30fps.mp4",
   "window_man1": "https://videos.pexels.com/video-files/7263300/7263300-hd_1920_1080_25fps.mp4",
   "window_man2": "https://videos.pexels.com/video-files/9902442/9902442-hd_2048_1080_25fps.mp4",
   "woman_hospbed": "https://videos.pexels.com/video-files/6130036/6130036-hd_1920_1080_30fps.mp4"
@@ -88,6 +90,7 @@
  "lines": [
   [
    "man_time@0.03",
+   "door_lock_key@0.3",
    "calc1@0.3",
    "hosp_doors@0.2",
    "rain_win1@0.3",
@@ -127,6 +130,7 @@
   ],
   [
    "rays1@0.1",
+   "waves_crash@0.3",
    "waves1@0.1",
    "desert_couple@0.1"
   ],
@@ -150,8 +154,8 @@
   ],
   [
    "calc2@0.1",
-   "phonecalc@0.3",
-   "man_time@0.25"
+   "man_paperwork@0.2",
+   "man_time@0.08"
   ],
   [
    "rays2@0.1",
@@ -174,7 +178,7 @@
   ],
   [
    "office_empty@0.1",
-   "office_modern@0.1",
+   "fired_pack@0.1",
    "window_man1@0.1"
   ],
   [
@@ -301,6 +305,7 @@
   ]
  ],
  "hook_cuts": [
+  2,
   3,
   5,
   8,

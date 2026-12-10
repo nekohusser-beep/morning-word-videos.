@@ -1,0 +1,46 @@
+name: broll-probe
+# Preview Pexels b-roll before using it: for each name|pexels_id line, guess the landscape HD file on the video CDN
+# (search pages block the runner), then save a 4-frame strip (5/35/65/95%) + size/duration to a temp branch.
+# Only small JPGs are committed; the clips themselves are fetched again at render time.
+on:
+  workflow_dispatch:
+    inputs:
+      branch: {description: "temp branch (delete after pulling)", required: true, type: string}
+      items: {description: "name|pexels_id, one per line", required: true, type: string}
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    env:
+      ITEMS: ${{ inputs.items }}
+      BRANCH: ${{ inputs.branch }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null
+      - shell: bash
+        run: |
+          git checkout --orphan "$BRANCH"; git rm -rf . >/dev/null 2>&1 || true; mkdir -p strips raw
+          while IFS='|' read -r name id <&3; do
+            [ -z "$id" ] && continue; got=""
+            for res in 1920_1080 2048_1080 1920_1012 1920_1018 1920_1088 2560_1440 3840_2160 4096_2160 1280_720 1366_720; do
+              for fps in 25 30 24 50 60; do
+                kind=hd; [[ $res == 2560_1440 || $res == 3840_2160 || $res == 4096_2160 ]] && kind=uhd
+                u="https://videos.pexels.com/video-files/$id/$id-${kind}_${res}_${fps}fps.mp4"
+                if curl -fsSL -A "Mozilla/5.0" -o "raw/$id.mp4" "$u"; then got=$u; break 2; fi
+              done
+            done
+            if [ -z "$got" ]; then echo "$name|$id|MISSING" | tee -a strips/log.txt; continue; fi
+            d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "raw/$id.mp4" </dev/null)
+            wh=$(ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=p=0:s=x "raw/$id.mp4" </dev/null)
+            for p in 05 35 65 95; do
+              t=$(python3 -c "print(round($d*0.$p,2))")
+              ffmpeg -nostdin -v error -y -ss "$t" -i "raw/$id.mp4" -frames:v 1 -vf scale=384:-2 "raw/f$p.jpg"
+            done
+            ffmpeg -nostdin -v error -y -i raw/f05.jpg -i raw/f35.jpg -i raw/f65.jpg -i raw/f95.jpg -filter_complex "[0][1][2][3]hstack=4,drawtext=text='$name $id':x=8:y=8:fontsize=20:fontcolor=yellow:box=1:boxcolor=black" "strips/$name.jpg" || cp raw/f35.jpg "strips/$name.jpg"
+            echo "$name|$id|$d|$wh|$got" | tee -a strips/log.txt
+            rm -f raw/*
+          done 3<<< "$ITEMS"
+          git config user.name github-actions; git config user.email actions@github.com
+          git add strips; git commit -qm "broll probe"; git push -qf origin "$BRANCH"

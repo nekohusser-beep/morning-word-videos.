@@ -1,0 +1,20 @@
+{
+ "job": {
+  "video_id": "Z8OuFTS-pTg",
+  "title": "They Told an 86-Year-Old to Curse Christ. He Chose the Fire."
+ },
+ "results": [
+  {
+   "video_id": "Z8OuFTS-pTg",
+   "mode": "apply",
+   "time_utc": "2026-12-10T10:57:34",
+   "changed": [
+    "title"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Who Was Polycarp? The 86-Year-Old Who Chose the Fire",
+   "rollback": "reports/yt-push/rollback/Z8OuFTS-pTg-20261210-105734.json"
+  }
+ ]
+}

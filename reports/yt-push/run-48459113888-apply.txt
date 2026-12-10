@@ -1,0 +1,17 @@
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+
+-TxwUrxC8Ls | Afraid of Something Today? Morning Prayer for Fear | Psalm 27:1 KJV
+  tags: (4, 14)
+  APPLIED + verified: tags
+
+AbbVFYgE_ug | Night Prayer Before Sleep | Psalm 116:7 KJV
+  tags: (4, 14)
+  APPLIED + verified: tags
+
+NlOwcdXTpAc | Psalm 23 Verse by Verse (KJV) | A Quiet Prayer for Comfort and Peace
+  categoryId: ('27', '22')
+  APPLIED + verified: categoryId
+
+OwnbgDaCnaE | The LORD Is My Shepherd | Psalm 23:1 KJV #Shorts
+  tags: (0, 13)
+  APPLIED + verified: tags

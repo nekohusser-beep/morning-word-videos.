@@ -1,17 +1,58 @@
 {
- "NlOwcdXTpAc-202612082245.json": [
+ "-TxwUrxC8Ls-202612092150.json": [
+  {
+   "video_id": "-TxwUrxC8Ls",
+   "mode": "apply",
+   "time_utc": "2026-12-10T02:46:05",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Afraid of Something Today? Morning Prayer for Fear | Psalm 27:1 KJV",
+   "rollback": "reports/yt-push/rollback/-TxwUrxC8Ls-20261210-024606.json"
+  }
+ ],
+ "AbbVFYgE_ug-202612092150.json": [
+  {
+   "video_id": "AbbVFYgE_ug",
+   "mode": "apply",
+   "time_utc": "2026-12-10T02:46:15",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer Before Sleep | Psalm 116:7 KJV",
+   "rollback": "reports/yt-push/rollback/AbbVFYgE_ug-20261210-024615.json"
+  }
+ ],
+ "NlOwcdXTpAc-202612092150.json": [
   {
    "video_id": "NlOwcdXTpAc",
    "mode": "apply",
-   "time_utc": "2026-12-09T02:54:21",
+   "time_utc": "2026-12-10T02:46:24",
    "changed": [
-    "playlist PLHiUbYqrFBJs"
+    "categoryId"
    ],
-   "skipped": [
-    "metadata already matches"
-   ],
+   "skipped": [],
    "errors": [],
-   "live_title": "Psalm 23 Verse by Verse (KJV) | A Quiet Prayer for Comfort and Peace"
+   "live_title": "Psalm 23 Verse by Verse (KJV) | A Quiet Prayer for Comfort and Peace",
+   "rollback": "reports/yt-push/rollback/NlOwcdXTpAc-20261210-024624.json"
+  }
+ ],
+ "OwnbgDaCnaE-202612092150.json": [
+  {
+   "video_id": "OwnbgDaCnaE",
+   "mode": "apply",
+   "time_utc": "2026-12-10T02:46:33",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "The LORD Is My Shepherd | Psalm 23:1 KJV #Shorts",
+   "rollback": "reports/yt-push/rollback/OwnbgDaCnaE-20261210-024634.json"
   }
  ]
 }

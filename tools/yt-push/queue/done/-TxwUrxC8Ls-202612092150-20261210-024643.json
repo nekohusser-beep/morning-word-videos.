@@ -1,0 +1,35 @@
+{
+ "job": {
+  "video_id": "-TxwUrxC8Ls",
+  "tags": [
+   "psalm 27:1",
+   "psalm 27 1",
+   "the lord is my light and my salvation",
+   "whom shall i fear",
+   "psalm 27 kjv",
+   "morning prayer for fear",
+   "morning prayer for anxiety and fear",
+   "prayer when you are afraid",
+   "prayer when you are scared",
+   "morning prayer",
+   "bible verse of the day",
+   "kjv bible verses",
+   "kjv",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "-TxwUrxC8Ls",
+   "mode": "apply",
+   "time_utc": "2026-12-10T02:46:05",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Afraid of Something Today? Morning Prayer for Fear | Psalm 27:1 KJV",
+   "rollback": "reports/yt-push/rollback/-TxwUrxC8Ls-20261210-024606.json"
+  }
+ ]
+}

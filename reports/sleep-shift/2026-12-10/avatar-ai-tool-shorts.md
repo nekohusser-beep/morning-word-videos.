@@ -13,7 +13,7 @@ Neko's idea (Dec 10): his AI clone sits at a desk and talks; the little laptop o
 
 ---
 
-## 1. Episode bank (22 tools)
+## 1. Episode bank (24 tools)
 
 All free or free-tier, alive, and good on a laptop screen. "Source" = where Neko's links or our logs found it. Stars = GitHub page, date read.
 
@@ -41,10 +41,12 @@ All free or free-tier, alive, and good on a laptop screen. "Source" = where Neko
 | 20 | **DiceBear** | Free avatar generator library (cartoon faces from any name) | Code With Antonio qhofEdGw6IY (Nov 11) | https://www.dicebear.com | Free, open source | Type a name, a new avatar draws instantly; flip through styles |
 | 21 | **OpenFilm** | Free video maker with about 6,600 public-domain music tracks and sound effects | Ben Kimball AI channel (Nov 28) | (link in kingdom-brain TOOLS-TRIED Nov 28) | Free | Scroll the free music library, drop a track under a clip |
 | 22 | **Open-Tube-SEO** | Free Chrome extension for YouTube keyword/SEO checks | Our SEO stack (T11, Oct 29) | https://github.com/BizMapper/Open-Tube-SEO | Free, MIT | Open any YouTube video; tags and scores show in a side panel |
+| 23 | **ContentSkills** (Blotato) | Free skill pack that turns Claude Code or Codex into a video editor: raw clip in, storyboard to approve, finished vertical reel out | Sabrina Ramonov Threads post (Neko's link, Dec 10 8:40 AM) | https://github.com/blotato/contentskills | Free, MIT; editing needs no account. 115 commits, last push Dec 8 (GitHub page read Dec 10; stars not read). Posting through Blotato is paid: leave that part out | Per its README (not seen running by us yet: our cloud install stopped at the voice file): type "make a video", a storyboard page opens with a live preview, press Approve, the finished reel plays. Before/after of one raw take |
+| 24 | **Jellykit** | 549 free tools that run inside the browser tab: photo, PDF, video trim/crop, QR codes, invoices. Nothing uploads | simplydigital.gr Threads video (Neko's link, Dec 10 8:40 AM) | https://jellykit.site | Free, no sign-up, no install; paid for by sponsors. 549 tools and launch date Oct 31 2026 read on the site Dec 10 | Drop any file on the page and it picks the tool; Image Compressor shows the size falling with a live preview; scroll the 549-tool list |
 
-Skipped on purpose: yt-dlp (downloading other people's videos is a bad look on camera), paid-Skool kits (Julian Goldie AgentOS), Decodo (sponsored, paid), Higgsfield clones (paid API), OpenArt Director Mode (credit-heavy).
+Skipped on purpose: the "uncensored AI models" directory from the same simplydigital.gr video (models with the refusals stripped out are off-brand for a faith-run business; same skip as Nov 17), yt-dlp (downloading other people's videos is a bad look on camera), paid-Skool kits (Julian Goldie AgentOS), Decodo (sponsored, paid), Higgsfield clones (paid API), OpenArt Director Mode (credit-heavy).
 
-**Running order after the first 5:** OpenShorts, Langflow, Dify, rembg, Craft Anything, ComfyUI, Wan 2.2, ACE-Step, Kokoro, LTX-2.3. Strongest on screen = anything with a before/after (rembg, OpenShorts, Craft Anything).
+**Running order after the first 5:** OpenShorts, Langflow, Dify, rembg, Craft Anything, ComfyUI, Wan 2.2, ACE-Step, Kokoro, LTX-2.3. Strongest on screen = anything with a before/after (rembg, OpenShorts, Craft Anything). Added Dec 10 9:05 AM ET from Neko's 8:40 AM links: Jellykit (drop-a-file moment, easy to film today) and ContentSkills (before/after; film it only after we have it running ourselves).
 
 ---
 

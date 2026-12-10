@@ -1,0 +1,206 @@
+{
+ "geo": "US",
+ "made_utc": "2026-12-10T09:04:02",
+ "items": [
+  {
+   "query": "weather today",
+   "traffic": "500+",
+   "pubDate": "Thu, 10 Dec 2026 00:50:00 -0800",
+   "news": [
+    {
+     "title": "Cloudy weather today with a chance of rain",
+     "source": "www.dukagjini.com"
+    },
+    {
+     "title": "Birmingham weather forecast: Light showers and cool temperatures expected today, December 10, 2026",
+     "source": "The Times of India"
+    },
+    {
+     "title": "Birmingham weather forecast: Overcast, chilly temperatures of 10\u00b0C expected throughout the week",
+     "source": "The Times of India"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "cricbuzz",
+   "traffic": "100+",
+   "pubDate": "Thu, 10 Dec 2026 00:50:00 -0800",
+   "news": [
+    {
+     "title": "The BBL comes to Chennai, where Australian cricket has found itself before",
+     "source": "Cricbuzz"
+    },
+    {
+     "title": "BBL FAQs: the move to Chennai, availability of Australia stars, and more",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "Perth pacer Richardson ready to put on a show in Big Bash League's India debut",
+     "source": "Reuters"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "jonbenet ramsey",
+   "traffic": "200+",
+   "pubDate": "Thu, 10 Dec 2026 00:40:00 -0800",
+   "news": [
+    {
+     "title": "All the evidence in the JonBen\u00e9t Ramsey case \u2014 and what it reveals \u2014 as Netflix revisits her story",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Why Can\u2019t We Let JonBen\u00e9t Ramsey Rest in Peace? This Well-Intentioned Drama Can\u2019t Find a Reason",
+     "source": "Time Magazine"
+    },
+    {
+     "title": "Where Is Burke Ramsey Now? JonBen\u00e9t Ramsey\u2019s Brother Speaks Out Ahead of a New Netflix Series",
+     "source": "Biography: Historical and Celebrity Profiles"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "costco stock",
+   "traffic": "200+",
+   "pubDate": "Thu, 10 Dec 2026 00:40:00 -0800",
+   "news": [
+    {
+     "title": "Dear Costco Stock Fans, Mark Your Calendars for December 10",
+     "source": "Barchart.com"
+    },
+    {
+     "title": "Want to Buy Costco (COST) Stock? Maybe Wait Until January",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "Costco Wholesale Could Swing $14.8 Billion After Earnings",
+     "source": "Benzinga"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "smh stock",
+   "traffic": "100+",
+   "pubDate": "Thu, 10 Dec 2026 00:40:00 -0800",
+   "news": [
+    {
+     "title": "Semiconductor Stocks in Focus: Keep an Eye on How Far This ETF Could Drop",
+     "source": "Barron's"
+    },
+    {
+     "title": "These 3 AI ETFs Are on Sale with Up to 37% off Their Highs. Time to Load Up?",
+     "source": "TipRanks"
+    },
+    {
+     "title": "Prediction: Here's What a $5,000 Stake in the Semiconductor ETF Could Grow Into by 2030",
+     "source": "The Motley Fool"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "radio",
+   "traffic": "100+",
+   "pubDate": "Thu, 10 Dec 2026 00:40:00 -0800",
+   "news": [
+    {
+     "title": "End of an era: ESPN 97.5 Houston sold after nearly 20 years",
+     "source": "KHOU"
+    },
+    {
+     "title": "Houston's ESPN 97.5 sports talk radio station sold and will shut down sports format",
+     "source": "Houston Chronicle"
+    },
+    {
+     "title": "ESPN 97.5 Houston Announces Upcoming Sale & Flip",
+     "source": "RadioInsight"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "cricinfo",
+   "traffic": "500+",
+   "pubDate": "Thu, 10 Dec 2026 00:30:00 -0800",
+   "news": [
+    {
+     "title": "Ball by Ball Commentary & Live Score - AUS vs NZ, 1st Test",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "Australia v New Zealand: first men\u2019s cricket Test, day two \u2013 live",
+     "source": "The Guardian"
+    },
+    {
+     "title": "LIVE BLOG: Kiwi dig in after Rocchiccioli denied first wicket",
+     "source": "cricket.com.au"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "india",
+   "traffic": "100+",
+   "pubDate": "Thu, 10 Dec 2026 00:30:00 -0800",
+   "news": [
+    {
+     "title": "Inside India newsletter: Modi is turning Trump\u2019s trade war into trade deals for India",
+     "source": "CNBC"
+    },
+    {
+     "title": "Carney says he will not attend Toronto rally with Modi",
+     "source": "Reuters"
+    },
+    {
+     "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
+     "source": "Al Jazeera"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "mackenzie scott",
+   "traffic": "100+",
+   "pubDate": "Thu, 10 Dec 2026 00:20:00 -0800",
+   "news": [
+    {
+     "title": "Billionaire MacKenzie Scott donates $39 million to Addison-based nonprofit",
+     "source": "The Business Journals"
+    },
+    {
+     "title": "MacKenzie Scott Gives $39M to Native American Education",
+     "source": "Native News Online"
+    },
+    {
+     "title": "MacKenzie Scott gives $39 million to Addison Native American nonprofit",
+     "source": "Dallas News"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "jimmy kimmel",
+   "traffic": "200+",
+   "pubDate": "Thu, 10 Dec 2026 00:20:00 -0800",
+   "news": [
+    {
+     "title": "Kimmel says he almost retired but stayed because he \u2018loves\u2019 poking fun of Trump",
+     "source": "The Hill"
+    },
+    {
+     "title": "Jimmy Kimmel Says He Wanted to Retire Seven Years Ago, But Trump Spurred Him to Stay",
+     "source": "Rolling Stone"
+    },
+    {
+     "title": "Jimmy Kimmel, ABC Still in Contract Limbo a Year After His Last Renewal",
+     "source": "LateNighter"
+    }
+   ],
+   "hook": false
+  }
+ ]
+}

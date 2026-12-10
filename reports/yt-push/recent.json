@@ -1,6 +1,30 @@
 {
- "made_utc": "2026-12-09T07:12:09.198673Z",
+ "made_utc": "2026-12-10T00:25:07.608624Z",
  "videos": [
+  {
+   "id": "-TxwUrxC8Ls",
+   "title": "Afraid of Something Today? Morning Prayer for Fear | Psalm 27:1 KJV",
+   "published_utc": "2026-12-09T10:00:11Z",
+   "publish_at_utc": null,
+   "privacy": "public",
+   "kind": "short",
+   "seconds": 32,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 4
+  },
+  {
+   "id": "q-dVOlILIoM",
+   "title": "What If Your Marketing Team Was 3 AI Agents? #shorts",
+   "published_utc": "2026-12-09T07:38:16Z",
+   "publish_at_utc": null,
+   "privacy": "public",
+   "kind": "short",
+   "seconds": 31,
+   "categoryId": "27",
+   "language": "en",
+   "tag_count": 0
+  },
   {
    "id": "DtHg_rwFutA",
    "title": "What If Your Marketing Team Was 3 AI Agents? #shorts",
@@ -144,30 +168,6 @@
    "categoryId": "22",
    "language": "en",
    "tag_count": 15
-  },
-  {
-   "id": "-TxwUrxC8Ls",
-   "title": "Afraid of Something Today? Morning Prayer for Fear | Psalm 27:1 KJV",
-   "published_utc": "2026-12-06T21:55:55Z",
-   "publish_at_utc": "2026-12-09T10:00:00Z",
-   "privacy": "private",
-   "kind": "short",
-   "seconds": 32,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 4
-  },
-  {
-   "id": "L9GJbPinmSQ",
-   "title": "Afraid You'll Say the Wrong Thing? Morning Prayer | Psalm 19:14 KJV",
-   "published_utc": "2026-12-06T10:00:39Z",
-   "publish_at_utc": null,
-   "privacy": "public",
-   "kind": "short",
-   "seconds": 33,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 12
   }
  ],
  "playlists": {

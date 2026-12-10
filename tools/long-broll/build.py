@@ -200,13 +200,20 @@ open(f"{D}/concat.txt", "w").write("".join(f"file '{os.path.abspath(p)}'\n" for 
 sh(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", f"{D}/concat.txt", "-c", "copy", f"{D}/bg.mp4"])
 
 # ---------- 4. final: text + voice, loudness ----------
-m = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-i", VOICE, "-af", "loudnorm=I=-14:TP=-1.5:LRA=11:print_format=json", "-f", "null", "-"],
-                   capture_output=True, text=True).stderr
-j = json.loads(m[m.rindex("{"):m.rindex("}") + 1])
-ln = (f"loudnorm=I=-14:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}"
-      f":measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true")
-sh(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", f"{D}/bg.mp4", "-i", VOICE,
-    "-filter_complex", f"[0:v]ass={D}/text.ass:fontsdir={os.path.dirname(os.path.abspath(__file__))}/fonts,format=yuv420p[v];[1:a]aresample=48000,{ln},aresample=48000,alimiter=limit=0.85:level=false[a]",
-    "-map", "[v]", "-map", "[a]", "-c:v", "libx264", "-preset", "medium", "-crf", "19", "-profile:v", "high", "-pix_fmt", "yuv420p",
-    "-c:a", "aac", "-b:a", "192k", "-ar", "48000", "-t", f"{TOTAL:.3f}", "-movflags", "+faststart", f"{D}/final.mp4"])
+def meas(p):
+    e = subprocess.run(["ffmpeg", "-nostdin", "-hide_banner", "-i", p, "-af", "ebur128=peak=true", "-f", "null", "-"], capture_output=True, text=True).stderr
+    e = e[e.rindex("Summary:"):]
+    return float(re.search(r"I:\s+(-?[\d.]+) LUFS", e).group(1)), float(re.search(r"Peak:\s+(-?[\d.]+) dBFS", e).group(1))
+I0, _ = meas(VOICE); g = -14.0 - I0; AUD = f"{D}/voice_master.wav"
+for it in range(4):  # gain + true-peak-safe limiter, re-measured until -14 LUFS integrated
+    sh(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", VOICE, "-af",
+        f"aresample=48000,volume={g:.2f}dB,alimiter=limit=0.82:attack=4:release=60:level=false,aresample=48000",
+        "-ac", "2", "-c:a", "pcm_s24le", AUD])
+    I, TP = meas(AUD); print(f"loudness pass {it}: gain {g:.2f} -> I {I} TP {TP}", flush=True)
+    if abs(I + 14.0) <= 0.15 and TP <= -1.0: break
+    g += (-14.0 - I)
+sh(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", f"{D}/bg.mp4", "-i", AUD,
+    "-filter_complex", f"[0:v]ass={D}/text.ass:fontsdir={os.path.dirname(os.path.abspath(__file__))}/fonts,format=yuv420p[v]",
+    "-map", "[v]", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "6M", "-bufsize", "12M", "-profile:v", "high", "-pix_fmt", "yuv420p",
+    "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-t", f"{TOTAL:.3f}", "-movflags", "+faststart", f"{D}/final.mp4"])
 print("done", len(shots), "shots")

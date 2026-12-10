@@ -1,11 +1,11 @@
 name: long-broll
 # Long prayer video with matched Pexels b-roll (16:9): Kokoro voice + timeline from tools/long-broll/tts.py are inputs
-# in draft release `work` (voice.wav, timeline.json, shots.json). Builds, checks (Whisper vs script, contact sheet,
+# on temp branch `work` (voice.wav, timeline.json, shots.json). Builds, checks (Whisper vs script, contact sheet,
 # loudness) and puts final + preview + srt + QA in draft release `out` (draft = not public). Nothing is committed.
 on:
   workflow_dispatch:
     inputs:
-      work: {description: "draft release holding voice.wav, timeline.json, shots.json", required: true}
+      work: {description: "temp branch holding voice.wav, timeline.json, shots.json at its root", required: true}
       out: {description: "draft release for outputs", required: true}
       name: {description: "output file stem", required: true, default: "video"}
 permissions:
@@ -29,7 +29,10 @@ jobs:
           cp /usr/share/fonts/truetype/dejavu/DejaVuSerif*.ttf w/fonts/ || true
           ls w/fonts
       - name: inputs
-        run: gh release download "${{ inputs.work }}" -R "$R" -D w -p voice.wav -p timeline.json -p shots.json
+        run: |
+          git fetch -q --depth 1 origin "${{ inputs.work }}"
+          for f in voice.wav timeline.json shots.json; do git show "FETCH_HEAD:$f" > "w/$f"; done
+          ls -la w
       - name: build
         run: python3 tools/long-broll/build.py w
       - name: qa

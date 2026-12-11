@@ -1,0 +1,206 @@
+{
+ "geo": "US",
+ "made_utc": "2026-12-11T10:40:09",
+ "items": [
+  {
+   "query": "stock market today",
+   "traffic": "20000+",
+   "pubDate": "Fri, 11 Dec 2026 02:20:00 -0800",
+   "news": [
+    {
+     "title": "How the Fed just crushed the stock market",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "Stocks tumble as investors shift away from AI",
+     "source": "NPR"
+    },
+    {
+     "title": "Jim Cramer explains what drove Thursday\u2019s sell-off \u2014 and why he sees a buying opportunity",
+     "source": "CNBC"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "beach hazards statement",
+   "traffic": "200+",
+   "pubDate": "Fri, 11 Dec 2026 02:20:00 -0800",
+   "news": [
+    {
+     "title": "SF releases map showing areas prone to flooding amid record king tides",
+     "source": "ABC7 Bay Area"
+    },
+    {
+     "title": "San Francisco Weather Forecast For Thursday, December 10",
+     "source": "Hoodline"
+    },
+    {
+     "title": "Coastal flood advisory previously issued for San Francisco Bay Shoreline will expire at 2 p.m.",
+     "source": "Sacramento Bee"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "new york yankees",
+   "traffic": "100+",
+   "pubDate": "Fri, 11 Dec 2026 02:20:00 -0800",
+   "news": [
+    {
+     "title": "Rockies take RHP Messinger, 3 others in Minors phase of Rule 5 Draft",
+     "source": "MLB.com"
+    },
+    {
+     "title": "Yankees Expected to Lose Standout Pitcher With 3.34 ERA",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Purple Row After Dark: Wednesday, December 9, 2026, discussion thread",
+     "source": "Purple Row"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "walmart stock",
+   "traffic": "100+",
+   "pubDate": "Fri, 11 Dec 2026 02:20:00 -0800",
+   "news": [
+    {
+     "title": "Revisiting Former Stock Picks Walmart, Armstrong World Industries, and Atlanta Braves Holdings",
+     "source": "Barron's"
+    },
+    {
+     "title": "Walmart's In-Store Sales Fell Again. So How Did Its Stores Power a 17% Jump in Online Sales?",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "How Did Walmart (NASDAQ:WMT) Grow Revenue and eCommerce Last Quarter?",
+     "source": "Kalkine Media"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "clima para amanh\u00e3",
+   "traffic": "100+",
+   "pubDate": "Fri, 11 Dec 2026 02:20:00 -0800",
+   "news": [
+    {
+     "title": "Previs\u00e3o do tempo em Fortaleza: chuvisco leve e m\u00e1x de 31\u00b0C com 100% de chuva",
+     "source": "www.bra1.com.br"
+    },
+    {
+     "title": "Funceme: Jaguaribe, Tau\u00e1, Crate\u00fas e Iguatu registram temperaturas acima de 40 graus",
+     "source": "Blog do Wilrismar"
+    },
+    {
+     "title": "Clima para amanh\u00e3 em Fortaleza: chuva leve ao longo do dia e m\u00e1xima de 30\u00b0C",
+     "source": "Portal do Holanda"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "breckin meyer",
+   "traffic": "500+",
+   "pubDate": "Fri, 11 Dec 2026 02:10:00 -0800",
+   "news": [
+    {
+     "title": "Bob Saget\u2019s Widow Kelly Rizzo Opens Up About What Kept Her from Visiting His Grave",
+     "source": "People.com"
+    },
+    {
+     "title": "Bob Saget\u2019s widow opens up about visiting grave with new boyfriend: \u2018Never said this publicly before\u2019",
+     "source": "NJ.com"
+    },
+    {
+     "title": "Meet Breckin Meyer, Kelly Rizzo's Boyfriend Who Joined Her To Late Husband Bob Saget's Grave",
+     "source": "BollywoodShaadis"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "dell stock",
+   "traffic": "100+",
+   "pubDate": "Fri, 11 Dec 2026 02:00:00 -0800",
+   "news": [
+    {
+     "title": "3 Reasons This AI Giant Could Surprise Wall Street in 2027",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "Dell Has a $132 Billion AI Backlog and Trades at 10 Times Forward Earnings. Buy the Dip?",
+     "source": "24/7 Wall St."
+    },
+    {
+     "title": "Airbnb Inc. Cl A stock rises Wednesday, outperforms market",
+     "source": "MarketWatch"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "weather philadelphia",
+   "traffic": "200+",
+   "pubDate": "Fri, 11 Dec 2026 01:50:00 -0800",
+   "news": [
+    {
+     "title": "Sunshine will fade as storms move in late Thursday",
+     "source": "NBC10 Philadelphia"
+    },
+    {
+     "title": "Near record long wait for first freeze in New York, Philly and DC",
+     "source": "The Weather Channel"
+    },
+    {
+     "title": "Philly may see record-high temperatures in the coming days",
+     "source": "Inquirer.com"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "india",
+   "traffic": "100+",
+   "pubDate": "Fri, 11 Dec 2026 01:50:00 -0800",
+   "news": [
+    {
+     "title": "India news: Modi kicks off 4-nation tour with trip to Czech Republic",
+     "source": "DW.com"
+    },
+    {
+     "title": "Inside India newsletter: Modi is turning Trump\u2019s trade war into trade deals for India",
+     "source": "CNBC"
+    },
+    {
+     "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
+     "source": "Al Jazeera"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "jelly roll",
+   "traffic": "100+",
+   "pubDate": "Fri, 11 Dec 2026 01:40:00 -0800",
+   "news": [
+    {
+     "title": "Jelly Roll Is \u2018Absolutely Disgusted\u2019 With Himself and Asks for Fans\u2019 Support",
+     "source": "Billboard"
+    },
+    {
+     "title": "Jelly Roll Weight Loss Update: Watch Singer Share Setback",
+     "source": "97.3 The Eagle"
+    },
+    {
+     "title": "Happy Birthday, Jelly Roll! See the Singer\u2019s Sweetest Photos with His 2 Kids Over the Years",
+     "source": "People.com"
+    }
+   ],
+   "hook": false
+  }
+ ]
+}

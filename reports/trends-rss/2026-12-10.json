@@ -1,203 +1,199 @@
 {
  "geo": "US",
- "made_utc": "2026-12-10T09:04:02",
+ "made_utc": "2026-12-11T03:54:57",
  "items": [
   {
-   "query": "weather today",
+   "query": "netherrealm studios",
+   "traffic": "1000+",
+   "pubDate": "Thu, 10 Dec 2026 19:40:00 -0800",
+   "news": [
+    {
+     "title": "EXCLUSIVE: Injustice 3 Story Synopsis Reveals First Game Details",
+     "source": "Insider Gaming"
+    },
+    {
+     "title": "Injustice 3 Leak Points to Big Fighting Game Reveal at The Game Awards",
+     "source": "Polygon.com"
+    },
+    {
+     "title": "Mortal Kombat Dev NetherRealm's Next Game Leaked Ahead of The Game Awards",
+     "source": "Push Square"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "will reichard",
    "traffic": "500+",
-   "pubDate": "Thu, 10 Dec 2026 00:50:00 -0800",
+   "pubDate": "Thu, 10 Dec 2026 19:40:00 -0800",
    "news": [
     {
-     "title": "Cloudy weather today with a chance of rain",
-     "source": "www.dukagjini.com"
+     "title": "Will Reichard\u2019s recent struggles shouldn\u2019t send Vikings fans into a panic",
+     "source": "The Viking Age"
     },
     {
-     "title": "Birmingham weather forecast: Light showers and cool temperatures expected today, December 10, 2026",
-     "source": "The Times of India"
+     "title": "Will Reichard Week 13 Outlook for Fantasy Football (2026)",
+     "source": "RotoBaller"
     },
     {
-     "title": "Birmingham weather forecast: Overcast, chilly temperatures of 10\u00b0C expected throughout the week",
-     "source": "The Times of India"
+     "title": "Will Reichard Has Been Nearly Automatic For The Minnesota Vikings",
+     "source": "ESPN Sioux Falls"
     }
    ],
    "hook": false
   },
   {
-   "query": "cricbuzz",
-   "traffic": "100+",
-   "pubDate": "Thu, 10 Dec 2026 00:50:00 -0800",
+   "query": "eli raridon",
+   "traffic": "1000+",
+   "pubDate": "Thu, 10 Dec 2026 19:40:00 -0800",
    "news": [
     {
-     "title": "The BBL comes to Chennai, where Australian cricket has found itself before",
-     "source": "Cricbuzz"
+     "title": "Irish in the NFL Week 13: Eli Raridon and the Patriots Sweep the Bills on Sunday",
+     "source": "247Sports"
     },
     {
-     "title": "BBL FAQs: the move to Chennai, availability of Australia stars, and more",
-     "source": "Cricinfo"
+     "title": "'Matchup problem': Rob Gronkowski and Julian Edelman weigh in on Patriots rookie Eli Raridon",
+     "source": "Boston.com"
     },
     {
-     "title": "Perth pacer Richardson ready to put on a show in Big Bash League's India debut",
-     "source": "Reuters"
+     "title": "Tommy DeVito lobs a pass to Eli Raridon for an early Patriots TD",
+     "source": "ESPN"
     }
    ],
    "hook": false
   },
   {
-   "query": "jonbenet ramsey",
-   "traffic": "200+",
-   "pubDate": "Thu, 10 Dec 2026 00:40:00 -0800",
+   "query": "ark dragontopia",
+   "traffic": "500+",
+   "pubDate": "Thu, 10 Dec 2026 19:40:00 -0800",
    "news": [
     {
-     "title": "All the evidence in the JonBen\u00e9t Ramsey case \u2014 and what it reveals \u2014 as Netflix revisits her story",
+     "title": "ARK: Dragontopia launches December 10 with 12 dragons and customizable airships",
+     "source": "Inven Global"
+    },
+    {
+     "title": "Studio Wildcard Unveils Full Content Breakdown for ARK: Dragontopia Ahead of December 10 Launch",
+     "source": "BioGamer Girl"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "mn timberwolves",
+   "traffic": "1000+",
+   "pubDate": "Thu, 10 Dec 2026 19:40:00 -0800",
+   "news": [
+    {
+     "title": "Timberwolves stun Clippers again, this time without Jaden McDaniels, LaMelo Ball or Anthony Edwards",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Timberwolves 105-104 Clippers (Dec 6, 2026) Game Recap",
+     "source": "ESPN"
+    },
+    {
+     "title": "Shorthanded Wolves again come up clutch in final seconds to hand Clippers a loss",
+     "source": "Star Tribune"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "avengers doomsday cast",
+   "traffic": "5000+",
+   "pubDate": "Thu, 10 Dec 2026 19:40:00 -0800",
+   "news": [
+    {
+     "title": "\u2018Avengers: Doomsday\u2019 Adds Iman Vellani as Ms. Marvel, Assembling Young Avengers Team",
+     "source": "IMDb"
+    },
+    {
+     "title": "Avengers: Doomsday\u2019s Big Casting Spoiler Was Ruined by Andy Serkis Nearly a Year Ago",
      "source": "Yahoo"
     },
     {
-     "title": "Why Can\u2019t We Let JonBen\u00e9t Ramsey Rest in Peace? This Well-Intentioned Drama Can\u2019t Find a Reason",
-     "source": "Time Magazine"
-    },
-    {
-     "title": "Where Is Burke Ramsey Now? JonBen\u00e9t Ramsey\u2019s Brother Speaks Out Ahead of a New Netflix Series",
-     "source": "Biography: Historical and Celebrity Profiles"
+     "title": "'Doomsday' Officially Confirms the Return of Another Young Avenger Just 8 Days Before Release",
+     "source": "MovieWeb"
     }
    ],
    "hook": false
   },
   {
-   "query": "costco stock",
-   "traffic": "200+",
-   "pubDate": "Thu, 10 Dec 2026 00:40:00 -0800",
-   "news": [
-    {
-     "title": "Dear Costco Stock Fans, Mark Your Calendars for December 10",
-     "source": "Barchart.com"
-    },
-    {
-     "title": "Want to Buy Costco (COST) Stock? Maybe Wait Until January",
-     "source": "Yahoo Finance"
-    },
-    {
-     "title": "Costco Wholesale Could Swing $14.8 Billion After Earnings",
-     "source": "Benzinga"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "smh stock",
-   "traffic": "100+",
-   "pubDate": "Thu, 10 Dec 2026 00:40:00 -0800",
-   "news": [
-    {
-     "title": "Semiconductor Stocks in Focus: Keep an Eye on How Far This ETF Could Drop",
-     "source": "Barron's"
-    },
-    {
-     "title": "These 3 AI ETFs Are on Sale with Up to 37% off Their Highs. Time to Load Up?",
-     "source": "TipRanks"
-    },
-    {
-     "title": "Prediction: Here's What a $5,000 Stake in the Semiconductor ETF Could Grow Into by 2030",
-     "source": "The Motley Fool"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "radio",
-   "traffic": "100+",
-   "pubDate": "Thu, 10 Dec 2026 00:40:00 -0800",
-   "news": [
-    {
-     "title": "End of an era: ESPN 97.5 Houston sold after nearly 20 years",
-     "source": "KHOU"
-    },
-    {
-     "title": "Houston's ESPN 97.5 sports talk radio station sold and will shut down sports format",
-     "source": "Houston Chronicle"
-    },
-    {
-     "title": "ESPN 97.5 Houston Announces Upcoming Sale & Flip",
-     "source": "RadioInsight"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "cricinfo",
+   "query": "charles bassey",
    "traffic": "500+",
-   "pubDate": "Thu, 10 Dec 2026 00:30:00 -0800",
+   "pubDate": "Thu, 10 Dec 2026 19:40:00 -0800",
    "news": [
     {
-     "title": "Ball by Ball Commentary & Live Score - AUS vs NZ, 1st Test",
-     "source": "Cricinfo"
+     "title": "\u2018He has it like that\u2019: Charles Bassey\u2019s floater has become a legitimate Warriors weapon",
+     "source": "San Francisco Chronicle"
     },
     {
-     "title": "Australia v New Zealand: first men\u2019s cricket Test, day two \u2013 live",
-     "source": "The Guardian"
+     "title": "Charles Bassey should have started \u2014 then he proved Warriors wrong off the bench",
+     "source": "Blue Man Hoop"
     },
     {
-     "title": "LIVE BLOG: Kiwi dig in after Rocchiccioli denied first wicket",
-     "source": "cricket.com.au"
+     "title": "Charles Bassey Seeks US Reunion With Nigerian Coach Dele",
+     "source": "Demokratis.co.id"
     }
    ],
    "hook": false
   },
   {
-   "query": "india",
-   "traffic": "100+",
-   "pubDate": "Thu, 10 Dec 2026 00:30:00 -0800",
+   "query": "persona 6 game awards",
+   "traffic": "500+",
+   "pubDate": "Thu, 10 Dec 2026 19:40:00 -0800",
    "news": [
     {
-     "title": "Inside India newsletter: Modi is turning Trump\u2019s trade war into trade deals for India",
-     "source": "CNBC"
+     "title": "Persona Series Orchestral Performance to Feature at The Game Awards 2026",
+     "source": "Persona Central"
     },
     {
-     "title": "Carney says he will not attend Toronto rally with Modi",
-     "source": "Reuters"
+     "title": "Rumour: Yet More Evidence of Persona 6's Imminent Reveal Appears",
+     "source": "Push Square"
     },
     {
-     "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow",
-     "source": "Al Jazeera"
-    }
-   ],
-   "hook": true
-  },
-  {
-   "query": "mackenzie scott",
-   "traffic": "100+",
-   "pubDate": "Thu, 10 Dec 2026 00:20:00 -0800",
-   "news": [
-    {
-     "title": "Billionaire MacKenzie Scott donates $39 million to Addison-based nonprofit",
-     "source": "The Business Journals"
-    },
-    {
-     "title": "MacKenzie Scott Gives $39M to Native American Education",
-     "source": "Native News Online"
-    },
-    {
-     "title": "MacKenzie Scott gives $39 million to Addison Native American nonprofit",
-     "source": "Dallas News"
+     "title": "Persona 30th Anniversary Performance Brings Hope For P6 News At The Game Awards",
+     "source": "Nintendo Life"
     }
    ],
    "hook": false
   },
   {
-   "query": "jimmy kimmel",
-   "traffic": "200+",
-   "pubDate": "Thu, 10 Dec 2026 00:20:00 -0800",
+   "query": "andy borregales",
+   "traffic": "1000+",
+   "pubDate": "Thu, 10 Dec 2026 19:30:00 -0800",
    "news": [
     {
-     "title": "Kimmel says he almost retired but stayed because he \u2018loves\u2019 poking fun of Trump",
-     "source": "The Hill"
+     "title": "Andy Borregales Named AFC Special Teams Player of the Week",
+     "source": "New England Patriots"
     },
     {
-     "title": "Jimmy Kimmel Says He Wanted to Retire Seven Years Ago, But Trump Spurred Him to Stay",
-     "source": "Rolling Stone"
+     "title": "Patriots Special Teamer Wins AFC Honors For Player of the Week",
+     "source": "Sports Illustrated"
     },
     {
-     "title": "Jimmy Kimmel, ABC Still in Contract Limbo a Year After His Last Renewal",
-     "source": "LateNighter"
+     "title": "Patriots' Andy Borregales: Limited to PAT duties in Week 12 win",
+     "source": "CBS Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "kristen bell",
+   "traffic": "500+",
+   "pubDate": "Thu, 10 Dec 2026 19:30:00 -0800",
+   "news": [
+    {
+     "title": "Time-Bending \u2018Sonic the Hedgehog 4\u2019 Trailer Teases Dinos, Pirates & Knightly Battle",
+     "source": "Animation Magazine"
+    },
+    {
+     "title": "Sonic the Hedgehog 4 Travels Through Time in 1st Trailer",
+     "source": "Crunchyroll"
+    },
+    {
+     "title": "\u2018Sonic The Hedgehog 4\u2019 Trailer: Jim Carrey, Ben Schwartz & Kristen Bell Return To Animated Series",
+     "source": "Deadline"
     }
    ],
    "hook": false

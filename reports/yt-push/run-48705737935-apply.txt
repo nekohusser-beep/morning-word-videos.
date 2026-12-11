@@ -9,3 +9,5 @@ pgRopaifxKg | Start Again, No Guilt #shorts
   tags: (0, 12)
   categoryId: ('27', '22')
   APPLIED + verified: categoryId, tags
+
+SUMMARY mode=apply jobs=2 failed=0

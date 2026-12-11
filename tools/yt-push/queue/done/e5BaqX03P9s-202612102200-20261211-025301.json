@@ -1,0 +1,35 @@
+{
+ "job": {
+  "video_id": "e5BaqX03P9s",
+  "tags": [
+   "psalm 121:3-4",
+   "psalm 121 3 4",
+   "psalm 121:3",
+   "he that keepeth thee will not slumber",
+   "he that keepeth israel shall neither slumber nor sleep",
+   "the lord is thy keeper",
+   "night prayer today",
+   "night prayer before sleep",
+   "night prayer before sleep psalm 121",
+   "bedtime prayer",
+   "bible verses for sleep",
+   "kjv bible verses",
+   "kjv",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "e5BaqX03P9s",
+   "mode": "apply",
+   "time_utc": "2026-12-11T02:52:52",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer Today | Psalm 121:3-4 KJV",
+   "rollback": "reports/yt-push/rollback/e5BaqX03P9s-20261211-025252.json"
+  }
+ ]
+}

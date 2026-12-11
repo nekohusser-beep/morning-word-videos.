@@ -1,0 +1,13 @@
+[
+  {"cmd": "get", "listing_id": 4611658287},
+  {"cmd": "patch", "listing_id": 4611658287, "fields": {
+    "title": "Night Shift Prayer Book PDF, Prayers for Night Shift Workers, Nurse Christmas Gift, Third Shift Christian Gift, Instant Download",
+    "tags": "night shift gift,night shift nurse,prayer book pdf,christian printable,nurse gift,third shift gift,instant download,prayer journal,nurse christmas gift,first responder,trucker gift,christian gift,gift for coworker"
+  }},
+  {"cmd": "upload_file", "listing_id": 4611658287, "file": "Third-Shift-Prayers.pdf"},
+  {"cmd": "upload_image", "listing_id": 4611658287, "file": "L1-cover.jpg", "rank": 1},
+  {"cmd": "upload_image", "listing_id": 4611658287, "file": "L2-inside.jpg", "rank": 2},
+  {"cmd": "upload_image", "listing_id": 4611658287, "file": "L3-why.jpg", "rank": 3},
+  {"cmd": "upload_image", "listing_id": 4611658287, "file": "L4-log.jpg", "rank": 4},
+  {"cmd": "publish", "listing_id": 4611658287}
+]

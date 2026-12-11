@@ -1,0 +1,35 @@
+{
+ "job": {
+  "video_id": "RkZ-SuknzCs",
+  "tags": [
+   "psalm 55:22",
+   "psalm 55 22",
+   "cast thy burden upon the lord",
+   "cast your burden on the lord",
+   "prayer journal",
+   "prayer journaling for beginners",
+   "prayer journal ideas",
+   "how to write a prayer",
+   "written prayer",
+   "kjv bible verses",
+   "kjv",
+   "blessed prayers"
+  ],
+  "category_id": "22"
+ },
+ "results": [
+  {
+   "video_id": "RkZ-SuknzCs",
+   "mode": "apply",
+   "time_utc": "2026-12-11T03:26:07",
+   "changed": [
+    "categoryId",
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Write It or Think It? #shorts",
+   "rollback": "reports/yt-push/rollback/RkZ-SuknzCs-20261211-032607.json"
+  }
+ ]
+}

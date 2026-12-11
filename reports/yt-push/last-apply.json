@@ -1,45 +1,32 @@
 {
- "5grrU-VPbLo-202612102200.json": [
+ "RkZ-SuknzCs-202612102230.json": [
   {
-   "video_id": "5grrU-VPbLo",
+   "video_id": "RkZ-SuknzCs",
    "mode": "apply",
-   "time_utc": "2026-12-11T02:52:34",
+   "time_utc": "2026-12-11T03:26:07",
    "changed": [
     "categoryId",
     "tags"
    ],
    "skipped": [],
    "errors": [],
-   "live_title": "Night Watch Prayer, 2 Minutes #shorts",
-   "rollback": "reports/yt-push/rollback/5grrU-VPbLo-20261211-025234.json"
+   "live_title": "Write It or Think It? #shorts",
+   "rollback": "reports/yt-push/rollback/RkZ-SuknzCs-20261211-032607.json"
   }
  ],
- "ObcQ_mOjNAI-202612102200.json": [
+ "pgRopaifxKg-202612102230.json": [
   {
-   "video_id": "ObcQ_mOjNAI",
+   "video_id": "pgRopaifxKg",
    "mode": "apply",
-   "time_utc": "2026-12-11T02:52:43",
+   "time_utc": "2026-12-11T03:26:16",
    "changed": [
+    "categoryId",
     "tags"
    ],
    "skipped": [],
    "errors": [],
-   "live_title": "Feeling Weak Already? Morning Prayer for Strength | Nehemiah 8:10 KJV",
-   "rollback": "reports/yt-push/rollback/ObcQ_mOjNAI-20261211-025243.json"
-  }
- ],
- "e5BaqX03P9s-202612102200.json": [
-  {
-   "video_id": "e5BaqX03P9s",
-   "mode": "apply",
-   "time_utc": "2026-12-11T02:52:52",
-   "changed": [
-    "tags"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "Night Prayer Today | Psalm 121:3-4 KJV",
-   "rollback": "reports/yt-push/rollback/e5BaqX03P9s-20261211-025252.json"
+   "live_title": "Start Again, No Guilt #shorts",
+   "rollback": "reports/yt-push/rollback/pgRopaifxKg-20261211-032616.json"
   }
  ]
 }

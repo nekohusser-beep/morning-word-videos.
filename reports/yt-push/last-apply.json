@@ -1,32 +1,44 @@
 {
- "RkZ-SuknzCs-202612102230.json": [
+ "plgpJKCZY34-202612112143.json": [
   {
-   "video_id": "RkZ-SuknzCs",
+   "video_id": "plgpJKCZY34",
    "mode": "apply",
-   "time_utc": "2026-12-11T03:26:07",
+   "time_utc": "2026-12-12T02:44:17",
    "changed": [
-    "categoryId",
     "tags"
    ],
    "skipped": [],
    "errors": [],
-   "live_title": "Write It or Think It? #shorts",
-   "rollback": "reports/yt-push/rollback/RkZ-SuknzCs-20261211-032607.json"
+   "live_title": "Though I Walk Through the Valley | Psalm 23:4 KJV #Shorts",
+   "rollback": "reports/yt-push/rollback/plgpJKCZY34-20261212-024417.json"
   }
  ],
- "pgRopaifxKg-202612102230.json": [
+ "xMUgO7w3GK0-202612112143.json": [
   {
-   "video_id": "pgRopaifxKg",
+   "video_id": "xMUgO7w3GK0",
    "mode": "apply",
-   "time_utc": "2026-12-11T03:26:16",
+   "time_utc": "2026-12-12T02:44:27",
    "changed": [
-    "categoryId",
     "tags"
    ],
    "skipped": [],
    "errors": [],
-   "live_title": "Start Again, No Guilt #shorts",
-   "rollback": "reports/yt-push/rollback/pgRopaifxKg-20261211-032616.json"
+   "live_title": "Feel Shaky Today? Morning Prayer for Today | Psalm 16:8 KJV",
+   "rollback": "reports/yt-push/rollback/xMUgO7w3GK0-20261212-024427.json"
+  }
+ ],
+ "xtI1niGn0hw-202612112143.json": [
+  {
+   "video_id": "xtI1niGn0hw",
+   "mode": "apply",
+   "time_utc": "2026-12-12T02:44:56",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer Before Sleep | Psalm 121:8 KJV",
+   "rollback": "reports/yt-push/rollback/xtI1niGn0hw-20261212-024456.json"
   }
  ]
 }

@@ -1,18 +1,18 @@
 {
- "-irCy5yOWsc-KI72H-R1.json": [
+ "PYnM5JnzZmI-KI72H-R2.json": [
   {
-   "video_id": "-irCy5yOWsc",
+   "video_id": "PYnM5JnzZmI",
    "mode": "apply",
-   "time_utc": "2026-12-12T06:27:03",
+   "time_utc": "2026-12-12T07:17:25",
    "changed": [
-    "scheduled for 2026-12-12T06:45:00Z"
+    "scheduled for 2026-12-12T07:40:00Z"
    ],
    "skipped": [
     "metadata already matches"
    ],
    "errors": [],
-   "live_title": "Wear the Word | Christian Clothing Jingle, Christian Hoodies & Bible Verse Shirts",
-   "rollback": "reports/yt-push/rollback/-irCy5yOWsc-20261212-062704.json"
+   "live_title": "Same Shirt on the Call Again | Christian T Shirts, Hoodies & Bible Verse Shirts",
+   "rollback": "reports/yt-push/rollback/PYnM5JnzZmI-20261212-071725.json"
   }
  ]
 }

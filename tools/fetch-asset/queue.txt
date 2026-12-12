@@ -55,5 +55,3 @@ https://i.etsystatic.com/65414788/r/il/497539/8429126415/il_1588xN.8429126415_kc
 https://i.etsystatic.com/65414788/r/il/3d61ec/8385022276/il_1588xN.8385022276_nn71.jpg tools/ki-promo/products/4556215081.jpg
 https://i.etsystatic.com/65414788/r/il/f12675/8385021006/il_1588xN.8385021006_ltq6.jpg tools/ki-promo/products/4556226776.jpg
 https://i.etsystatic.com/65414788/r/il/572eda/8384693490/il_1588xN.8384693490_nq9e.jpg tools/ki-promo/products/4556174597.jpg
-https://cdn1.suno.ai/296df39e-7d72-4dff-afb3-cc979fa8e29b.mp3 tools/ki-promo/songs/suno-296df39e.mp3
-https://cdn1.suno.ai/7df22f6c-ed0d-4304-990c-9473029ffce5.mp3 tools/ki-promo/songs/suno-7df22f6c.mp3

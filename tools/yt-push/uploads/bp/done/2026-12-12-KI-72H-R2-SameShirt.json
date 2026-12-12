@@ -18,8 +18,13 @@
  ],
  "category_id": "22",
  "language": "en",
- "publish_at_utc": "2026-12-12T07:40:00Z",
+ "publish_at_utc": "2026-12-12T23:00:00Z",
  "made_for_kids": false,
  "synthetic": true,
- "iqvid_source": "IQ Vid kw run 48940820055 (KI 72H push R2)"
+ "iqvid_source": "IQ Vid kw run 48940820055 (KI 72H push R2)",
+ "result": {
+  "time_utc": "2026-12-12T07:15:38",
+  "video_id": "PYnM5JnzZmI",
+  "result": "uploaded; goes public 2026-12-12T23:00:00Z"
+ }
 }

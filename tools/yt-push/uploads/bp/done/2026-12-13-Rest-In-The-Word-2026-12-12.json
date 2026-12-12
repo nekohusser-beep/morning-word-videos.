@@ -13,5 +13,10 @@
  "publish_at_utc": "2026-12-13T00:30:00Z",
  "made_for_kids": false,
  "synthetic": true,
- "iqvid_source": "queue card Rest-In-The-Word-2026-12-12 (IQ Vid ran before queue/ready)"
+ "iqvid_source": "queue card Rest-In-The-Word-2026-12-12 (IQ Vid ran before queue/ready)",
+ "result": {
+  "time_utc": "2026-12-12T06:26:02",
+  "video_id": "XDIFKFq6B3s",
+  "result": "uploaded; goes public 2026-12-13T00:30:00Z"
+ }
 }

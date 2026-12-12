@@ -1,0 +1,80 @@
+=== KEYWORDS: christian t shirts ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+christian t shirts                     | 33 low       |     954 |      66 |  60% |  90%
+christian tee shirts                   | 27 low       |     767 |      66 |   0% | 100%
+christian t shirt business             | 29 low       |    7.7K |     986 |  10% |  50%
+best christian t shirts                | 31 low       |    2.9K |      93 |  30% |  90%
+christian t shirt design               | 27 low       |      6K |    1.9K |  10% |  60%
+christian dior t shirt                 | 25 low       |    3.1K |      90 |  60% |  60%
+christian dior t shirt price           |  6 very low  |      1K |      80 |   0% |  70%
+MATCHING (2): best christian t shirts | christian t-shirts
+QUESTIONS (0): 
+RELATED (6): christian tee shirts | christian t shirt business | christian t shirt design | christian dior t shirt | christian dior t shirt price | christian t-shirt
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: christian hoodies ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+christian hoodies                      | 29 low       |    2.3K |      94 |  50% |  90%
+christian hoodies aesthetic            |  7 very low  |    3.1K |     495 |   0% |  90%
+best christian hoodies                 | 25 low       |    3.8K |     109 |  20% |  90%
+christian streetwear hoodies           | 11 very low  |    3.7K |     102 |   0% |  90%
+cute christian hoodies                 |  7 very low  |     504 |      22 |  10% | 100%
+custom christian hoodies               | 10 very low  |      92 |     425 |   0% |  80%
+christian faith hoodie                 | 20 low       |      50 |      53 |  60% |  90%
+cool christian hoodies                 | 16 very low  |    2.1K |      88 |   0% |  90%
+christian graphic hoodies              |  6 very low  |      72 |      36 |   0% |  90%
+h&m christian hoodies                  | 15 very low  |     457 |     979 |   0% |  80%
+can christians wear bikinis            | 11 very low  |   32.1K |     265 |   0% |  30%
+can christians wear shorts             | 34 low       |  115.2K |    2.3K |   0% |  30%
+can christians wear nike               |  4 very low  |     953 |    1.6K |   0% |  80%
+MATCHING (8): christian hoodies aesthetic | best christian hoodies | christian streetwear hoodies | cute christian hoodies | custom christian hoodies | cool christian hoodies | christian graphic hoodies | h&m christian hoodies
+QUESTIONS (3): can christians wear bikinis | can christians wear shorts | can christians wear nike
+RELATED (37): christian faith hoodie | christian hoodie unboxing | christian hoodie brands | christian hoodie designs | christian hoodie street test | christian audigier hoodie | christian sweatshirts | christian t-shirts | christian clothing brands | christian clothing business | christian clothing brand owner | christian balaclava hoodie | christian hoodie | christian sweater | christian clothing designs | christian dior hoodie | christian hood | christian faithwear hoodie | christian gym clothes | christian girl clothes | christian girl clothing haul | religious graphic hoodies | christian clothing haul | christy hoodie | christian clothing in public | christian modest clothing | christian modest clothing haul | christian hoodie with mask | christian ninja hoodie | christian patchwork hoodie | christian wraps | christian clothing style | christian shorts clothing | religious themed hoodies | christian clothing vittnesbörd | christian women clothing | christian workout clothes
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: faith apparel ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+faith apparel                          | 33 low       |     769 |     114 |  50% |  90%
+faith based apparel                    | 25 low       |    3.2K |     132 |  20% | 100%
+faith-based apparel haul               | 14 very low  |      2K |     114 |  10% |  90%
+armor of faith apparel                 | 11 very low  |     149 |    4.4K |  10% | 100%
+color changing faith apparel           | 39 low       |    7.2K |   15.1K |   0% |  50%
+custom faith apparel                   | 26 low       |     954 |     158 |   0% |  90%
+how faith works frederick price        | 16 very low  |   26.8K |     335 |  40% |  20%
+how faith works                        | 43 medium    |     31K |    1.1K |  90% |  30%
+what faith can do                      | 48 medium    |  167.5K |    3.8K | 100% |  30%
+MATCHING (5): faith based apparel | faith-based apparel haul | armor of faith apparel | color changing faith apparel | custom faith apparel
+QUESTIONS (12): how faith works frederick price | how faith works | what faith can do | when faith fails | when faith seems to fail | when faith becomes sight | is faith a choice | is faith enough | can faith | can faith be reasonable | what can faith can do | what does faith look like
+RELATED (30): we need a faith 2181 | it is faith | faith influencer | faith diaries | faith diaz | faith callender | faith avenue | faith kapona | christian apparel brands | christian apparel business | faith based shirts | faith based clothing | faith-based clothing brands | faith-based clothing haul | faith based clothing line | faith fade | white castle clothing | faith and fabric | faith abigail designs | faith with works | christian gym apparel | christian apparel hoodie | faith inspired clothing | faith requires action | faith department initiation | faith opc long beach | faith alive reno | faith abiodun | faith online | faith bikini
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: christian clothing ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+christian clothing                     | 35 low       |    6.4K |     845 |  30% |  60%
+christian clothing brands              | 34 low       |    6.2K |     197 |  50% |  70%
+christian clothing haul                | 29 low       |      4K |     173 |  30% |  70%
+christian clothing designs             | 29 low       |    4.9K |     122 |   0% |  70%
+christian clothing business            | 28 low       |    4.6K |     108 |   0% |  70%
+christian clothing style               | 35 low       |     47K |    2.9K |   0% |  40%
+christian clothing in public           | 23 low       |     536 |    1.1K |   0% |  80%
+christian clothing brand owner         | 31 low       |    3.4K |      71 |  30% |  70%
+christian women clothing               | 35 low       |   55.7K |    3.6K |   0% |  10%
+orthodox christian clothing            | 21 low       |      5K |    1.1K |  10% |  60%
+where to buy christian clothing        | 29 low       |    6.8K |     732 |   0% |  60%
+can christians wear shorts             | 34 low       |  115.2K |    2.3K |   0% |  30%
+can christian wear bindi               | 18 very low  |   12.8K |     820 |  40% |  50%
+MATCHING (26): christian clothing brands | christian clothing haul | christian clothing designs | christian clothing business | christian clothing style | christian clothing in public | christian clothing brand owner | christian women clothing | orthodox christian clothing | top christian clothing brands | where to buy christian clothing | affordable christian clothing | good christian clothing brands | cheap christian clothing brands | cool christian clothing | christian clothing brand | christian girl clothing haul | christian modest clothing haul | christian modest clothing | ross christian clothing | christian shorts clothing | christian clothing vittnesbörd | modest christian women's clothing | orthodox christian women's clothing | christian modesty and women's clothing | walmart christian clothing
+QUESTIONS (9): where to buy christian clothing | can christians wear shorts | can christian wear bindi | can christian wear jewelry tamil | can christian wear evil eye | can christian wear mangalsutra | can christian wear jewelry | can christians wear bikinis | what can christians wear
+RELATED (53): should christians wear bikinis | christian outfits for church | christian attire | christian dress and baltiboy | christian alt fashion | christian fashion | christian fashion brand | christian bridesmaid dresses | christian bale fashion | christian bride dress | christian bride fashion show | christian cowan fashion show | christian fashion designers | christian dior clothes | christian dior fashion show 2026 | christian dior dress | christian dior fashion show 1950 | christian dior fashion | christian dior fashion show 2007 | christian dior fashion show 2025 | christian dior fashion show 2011 | christian engagement dress | christian apparel | christian girl fashion | christian gym wear | christian wear hijab | christian apparel hoodie | christian fashion influencers | wearing christian clothes in public | christian fashion journey | christian robes | christian louboutin fashion show | christian lacroix fashion show | christian louboutin fashion show 2025 | christian fashion music | christian marriage dress | christian modest dresses | christian mens fashion | christian never wear | christian party wear
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: bible verse shirts ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+bible verse shirts                     | 19 very low  |      36 |       2 |  20% | 100%
+bible verse shirt                      | 18 very low  |    1.5K |     12K |  40% |  60%
+bible verse about birthday             | 36 low       |  112.6K |    1.9K |  20% |  30%
+bible verse about sex                  | 33 low       |   29.3K |      3K |  20% |  30%
+bible verses about gay                 | 16 very low  |     978 |      19 |  10% | 100%
+bible verse t shirt design             | 12 very low  |     394 |      23 |  30% |  90%
+what does the bible say about clothes  | 31 low       |   21.8K |     664 |   0% |  30%
+what does the bible say about dressing | 31 low       |   37.5K |     800 |   0% |  40%
+MATCHING (0): 
+QUESTIONS (2): what does the bible say about clothes | what does the bible say about dressing
+RELATED (22): bible verse shirt | bible verse about birthday | bible verse about sex | bible verses about gay | bible verse t shirt design | bible verse about gay | bible verse about tattoos | bible verse describing angels | bible verse about women | bible verse about tithes | bible verses about rejection | bible verse about giving tithes | bible verses about birthday | bible quote for today | birthday message with bible verse | bible verses about dating | bible verse guy | bible verse for men | bible verse about kids | bible verses for teens | bible verse quotes | bible verse about children
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

@@ -1,0 +1,13 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+moved Wear the Word | Christian Clothing Jingle, Christi 2026-12-12 06:45:00 -> 2026-12-12 17:00:00
+2026-12-12-KI-72H-R1-Jingle-FINAL.json -> -irCy5yOWsc uploaded; goes public 2026-12-12T17:00:00Z 
+2026-12-13-Rest-In-The-Word-2026-12-12.json -> XDIFKFq6B3s uploaded; goes public 2026-12-13T00:30:00Z 
+2026-12-13-Blessed-Morning-2026-12-13.json -> 9jxJYoSoKNo uploaded; goes public 2026-12-13T10:00:00Z 
+2026-12-14-Rest-In-The-Word-2026-12-13.json -> Qa9xRFFIrDk uploaded; goes public 2026-12-14T00:30:00Z 
+2026-12-14-Blessed-Morning-2026-12-14.json -> 8Zq4RM4R02U uploaded; goes public 2026-12-14T10:00:00Z 
+
+SUMMARY upload profile=bp done=5 failed=0 still queued=1
+=== profile bigskip ===
+profile: bigskip channel: Big Skip UCw_zfZtPSIg_LjQURb3o6MQ
+Nothing to upload.

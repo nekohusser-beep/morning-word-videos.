@@ -1,0 +1,9 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+moved Same Shirt on the Call Again | Christian T Shirts, 2026-12-12 07:40:00 -> 2026-12-12 23:00:00
+2026-12-12-KI-72H-R2-SameShirt.json -> PYnM5JnzZmI uploaded; goes public 2026-12-12T23:00:00Z 
+
+SUMMARY upload profile=bp done=1 failed=0 still queued=0
+=== profile bigskip ===
+profile: bigskip channel: Big Skip UCw_zfZtPSIg_LjQURb3o6MQ
+Nothing to upload.

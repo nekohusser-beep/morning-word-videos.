@@ -21,5 +21,10 @@
  "publish_at_utc": "2026-12-12T09:05:00Z",
  "made_for_kids": false,
  "synthetic": true,
- "iqvid_source": "IQ Vid kw run 48940820055 (KI 72H push R3)"
+ "iqvid_source": "IQ Vid kw run 48940820055 (KI 72H push R3)",
+ "result": {
+  "time_utc": "2026-12-12T08:31:03",
+  "video_id": "fMqavgx5mL0",
+  "result": "uploaded; goes public 2026-12-12T09:05:00Z"
+ }
 }

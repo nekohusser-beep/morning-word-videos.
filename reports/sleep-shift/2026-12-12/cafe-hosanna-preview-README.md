@@ -19,12 +19,8 @@ I'm not selling anything. I run a few small businesses under Cord of Three Stran
 If any of that could help Cafe Hosanna or the Wish Tree, even something small like a short video to bring in more gifts before the 21st, we'd do it for free. You're doing kingdom work, and we'd count it a blessing to stand with you.
 
 "Iron sharpeneth iron; so a man sharpeneth the countenance of his friend." (Proverbs 27:17)
+"and a threefold cord is not quickly broken." (Ecclesiastes 4:12)
 
 Praying God keeps blessing that table.
 Neko Husser, (252) 543-9014
 ```
-
-Notes:
-- The business name nods to Ecclesiastes 4:12, which you can add if you want it: "and a threefold cord is not quickly broken."
-- Written as "I run". Change it to "my wife and I" if she should be in it.
-- Nothing has been sent. Say "send" and tell me which channel to use.

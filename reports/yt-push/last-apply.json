@@ -1,18 +1,88 @@
 {
- "PYnM5JnzZmI-KI72H-R2.json": [
+ "HXPV-l07w0Y-202612122200.json": [
   {
-   "video_id": "PYnM5JnzZmI",
+   "video_id": "HXPV-l07w0Y",
    "mode": "apply",
-   "time_utc": "2026-12-12T07:17:25",
+   "time_utc": "2026-12-13T02:45:25",
    "changed": [
-    "scheduled for 2026-12-12T07:40:00Z"
+    "tags"
    ],
-   "skipped": [
-    "metadata already matches"
-   ],
+   "skipped": [],
    "errors": [],
-   "live_title": "Same Shirt on the Call Again | Christian T Shirts, Hoodies & Bible Verse Shirts",
-   "rollback": "reports/yt-push/rollback/PYnM5JnzZmI-20261212-071725.json"
+   "live_title": "Mind Racing Already? Morning Prayer for Anxiety | Isaiah 26:3 KJV",
+   "rollback": "reports/yt-push/rollback/HXPV-l07w0Y-20261213-024525.json"
+  }
+ ],
+ "S_caa32mInM-202612122200.json": [
+  {
+   "video_id": "S_caa32mInM",
+   "mode": "apply",
+   "time_utc": "2026-12-13T02:45:34",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "My Cup Runneth Over | Psalm 23:5 KJV #Shorts",
+   "rollback": "reports/yt-push/rollback/S_caa32mInM-20261213-024534.json"
+  }
+ ],
+ "XDIFKFq6B3s-202612122200.json": [
+  {
+   "video_id": "XDIFKFq6B3s",
+   "mode": "apply",
+   "time_utc": "2026-12-13T02:46:43",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer Today | Psalm 127:2 KJV",
+   "rollback": "reports/yt-push/rollback/XDIFKFq6B3s-20261213-024643.json"
+  }
+ ],
+ "eT10iVJ8_sY-202612122200.json": [
+  {
+   "video_id": "eT10iVJ8_sY",
+   "mode": "apply",
+   "time_utc": "2026-12-13T02:46:52",
+   "changed": [
+    "categoryId",
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "What If Your Marketing Team Was 3 AI Agents? #shorts",
+   "rollback": "reports/yt-push/rollback/eT10iVJ8_sY-20261213-024652.json"
+  }
+ ],
+ "k3_oV4-7hEU-202612122200.json": [
+  {
+   "video_id": "k3_oV4-7hEU",
+   "mode": "apply",
+   "time_utc": "2026-12-13T02:47:02",
+   "changed": [
+    "categoryId",
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Christian Track Jacket, Sweatsuit and Hoodies | Kingdom Impact Shop",
+   "rollback": "reports/yt-push/rollback/k3_oV4-7hEU-20261213-024702.json"
+  }
+ ],
+ "lgYmF95ysvg-202612122200.json": [
+  {
+   "video_id": "lgYmF95ysvg",
+   "mode": "apply",
+   "time_utc": "2026-12-13T02:47:11",
+   "changed": [
+    "categoryId"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Christian Gifts You Can Wear | Christian Hoodies, Tees and Sweatshirts",
+   "rollback": "reports/yt-push/rollback/lgYmF95ysvg-20261213-024711.json"
   }
  ]
 }

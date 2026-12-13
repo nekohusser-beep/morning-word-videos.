@@ -1,0 +1,33 @@
+{
+ "job": {
+  "video_id": "HXPV-l07w0Y",
+  "tags": [
+   "isaiah 26:3",
+   "isaiah 26 3",
+   "thou wilt keep him in perfect peace",
+   "perfect peace whose mind is stayed on thee",
+   "morning prayer for anxiety",
+   "morning prayer for anxiety and fear",
+   "morning prayer for today",
+   "prayer for peace of mind",
+   "kjv bible verses",
+   "kjv",
+   "bible verse of the day",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "HXPV-l07w0Y",
+   "mode": "apply",
+   "time_utc": "2026-12-13T02:45:25",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Mind Racing Already? Morning Prayer for Anxiety | Isaiah 26:3 KJV",
+   "rollback": "reports/yt-push/rollback/HXPV-l07w0Y-20261213-024525.json"
+  }
+ ]
+}

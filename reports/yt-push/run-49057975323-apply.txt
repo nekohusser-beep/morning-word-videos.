@@ -1,0 +1,27 @@
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+
+HXPV-l07w0Y | Mind Racing Already? Morning Prayer for Anxiety | Isaiah 26:3 KJV
+  tags: (4, 12)
+  APPLIED + verified: tags
+
+S_caa32mInM | My Cup Runneth Over | Psalm 23:5 KJV #Shorts
+  tags: (0, 12)
+  APPLIED + verified: tags
+
+XDIFKFq6B3s | Night Prayer Today | Psalm 127:2 KJV
+  tags: (4, 13)
+  APPLIED + verified: tags
+
+eT10iVJ8_sY | What If Your Marketing Team Was 3 AI Agents? #shorts
+  tags: (0, 8)
+  categoryId: ('27', '22')
+  APPLIED + verified: categoryId, tags
+
+k3_oV4-7hEU | Christian Track Jacket, Sweatsuit and Hoodies | Kingdom Impact Shop
+  tags: (0, 10)
+  categoryId: ('27', '22')
+  APPLIED + verified: categoryId, tags
+
+lgYmF95ysvg | Christian Gifts You Can Wear | Christian Hoodies, Tees and Sweatshirts
+  categoryId: ('27', '22')
+  APPLIED + verified: categoryId

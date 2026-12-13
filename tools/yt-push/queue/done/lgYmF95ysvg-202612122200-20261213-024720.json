@@ -1,0 +1,20 @@
+{
+ "job": {
+  "video_id": "lgYmF95ysvg",
+  "category_id": "22"
+ },
+ "results": [
+  {
+   "video_id": "lgYmF95ysvg",
+   "mode": "apply",
+   "time_utc": "2026-12-13T02:47:11",
+   "changed": [
+    "categoryId"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Christian Gifts You Can Wear | Christian Hoodies, Tees and Sweatshirts",
+   "rollback": "reports/yt-push/rollback/lgYmF95ysvg-20261213-024711.json"
+  }
+ ]
+}

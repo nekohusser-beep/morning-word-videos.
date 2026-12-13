@@ -25,3 +25,5 @@ k3_oV4-7hEU | Christian Track Jacket, Sweatsuit and Hoodies | Kingdom Impact Sho
 lgYmF95ysvg | Christian Gifts You Can Wear | Christian Hoodies, Tees and Sweatshirts
   categoryId: ('27', '22')
   APPLIED + verified: categoryId
+
+SUMMARY mode=apply jobs=6 failed=0

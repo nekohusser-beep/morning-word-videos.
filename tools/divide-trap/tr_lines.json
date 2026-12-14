@@ -42,7 +42,7 @@
  {
   "name": "s4",
   "spk": "wk",
-  "text": "That's the divide trap.",
+  "text": "They call it the divide trap.",
   "ref": "tools/war-short/ref-warrior-king.wav",
   "exag": 0.6,
   "cfg": 0.5,
@@ -82,7 +82,7 @@
  {
   "name": "s7",
   "spk": "wk",
-  "text": "The one beside you is not your enemy. They're stuck in the same well you are.",
+  "text": "The one beside you is not your enemy, because they're stuck in the same well you are.",
   "ref": "tools/war-short/ref-warrior-king.wav",
   "exag": 0.6,
   "cfg": 0.5,

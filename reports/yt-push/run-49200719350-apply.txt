@@ -16,3 +16,5 @@ Qa9xRFFIrDk | Night Prayer Before Sleep | Psalm 131:2 KJV
 QmoTggMyIqU | That's My Hoodie | Christian Hoodies, Faith Apparel and Christian Clothing
   categoryId: ('27', '22')
   APPLIED + verified: categoryId
+
+SUMMARY mode=apply jobs=4 failed=0

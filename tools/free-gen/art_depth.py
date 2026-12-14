@@ -1,26 +1,38 @@
 #!/usr/bin/env python3
 """Free stills + depth maps on a runner ($0). usage: art_depth.py <prompts.json> <outdir>
-prompts.json: {"style": str, "w": 864, "h": 1536, "seeds": [11, 22], "shots": {name: prompt}}
-Each shot/seed: HF ZeroGPU FLUX.1-schnell Space first (HF_TOKEN), then Pollinations flux. Then one Depth-Anything-V2 depth PNG per still
-(for parallax moves). Writes <name>_<seed>.jpg, <name>_<seed>_d.png and gen.log."""
-import json, os, sys, time, urllib.parse, urllib.request, glob
+prompts.json: {"style": str, "w": 864, "h": 1536, "seeds": [11, 22], "minutes": 30, "shots": {name: prompt}}
+Seed by seed (every shot gets its first still before any second one). Each still: HF ZeroGPU FLUX.1-schnell Space (anonymous = 3 runs
+per runner; set secret HF_TOKEN for more), then Pollinations flux (anonymous tier is about one image every 45 s: 402 = wait and retry).
+A Depth-Anything-V2 depth PNG is written next to each still (for parallax moves). Writes <name>_<seed>.jpg, <name>_<seed>_d.png, gen.log.
+Found Dec 14 2026: HF_TOKEN secret is empty in this repo; Pollinations 402s unless paced."""
+import json, os, sys, time, urllib.parse, urllib.request
 from PIL import Image
 cfg = json.load(open(sys.argv[1])); out = sys.argv[2]; os.makedirs(out, exist_ok=True)
 W, H = int(cfg.get("w", 864)), int(cfg.get("h", 1536)); style = cfg.get("style", "")
+T_END = time.time() + 60 * float(cfg.get("minutes", 30))
 tok = os.environ.get("HF_TOKEN") or None
 log = open(f"{out}/gen.log", "a")
 def say(*a):
-    s = " ".join(str(x) for x in a); print(s, flush=True); log.write(s + "\n"); log.flush()
+    s = time.strftime("%H:%M:%S ") + " ".join(str(x) for x in a); print(s, flush=True); log.write(s + "\n"); log.flush()
+pipe = None
+try:
+    from transformers import pipeline
+    pipe = pipeline("depth-estimation", model="depth-anything/Depth-Anything-V2-Small-hf"); say("depth model ready")
+except Exception as e:
+    say("DEPTH MODEL FAIL", repr(e)[:300])
+def depth(f):
+    if pipe is None: return
+    try:
+        im = Image.open(f).convert("RGB"); d = pipe(im)["depth"].resize((im.width // 2, im.height // 2)); d.save(f[:-4] + "_d.png")
+    except Exception as e: say("DEPTH FAIL", f, repr(e)[:200])
 _cl = {}; dead = set()
 def space_img(space, prompt, seed):
     from gradio_client import Client
     if space not in _cl:
         try: _cl[space] = Client(space, token=tok)
         except TypeError: _cl[space] = Client(space, hf_token=tok)
-        try: say(_cl[space].view_api(return_format="str", print_info=False)[:900])
-        except Exception as e: say("view_api", repr(e)[:200])
     job = _cl[space].submit(prompt=prompt, seed=seed, randomize_seed=False, width=W, height=H, num_inference_steps=4, api_name="/infer")
-    res = job.result(timeout=240)
+    res = job.result(timeout=120)
     def first(r):
         if isinstance(r, (list, tuple)):
             for x in r:
@@ -39,37 +51,24 @@ def polli(prompt, seed, path):
     b = r.read(); ct = r.headers.get("content-type", "")
     if not (ct.startswith("image") and len(b) > 20000): raise RuntimeError(f"bad {ct} {b[:120]!r}")
     open(path, "wb").write(b); return path
-SPACES = ["black-forest-labs/FLUX.1-schnell"]
-for name, p in cfg["shots"].items():
-    prompt = p + " " + style
-    for seed in cfg.get("seeds", [11, 22]):
-        dst = f"{out}/{name}_{seed}.jpg"; got = None
-        for sp in SPACES:
-            if sp in dead: continue
-            for attempt in range(2):
-                try:
-                    src = space_img(sp, prompt, int(seed))
-                    if src:
-                        Image.open(src).convert("RGB").save(dst, quality=93); got = sp; break
-                except Exception as e:
-                    msg = repr(e)[:300]; say("FAIL", sp, name, seed, attempt, msg)
-                    if "quota" in msg.lower() or "exceeded" in msg.lower(): dead.add(sp); break
-                    time.sleep(6)
-            if got: break
-        if not got:
-            for attempt in range(3):
-                try:
-                    tmp = dst + ".tmp"; polli(prompt, seed, tmp); Image.open(tmp).convert("RGB").save(dst, quality=93); os.remove(tmp); got = "pollinations"; break
-                except Exception as e:
-                    say("FAIL pollinations", name, seed, attempt, repr(e)[:200]); time.sleep(10)
+SPACE = "black-forest-labs/FLUX.1-schnell"
+for seed in cfg.get("seeds", [11, 22]):
+    for name, p in cfg["shots"].items():
+        dst = f"{out}/{name}_{seed}.jpg"; got = None; prompt = p + " " + style
+        if os.path.exists(dst) or time.time() > T_END: continue
+        if SPACE not in dead:
+            try:
+                src = space_img(SPACE, prompt, int(seed))
+                if src: Image.open(src).convert("RGB").save(dst, quality=93); got = "space"
+            except Exception as e:
+                say("space fail", name, seed, repr(e)[:160]); dead.add(SPACE)
+        tries = 0
+        while not got and tries < 9 and time.time() < T_END:
+            tries += 1
+            try:
+                tmp = dst + ".tmp"; polli(prompt, seed, tmp); Image.open(tmp).convert("RGB").save(dst, quality=93); os.remove(tmp); got = f"pollinations try {tries}"
+            except Exception as e:
+                time.sleep(22)
+        if got: depth(dst)
         say(name, seed, got or "NONE")
-# depth maps
-try:
-    import torch
-    from transformers import pipeline
-    pipe = pipeline("depth-estimation", model="depth-anything/Depth-Anything-V2-Small-hf")
-    for f in sorted(glob.glob(f"{out}/*.jpg")):
-        im = Image.open(f).convert("RGB"); d = pipe(im)["depth"].resize((im.width // 2, im.height // 2))
-        d.save(f[:-4] + "_d.png"); say("depth", os.path.basename(f))
-except Exception as e:
-    say("DEPTH FAIL", repr(e)[:400])
+say("done")

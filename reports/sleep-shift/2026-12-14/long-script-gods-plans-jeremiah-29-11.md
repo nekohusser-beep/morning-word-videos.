@@ -54,7 +54,7 @@ The first place is work. The promotion went to somebody else. The business did n
 "A man's heart deviseth his way: but the LORD directeth his steps." You made the plan. That was not wrong. But God is the one who directs the steps, and some of His steps go through a door you never would have picked.
 [ON SCREEN: PRAY WITH ME]
 Pray with me.
-Father, You know where I work and where I wanted to be. I bring You the job I have and the job I lost. Take away the bitterness. Give me faithfulness right where I stand today. Direct my steps, even the ones I do not understand yet. Amen.
+Father, You know where I work and where I wanted to be. I bring You the job I have and the job I lost. Take away the bitterness. Give me faithfulness right where I stand today. Direct my steps, even the ones I do not understand yet. In Jesus' name, Amen.
 
 (3:11)
 [ON SCREEN: PLACE 2: THE PERSON]
@@ -64,7 +64,7 @@ The second place is a person. The marriage that ended. The friend who walked awa
 [ON SCREEN: HEBREWS 13:5]
 And He gives you a promise no person can make. "for he hath said, I will never leave thee, nor forsake thee."
 [ON SCREEN: PRAY WITH ME]
-Lord, You see the name I am carrying this morning. I give You the person who left and the person I am still waiting on. Heal what they broke, and heal what I broke. Fill the empty place with Your presence until You fill it any other way. Amen.
+Lord, You see the name I am carrying this morning. I give You the person who left and the person I am still waiting on. Heal what they broke, and heal what I broke. Fill the empty place with Your presence until You fill it any other way. In Jesus' name, Amen.
 
 (4:24)
 [ON SCREEN: PLACE 3: THE BODY]
@@ -72,7 +72,7 @@ The third place is your body. The test results. The pain that does not go away. 
 [ON SCREEN: PSALM 73:26]
 "My flesh and my heart faileth: but God is the strength of my heart, and my portion for ever." The psalm does not pretend the body is fine. It says the body fails, and God does not.
 [ON SCREEN: PRAY WITH ME]
-Father, I bring You this body. You made it, and You know every part of it. Where I need healing, I ask for it. Where I need strength to keep going, give it to me today. And when my flesh is weak, be the strength of my heart. Amen.
+Father, I bring You this body. You made it, and You know every part of it. Where I need healing, I ask for it. Where I need strength to keep going, give it to me today. And when my flesh is weak, be the strength of my heart. In Jesus' name, Amen.
 
 (5:23)
 [ON SCREEN: PLACE 4: THE MONEY]
@@ -82,7 +82,7 @@ The fourth place is money. The bills came before the check did. The car broke th
 [ON SCREEN: MATTHEW 6:34]
 Jesus said, "Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof." Today's bread for today. Tomorrow He will still be God.
 [ON SCREEN: PRAY WITH ME]
-Lord, You know the numbers I am looking at. I lay every bill and every debt in front of You. Give me wisdom with what I have and peace about what I do not have. Supply what I need for today, and keep me honest and faithful while You work it out. Amen.
+Lord, You know the numbers I am looking at. I lay every bill and every debt in front of You. Give me wisdom with what I have and peace about what I do not have. Supply what I need for today, and keep me honest and faithful while You work it out. In Jesus' name, Amen.
 
 (6:44)
 [ON SCREEN: STILL WITH ME?]
@@ -96,7 +96,7 @@ David said it plainly. "My times are in thy hand:" Not the calendar's hand. Not 
 [ON SCREEN: HABAKKUK 2:3]
 "For the vision is yet for an appointed time, but at the end it shall speak, and not lie: though it tarry, wait for it; because it will surely come, it will not tarry." Late to you is not late to Him.
 [ON SCREEN: PRAY WITH ME]
-Father, I confess I have been comparing my life to everyone else's. Forgive me. I put my calendar in Your hand. Teach me to wait without giving up, and to live fully right where I am, like Your people building houses in Babylon. You are not late. Amen.
+Father, I confess I have been comparing my life to everyone else's. Forgive me. I put my calendar in Your hand. Teach me to wait without giving up, and to live fully right where I am, like Your people building houses in Babylon. You are not late. In Jesus' name, Amen.
 
 (8:01)
 [ON SCREEN: THE PLAN THAT LOOKED LIKE LOSING]
@@ -123,7 +123,7 @@ And He answers that prayer. Read what comes after the famous verse. "And ye shal
 (10:00)
 [ON SCREEN: ONE LAST PRAYER]
 One last prayer for the whole day.
-Lord, I trust You with the plans I made and the plans I lost. You know the thoughts You think toward me. Thoughts of peace, and not of evil. Lead me through this day one step at a time, and let me find You in every one of them. Amen.
+Lord, I trust You with the plans I made and the plans I lost. You know the thoughts You think toward me. Thoughts of peace, and not of evil. Lead me through this day one step at a time, and let me find You in every one of them. In Jesus' name, Amen.
 
 (10:24)
 [ON SCREEN: SUBSCRIBE TO PRAY WITH US]

@@ -115,7 +115,7 @@ Give God the first ten.
 [ON SCREEN: ONE VERSE. ONE PROMPT. ONE PAGE.]
 One verse. One question. One page to answer Him honestly. That's it.
 [ON SCREEN: PRAY THIS]
-Lord, before the noise starts, I'm here. Hear my voice this morning. Direct my day. Amen.
+Lord, before the noise starts, I'm here. Hear my voice this morning. Direct my day. In Jesus' name, Amen.
 [ON SCREEN: COMMENT PRAY]
 Want seven mornings like this, free? Comment PRAY and we'll send you the free 7-Day Prayer Sampler.
 ```

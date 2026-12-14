@@ -47,7 +47,7 @@ The first moment is home. The people we love most often get the worst of us. You
 "A soft answer turneth away wrath: but grievous words stir up anger." A soft answer is not a weak answer. It takes more strength to lower your voice than to raise it.
 [ON SCREEN: PRAY WITH ME]
 Pray with me.
-Father, You know how I talk to the people in my own house. Forgive me for the sharp words and the cold silence. Before I open my mouth today, slow me down. Give me a soft answer when I want to win the argument. Let my home hear more blessing than complaining from me. Set a watch before my mouth, starting at my own front door. Amen.
+Father, You know how I talk to the people in my own house. Forgive me for the sharp words and the cold silence. Before I open my mouth today, slow me down. Give me a soft answer when I want to win the argument. Let my home hear more blessing than complaining from me. Set a watch before my mouth, starting at my own front door. In Jesus' name, Amen.
 
 [ON SCREEN: TYPE "SOFT ANSWER"]
 If you need that soft answer today, type soft answer, and let it be your promise on record.
@@ -58,7 +58,7 @@ The second moment is in your hand right now. The phone. The group chat. The comm
 [ON SCREEN: JAMES 1:19]
 "Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath:" Swift to hear. Slow to speak. Slow to send.
 [ON SCREEN: PRAY WITH ME]
-Lord, guard my thumbs as much as my lips. When I am angry, stop me before I hit send. Give me the patience to read it twice and pray once. If I already sent something I should not have, give me the humility to go back and make it right. Let what I post and what I type carry Your grace. Amen.
+Lord, guard my thumbs as much as my lips. When I am angry, stop me before I hit send. Give me the patience to read it twice and pray once. If I already sent something I should not have, give me the humility to go back and make it right. Let what I post and what I type carry Your grace. In Jesus' name, Amen.
 
 (4:06)
 [ON SCREEN: MOMENT 3: WORK]
@@ -68,7 +68,7 @@ The third moment is the job. The boss who talks down to you. The customer who ye
 [ON SCREEN: JESUS HELD HIS PEACE]
 And look at Jesus. When they lied about Him and mocked Him, the Bible says He "reviled not again; when he suffered, he threatened not; but committed himself to him that judgeth righteously:" He did not need the last word. He trusted the Father with it.
 [ON SCREEN: PRAY WITH ME]
-Father, You know the person at work who gets under my skin. Season my speech with grace today. Give me the right answer, at the right time, in the right tone. Where I need to speak up, give me courage. Where I need to stay quiet, give me peace. I hand You the last word. Amen.
+Father, You know the person at work who gets under my skin. Season my speech with grace today. Give me the right answer, at the right time, in the right tone. Where I need to speak up, give me courage. Where I need to stay quiet, give me peace. I hand You the last word. In Jesus' name, Amen.
 
 (5:21)
 [ON SCREEN: THREE WORDS TO A STORM]
@@ -84,7 +84,7 @@ The fourth moment nobody else hears. It is the way you talk to yourself. You are
 [ON SCREEN: PSALM 19:14]
 "Let the words of my mouth, and the meditation of my heart, be acceptable in thy sight, O LORD, my strength, and my redeemer." The meditation of your heart counts too. The words in your own head are words God hears.
 [ON SCREEN: PRAY WITH ME]
-Lord, I confess I have agreed with the enemy about who I am. I have called myself names You never called me. Take those words out of my mouth and out of my mind. Teach me to say what You say about me. That I am Yours. That I am loved. That Your mercy is new this morning. Amen.
+Lord, I confess I have agreed with the enemy about who I am. I have called myself names You never called me. Take those words out of my mouth and out of my mind. Teach me to say what You say about me. That I am Yours. That I am loved. That Your mercy is new this morning. In Jesus' name, Amen.
 [ON SCREEN: LAMENTATIONS 3:22-23]
 "It is of the LORD's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness."
 
@@ -98,7 +98,7 @@ The fifth moment is the word you never said. The thank you you meant to give. Th
 [ON SCREEN: EPHESIANS 4:29]
 "Let no corrupt communication proceed out of your mouth, but that which is good to the use of edifying, that it may minister grace unto the hearers." Minister grace. Your words can be the way God reaches someone today.
 [ON SCREEN: PRAY WITH ME]
-Father, show me who needs to hear from me today. Put the name on my heart right now. Give me the nerve to call, to text, to say it out loud. Use my mouth to build somebody up. Amen.
+Father, show me who needs to hear from me today. Put the name on my heart right now. Give me the nerve to call, to text, to say it out loud. Use my mouth to build somebody up. In Jesus' name, Amen.
 
 [ON SCREEN: WHO NEEDS YOUR WORD?]
 Type the first name that came to mind, then go tell them before the day gets away from you.
@@ -116,7 +116,7 @@ And if you already know Him but your mouth has been far from Him lately, here is
 (10:04)
 [ON SCREEN: ONE LAST PRAYER]
 One last prayer for the whole day.
-Lord, set a watch before my mouth. Keep the door of my lips. Let my first words this morning be to You, and let every word after that sound like it came from someone who spent time with You. Amen.
+Lord, set a watch before my mouth. Keep the door of my lips. Let my first words this morning be to You, and let every word after that sound like it came from someone who spent time with You. In Jesus' name, Amen.
 
 (10:24)
 [ON SCREEN: SUBSCRIBE TO PRAY WITH US]

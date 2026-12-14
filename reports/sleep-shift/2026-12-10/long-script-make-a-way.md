@@ -62,7 +62,7 @@ The second wall is the door that closed. You did not get the job. The promotion 
 [ON SCREEN: REVELATION 3:8]
 Jesus said this to a small church that felt weak. "I know thy works: behold, I have set before thee an open door, and no man can shut it: for thou hast a little strength, and hast kept my word, and hast not denied my name." A little strength was enough. The door He opens, no boss and no system can shut.
 [ON SCREEN: PRAY WITH ME]
-Lord, that door hurt. I wanted it, and it closed. I give You the anger and the shame that came with it. I only have a little strength left, but I am still holding on to Your word. Open the door You want for me, and give me the courage to walk through it when I see it. Amen.
+Lord, that door hurt. I wanted it, and it closed. I give You the anger and the shame that came with it. I only have a little strength left, but I am still holding on to Your word. Open the door You want for me, and give me the courage to walk through it when I see it. In Jesus' name, Amen.
 
 (5:16)
 [ON SCREEN: TYPE AMEN]
@@ -76,7 +76,7 @@ The third wall might be the hardest. Someone you love is sick. Maybe you are sit
 [ON SCREEN: 1 PETER 5:7]
 And He asks for the whole weight of it. "Casting all your care upon him; for he careth for you."
 [ON SCREEN: PRAY WITH ME]
-Father, I bring You the one I love. You know their name, their body, and every cell in it. I ask You to heal them. Give the doctors wisdom and the nurses patience. Give them rest tonight, without fear. And give me strength to sit with them, to keep my voice calm, to hold their hand. Whatever comes, be very present in that room. I cast this care on You, because You care for them more than I do. Amen.
+Father, I bring You the one I love. You know their name, their body, and every cell in it. I ask You to heal them. Give the doctors wisdom and the nurses patience. Give them rest tonight, without fear. And give me strength to sit with them, to keep my voice calm, to hold their hand. Whatever comes, be very present in that room. I cast this care on You, because You care for them more than I do. In Jesus' name, Amen.
 
 [ON SCREEN: WHO ARE YOU PRAYING FOR?]
 Type the first name of the one you are praying for. Let everyone who reads it pray for them too.
@@ -87,7 +87,7 @@ The fourth wall is a person. A marriage gone cold. A son who will not answer. A 
 [ON SCREEN: ROMANS 12:18]
 God gives us a word that is honest about it. "If it be possible, as much as lieth in you, live peaceably with all men." As much as lieth in you. Your part. You cannot control their heart. You can bring yours.
 [ON SCREEN: PRAY WITH ME]
-Lord, You know who I am thinking of right now. Show me my part in this, even the part I do not want to see. Soften what is hard in me. If I need to say I'm sorry, give me the words and the timing. If I need to forgive, help me let go of the debt, even if they never ask. Make a way between us where right now there is only silence. Amen.
+Lord, You know who I am thinking of right now. Show me my part in this, even the part I do not want to see. Soften what is hard in me. If I need to say I'm sorry, give me the words and the timing. If I need to forgive, help me let go of the debt, even if they never ask. Make a way between us where right now there is only silence. In Jesus' name, Amen.
 
 (8:04)
 [ON SCREEN: STILL WITH ME?]
@@ -101,7 +101,7 @@ The fifth wall is waiting. You prayed, and nothing moved. Months. Maybe years. T
 [ON SCREEN: PHILIPPIANS 4:6]
 So while you wait, do this. "Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God."
 [ON SCREEN: PRAY WITH ME]
-Father, I am tired of waiting. You already know that. I will not pretend. Here is my request again, and I thank You that You hear it every time. Renew my strength for today. If I cannot run, help me walk. If I cannot walk, help me not faint. Amen.
+Father, I am tired of waiting. You already know that. I will not pretend. Here is my request again, and I thank You that You hear it every time. Renew my strength for today. If I cannot run, help me walk. If I cannot walk, help me not faint. In Jesus' name, Amen.
 
 [ON SCREEN: DID HE FORGET YOU?]
 Has the waiting made you wonder if God forgot you? He did not. He knows the exact spot where you are standing.

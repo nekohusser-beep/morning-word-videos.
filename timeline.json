@@ -88,10 +88,10 @@
  },
  {
   "screen": "PRAY THIS",
-  "text": "Lord, that door hurt. I give You the anger and the shame. Open the door You want for me, and give me courage to walk through it. Amen.",
+  "text": "Lord, that door hurt. I give You the anger and the shame. Open the door You want for me, and give me courage to walk through it. In Jesus' name, Amen.",
   "sec": 0,
   "t0": 30.475,
-  "t1": 40.181,
+  "t1": 41.114,
   "sents": [
    {
     "text": "Lord, that door hurt.",
@@ -112,9 +112,9 @@
     "quote": false
    },
    {
-    "text": "Amen.",
+    "text": "In Jesus' name, Amen.",
     "t0": 39.355,
-    "t1": 40.181,
+    "t1": 41.114,
     "quote": false
    }
   ]
@@ -123,19 +123,19 @@
   "screen": "TYPE AMEN",
   "text": "If a door shut on you this year and you are still standing, type Amen. Full prayer on our channel.",
   "sec": 0,
-  "t0": 40.931,
-  "t1": 47.144,
+  "t0": 41.864,
+  "t1": 48.077,
   "sents": [
    {
     "text": "If a door shut on you this year and you are still standing, type Amen.",
-    "t0": 40.931,
-    "t1": 45.209,
+    "t0": 41.864,
+    "t1": 46.142,
     "quote": false
    },
    {
     "text": "Full prayer on our channel.",
-    "t0": 45.589,
-    "t1": 47.144,
+    "t0": 46.522,
+    "t1": 48.077,
     "quote": false
    }
   ]

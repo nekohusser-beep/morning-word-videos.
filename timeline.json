@@ -106,10 +106,10 @@
  },
  {
   "screen": "PRAY THIS",
-  "text": "Pray this with me. Father, You know what is due. Give me what I need for today, and show me the next right step. I trust You with the rest. Amen.",
+  "text": "Pray this with me. Father, You know what is due. Give me what I need for today, and show me the next right step. I trust You with the rest. In Jesus' name, Amen.",
   "sec": 0,
   "t0": 27.3,
-  "t1": 37.953,
+  "t1": 38.886,
   "sents": [
    {
     "text": "Pray this with me.",
@@ -136,9 +136,9 @@
     "quote": false
    },
    {
-    "text": "Amen.",
+    "text": "In Jesus' name, Amen.",
     "t0": 37.127,
-    "t1": 37.953,
+    "t1": 38.886,
     "quote": false
    }
   ]
@@ -147,25 +147,25 @@
   "screen": "TYPE \"SUPPLIED\"",
   "text": "Trusting Him for a need? Type supplied. Full prayer on our channel.",
   "sec": 0,
-  "t0": 38.703,
-  "t1": 43.517,
+  "t0": 39.636,
+  "t1": 44.45,
   "sents": [
    {
     "text": "Trusting Him for a need?",
-    "t0": 38.703,
-    "t1": 40.161,
+    "t0": 39.636,
+    "t1": 41.094,
     "quote": false
    },
    {
     "text": "Type supplied.",
-    "t0": 40.541,
-    "t1": 41.582,
+    "t0": 41.474,
+    "t1": 42.514,
     "quote": false
    },
    {
     "text": "Full prayer on our channel.",
-    "t0": 41.962,
-    "t1": 43.517,
+    "t0": 42.894,
+    "t1": 44.45,
     "quote": false
    }
   ]

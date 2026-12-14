@@ -1,0 +1,132 @@
+[
+ {
+  "name": "hook",
+  "spk": "wk",
+  "text": "You are fighting the wrong enemy.",
+  "ref": "tools/war-short/ref-warrior-king.wav",
+  "exag": 0.6,
+  "cfg": 0.5,
+  "temp": 0.6,
+  "takes": 3
+ },
+ {
+  "name": "s1",
+  "spk": "wk",
+  "text": "Eighty rats fell into a dry well.",
+  "ref": "tools/war-short/ref-warrior-king.wav",
+  "exag": 0.6,
+  "cfg": 0.5,
+  "temp": 0.6,
+  "takes": 3
+ },
+ {
+  "name": "s2",
+  "spk": "wk",
+  "text": "The food ran out, and there was no way up.",
+  "ref": "tools/war-short/ref-warrior-king.wav",
+  "exag": 0.6,
+  "cfg": 0.5,
+  "temp": 0.6,
+  "takes": 3
+ },
+ {
+  "name": "s3",
+  "spk": "wk",
+  "text": "So they turned on each other.",
+  "ref": "tools/war-short/ref-warrior-king.wav",
+  "exag": 0.6,
+  "cfg": 0.5,
+  "temp": 0.6,
+  "takes": 3
+ },
+ {
+  "name": "s4",
+  "spk": "wk",
+  "text": "That's the divide trap.",
+  "ref": "tools/war-short/ref-warrior-king.wav",
+  "exag": 0.6,
+  "cfg": 0.5,
+  "temp": 0.6,
+  "takes": 3
+ },
+ {
+  "name": "s5",
+  "spk": "wk",
+  "text": "The enemy never has to touch you.",
+  "ref": "tools/war-short/ref-warrior-king.wav",
+  "exag": 0.6,
+  "cfg": 0.5,
+  "temp": 0.6,
+  "takes": 3
+ },
+ {
+  "name": "s6",
+  "spk": "wk",
+  "text": "He just gets you fighting your wife. Your brother. Your own church.",
+  "ref": "tools/war-short/ref-warrior-king.wav",
+  "exag": 0.6,
+  "cfg": 0.5,
+  "temp": 0.6,
+  "takes": 3
+ },
+ {
+  "name": "v1",
+  "spk": "wk",
+  "text": "For we wrestle not against flesh and blood.",
+  "ref": "tools/war-short/ref-warrior-king.wav",
+  "exag": 0.6,
+  "cfg": 0.5,
+  "temp": 0.6,
+  "takes": 3
+ },
+ {
+  "name": "s7",
+  "spk": "wk",
+  "text": "The one beside you is not your enemy. They're stuck in the same well you are.",
+  "ref": "tools/war-short/ref-warrior-king.wav",
+  "exag": 0.6,
+  "cfg": 0.5,
+  "temp": 0.6,
+  "takes": 3
+ },
+ {
+  "name": "s8",
+  "spk": "wk",
+  "text": "So quit swinging, and look up.",
+  "ref": "tools/war-short/ref-warrior-king.wav",
+  "exag": 0.6,
+  "cfg": 0.5,
+  "temp": 0.6,
+  "takes": 3
+ },
+ {
+  "name": "v2",
+  "spk": "wk",
+  "text": "The snare is broken, and we are escaped.",
+  "ref": "tools/war-short/ref-warrior-king.wav",
+  "exag": 0.6,
+  "cfg": 0.5,
+  "temp": 0.6,
+  "takes": 3
+ },
+ {
+  "name": "pr",
+  "spk": "wk",
+  "text": "Lord, turn us back to each other, and back to You. In Jesus' name, amen.",
+  "ref": "tools/war-short/ref-warrior-king.wav",
+  "exag": 0.6,
+  "cfg": 0.5,
+  "temp": 0.6,
+  "takes": 3
+ },
+ {
+  "name": "cta",
+  "spk": "wk",
+  "text": "Type amen, and send this to the one you've been fighting with.",
+  "ref": "tools/war-short/ref-warrior-king.wav",
+  "exag": 0.6,
+  "cfg": 0.5,
+  "temp": 0.6,
+  "takes": 3
+ }
+]

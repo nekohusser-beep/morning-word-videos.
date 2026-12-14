@@ -1,0 +1,62 @@
+{
+ "clips": {
+  "bible_point": "https://videos.pexels.com/video-files/13011587/13011587-hd_1920_1080_30fps.mp4",
+  "candle4": "https://videos.pexels.com/video-files/855262/855262-hd_1920_1080_25fps.mp4",
+  "door_open_man": "https://videos.pexels.com/video-files/4101574/4101574-hd_1920_1080_25fps.mp4",
+  "door_openclose": "https://videos.pexels.com/video-files/2108274/2108274-hd_1920_1080_25fps.mp4",
+  "fired_pack": "https://videos.pexels.com/video-files/8135753/8135753-hd_1920_1080_25fps.mp4",
+  "office_empty": "https://videos.pexels.com/video-files/8347237/8347237-hd_1920_1080_25fps.mp4",
+  "pray_man": "https://videos.pexels.com/video-files/8720440/8720440-hd_1920_1080_25fps.mp4",
+  "rays1": "https://videos.pexels.com/video-files/4402585/4402585-hd_1920_1080_30fps.mp4",
+  "sunrise_tl2": "https://videos.pexels.com/video-files/5799104/5799104-hd_1920_1080_30fps.mp4",
+  "sunrise_tl3": "https://videos.pexels.com/video-files/5847298/5847298-hd_1920_1080_30fps.mp4",
+  "type_phone3": "https://videos.pexels.com/video-files/9902439/9902439-hd_2048_1080_25fps.mp4",
+  "walk_country": "https://videos.pexels.com/video-files/5694761/5694761-hd_1920_1080_30fps.mp4",
+  "walk_silh": "https://videos.pexels.com/video-files/4512217/4512217-hd_1920_1080_25fps.mp4",
+  "window_man1": "https://videos.pexels.com/video-files/7263300/7263300-hd_1920_1080_25fps.mp4",
+  "window_man2": "https://videos.pexels.com/video-files/9902442/9902442-hd_2048_1080_25fps.mp4"
+ },
+ "lines": [
+  [
+   "office_empty@0.1",
+   "fired_pack@0.1",
+   "window_man1@0.2"
+  ],
+  [
+   "fired_pack@0.5",
+   "window_man2@0.3"
+  ],
+  [
+   "door_openclose@0.05",
+   "door_open_man@0.1"
+  ],
+  [
+   "bible_point@0.1",
+   "rays1@0.2",
+   "walk_country@0.2"
+  ],
+  [
+   "walk_silh@0.2",
+   "sunrise_tl3@0.2"
+  ],
+  [
+   "pray_man@0.5",
+   "candle4@0.2",
+   "door_open_man@0.5"
+  ],
+  [
+   "type_phone3@0.2",
+   "sunrise_tl2@0.2"
+  ]
+ ],
+ "hook_cuts": [
+  2,
+  4
+ ],
+ "hook_heads": [
+  [
+   4,
+   "SOMEONE ELSE GOT IT"
+  ]
+ ]
+}

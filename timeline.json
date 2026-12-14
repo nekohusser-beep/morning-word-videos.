@@ -112,10 +112,10 @@
  },
  {
   "screen": "PRAY THIS",
-  "text": "Father, I am tired of waiting, and You know it. Renew my strength for today. If I cannot run, help me walk. Amen.",
+  "text": "Father, I am tired of waiting, and You know it. Renew my strength for today. If I cannot run, help me walk. In Jesus' name, Amen.",
   "sec": 0,
   "t0": 34.302,
-  "t1": 43.054,
+  "t1": 43.987,
   "sents": [
    {
     "text": "Father, I am tired of waiting, and You know it.",
@@ -136,9 +136,9 @@
     "quote": false
    },
    {
-    "text": "Amen.",
+    "text": "In Jesus' name, Amen.",
     "t0": 42.228,
-    "t1": 43.054,
+    "t1": 43.987,
     "quote": false
    }
   ]
@@ -147,19 +147,19 @@
   "screen": "HE DID NOT FORGET YOU",
   "text": "He did not forget you. Full prayer on our channel.",
   "sec": 0,
-  "t0": 43.804,
-  "t1": 47.14,
+  "t0": 44.737,
+  "t1": 48.073,
   "sents": [
    {
     "text": "He did not forget you.",
-    "t0": 43.804,
-    "t1": 45.205,
+    "t0": 44.737,
+    "t1": 46.137,
     "quote": false
    },
    {
     "text": "Full prayer on our channel.",
-    "t0": 45.585,
-    "t1": 47.14,
+    "t0": 46.517,
+    "t1": 48.073,
     "quote": false
    }
   ]

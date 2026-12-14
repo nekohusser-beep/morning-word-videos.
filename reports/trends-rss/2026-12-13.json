@@ -1,203 +1,203 @@
 {
  "geo": "US",
- "made_utc": "2026-12-13T08:56:04",
+ "made_utc": "2026-12-14T02:13:35",
  "items": [
   {
-   "query": "katherine schwarzenegger",
-   "traffic": "100+",
-   "pubDate": "Sun, 13 Dec 2026 00:40:00 -0800",
-   "news": [
-    {
-     "title": "Katherine Schwarzenegger Rewears Mom Maria Shriver\u2019s Dress 27 Years Later to \u2018NBC100\u2019",
-     "source": "People.com"
-    },
-    {
-     "title": "Katherine Schwarzenegger, 36, looks 'exactly' like mom Maria Shriver, 71, in new photo",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Katherine Schwarzenegger Recreates Mom Maria Shriver\u2019s Red Carpet Look 26 Years Later in the Same Dress",
-     "source": "Parade Magazine"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "salma hayek",
-   "traffic": "100+",
-   "pubDate": "Sun, 13 Dec 2026 00:40:00 -0800",
-   "news": [
-    {
-     "title": "Salma Hayek Defends Frida Nude Scenes Against Hollywood Exploitation",
-     "source": "Demokratis.co.id"
-    },
-    {
-     "title": "Salma Hayek, \u2018Frida\u2019 and the difference between being naked and exploitation in Hollywood",
-     "source": "Far Out Magazine"
-    },
-    {
-     "title": "Salma Hayek Challenges Hollywoods Portrayal of Female Nudity",
-     "source": "Limapagi"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "tennis",
-   "traffic": "100+",
-   "pubDate": "Sun, 13 Dec 2026 00:40:00 -0800",
-   "news": [
-    {
-     "title": "The Rule Changes That Could Reshape Tennis in Next Two Years",
-     "source": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629"
-    },
-    {
-     "title": "Blanch stymies Kumstat to become lowest-ranked finalist at Next Gen ATP Finals",
-     "source": "ATP Tour"
-    },
-    {
-     "title": "Next Gen ATP Finals, Final Stage: Martin Landaluce vs Rei Sakamoto",
-     "source": "Decrypt"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "codex",
+   "query": "matt lafleur",
    "traffic": "500+",
-   "pubDate": "Sun, 13 Dec 2026 00:30:00 -0800",
+   "pubDate": "Sun, 13 Dec 2026 18:00:00 -0800",
    "news": [
     {
-     "title": "GPT-6.3 Astra in GitHub Copilot - GitHub Changelog",
-     "source": "The GitHub Blog"
+     "title": "Matt LaFleur talks about the difficulty of preparing for Josh Allen",
+     "source": "NFL.com"
     },
     {
-     "title": "GPT-6.3 Astra System Card",
-     "source": "OpenAI"
-    },
-    {
-     "title": "OpenAI Unveils New Astra AI Model After Backlash to Prior Update",
-     "source": "Bloomberg"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "solo leveling season 3 release date",
-   "traffic": "100+",
-   "pubDate": "Sun, 13 Dec 2026 00:30:00 -0800",
-   "news": [
-    {
-     "title": "Solo Leveling: Ragnarok Confirms Cha Haein's Replacement for Season 3",
-     "source": "Comic Book Resources"
-    },
-    {
-     "title": "Solo Leveling: Ragnarok Introduces Sung Suho's New Monarch Companion",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Solo Leveling Ragnarok Introduces Baek Miho as Suho's Love Interest",
-     "source": "Limapagi"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "\u8292\u679ctv",
-   "traffic": "100+",
-   "pubDate": "Sun, 13 Dec 2026 00:30:00 -0800",
-   "news": [
-    {
-     "title": "\u77ed\u5267\u4ed8\u8d39\u4e0d\u8be5\u662f\u5957\u8def\uff0c\u89c2\u4f17\u53ea\u4e3a\u8d28\u91cf\u8dc3\u8fc1\u4e70\u5355|\u7231\u4f18\u817e\u8292|\u7ea2\u679c|\u89c1\u537f|AI \u77ed\u5267_\u65b0\u6d6a\u65b0\u95fb",
-     "source": "\u624b\u673a\u65b0\u6d6a\u7f51"
-    },
-    {
-     "title": "\u56db\u5927\u5e73\u53f0 \u4ed8\u8d39AI\u77ed\u5267 \u5e7f\u7535\u6307\u5bfc\u5171\u521b\u65b0\u6a21\u5f0f",
-     "source": "\u4e2d\u534e\u7f51"
-    },
-    {
-     "title": "\u4e2d\u570bAI\u72c2\u98c6\u80cc\u5f8c \u5c08\u5bb6\u63ed\u7522\u696d\u5931\u8861\u8207\u76e3\u7ba1\u56f0\u5c40",
-     "source": "\u5927\u7d00\u5143"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "golf",
-   "traffic": "2000+",
-   "pubDate": "Sun, 13 Dec 2026 00:20:00 -0800",
-   "news": [
-    {
-     "title": "Judge Indefinitely Blocks Trump Administration From Closing D.C. Golf Course",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Judge issues order keeping East Potomac golf course open indefinitely",
-     "source": "NBC News"
-    },
-    {
-     "title": "Judge orders D.C. golf course and park to remain open indefinitely",
-     "source": "CBS News"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "new york weather",
-   "traffic": "100+",
-   "pubDate": "Sun, 13 Dec 2026 00:20:00 -0800",
-   "news": [
-    {
-     "title": "NYC to get battered with heavy rains, high wind gusts as flash floods threaten area",
-     "source": "New York Post"
-    },
-    {
-     "title": "CNY weather: Major storm brings heavy rain and gusty winds Monday",
-     "source": "Syracuse.com"
-    },
-    {
-     "title": "First Alert Weather: Tracking a few windswept showers Friday and more rain late Sunday into Monday",
-     "source": "WHEC.com"
-    }
-   ],
-   "hook": true
-  },
-  {
-   "query": "brave",
-   "traffic": "100+",
-   "pubDate": "Sun, 13 Dec 2026 00:20:00 -0800",
-   "news": [
-    {
-     "title": "Move over, James Bond: Canada finally gets its own real-life spies",
-     "source": "BBC"
-    },
-    {
-     "title": "Canada\u2019s National Security Shifts to Meet a Brave New World",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Canada will create foreign spy service to gather intelligence on trade and diplomacy",
-     "source": "CNN"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "cricbuzz",
-   "traffic": "200+",
-   "pubDate": "Sun, 13 Dec 2026 00:10:00 -0800",
-   "news": [
-    {
-     "title": "Mitchell Marsh retires from IPL to play PSL",
-     "source": "Cricinfo"
-    },
-    {
-     "title": "Which players have pulled out of IPL 2027 before auction? Australian stars dominate list",
+     "title": "Packers Head Coach Matt LaFleur Says Bills Josh Allen is His Favorite QB to Watch",
      "source": "Yahoo Sports"
     },
     {
-     "title": "Mitchell Marsh to skip IPL 2027",
-     "source": "Cricbuzz"
+     "title": "Matt LaFleur talks about the difficulty of preparing for Josh Allen",
+     "source": "Yahoo Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "deportivo toluca f\u00fatbol club",
+   "traffic": "200+",
+   "pubDate": "Sun, 13 Dec 2026 18:00:00 -0800",
+   "news": [
+    {
+     "title": "Toluca va por DT mundialista para 'olvidar' al Turco",
+     "source": "TUDN"
+    },
+    {
+     "title": "Mohamed pone punto final a su \u00e9poca dorada con Toluca",
+     "source": "ESPN Deportes"
+    },
+    {
+     "title": "Toluca ya tiene t\u00e9cnico para la nueva era sin Antonio Mohamed",
+     "source": "MARCA"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "houston rockets vs chicago bulls",
+   "traffic": "5000+",
+   "pubDate": "Sun, 13 Dec 2026 17:50:00 -0800",
+   "news": [
+    {
+     "title": "Rockets look to extend NBA's longest win streak with Durant on heater: Preview, Starters, Injuries, How to Watch",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Houston Rockets vs. Chicago Bulls game preview",
+     "source": "The Dream Shake"
+    },
+    {
+     "title": "Rockets vs. Bulls Prediction, Picks & Odds [12/13/2026]",
+     "source": "Dimers"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "martha stewart",
+   "traffic": "2000+",
+   "pubDate": "Sun, 13 Dec 2026 17:50:00 -0800",
+   "news": [
+    {
+     "title": "Would Martha Stewart, 85, Ever Post One of Her Infamous Thirst Traps with a Holiday Twist? She Says ... (Exclusive)",
+     "source": "People.com"
+    },
+    {
+     "title": "Would Martha Stewart, 85, Ever Post One of Her Infamous Thirst Traps with a Holiday Twist? She Says ... (Exclusive)",
+     "source": "AOL.com"
+    },
+    {
+     "title": "Martha Stewart Admits \u2018I Live a Pretty Normal Existence\u2019 Despite a \u2018Very Heavy Work Schedule\u2019 (Exclusive)",
+     "source": "People.com"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "telemundo",
+   "traffic": "500+",
+   "pubDate": "Sun, 13 Dec 2026 17:50:00 -0800",
+   "news": [
+    {
+     "title": "Hallan a una persona sin vida tras llamada m\u00e9dica en San Juan",
+     "source": "Telemundo McAllen"
+    },
+    {
+     "title": "Liga MX presenta el calendario del Clausura 2027: conoce TODAS las fechas clave",
+     "source": "Telemundo"
+    },
+    {
+     "title": "\u00a1Es oficial! As\u00ed qued\u00f3 el calendario del Clausura 2027 de la Liga MX",
+     "source": "Mediotiempo"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "waymo",
+   "traffic": "1000+",
+   "pubDate": "Sun, 13 Dec 2026 17:40:00 -0800",
+   "news": [
+    {
+     "title": "Waymo is increasingly driving around with no passengers",
+     "source": "SFGATE"
+    },
+    {
+     "title": "Urban Reads: Waymo Robotaxis Rack Up Miles With No One on Board",
+     "source": "Urban Milwaukee"
+    },
+    {
+     "title": "Nearly half of Waymo's California robotaxi miles in September were empty",
+     "source": "MLQ.ai"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "kevin zeitler",
+   "traffic": "500+",
+   "pubDate": "Sun, 13 Dec 2026 17:40:00 -0800",
+   "news": [
+    {
+     "title": "The Three Players Who Could Fix Green Bay's Late Offense",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Kevin Zeitler (back/ankle) cleared to play Sunday",
+     "source": "FantasyPros"
+    },
+    {
+     "title": "Packers' Kevin Zeitler: Full participant in Wednesday's practice",
+     "source": "CBS Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "greg rousseau",
+   "traffic": "500+",
+   "pubDate": "Sun, 13 Dec 2026 17:40:00 -0800",
+   "news": [
+    {
+     "title": "Buffalo Bills inactives at Packers | SNF Week 14",
+     "source": "Buffalo Bills"
+    },
+    {
+     "title": "Bills sack leader Greg Rousseau (knee) out for SNF vs. Packers",
+     "source": "ESPN"
+    },
+    {
+     "title": "Capaccio: Bills at Packers: Sal's keys, notes and stats",
+     "source": "Audacy"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "terrel bernard",
+   "traffic": "500+",
+   "pubDate": "Sun, 13 Dec 2026 17:40:00 -0800",
+   "news": [
+    {
+     "title": "NFL hands down fines to Bills and Patriots players after Week 13 matchup",
+     "source": "WGRZ"
+    },
+    {
+     "title": "Buffalo Bills and New England Patriots LBs fined for Week 13 play",
+     "source": "Buffalo Rumblings"
+    },
+    {
+     "title": "Patriots LB Robert Spillane Fined for Hit on Bills TE",
+     "source": "NESN"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "western illinois leathernecks men's basketball vs iowa hawkeyes men's basketball",
+   "traffic": "2000+",
+   "pubDate": "Sun, 13 Dec 2026 17:40:00 -0800",
+   "news": [
+    {
+     "title": "Three Keys And A Pick: Iowa vs. Western Illinois",
+     "source": "247Sports"
+    },
+    {
+     "title": "Iowa routs Western Illinois 76-49 to snap two-game skid",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "How to watch Iowa men's basketball vs Western Illinois on Sunday",
+     "source": "Hawk Central"
     }
    ],
    "hook": false

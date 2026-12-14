@@ -5,11 +5,12 @@
   shots.json     ({"clips": {name: url}, "lines": [[clip, clip@0.4, ...], ...], "hook": {...}})
 Steps: align script words to the voice (faster-whisper word times) -> ASS (bold top-center headline + captions,
 Scripture in its own style) -> one Ken Burns segment per shot -> concat -> burn text + voice -> -14 LUFS / -1 dBTP.
-Usage: build.py WORKDIR   (WORKDIR holds timeline.json, voice.wav, shots.json; outputs land there)
+Usage: [SIZE=1080x1920] build.py WORKDIR   (WORKDIR holds timeline.json, voice.wav, shots.json; outputs land there)
 """
 import json, os, re, subprocess, sys, difflib, math, urllib.request
 
-W, H, FPS = 1920, 1080, 30
+W, H = (int(x) for x in os.environ.get("SIZE", "1920x1080").split("x")); FPS = 30
+VERT = H > W  # 9:16 Short: same build, text sized and placed for the Shorts screen
 D = sys.argv[1]
 T = json.load(open(f"{D}/timeline.json"))
 S = json.load(open(f"{D}/shots.json"))
@@ -74,9 +75,12 @@ ass = [
     "[Script Info]", "ScriptType: v4.00+", f"PlayResX: {W}", f"PlayResY: {H}", "WrapStyle: 0", "ScaledBorderAndShadow: yes", "",
     "[V4+ Styles]",
     "Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding",
-    f"Style: Head,{HEAD_FONT},100,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,0,0,0,0,100,100,2,0,1,6,3,8,80,80,64,1",
-    f"Style: Cap,{CAP_FONT},72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,5,2,2,120,120,80,1",
-    f"Style: Verse,{VERSE_FONT},86,&H00A8E6FF,&H00A8E6FF,&H00000000,&H90000000,0,-1,0,0,100,100,0,0,1,5,2,2,120,120,80,1",
+    *([f"Style: Head,{HEAD_FONT},96,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,0,0,0,0,100,100,2,0,1,7,3,8,70,70,300,1",
+       f"Style: Cap,{CAP_FONT},70,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,6,2,2,80,80,560,1",
+       f"Style: Verse,{VERSE_FONT},80,&H00A8E6FF,&H00A8E6FF,&H00000000,&H90000000,0,-1,0,0,100,100,0,0,1,6,2,2,80,80,560,1"] if VERT else
+      [f"Style: Head,{HEAD_FONT},100,&H00FFFFFF,&H00FFFFFF,&H00101010,&H96000000,0,0,0,0,100,100,2,0,1,6,3,8,80,80,64,1",
+       f"Style: Cap,{CAP_FONT},72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H90000000,0,0,0,0,100,100,0,0,1,5,2,2,120,120,80,1",
+       f"Style: Verse,{VERSE_FONT},86,&H00A8E6FF,&H00A8E6FF,&H00000000,&H90000000,0,-1,0,0,100,100,0,0,1,5,2,2,120,120,80,1"]),
     "", "[Events]", "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text",
 ]
 # headline beats: every line shows its ON SCREEN text from its first word; the hook line gets extra beats (every 1-1.5 s)

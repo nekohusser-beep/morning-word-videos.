@@ -26,7 +26,7 @@ God sees the same numbers you see. And He made you a promise.
 [ON SCREEN: NOT YOUR WANTS. YOUR NEED.]
 Not your wants. Your need. Not out of what you have. Out of what He has.
 [ON SCREEN: PRAY THIS]
-Pray this with me. Father, You know what is due. Give me what I need for today, and show me the next right step. I trust You with the rest. Amen.
+Pray this with me. Father, You know what is due. Give me what I need for today, and show me the next right step. I trust You with the rest. In Jesus' name, Amen.
 [ON SCREEN: TYPE "SUPPLIED"]
 Trusting Him for a need? Type supplied. Full prayer on our channel.
 ```
@@ -68,7 +68,7 @@ But Jesus said there is a door no boss can close.
 [ON SCREEN: A LITTLE STRENGTH IS ENOUGH]
 He said it to a church that felt weak. A little strength was enough.
 [ON SCREEN: PRAY THIS]
-Lord, that door hurt. I give You the anger and the shame. Open the door You want for me, and give me courage to walk through it. Amen.
+Lord, that door hurt. I give You the anger and the shame. Open the door You want for me, and give me courage to walk through it. In Jesus' name, Amen.
 [ON SCREEN: TYPE AMEN]
 If a door shut on you this year and you are still standing, type Amen. Full prayer on our channel.
 ```
@@ -110,7 +110,7 @@ Waiting on God is not wasted time. It is where He puts new strength in you.
 [ON SCREEN: RUN. WALK. DON'T FAINT.]
 Some days you run. Some days you walk. He just asks you not to quit.
 [ON SCREEN: PRAY THIS]
-Father, I am tired of waiting, and You know it. Renew my strength for today. If I cannot run, help me walk. Amen.
+Father, I am tired of waiting, and You know it. Renew my strength for today. If I cannot run, help me walk. In Jesus' name, Amen.
 [ON SCREEN: HE DID NOT FORGET YOU]
 He did not forget you. Full prayer on our channel.
 ```

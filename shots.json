@@ -1,0 +1,66 @@
+{
+ "clips": {
+  "calc1": "https://videos.pexels.com/video-files/6780089/6780089-hd_1920_1080_30fps.mp4",
+  "calc2": "https://videos.pexels.com/video-files/6964247/6964247-hd_1920_1080_25fps.mp4",
+  "candle1": "https://videos.pexels.com/video-files/3138263/3138263-hd_1920_1080_30fps.mp4",
+  "clock1": "https://videos.pexels.com/video-files/7033786/7033786-hd_1920_1080_25fps.mp4",
+  "clouds_gold": "https://videos.pexels.com/video-files/6989014/6989014-hd_1920_1080_25fps.mp4",
+  "countmoney": "https://videos.pexels.com/video-files/5466774/5466774-hd_1920_1080_25fps.mp4",
+  "man_paperwork": "https://videos.pexels.com/video-files/9464299/9464299-hd_2048_1080_30fps.mp4",
+  "man_time": "https://videos.pexels.com/video-files/6944077/6944077-hd_2048_1080_25fps.mp4",
+  "mancount": "https://videos.pexels.com/video-files/6700646/6700646-hd_1920_1080_25fps.mp4",
+  "pray_man": "https://videos.pexels.com/video-files/8720440/8720440-hd_1920_1080_25fps.mp4",
+  "rays2": "https://videos.pexels.com/video-files/857040/857040-hd_1920_1080_25fps.mp4",
+  "rays3": "https://videos.pexels.com/video-files/18499673/18499673-hd_1920_1080_25fps.mp4",
+  "sun_horizon": "https://videos.pexels.com/video-files/3391236/3391236-hd_1920_1080_30fps.mp4",
+  "sunrise_tl5": "https://videos.pexels.com/video-files/4982644/4982644-hd_1920_1080_30fps.mp4",
+  "sunrise_tl6": "https://videos.pexels.com/video-files/5148147/5148147-hd_1920_1080_30fps.mp4",
+  "type_phone4": "https://videos.pexels.com/video-files/4671883/4671883-hd_1920_1080_25fps.mp4"
+ },
+ "lines": [
+  [
+   "calc1@0.2",
+   "man_time@0.1",
+   "clock1@0.2"
+  ],
+  [
+   "mancount@0.2",
+   "man_paperwork@0.3"
+  ],
+  [
+   "calc2@0.3",
+   "rays2@0.2"
+  ],
+  [
+   "clouds_gold@0.1",
+   "sunrise_tl5@0.3"
+  ],
+  [
+   "countmoney@0.3",
+   "rays3@0.2"
+  ],
+  [
+   "candle1@0.1",
+   "pray_man@0.2",
+   "sunrise_tl6@0.3"
+  ],
+  [
+   "type_phone4@0.1",
+   "sun_horizon@0.3"
+  ]
+ ],
+ "hook_cuts": [
+  2,
+  5
+ ],
+ "hook_heads": [
+  [
+   3,
+   "DUE TUESDAY"
+  ],
+  [
+   5,
+   "CHECK COMES FRIDAY"
+  ]
+ ]
+}

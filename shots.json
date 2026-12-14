@@ -1,0 +1,64 @@
+{
+ "clips": {
+  "bed_man_think": "https://videos.pexels.com/video-files/10131067/10131067-hd_2048_1080_25fps.mp4",
+  "bird_fly": "https://videos.pexels.com/video-files/4438485/4438485-hd_1920_1080_24fps.mp4",
+  "candle5": "https://videos.pexels.com/video-files/5675905/5675905-hd_1920_1080_30fps.mp4",
+  "clock1": "https://videos.pexels.com/video-files/7033786/7033786-hd_1920_1080_25fps.mp4",
+  "clock4": "https://videos.pexels.com/video-files/7033607/7033607-hd_1920_1080_25fps.mp4",
+  "clouds_sun": "https://videos.pexels.com/video-files/5293107/5293107-hd_1280_720_50fps.mp4",
+  "eagle2": "https://videos.pexels.com/video-files/3635378/3635378-hd_1920_1080_30fps.mp4",
+  "pray_man": "https://videos.pexels.com/video-files/8720440/8720440-hd_1920_1080_25fps.mp4",
+  "rain_win1": "https://videos.pexels.com/video-files/5197762/5197762-hd_1920_1080_25fps.mp4",
+  "rain_win2": "https://videos.pexels.com/video-files/6313013/6313013-hd_1920_1080_24fps.mp4",
+  "rays3": "https://videos.pexels.com/video-files/18499673/18499673-hd_1920_1080_25fps.mp4",
+  "sunrise_clouds_hills": "https://videos.pexels.com/video-files/12220519/12220519-hd_1920_1080_24fps.mp4",
+  "sunrise_tl4": "https://videos.pexels.com/video-files/5966258/5966258-hd_1920_1080_30fps.mp4",
+  "walk_back1": "https://videos.pexels.com/video-files/14009143/14009143-hd_1920_1080_60fps.mp4",
+  "walk_country": "https://videos.pexels.com/video-files/5694761/5694761-hd_1920_1080_30fps.mp4",
+  "walk_fog": "https://videos.pexels.com/video-files/11792115/11792115-hd_1920_1080_25fps.mp4",
+  "window_man2": "https://videos.pexels.com/video-files/9902442/9902442-hd_2048_1080_25fps.mp4"
+ },
+ "lines": [
+  [
+   "clock4@0.1",
+   "rain_win1@0.2",
+   "window_man2@0.1"
+  ],
+  [
+   "rain_win2@0.2",
+   "bed_man_think@0.2"
+  ],
+  [
+   "clock1@0.5",
+   "walk_fog@0.2"
+  ],
+  [
+   "eagle2@0.1",
+   "bird_fly@0.1",
+   "sunrise_clouds_hills@0.1"
+  ],
+  [
+   "walk_country@0.4",
+   "walk_back1@0.2"
+  ],
+  [
+   "candle5@0.2",
+   "pray_man@0.3",
+   "rays3@0.5"
+  ],
+  [
+   "sunrise_tl4@0.3",
+   "clouds_sun@0.3"
+  ]
+ ],
+ "hook_cuts": [
+  1,
+  2
+ ],
+ "hook_heads": [
+  [
+   2,
+   "NOTHING MOVED"
+  ]
+ ]
+}

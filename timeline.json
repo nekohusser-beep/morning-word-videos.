@@ -1,0 +1,167 @@
+[
+ {
+  "screen": "STILL WAITING?",
+  "text": "You prayed. Nothing moved.",
+  "sec": 0,
+  "t0": 0.0,
+  "t1": 2.327,
+  "sents": [
+   {
+    "text": "You prayed.",
+    "t0": 0.0,
+    "t1": 0.895,
+    "quote": false
+   },
+   {
+    "text": "Nothing moved.",
+    "t0": 1.275,
+    "t1": 2.327,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "screen": "MONTHS. MAYBE YEARS.",
+  "text": "Months. Maybe years. Everyone else gets their answer, and you are standing in the same spot.",
+  "sec": 0,
+  "t0": 3.077,
+  "t1": 9.929,
+  "sents": [
+   {
+    "text": "Months.",
+    "t0": 3.077,
+    "t1": 3.793,
+    "quote": false
+   },
+   {
+    "text": "Maybe years.",
+    "t0": 4.173,
+    "t1": 5.247,
+    "quote": false
+   },
+   {
+    "text": "Everyone else gets their answer, and you are standing in the same spot.",
+    "t0": 5.627,
+    "t1": 9.929,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "screen": "WAITING IS NOT WASTED",
+  "text": "Waiting on God is not wasted time. It is where He puts new strength in you.",
+  "sec": 0,
+  "t0": 10.679,
+  "t1": 15.82,
+  "sents": [
+   {
+    "text": "Waiting on God is not wasted time.",
+    "t0": 10.679,
+    "t1": 13.403,
+    "quote": false
+   },
+   {
+    "text": "It is where He puts new strength in you.",
+    "t0": 13.783,
+    "t1": 15.82,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "screen": "ISAIAH 40:31",
+  "text": "\"But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.\"",
+  "sec": 0,
+  "t0": 16.57,
+  "t1": 27.54,
+  "sents": [
+   {
+    "text": "\"But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.\"",
+    "t0": 16.57,
+    "t1": 27.54,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "screen": "RUN. WALK. DON'T FAINT.",
+  "text": "Some days you run. Some days you walk. He just asks you not to quit.",
+  "sec": 0,
+  "t0": 28.29,
+  "t1": 33.552,
+  "sents": [
+   {
+    "text": "Some days you run.",
+    "t0": 28.29,
+    "t1": 29.62,
+    "quote": false
+   },
+   {
+    "text": "Some days you walk.",
+    "t0": 30.0,
+    "t1": 31.402,
+    "quote": false
+   },
+   {
+    "text": "He just asks you not to quit.",
+    "t0": 31.782,
+    "t1": 33.552,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "screen": "PRAY THIS",
+  "text": "Father, I am tired of waiting, and You know it. Renew my strength for today. If I cannot run, help me walk. Amen.",
+  "sec": 0,
+  "t0": 34.302,
+  "t1": 43.054,
+  "sents": [
+   {
+    "text": "Father, I am tired of waiting, and You know it.",
+    "t0": 34.302,
+    "t1": 37.101,
+    "quote": false
+   },
+   {
+    "text": "Renew my strength for today.",
+    "t0": 37.481,
+    "t1": 39.186,
+    "quote": false
+   },
+   {
+    "text": "If I cannot run, help me walk.",
+    "t0": 39.566,
+    "t1": 41.848,
+    "quote": false
+   },
+   {
+    "text": "Amen.",
+    "t0": 42.228,
+    "t1": 43.054,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "screen": "HE DID NOT FORGET YOU",
+  "text": "He did not forget you. Full prayer on our channel.",
+  "sec": 0,
+  "t0": 43.804,
+  "t1": 47.14,
+  "sents": [
+   {
+    "text": "He did not forget you.",
+    "t0": 43.804,
+    "t1": 45.205,
+    "quote": false
+   },
+   {
+    "text": "Full prayer on our channel.",
+    "t0": 45.585,
+    "t1": 47.14,
+    "quote": false
+   }
+  ]
+ }
+]

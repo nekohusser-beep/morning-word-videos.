@@ -781,6 +781,52 @@ def mode_recent():
     return 0
 
 
+def mode_longs():
+    """Read only: every public or scheduled long video (over 3 min) with its full description -> longs.json."""
+    tok = get_token(allow_device=False)
+    if not tok:
+        return 2
+    yt = YT(token=tok)
+    st, js = yt.get("channels", {"part": "contentDetails", "id": CHANNEL_ID})
+    if st != 200 or not js.get("items"):
+        print("channel read failed", st, str(js)[:200])
+        return 1
+    pl = js["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    ids, page = [], None
+    while True:
+        p = {"part": "contentDetails", "playlistId": pl, "maxResults": 50}
+        if page:
+            p["pageToken"] = page
+        st, js = yt.get("playlistItems", p)
+        if st != 200:
+            print("playlist read failed", st, str(js)[:200])
+            return 1
+        ids += [i["contentDetails"]["videoId"] for i in js.get("items", [])]
+        page = js.get("nextPageToken")
+        if not page:
+            break
+    vids = []
+    for i in range(0, len(ids), 50):
+        st, js = yt.get("videos", {"part": "snippet,status,contentDetails,statistics", "id": ",".join(ids[i:i + 50])})
+        if st != 200:
+            print("videos read failed", st, str(js)[:200])
+            return 1
+        for v in js.get("items", []):
+            sn, stt, secs = v["snippet"], v["status"], _secs(v["contentDetails"].get("duration"))
+            if secs <= 180 or not (stt.get("privacyStatus") == "public" or stt.get("publishAt")):
+                continue
+            vids.append({"id": v["id"], "title": sn.get("title"), "seconds": secs, "privacy": stt.get("privacyStatus"),
+                         "publish_at_utc": stt.get("publishAt"), "published_utc": sn.get("publishedAt"),
+                         "views": int(v.get("statistics", {}).get("viewCount", 0)), "description": sn.get("description", "")})
+    os.makedirs(REPORTS, exist_ok=True)
+    path = os.path.join(REPORTS, "longs.json")
+    json.dump({"made_utc": dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).isoformat() + "Z", "videos": vids},
+              open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+    print("uploads:", len(ids), "long videos:", len(vids))
+    git_publish([os.path.relpath(REPORTS, REPO)], "yt-push long video list")
+    return 0
+
+
 def mode_check():
     cid, sec = creds()
     print("YOUTUBE_API_KEY:", bool(os.environ.get("YOUTUBE_API_KEY")))
@@ -1046,14 +1092,16 @@ def mode_upload():
 
 def main():
     mode = (sys.argv[1] if len(sys.argv) > 1 else "dry").lower()
-    if mode not in ("check", "dry", "apply", "verify", "signin", "recent", "upload"):
-        print("mode must be check, dry, apply, verify, signin, recent or upload")
+    if mode not in ("check", "dry", "apply", "verify", "signin", "recent", "longs", "upload"):
+        print("mode must be check, dry, apply, verify, signin, recent, longs or upload")
         return 2
     print("profile:", PROFILE, "channel:", CHANNEL_NAME, CHANNEL_ID)
     if mode == "upload":
         return mode_upload()
     if mode == "recent":
         return mode_recent()
+    if mode == "longs":
+        return mode_longs()
     if mode == "check":
         return mode_check()
     if mode == "signin":

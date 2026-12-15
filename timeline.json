@@ -1,0 +1,143 @@
+[
+ {
+  "screen": "THEY SAID NO",
+  "text": "They gave the job to someone else.",
+  "sec": 0,
+  "t0": 0.0,
+  "t1": 2.167,
+  "sents": [
+   {
+    "text": "They gave the job to someone else.",
+    "t0": 0.0,
+    "t1": 2.167,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "screen": "A BOX AND A HANDSHAKE",
+  "text": "Or they cut your hours. Or they let you go with a box and a handshake.",
+  "sec": 0,
+  "t0": 2.917,
+  "t1": 7.604,
+  "sents": [
+   {
+    "text": "Or they cut your hours.",
+    "t0": 2.917,
+    "t1": 4.504,
+    "quote": false
+   },
+   {
+    "text": "Or they let you go with a box and a handshake.",
+    "t0": 4.884,
+    "t1": 7.604,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "screen": "A DOOR NO MAN CAN SHUT",
+  "text": "But Jesus said there is a door no boss can close.",
+  "sec": 0,
+  "t0": 8.354,
+  "t1": 11.711,
+  "sents": [
+   {
+    "text": "But Jesus said there is a door no boss can close.",
+    "t0": 8.354,
+    "t1": 11.711,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "screen": "REVELATION 3:8",
+  "text": "\"I know thy works: behold, I have set before thee an open door, and no man can shut it: for thou hast a little strength, and hast kept my word, and hast not denied my name.\"",
+  "sec": 0,
+  "t0": 12.461,
+  "t1": 24.871,
+  "sents": [
+   {
+    "text": "\"I know thy works: behold, I have set before thee an open door, and no man can shut it: for thou hast a little strength, and hast kept my word, and hast not denied my name.\"",
+    "t0": 12.461,
+    "t1": 24.871,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "screen": "A LITTLE STRENGTH IS ENOUGH",
+  "text": "He said it to a church that felt weak. A little strength was enough.",
+  "sec": 0,
+  "t0": 25.621,
+  "t1": 29.725,
+  "sents": [
+   {
+    "text": "He said it to a church that felt weak.",
+    "t0": 25.621,
+    "t1": 27.768,
+    "quote": false
+   },
+   {
+    "text": "A little strength was enough.",
+    "t0": 28.148,
+    "t1": 29.725,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "screen": "PRAY THIS",
+  "text": "Lord, that door hurt. I give You the anger and the shame. Open the door You want for me, and give me courage to walk through it. In Jesus' name, Amen.",
+  "sec": 0,
+  "t0": 30.475,
+  "t1": 41.114,
+  "sents": [
+   {
+    "text": "Lord, that door hurt.",
+    "t0": 30.475,
+    "t1": 31.906,
+    "quote": false
+   },
+   {
+    "text": "I give You the anger and the shame.",
+    "t0": 32.286,
+    "t1": 34.473,
+    "quote": false
+   },
+   {
+    "text": "Open the door You want for me, and give me courage to walk through it.",
+    "t0": 34.853,
+    "t1": 38.975,
+    "quote": false
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "t0": 39.355,
+    "t1": 41.114,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "screen": "TYPE AMEN",
+  "text": "If a door shut on you this year and you are still standing, type Amen. Full prayer on our channel.",
+  "sec": 0,
+  "t0": 41.864,
+  "t1": 48.077,
+  "sents": [
+   {
+    "text": "If a door shut on you this year and you are still standing, type Amen.",
+    "t0": 41.864,
+    "t1": 46.142,
+    "quote": false
+   },
+   {
+    "text": "Full prayer on our channel.",
+    "t0": 46.522,
+    "t1": 48.077,
+    "quote": false
+   }
+  ]
+ }
+]

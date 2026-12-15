@@ -22,5 +22,10 @@
  "publish_at_utc": "2026-12-17T11:30:00Z",
  "made_for_kids": false,
  "synthetic": true,
- "iqvid_source": "IQ Vid runs 49301771074 (Short keywords) Dec 14 2026; titles in the morning-card formula (tools/daily-verse/README.md)"
+ "iqvid_source": "IQ Vid runs 49301771074 (Short keywords) Dec 14 2026; titles in the morning-card formula (tools/daily-verse/README.md)",
+ "result": {
+  "time_utc": "2026-12-15T02:15:59",
+  "video_id": "Q9kp-FIkcJM",
+  "result": "uploaded; goes public 2026-12-17T11:30:00Z"
+ }
 }

@@ -1,0 +1,46 @@
+{
+ "video_id": "sw_pIg1hfZE",
+ "saved_utc": "20261215-083538",
+ "snippet": {
+  "publishedAt": "2025-04-14T10:01:17Z",
+  "channelId": "UCaKI8Xsi-MHu78UnJTY1xpg",
+  "title": "Delay in the spirit realm",
+  "description": "",
+  "thumbnails": {
+   "default": {
+    "url": "https://i.ytimg.com/vi/sw_pIg1hfZE/default.jpg",
+    "width": 120,
+    "height": 90
+   },
+   "medium": {
+    "url": "https://i.ytimg.com/vi/sw_pIg1hfZE/mqdefault.jpg",
+    "width": 320,
+    "height": 180
+   },
+   "high": {
+    "url": "https://i.ytimg.com/vi/sw_pIg1hfZE/hqdefault.jpg",
+    "width": 480,
+    "height": 360
+   },
+   "standard": {
+    "url": "https://i.ytimg.com/vi/sw_pIg1hfZE/sddefault.jpg",
+    "width": 640,
+    "height": 480
+   }
+  },
+  "channelTitle": "Blessed Prayers",
+  "categoryId": "22",
+  "liveBroadcastContent": "none",
+  "defaultLanguage": "en-US",
+  "localized": {
+   "title": "Delay in the spirit realm",
+   "description": ""
+  }
+ },
+ "localizations": {
+  "en-US": {
+   "title": "Delay in the spirit realm",
+   "description": ""
+  }
+ }
+}

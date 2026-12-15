@@ -1,16 +1,1384 @@
 {
- "sampler-test.json": [
+ "sampler-link-2026-12-15.json": [
   {
-   "video_id": "W_SDNjJNupk",
+   "video_id": "sySDddc8YMw",
    "mode": "apply",
-   "time_utc": "2026-12-15T08:22:33",
+   "time_utc": "2026-12-15T08:24:23",
    "changed": [
     "description"
    ],
    "skipped": [],
    "errors": [],
-   "live_title": "Morning Prayer About Money | When Bills Keep You Up at Night (Matthew 6:11)",
-   "rollback": "reports/yt-push/rollback/W_SDNjJNupk-20261215-082233.json"
+   "live_title": "What Is the Worst Part of Hell? The Bible Answer",
+   "rollback": "reports/yt-push/rollback/sySDddc8YMw-20261215-082423.json"
+  },
+  {
+   "video_id": "YHwBI5EVYuA",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:24:33",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to the Book of Psalms | 8 Hr 49 Min KJV Audio Bible for Sleep | Soft Voice, Ocean Waves",
+   "rollback": "reports/yt-push/rollback/YHwBI5EVYuA-20261215-082433.json"
+  },
+  {
+   "video_id": "xoOD_wOfmQU",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:24:42",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "The 21 Martyrs of Libya: What the 21st Man Told ISIS (True Story)",
+   "rollback": "reports/yt-push/rollback/xoOD_wOfmQU-20261215-082442.json"
+  },
+  {
+   "video_id": "wRkrSQkJA3s",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:24:51",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "KJV Bible for Sleep | Gospel of John, First Hour | Soft-Spoken, Crashing Waves | Dark Screen",
+   "rollback": "reports/yt-push/rollback/wRkrSQkJA3s-20261215-082451.json"
+  },
+  {
+   "video_id": "Ogm50YBMIsI",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:25:01",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to the Book of Genesis | 7 Hr 17 Min KJV Audio Bible for Sleep | Soft Voice, Ocean Waves",
+   "rollback": "reports/yt-push/rollback/Ogm50YBMIsI-20261215-082501.json"
+  },
+  {
+   "video_id": "NlOwcdXTpAc",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:25:10",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Psalm 23 Verse by Verse (KJV) | A Quiet Prayer for Comfort and Peace",
+   "rollback": "reports/yt-push/rollback/NlOwcdXTpAc-20261215-082510.json"
+  },
+  {
+   "video_id": "NApjSJ7GnlY",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:25:20",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Do Not Fall Asleep Anxious. Night Prayer for Anxiety",
+   "rollback": "reports/yt-push/rollback/NApjSJ7GnlY-20261215-082520.json"
+  },
+  {
+   "video_id": "xyrX8g51qYI",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:25:30",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to the Book of Proverbs | 3 Hr 16 Min KJV Audio Bible for Sleep | Ocean Waves",
+   "rollback": "reports/yt-push/rollback/xyrX8g51qYI-20261215-082530.json"
+  },
+  {
+   "video_id": "9GP_x0myPE8",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:25:39",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Can't Turn Your Mind Off? Night Prayer Before Bed",
+   "rollback": "reports/yt-push/rollback/9GP_x0myPE8-20261215-082539.json"
+  },
+  {
+   "video_id": "jQ4GbwdLRfg",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:25:48",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to Revelation | 1 Hr 40 Min KJV Audio Bible for Deep Sleep | Soft Voice, Ocean Waves",
+   "rollback": "reports/yt-push/rollback/jQ4GbwdLRfg-20261215-082548.json"
+  },
+  {
+   "video_id": "ar9-LtaCjDA",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:25:58",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to the Gospel of Luke | 3 Hr 28 Min KJV Audio Bible for Sleep | Soft Voice, No Music",
+   "rollback": "reports/yt-push/rollback/ar9-LtaCjDA-20261215-082558.json"
+  },
+  {
+   "video_id": "948D4KxrgMY",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:26:07",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "What Is Heaven Really Like? | Night Prayer Before Going To Bed | Bedtime Prayer (Revelation 21 KJV)",
+   "rollback": "reports/yt-push/rollback/948D4KxrgMY-20261215-082608.json"
+  },
+  {
+   "video_id": "HHQk6MO239s",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:26:17",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to Proverbs 18–31 | KJV Audio Bible for Deep Sleep | Soft Voice, Ocean Waves",
+   "rollback": "reports/yt-push/rollback/HHQk6MO239s-20261215-082617.json"
+  },
+  {
+   "video_id": "BFwsZGyPw70",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:26:26",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to Psalms 1–31 | KJV Audio Bible for Deep Sleep | Soft Voice, Ocean Waves, Dark Screen",
+   "rollback": "reports/yt-push/rollback/BFwsZGyPw70-20261215-082626.json"
+  },
+  {
+   "video_id": "ZuoI12usfyc",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:26:36",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to Proverbs 1–17 | KJV Audio Bible for Deep Sleep | Soft Voice, Ocean Waves, Dark Screen",
+   "rollback": "reports/yt-push/rollback/ZuoI12usfyc-20261215-082636.json"
+  },
+  {
+   "video_id": "u95p-mU_7PA",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:26:46",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to Mark 10–16 | KJV Audio Bible for Deep Sleep | Soft Voice, No Music, Dark Screen",
+   "rollback": "reports/yt-push/rollback/u95p-mU_7PA-20261215-082646.json"
+  },
+  {
+   "video_id": "7K96HPxxI3o",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:26:55",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Bible Story for Sleep: Who Really Spoke to Pharaoh? (Moses and Aaron) | KJV",
+   "rollback": "reports/yt-push/rollback/7K96HPxxI3o-20261215-082655.json"
+  },
+  {
+   "video_id": "6X0uiFfhKZs",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:27:05",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to Matthew 18–28 | KJV Audio Bible for Deep Sleep | Soft Voice, No Music, Dark Screen",
+   "rollback": "reports/yt-push/rollback/6X0uiFfhKZs-20261215-082705.json"
+  },
+  {
+   "video_id": "f_YplqCJP6E",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:27:14",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to Matthew 1–17 | KJV Audio Bible for Deep Sleep | Soft Voice, Ocean Waves, Dark Screen",
+   "rollback": "reports/yt-push/rollback/f_YplqCJP6E-20261215-082715.json"
+  },
+  {
+   "video_id": "Q-tkoO0ydiQ",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:27:24",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to John 1–7 | KJV Audio Bible for Deep Sleep | Soft Voice, Ocean Waves, Dark Screen",
+   "rollback": "reports/yt-push/rollback/Q-tkoO0ydiQ-20261215-082724.json"
+  },
+  {
+   "video_id": "Q_5x6f9MG7c",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:27:34",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to Luke 1–12 | KJV Audio Bible for Deep Sleep | Soft Voice, No Music, Dark Screen",
+   "rollback": "reports/yt-push/rollback/Q_5x6f9MG7c-20261215-082734.json"
+  },
+  {
+   "video_id": "2V6mjKBs0yo",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:27:44",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to Psalms 125–150 | KJV Audio Bible for Deep Sleep | Soft Voice, Ocean Waves",
+   "rollback": "reports/yt-push/rollback/2V6mjKBs0yo-20261215-082744.json"
+  },
+  {
+   "video_id": "JJQjAr3xG0g",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:27:53",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to Psalms 105–124 | KJV Audio Bible for Deep Sleep | Soft Voice, Ocean Waves",
+   "rollback": "reports/yt-push/rollback/JJQjAr3xG0g-20261215-082753.json"
+  },
+  {
+   "video_id": "3sOlGrk8zrU",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:28:03",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to Acts 1–15 | KJV Audio Bible for Deep Sleep | Soft Voice, No Music, Dark Screen",
+   "rollback": "reports/yt-push/rollback/3sOlGrk8zrU-20261215-082803.json"
+  },
+  {
+   "video_id": "zDgM9VZaQTQ",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:28:12",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to Luke 13–24 | KJV Audio Bible for Deep Sleep | Soft Voice, No Music, Dark Screen",
+   "rollback": "reports/yt-push/rollback/zDgM9VZaQTQ-20261215-082812.json"
+  },
+  {
+   "video_id": "cIfH0OjVVEA",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:28:22",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to the Gospel of Matthew | 3 Hr 15 Min KJV Audio Bible for Sleep | Soft Voice, No Music",
+   "rollback": "reports/yt-push/rollback/cIfH0OjVVEA-20261215-082822.json"
+  },
+  {
+   "video_id": "r9U9ykm9txE",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:28:31",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to the Gospel of John | 3 Hr 47 Min KJV Audio Bible for Sleep | Soft Voice, Ocean Waves",
+   "rollback": "reports/yt-push/rollback/r9U9ykm9txE-20261215-082831.json"
+  },
+  {
+   "video_id": "Ljd1BwiVgGI",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:28:41",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Why Do I Keep Falling Back Into Sin? A Morning Prayer to Break the Cycle (1 Corinthians 10:13)",
+   "rollback": "reports/yt-push/rollback/Ljd1BwiVgGI-20261215-082841.json"
+  },
+  {
+   "video_id": "IcbLvqes6FI",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:28:50",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to Genesis 34–42 | KJV Audio Bible for Deep Sleep | Soft Voice, Ocean Waves, Dark Screen",
+   "rollback": "reports/yt-push/rollback/IcbLvqes6FI-20261215-082850.json"
+  },
+  {
+   "video_id": "UBLPSNbB2pY",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:28:59",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to Genesis 25–33 | KJV Audio Bible for Deep Sleep | Soft Voice, Ocean Waves, Dark Screen",
+   "rollback": "reports/yt-push/rollback/UBLPSNbB2pY-20261215-082859.json"
+  },
+  {
+   "video_id": "aAxY3KZCjv4",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:29:08",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to Mark 1–9 | KJV Audio Bible for Deep Sleep | Soft Voice, No Music, Dark Screen",
+   "rollback": "reports/yt-push/rollback/aAxY3KZCjv4-20261215-082908.json"
+  },
+  {
+   "video_id": "IAYMH10TPRo",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:29:19",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to James, Ephesians & Philippians | 1 Hr 15 Min KJV Audio Bible for Sleep | No Music",
+   "rollback": "reports/yt-push/rollback/IAYMH10TPRo-20261215-082919.json"
+  },
+  {
+   "video_id": "9omyQM3ULPU",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:29:28",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to Psalms 79–104 | KJV Audio Bible for Deep Sleep | Soft Voice, Ocean Waves, Dark Screen",
+   "rollback": "reports/yt-push/rollback/9omyQM3ULPU-20261215-082929.json"
+  },
+  {
+   "video_id": "aXGIzNACPO8",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:29:38",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to Psalms 57–78 | KJV Audio Bible for Deep Sleep | Soft Voice, Ocean Waves, Dark Screen",
+   "rollback": "reports/yt-push/rollback/aXGIzNACPO8-20261215-082938.json"
+  },
+  {
+   "video_id": "eRoHqbv3vZ0",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:29:47",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to Genesis 43–50 | KJV Audio Bible for Deep Sleep | Soft Voice, Ocean Waves, Dark Screen",
+   "rollback": "reports/yt-push/rollback/eRoHqbv3vZ0-20261215-082948.json"
+  },
+  {
+   "video_id": "E3Hyd7YKVI8",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:29:57",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to Genesis 14–24 | KJV Audio Bible for Deep Sleep | Soft Voice, Ocean Waves, Dark Screen",
+   "rollback": "reports/yt-push/rollback/E3Hyd7YKVI8-20261215-082957.json"
+  },
+  {
+   "video_id": "6kxSWJmZsUM",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:30:07",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to John 15–21 | KJV Audio Bible for Deep Sleep | Soft Voice, Ocean Waves, Dark Screen",
+   "rollback": "reports/yt-push/rollback/6kxSWJmZsUM-20261215-083007.json"
+  },
+  {
+   "video_id": "_B7OeAD9TJU",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:30:16",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to John 8–14 | KJV Audio Bible for Deep Sleep | Soft Voice, Ocean Waves, Dark Screen",
+   "rollback": "reports/yt-push/rollback/_B7OeAD9TJU-20261215-083016.json"
+  },
+  {
+   "video_id": "gEZ-hYMr60o",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:30:26",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to the Book of Acts | 3 Hr 19 Min KJV Audio Bible for Deep Sleep | Soft Voice, No Music",
+   "rollback": "reports/yt-push/rollback/gEZ-hYMr60o-20261215-083026.json"
+  },
+  {
+   "video_id": "enLUGzduXXE",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:30:35",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to Psalms 32–56 | KJV Audio Bible for Deep Sleep | Soft Voice, Ocean Waves, Dark Screen",
+   "rollback": "reports/yt-push/rollback/enLUGzduXXE-20261215-083036.json"
+  },
+  {
+   "video_id": "gPZ6qu-OaFA",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:30:45",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Fall Asleep to Acts 16–28 | KJV Audio Bible for Deep Sleep | Soft Voice, No Music, Dark Screen",
+   "rollback": "reports/yt-push/rollback/gPZ6qu-OaFA-20261215-083045.json"
+  },
+  {
+   "video_id": "nU75zDOb-Oc",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:30:54",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Powerful Prayer You Must Watch",
+   "rollback": "reports/yt-push/rollback/nU75zDOb-Oc-20261215-083054.json"
+  },
+  {
+   "video_id": "GG4Kg2TNCPk",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:31:03",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "The Infinite Goodness of God: A Source of Hope and Strength #Blessed Prayers,",
+   "rollback": "reports/yt-push/rollback/GG4Kg2TNCPk-20261215-083103.json"
+  },
+  {
+   "video_id": "UPAnmFk5aiE",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:31:13",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "REPENT & BE SAVED ✝️ | The 3 Steps to Eternal Life (Must Watch)",
+   "rollback": "reports/yt-push/rollback/UPAnmFk5aiE-20261215-083113.json"
+  },
+  {
+   "video_id": "SoyMNSb_asM",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:31:22",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Trusting God Through Life's Challenges: A Faith Journey | Blessed Prayers",
+   "rollback": "reports/yt-push/rollback/SoyMNSb_asM-20261215-083122.json"
+  },
+  {
+   "video_id": "P229P9MBFCU",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:31:31",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "PRAYER FOR BEING THE LIGHT IN A DARK WORLD#BeTheLight #ShineYourLight #CityOnAHill",
+   "rollback": "reports/yt-push/rollback/P229P9MBFCU-20261215-083132.json"
+  },
+  {
+   "video_id": "awkhO3oHnJo",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:31:41",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Worship A Pathway To Hearing From  God",
+   "rollback": "reports/yt-push/rollback/awkhO3oHnJo-20261215-083141.json"
+  },
+  {
+   "video_id": "Yh7sJBOVUp4",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:31:50",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "🙏✨ Overcome Anxiety & Fear with This Powerful Prayer | Complete Deliverance ✨🙏",
+   "rollback": "reports/yt-push/rollback/Yh7sJBOVUp4-20261215-083151.json"
+  },
+  {
+   "video_id": "aNNd0HNSV4c",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:32:00",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "DEATH IS IMMEDIATE, ETERNITY IS FOREVER",
+   "rollback": "reports/yt-push/rollback/aNNd0HNSV4c-20261215-083200.json"
+  },
+  {
+   "video_id": "3fOyYGswZwo",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:32:10",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Stop Being a Secret Christian #BeBoldforJesus #blessedprayers #BlessedPrayersShorts",
+   "rollback": "reports/yt-push/rollback/3fOyYGswZwo-20261215-083210.json"
+  },
+  {
+   "video_id": "XgFHH7WVVdg",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:32:19",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "The 3 Questions Jesus Will Ask on Judgment Day  #AreYouReady #BlessedPrayers",
+   "rollback": "reports/yt-push/rollback/XgFHH7WVVdg-20261215-083219.json"
+  },
+  {
+   "video_id": "llIaRhK3vNk",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:32:29",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "PRAYER FOR SEEKING GOD AS YOUR SOURCE OF LOVE #blessedprayers #answeredprayers #divinehelp",
+   "rollback": "reports/yt-push/rollback/llIaRhK3vNk-20261215-083229.json"
+  },
+  {
+   "video_id": "HcakRt_lqRw",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:32:38",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "⭐ The Unseen Wounds ⭐ #blessedprayers,",
+   "rollback": "reports/yt-push/rollback/HcakRt_lqRw-20261215-083238.json"
+  },
+  {
+   "video_id": "LnfG2ODLC1M",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:32:48",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "The God of All Comfort",
+   "rollback": "reports/yt-push/rollback/LnfG2ODLC1M-20261215-083248.json"
+  },
+  {
+   "video_id": "didvL_tRe2s",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:32:57",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Is God speaking to You in a Storm?",
+   "rollback": "reports/yt-push/rollback/didvL_tRe2s-20261215-083257.json"
+  },
+  {
+   "video_id": "CfMEd_Ipl04",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:33:07",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "PRAYER FOR DECLARING GOD'S GOODNESS #blessedprayers #christianmotivation #prayer",
+   "rollback": "reports/yt-push/rollback/CfMEd_Ipl04-20261215-083307.json"
+  },
+  {
+   "video_id": "PBfVfZW5rgU",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:33:16",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "PRAYER FOR OVERCOMING THE SPIRIT OF REJECTION",
+   "rollback": "reports/yt-push/rollback/PBfVfZW5rgU-20261215-083316.json"
+  },
+  {
+   "video_id": "DnpfVt_bR14",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:33:26",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "🙏 Continuing the Work of Jesus 🙏",
+   "rollback": "reports/yt-push/rollback/DnpfVt_bR14-20261215-083326.json"
+  },
+  {
+   "video_id": "OqDb3ZajO-g",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:33:35",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "😈Satan’s Currency: The Hidden System Corrupting Christians Worldwide 🔥",
+   "rollback": "reports/yt-push/rollback/OqDb3ZajO-g-20261215-083335.json"
+  },
+  {
+   "video_id": "B0Rp3o7qOzc",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:33:45",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "🔥Breaking Generational Chains: The Courage to Change Our Destiny",
+   "rollback": "reports/yt-push/rollback/B0Rp3o7qOzc-20261215-083345.json"
+  },
+  {
+   "video_id": "omPCpCX4ffI",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:33:55",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "**How Gratitude Can Change Your Life: A Gentle Nudge to Appreciate Life** 😊",
+   "rollback": "reports/yt-push/rollback/omPCpCX4ffI-20261215-083355.json"
+  },
+  {
+   "video_id": "3ngqoLvcoFY",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:34:04",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "God's Constant Presence",
+   "rollback": "reports/yt-push/rollback/3ngqoLvcoFY-20261215-083404.json"
+  },
+  {
+   "video_id": "H23XsGMfX54",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:34:14",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "The HIDDEN Purpose of Marriage#BiblicalMarriage #ChristianRelationships  #ChristAndChurch",
+   "rollback": "reports/yt-push/rollback/H23XsGMfX54-20261215-083414.json"
+  },
+  {
+   "video_id": "Ax1jpd8YwQo",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:34:23",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Forgiveness Prayer | Heal Your Heart & Let Go 🙏",
+   "rollback": "reports/yt-push/rollback/Ax1jpd8YwQo-20261215-083423.json"
+  },
+  {
+   "video_id": "abdR2wjKbH0",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:34:32",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Stop Complaining | Spiritual Warfare Truth Revealed",
+   "rollback": "reports/yt-push/rollback/abdR2wjKbH0-20261215-083432.json"
+  },
+  {
+   "video_id": "wUzR9QydJRw",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:34:42",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "🌟 *The Lost Letters: Unveiling the Untold Stories of Jesus* 🌟",
+   "rollback": "reports/yt-push/rollback/wUzR9QydJRw-20261215-083442.json"
+  },
+  {
+   "video_id": "9rrzp78KaqE",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:34:51",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "4 Signs Your Breakthrough Is Near | God Is Preparing You",
+   "rollback": "reports/yt-push/rollback/9rrzp78KaqE-20261215-083451.json"
+  },
+  {
+   "video_id": "3aGbyBlb32g",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:35:01",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "What Did Jesus Do in Hell for 3 Days? The Bible Answer",
+   "rollback": "reports/yt-push/rollback/3aGbyBlb32g-20261215-083501.json"
+  },
+  {
+   "video_id": "1QDyk2Qc6ck",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:35:10",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "❤️  You Are Loved Exactly as You Are – Embracing Your True Worth and Finding Inner Peace",
+   "rollback": "reports/yt-push/rollback/1QDyk2Qc6ck-20261215-083510.json"
+  },
+  {
+   "video_id": "CferMJtKS0U",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:35:20",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "The Goodness of God",
+   "rollback": "reports/yt-push/rollback/CferMJtKS0U-20261215-083520.json"
+  },
+  {
+   "video_id": "HoaIHrb3gns",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:35:29",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "\"Morning Prayer of Deliverance and Blessing (Your Breakthrough is Already Done)\"",
+   "rollback": "reports/yt-push/rollback/HoaIHrb3gns-20261215-083529.json"
+  },
+  {
+   "video_id": "sw_pIg1hfZE",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:35:38",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Delay in the spirit realm",
+   "rollback": "reports/yt-push/rollback/sw_pIg1hfZE-20261215-083538.json"
+  },
+  {
+   "video_id": "m9GVoV9ltqk",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:35:48",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Broken Vows",
+   "rollback": "reports/yt-push/rollback/m9GVoV9ltqk-20261215-083548.json"
+  },
+  {
+   "video_id": "om6GHR9M6r8",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:35:58",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "🔥 God’s Promises in Pain: Why Trials Come Before Blessings 🙏 | Don’t Miss This!",
+   "rollback": "reports/yt-push/rollback/om6GHR9M6r8-20261215-083558.json"
+  },
+  {
+   "video_id": "__wjR9ToFDM",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:36:07",
+   "changed": [],
+   "skipped": [],
+   "errors": [
+    "videos.update 400 {'error': {'code': 400, 'message': 'The request metadata specifies invalid video keywords.', 'errors': [{'message': 'The request metadata specifies invalid video keywords.', 'domain': 'youtube.video', 'reason': 'invalidTags', 'location': 'body.snippet.tags', 'locationType': 'other'}]}}"
+   ],
+   "live_title": "Faith in Crisis: Why We Run From God When We Need Him.                              ",
+   "rollback": "reports/yt-push/rollback/__wjR9ToFDM-20261215-083607.json"
+  },
+  {
+   "video_id": "q0hWfAnTkT8",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:36:08",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "The Gentle King Who Brings True Peace (Jesus)",
+   "rollback": "reports/yt-push/rollback/q0hWfAnTkT8-20261215-083608.json"
+  },
+  {
+   "video_id": "8BjLtinOvjI",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:36:18",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "😴 What Your Dreams REALLY Mean! 😴",
+   "rollback": "reports/yt-push/rollback/8BjLtinOvjI-20261215-083618.json"
+  },
+  {
+   "video_id": "FgJHr3EN0ZI",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:36:27",
+   "changed": [],
+   "skipped": [],
+   "errors": [
+    "videos.update 400 {'error': {'code': 400, 'message': 'The request metadata specifies invalid video keywords.', 'errors': [{'message': 'The request metadata specifies invalid video keywords.', 'domain': 'youtube.video', 'reason': 'invalidTags', 'location': 'body.snippet.tags', 'locationType': 'other'}]}}"
+   ],
+   "live_title": "Do You Really Have Time for God (give me 6.40 sec)",
+   "rollback": "reports/yt-push/rollback/FgJHr3EN0ZI-20261215-083627.json"
+  },
+  {
+   "video_id": "-saz3HkHKpQ",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:36:28",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "God Qualifies the Called | Stop Doubting Your Calling",
+   "rollback": "reports/yt-push/rollback/-saz3HkHKpQ-20261215-083628.json"
+  },
+  {
+   "video_id": "G7RwYskgQVc",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:36:37",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Psalm 91 Prayer Challenge | I Tried It for 7 Days",
+   "rollback": "reports/yt-push/rollback/G7RwYskgQVc-20261215-083637.json"
+  },
+  {
+   "video_id": "Mbu3f7d8XJs",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:36:47",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "**The Most Powerful Prayer for the Internet**—",
+   "rollback": "reports/yt-push/rollback/Mbu3f7d8XJs-20261215-083647.json"
+  },
+  {
+   "video_id": "EFthgt1j4rQ",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:36:56",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "🌟 **The Giver of Good Things** 🌟",
+   "rollback": "reports/yt-push/rollback/EFthgt1j4rQ-20261215-083656.json"
+  },
+  {
+   "video_id": "7bQLBq-RCos",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:37:06",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "A Prayer for Healing of the Body",
+   "rollback": "reports/yt-push/rollback/7bQLBq-RCos-20261215-083706.json"
+  },
+  {
+   "video_id": "wAV4H-STd1E",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:37:16",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "WHEN JUSTICE TURNS TO VENGEANCE | Afternoon Devotional on Self-Righteousness",
+   "rollback": "reports/yt-push/rollback/wAV4H-STd1E-20261215-083716.json"
+  },
+  {
+   "video_id": "8LwqHabtNME",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:37:25",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "📣 THE POWER OF SPEAKING LIFE #SpeakLife #PrayerOfDeclaration #FaithDeclarations  #BiblicalTeaching",
+   "rollback": "reports/yt-push/rollback/8LwqHabtNME-20261215-083725.json"
+  },
+  {
+   "video_id": "Pl7K67ZZ3AA",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:37:35",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "\"The Blood of Jesus Over Your Life\" #BloodOfJesus #SpiritualWarfare  #PowerOfJesusBlood",
+   "rollback": "reports/yt-push/rollback/Pl7K67ZZ3AA-20261215-083735.json"
+  },
+  {
+   "video_id": "luNN6bQnUBw",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:37:44",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "A Prayer For Your Wife",
+   "rollback": "reports/yt-push/rollback/luNN6bQnUBw-20261215-083744.json"
+  },
+  {
+   "video_id": "TTs5pLIYmYg",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:37:54",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "**Overcoming workplace betrayal with faith**#christianinspiration​ #christianmotivation​",
+   "rollback": "reports/yt-push/rollback/TTs5pLIYmYg-20261215-083754.json"
+  },
+  {
+   "video_id": "ISVxTiJff-Y",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:38:03",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "⭐ ✨ The Transformative Power of Forgiveness🙏",
+   "rollback": "reports/yt-push/rollback/ISVxTiJff-Y-20261215-083803.json"
+  },
+  {
+   "video_id": "kTjtWeebp2A",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:38:13",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "A Prayer for Peace",
+   "rollback": "reports/yt-push/rollback/kTjtWeebp2A-20261215-083813.json"
+  },
+  {
+   "video_id": "cZPVgNSGjQc",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:38:23",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "🙏 Praying for Those Who Mistreat You 🙏",
+   "rollback": "reports/yt-push/rollback/cZPVgNSGjQc-20261215-083823.json"
+  },
+  {
+   "video_id": "yf-SmMJ11gw",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:38:32",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "3 Biblical Truths to Overcome Fear | Faith Over Fear",
+   "rollback": "reports/yt-push/rollback/yf-SmMJ11gw-20261215-083832.json"
+  },
+  {
+   "video_id": "gOyadb7vZEs",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:38:42",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Who The Holy Spirit Really Is! Biblical Truth",
+   "rollback": "reports/yt-push/rollback/gOyadb7vZEs-20261215-083842.json"
+  },
+  {
+   "video_id": "x3wl5UKTWuU",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:38:51",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "✨ ⭐:“The Unseen Strength” 🌟✨",
+   "rollback": "reports/yt-push/rollback/x3wl5UKTWuU-20261215-083851.json"
+  },
+  {
+   "video_id": "_lcRgXwcSXY",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:39:00",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "🙏 Understanding Spiritual Warfare\"🙏**#SpiritualWarfare #Faith #Prayer #ArmorOfGod #Ephesians6",
+   "rollback": "reports/yt-push/rollback/_lcRgXwcSXY-20261215-083900.json"
+  },
+  {
+   "video_id": "zhOUQsqqsmM",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:39:09",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "\"I Finally Understand Why Christians Are So Pushy (Mind-Blown)\"#Christianity #Faith #Religion",
+   "rollback": "reports/yt-push/rollback/zhOUQsqqsmM-20261215-083909.json"
+  },
+  {
+   "video_id": "far16smktDM",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:39:19",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "January 28, 2025",
+   "rollback": "reports/yt-push/rollback/far16smktDM-20261215-083919.json"
+  },
+  {
+   "video_id": "_Qf5u4Cr-ww",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:39:28",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "##**SPIRITUAL WARFARE #  #war",
+   "rollback": "reports/yt-push/rollback/_Qf5u4Cr-ww-20261215-083928.json"
+  },
+  {
+   "video_id": "ZVIS_2hSssk",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:39:38",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "January 16, 2025",
+   "rollback": "reports/yt-push/rollback/ZVIS_2hSssk-20261215-083938.json"
+  },
+  {
+   "video_id": "hlSDFjSyFYY",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:39:47",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "\"Why Your Marriage Is Failing (It's Not What You Think)\"",
+   "rollback": "reports/yt-push/rollback/hlSDFjSyFYY-20261215-083947.json"
+  },
+  {
+   "video_id": "w9UjBv2cQ_Y",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:39:57",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Discerning God's Will in Relationships",
+   "rollback": "reports/yt-push/rollback/w9UjBv2cQ_Y-20261215-083957.json"
+  },
+  {
+   "video_id": "9QGsdqOLt7M",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:40:06",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "🔥 Beyond the Fire Escape: Loving God with Heart, Soul, and Action",
+   "rollback": "reports/yt-push/rollback/9QGsdqOLt7M-20261215-084006.json"
+  },
+  {
+   "video_id": "lT3BJ3WGbvw",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:40:15",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Finding Peace in God | Calm Anxiety Through Faith 🕊️",
+   "rollback": "reports/yt-push/rollback/lT3BJ3WGbvw-20261215-084016.json"
+  },
+  {
+   "video_id": "PhshvVDaprY",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:40:25",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "🌞 The Light in the Darkness ✨",
+   "rollback": "reports/yt-push/rollback/PhshvVDaprY-20261215-084025.json"
+  },
+  {
+   "video_id": "e_6KQHad0ks",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:40:34",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "June 11, 2025",
+   "rollback": "reports/yt-push/rollback/e_6KQHad0ks-20261215-084034.json"
+  },
+  {
+   "video_id": "Z8OuFTS-pTg",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:40:44",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "They Told an 86-Year-Old to Curse Christ. He Chose the Fire.",
+   "rollback": "reports/yt-push/rollback/Z8OuFTS-pTg-20261215-084044.json"
+  },
+  {
+   "video_id": "5GdnNJw8Lvc",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:40:54",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "\"A Life of Prayer \" #ChristianFaith #PrayerLife #SpiritualGrowth  #DailyDevotional",
+   "rollback": "reports/yt-push/rollback/5GdnNJw8Lvc-20261215-084054.json"
+  },
+  {
+   "video_id": "mJFu-6puwiM",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:41:04",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Forgiveness: The Miracle Medicine That Heals You",
+   "rollback": "reports/yt-push/rollback/mJFu-6puwiM-20261215-084104.json"
+  },
+  {
+   "video_id": "bvmyuVyWc5A",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:41:13",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "*The Power of Words and Silence",
+   "rollback": "reports/yt-push/rollback/bvmyuVyWc5A-20261215-084113.json"
+  },
+  {
+   "video_id": "TKhp2d_JjUs",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:41:23",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "🙏 HUMBLE CONFIDENCE: Approaching God as His Child | Christian Prayer Meditation",
+   "rollback": "reports/yt-push/rollback/TKhp2d_JjUs-20261215-084123.json"
+  },
+  {
+   "video_id": "DfwszniysTE",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:41:32",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "🌟 Rising from the Pit: Joseph’s Betrayal and the Faithfulness of God",
+   "rollback": "reports/yt-push/rollback/DfwszniysTE-20261215-084132.json"
+  },
+  {
+   "video_id": "qHTKcJ6kUpg",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:41:42",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "**From Rules to Relationship: Let God’s Word Guide You **",
+   "rollback": "reports/yt-push/rollback/qHTKcJ6kUpg-20261215-084142.json"
+  },
+  {
+   "video_id": "wVXxkwGnsWM",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:41:51",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "\"REPENTANCE: The Forgotten Key to Kingdom Power\"",
+   "rollback": "reports/yt-push/rollback/wVXxkwGnsWM-20261215-084151.json"
+  },
+  {
+   "video_id": "JZyNUoIR9bA",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:42:01",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "STOP BEING AVAILABLE: Why Christians Who Say YES to Everything FAIL",
+   "rollback": "reports/yt-push/rollback/JZyNUoIR9bA-20261215-084201.json"
+  },
+  {
+   "video_id": "TIjXxGeUl0I",
+   "mode": "apply",
+   "time_utc": "2026-12-15T08:42:10",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "No Way Out? God Will Make a Way | Prayer for a Breakthrough | Isaiah 43:19",
+   "rollback": "reports/yt-push/rollback/TIjXxGeUl0I-20261215-084210.json"
   }
  ]
 }

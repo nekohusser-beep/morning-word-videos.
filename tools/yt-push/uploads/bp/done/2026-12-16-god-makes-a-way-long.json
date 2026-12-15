@@ -25,5 +25,10 @@
  "made_for_kids": false,
  "synthetic": true,
  "iqvid_source": "IQ Vid run 49444328561 (Dec 14 2026): 'god will make a way prayer' 40.8K/day, 'when there is no way out' 1.9M median 10% of titles, 'prayer for a breakthrough in my life' 14.2K/day",
- "video_sha256": "3a6a86aa121b952fce09a42bb05d8e6446ef59ccb2ef22388542ba7357768b0a"
+ "video_sha256": "3a6a86aa121b952fce09a42bb05d8e6446ef59ccb2ef22388542ba7357768b0a",
+ "result": {
+  "time_utc": "2026-12-15T04:22:28",
+  "video_id": "TIjXxGeUl0I",
+  "result": "uploaded; goes public 2026-12-16T17:00:00Z"
+ }
 }

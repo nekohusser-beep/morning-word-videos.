@@ -102,11 +102,12 @@ def tags_for(item, cache):
     seeds = seeds[:4]
     if "christmas" in first:
         seeds += XMAS + (["christmas eve prayer"] if "christmas eve" in first else ["christmas morning prayer"] if lane == "morning" else [])
+    wrong = re.compile(r"sleep|night|bedtime|evening|christmas pray$" if lane == "morning" else r"morning|christmas pray$")
     vocab = OK | {w for s in seeds for w in s.split()}
     cand = list(seeds)
     for s in seeds:
         try:
-            got = [k for k in iq.expand(s, deep=False) if set(re.findall(r"[^\s]+", k)) <= vocab and len(k) < 55 and not BAD.search(k)]
+            got = [k for k in iq.expand(s, deep=False) if set(re.findall(r"[^\s]+", k)) <= vocab and len(k) < 55 and not BAD.search(k) and not wrong.search(k)]
         except Exception as e:  # noqa
             print("  no suggestions:", s, e)
             got = []

@@ -18,6 +18,9 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.11"}
+      - name: IQ Vid on any card that has no record yet (before anything is fed)
+        if: inputs.dry_run != 'true'
+        run: timeout 600 python3 -u tools/iqvid/card_tags.py || true
       - env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
           CAP: ${{ vars.BUFFER_CAP || '10' }}

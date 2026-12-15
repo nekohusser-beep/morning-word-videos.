@@ -941,6 +941,12 @@ def gate_block(job):
     "qa_report": "<repo path>", "neko_ok": "<date + his words>"}. Written by tools/skip-voice/gate.py;
     neko_ok is filled in only after Neko has watched that exact file."""
     if PROFILE != "bigskip":
+        # IQ VID GATE (Neko Dec 14 2026: IQ Vid before it goes out, never after)
+        src = str(job.get("iqvid_source") or "")
+        if not src or "IQ Vid ran before queue/ready" in src:
+            return "no IQ Vid run named in iqvid_source"
+        if len(job.get("tags") or []) < 8:
+            return "only %d tags; IQ Vid tags are not on it" % len(job.get("tags") or [])
         return ""
     name = os.path.basename(job.get("video_url", "") or (job.get("video_parts") or [""])[0])
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gate", name + ".json")
@@ -1006,7 +1012,7 @@ def mode_upload():
             why = gate_block(job)
             if why:
                 # SKIP GATE (Neko Nov 26 2026): no Big Skip video uploads without a passed gate record.
-                print("[SKIP GATE] held %s: %s" % (os.path.basename(f), why))
+                print("[GATE] held %s: %s" % (os.path.basename(f), why))
                 failures += 1
                 continue
             if uploaded >= MAX_UPLOADS_PER_RUN:

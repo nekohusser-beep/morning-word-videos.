@@ -63,17 +63,20 @@ def post(name, item, c):
     return r["post"]["id"]
 
 
+def item_iq(item):
+    return str((item.get("iqvid") or {}).get("run") or "")
+
+
 def yt_job(f, item, c):
     """Nov 28 2026 fix: Buffer allows only 2 YouTube posts a day on this channel and counts our own
     uploads (long videos, extra Shorts) toward it, so cards kept failing with 'daily posting limit'.
     YouTube cards now become yt-push upload jobs (yt-upload.yml uploads them private with publishAt)."""
-    import re
     utc = dt.datetime.fromisoformat(item["due"]).astimezone(dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:00Z")
     base = os.path.basename(f)[:-5]
     job = {"video_url": c.get("video", item["video"]), "title": c.get("title") or c["text"].splitlines()[0][:100],
-           "description": c["text"], "tags": [t.lower() for t in re.findall(r"#(\w+)", c["text"]) if t.lower() != "shorts"],
+           "description": c["text"], "tags": c["tags"],
            "category_id": "22", "language": "en", "publish_at_utc": utc, "made_for_kids": False, "synthetic": True,
-           "iqvid_source": "queue card %s (IQ Vid ran before queue/ready)" % base}
+           "iqvid_source": "card_tags run %s" % item["iqvid"]["run"]}
     os.makedirs(YT_JOBS, exist_ok=True)
     out = os.path.join(YT_JOBS, "%s-%s.json" % (utc[:10], base))
     json.dump(job, open(out, "w"), ensure_ascii=False, indent=1)
@@ -107,6 +110,10 @@ def main():
                 continue
             if name == "youtube":
                 if due - now > YT_AHEAD:
+                    continue
+                if not (item_iq(it) and c.get("tags")):
+                    # Neko Dec 14 2026: IQ Vid runs BEFORE a card goes out (tools/iqvid/card_tags.py writes the record)
+                    print("[IQ VID GATE] held", os.path.basename(f), "no IQ Vid record yet; tries again next run")
                     continue
                 if a.dry_run:
                     print("WOULD QUEUE yt-push", os.path.basename(f), it["due"])

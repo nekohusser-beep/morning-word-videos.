@@ -1,29 +1,14 @@
-# 13 finished Pinterest pins: instant-download faith books and journals
+# 13 finished promo pictures: instant-download faith books and journals
 
 Date: 2026-12-15 | Folder: Kingdom Impact > Etsy | Nothing posted.
 
-The Dec 12 (Debt book) and Dec 13 (Ko-fi journals) kits had the words but no pictures. These are the pictures, finished, 1000 x 1500, in the `pins` folder, plus one new Christmas pin. Every product here downloads the minute it's bought, so it still works as a gift after apparel can no longer arrive in time.
+NOT for Pinterest. Neko stopped all pins Dec 15 at 10:20 AM ET, so the pin plan is cancelled. The same pictures (tall, 1000 x 1500) and captions work as Facebook, Instagram and Threads posts. On Instagram, use the product link in bio or a comment, because caption links don't tap.
 
-Checked this morning: the Etsy listing 4590830521 is live (1 PDF, about 82 pages, instant download). Ko-fi Morning Word page is live (31 days, instant PDF). The free sampler and the 30-Day Journal are both in the Ko-fi shop. Scripture checked word for word. No prices on any picture. The author name is left off the book cover picture (Dec 4 rule).
+Every product here downloads the minute it's bought, so it still works as a gift after apparel can't arrive in time. Christmas ones first: D1 (Christmas table), K2 (This one isn't shipped), K1 (Free seven days), K5 (New believer). K4 (Give God the first month) is for Dec 26 on.
 
-Fixed from the old kit: two of the Debt book descriptions said "read chapters 1 and 2 free." The Etsy listing doesn't offer that, so it's gone. Use the descriptions below, not the Dec 12 ones.
+Checked Dec 15: the Etsy listing 4590830521 and the Ko-fi pages are live. Scripture checked word for word. No prices, no author name. The old kit's "read chapters 1 and 2 free" line is gone because the Etsy listing doesn't offer it.
 
-Prompt frame used: "Social Media Manager" (tools/prompts-chat). Wording is ours.
-
-Board for D pins: Forgiving Your Parents (Christian Healing). Board for K pins: Kingdom Impact Printables.
-Two pins a day is the limit, so this order puts the Christmas ones first.
-
-| Day | Pin 1 | Pin 2 |
-|---|---|---|
-| Wed Dec 16 | D1 Christmas table | K2 This one isn't shipped |
-| Thu Dec 17 | K1 Free seven days | D2 Name in your head |
-| Sat Dec 19 | K5 Gift for a new believer | D6 Forgiving is not access |
-| Sun Dec 20 | K3 A few honest minutes | D4 Empty bleachers |
-| Mon Dec 21 | K6 Shut the door | D5 Report card and pots |
-| Tue Dec 22 | D3 Bait at the bar | D7 Ten thousand talents |
-| Sat Dec 26 | K4 Give God the first month | |
-
-(Fri Dec 18 is skipped: KI-Ad3 already has that day.)
+Pictures are in the `promo-pictures` folder. Each block is the headline, the caption, the link, the tags.
 
 ## D1-christmas-table.jpg
 

@@ -116,7 +116,7 @@ If you have never trusted Jesus with your life, that is where His plan for you s
 [ON SCREEN: ROMANS 10:9]
 "That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved."
 [ON SCREEN: SAY IT TO HIM]
-You can say it right now. Lord Jesus, I have sinned. I believe You died for me and that God raised You from the dead. I give You my life and my plans. Save me, and lead me from here.
+You can say it right now. Lord Jesus, I have sinned. I believe You died for me and that God raised You from the dead. I give You my life and my plans. Save me, and lead me from here. In Jesus' name, Amen.
 [ON SCREEN: JEREMIAH 29:13]
 And He answers that prayer. Read what comes after the famous verse. "And ye shall seek me, and find me, when ye shall search for me with all your heart."
 
@@ -134,7 +134,7 @@ If this prayer helped you, subscribe so tomorrow's morning prayer can find you. 
 Now receive this blessing.
 "The LORD bless thee, and keep thee: The LORD make his face shine upon thee, and be gracious unto thee: The LORD lift up his countenance upon thee, and give thee peace."
 [ON SCREEN: HE HAS THE ENDING]
-Go in peace. He has the ending. Amen.
+Go in peace. He has the ending. In Jesus' name, Amen.
 ```
 
 ## For IQ Vid: title options (pain first, verse after)

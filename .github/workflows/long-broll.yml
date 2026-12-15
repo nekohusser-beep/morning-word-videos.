@@ -33,6 +33,7 @@ jobs:
         run: |
           git fetch -q --depth 1 origin "${{ inputs.work }}"
           for f in voice.wav timeline.json shots.json; do git show "FETCH_HEAD:$f" > "w/$f"; done
+          git show "FETCH_HEAD:bed.mp3" > w/bed.mp3 2>/dev/null || rm -f w/bed.mp3  # optional music bed
           ls -la w
       - name: build
         run: SIZE="${{ inputs.size }}" python3 tools/long-broll/build.py w

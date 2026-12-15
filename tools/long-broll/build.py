@@ -216,6 +216,15 @@ for it in range(4):  # gain + true-peak-safe limiter, re-measured until -14 LUFS
     I, TP = meas(AUD); print(f"loudness pass {it}: gain {g:.2f} -> I {I} TP {TP}", flush=True)
     if abs(I + 14.0) <= 0.15 and TP <= -1.0: break
     g += (-14.0 - I)
+BED = f"{D}/bed.mp3"
+if os.path.exists(BED):  # optional music bed under the voice (bed.mp3 in WORKDIR), held BED_LUFS below nothing else
+    bl = float(os.environ.get("BED_LUFS", "-31")); Ib, _ = meas(BED); gb = bl - Ib; MIX = f"{D}/voice_bed.wav"
+    fo = max(0.0, TOTAL - 1.8)
+    sh(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", AUD, "-stream_loop", "-1", "-i", BED, "-filter_complex",
+        f"[1:a]aresample=48000,volume={gb:.2f}dB,atrim=0:{TOTAL:.3f},afade=t=in:d=0.6,afade=t=out:st={fo:.3f}:d=1.8,aformat=channel_layouts=stereo[b];"
+        f"[0:a][b]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.82:attack=4:release=60:level=false[m]",
+        "-map", "[m]", "-ac", "2", "-ar", "48000", "-c:a", "pcm_s24le", MIX])
+    I, TP = meas(MIX); print(f"with bed ({bl} LUFS): I {I} TP {TP}", flush=True); AUD = MIX
 sh(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", f"{D}/bg.mp4", "-i", AUD,
     "-filter_complex", f"[0:v]ass={D}/text.ass:fontsdir={os.path.dirname(os.path.abspath(__file__))}/fonts,format=yuv420p[v]",
     "-map", "[v]", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "6M", "-bufsize", "12M", "-profile:v", "high", "-pix_fmt", "yuv420p",

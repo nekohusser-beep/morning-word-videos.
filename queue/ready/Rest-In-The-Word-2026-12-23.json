@@ -15,11 +15,11 @@
     "christmas prayer",
     "christian verses for sleep",
     "christmas prayer bible",
-    "morning prayer for a heavy heart",
     "prayer for a heavy heart",
-    "prayer before bed",
+    "prayer for loneliness",
     "bible verses for sleep",
     "night prayer today",
+    "prayer before bed",
     "kjv bible verses",
     "kjv",
     "bible verse of the day",
@@ -35,63 +35,63 @@
  },
  "posted": {},
  "iqvid": {
-  "run": "49468458462",
-  "when": "2026-12-15 05:09 UTC",
+  "run": "49468840129",
+  "when": "2026-12-15 05:11 UTC",
   "measured": [
    {
     "kw": "psalm 98:4",
     "comp": 18,
-    "vpd": 12
+    "vpd": 68
    },
    {
     "kw": "make a joyful noise unto the lord",
     "comp": 27,
-    "vpd": 4711
+    "vpd": 3087
    },
    {
     "kw": "christian sleep verses of bible",
-    "comp": 48,
-    "vpd": 57019
+    "comp": 46,
+    "vpd": 39289
    },
    {
     "kw": "christmas prayer",
-    "comp": 48,
-    "vpd": 48433
+    "comp": 46,
+    "vpd": 36143
    },
    {
     "kw": "christian verses for sleep",
     "comp": 43,
-    "vpd": 25413
+    "vpd": 20975
    },
    {
     "kw": "christmas prayer bible",
-    "comp": 46,
-    "vpd": 22211
-   },
-   {
-    "kw": "morning prayer for a heavy heart",
-    "comp": 41,
-    "vpd": 5136
+    "comp": 47,
+    "vpd": 22330
    },
    {
     "kw": "prayer for a heavy heart",
     "comp": 42,
-    "vpd": 2197
+    "vpd": 15546
    },
    {
-    "kw": "prayer before bed",
-    "comp": 46,
-    "vpd": 26875
+    "kw": "prayer for loneliness",
+    "comp": 34,
+    "vpd": 929
    },
    {
     "kw": "bible verses for sleep",
-    "comp": 49,
-    "vpd": 26228
+    "comp": 50,
+    "vpd": 35635
    },
    {
     "kw": "night prayer today",
     "comp": 44,
-    "vpd": 18739
+    "vpd": 23188
+   },
+   {
+    "kw": "prayer before bed",
+    "comp": 48,
+    "vpd": 18480
    }
   ]
  }

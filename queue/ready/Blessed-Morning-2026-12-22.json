@@ -11,12 +11,12 @@
     "isaiah 9:6",
     "isaiah 9 6",
     "for unto us a child is born",
-    "christmas morning prayer",
-    "christian sleep verses of bible",
-    "christmas prayer",
     "christmas day prayer",
-    "christian verses for sleep",
+    "christmas morning prayer",
     "christmas prayers",
+    "christmas prayer",
+    "christmas prayer bible",
+    "christmas bible verses kjv",
     "morning prayer for today",
     "morning prayer",
     "good morning prayer",
@@ -35,13 +35,13 @@
  },
  "posted": {},
  "iqvid": {
-  "run": "49468458462",
-  "when": "2026-12-15 05:08 UTC",
+  "run": "49468840129",
+  "when": "2026-12-15 05:10 UTC",
   "measured": [
    {
     "kw": "isaiah 9:6",
-    "comp": 33,
-    "vpd": 681
+    "comp": 32,
+    "vpd": 685
    },
    {
     "kw": "for unto us a child is born",
@@ -49,49 +49,49 @@
     "vpd": 6958
    },
    {
-    "kw": "christmas morning prayer",
-    "comp": 40,
-    "vpd": 105557
-   },
-   {
-    "kw": "christian sleep verses of bible",
-    "comp": 48,
-    "vpd": 57019
-   },
-   {
-    "kw": "christmas prayer",
-    "comp": 48,
-    "vpd": 48433
-   },
-   {
     "kw": "christmas day prayer",
-    "comp": 38,
-    "vpd": 22667
+    "comp": 40,
+    "vpd": 111585
    },
    {
-    "kw": "christian verses for sleep",
-    "comp": 43,
-    "vpd": 25413
+    "kw": "christmas morning prayer",
+    "comp": 41,
+    "vpd": 106802
    },
    {
     "kw": "christmas prayers",
-    "comp": 37,
-    "vpd": 18162
+    "comp": 39,
+    "vpd": 36165
+   },
+   {
+    "kw": "christmas prayer",
+    "comp": 46,
+    "vpd": 36143
+   },
+   {
+    "kw": "christmas prayer bible",
+    "comp": 47,
+    "vpd": 22330
+   },
+   {
+    "kw": "christmas bible verses kjv",
+    "comp": 31,
+    "vpd": 228
    },
    {
     "kw": "morning prayer for today",
-    "comp": 50,
-    "vpd": 249854
+    "comp": 52,
+    "vpd": 250087
    },
    {
     "kw": "morning prayer",
-    "comp": 53,
-    "vpd": 121930
+    "comp": 55,
+    "vpd": 142763
    },
    {
     "kw": "good morning prayer",
     "comp": 47,
-    "vpd": 37406
+    "vpd": 38419
    }
   ]
  }

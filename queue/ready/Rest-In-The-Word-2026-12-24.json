@@ -12,14 +12,14 @@
     "psalm 130 5",
     "i wait for the lord",
     "christmas eve prayer",
+    "christmas day prayer",
     "wait on the lord",
+    "christmas prayers",
     "christian sleep verses of bible",
     "christmas prayer",
-    "christmas pray",
-    "christmas day prayer",
-    "prayer before bed",
     "bible verses for sleep",
     "night prayer today",
+    "prayer before bed",
     "kjv bible verses",
     "kjv",
     "bible verse of the day",
@@ -35,63 +35,63 @@
  },
  "posted": {},
  "iqvid": {
-  "run": "49468458462",
-  "when": "2026-12-15 05:09 UTC",
+  "run": "49468840129",
+  "when": "2026-12-15 05:11 UTC",
   "measured": [
    {
     "kw": "psalm 130:5",
     "comp": 19,
-    "vpd": 165
+    "vpd": 195
    },
    {
     "kw": "i wait for the lord",
     "comp": 47,
-    "vpd": 52061
+    "vpd": 3463
    },
    {
     "kw": "christmas eve prayer",
     "comp": 32,
-    "vpd": 88879
-   },
-   {
-    "kw": "wait on the lord",
-    "comp": 44,
-    "vpd": 53151
-   },
-   {
-    "kw": "christian sleep verses of bible",
-    "comp": 48,
-    "vpd": 57019
-   },
-   {
-    "kw": "christmas prayer",
-    "comp": 48,
-    "vpd": 48433
-   },
-   {
-    "kw": "christmas pray",
-    "comp": 46,
-    "vpd": 41345
+    "vpd": 88493
    },
    {
     "kw": "christmas day prayer",
-    "comp": 38,
-    "vpd": 22667
+    "comp": 40,
+    "vpd": 111585
    },
    {
-    "kw": "prayer before bed",
+    "kw": "wait on the lord",
+    "comp": 43,
+    "vpd": 55612
+   },
+   {
+    "kw": "christmas prayers",
+    "comp": 39,
+    "vpd": 36165
+   },
+   {
+    "kw": "christian sleep verses of bible",
     "comp": 46,
-    "vpd": 26875
+    "vpd": 39289
+   },
+   {
+    "kw": "christmas prayer",
+    "comp": 46,
+    "vpd": 36143
    },
    {
     "kw": "bible verses for sleep",
-    "comp": 49,
-    "vpd": 26228
+    "comp": 50,
+    "vpd": 35635
    },
    {
     "kw": "night prayer today",
     "comp": 44,
-    "vpd": 18739
+    "vpd": 23188
+   },
+   {
+    "kw": "prayer before bed",
+    "comp": 48,
+    "vpd": 18480
    }
   ]
  }

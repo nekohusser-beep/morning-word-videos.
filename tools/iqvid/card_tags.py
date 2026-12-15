@@ -145,7 +145,14 @@ def update_live(f, item, tags):
 
 
 def main():
-    files = sys.argv[1:] or sorted(glob.glob("queue/ready/*.json"))
+    files = sys.argv[1:]
+    if not files:
+        files = sorted(glob.glob("queue/ready/*.json"))
+        # cards the feeder already moved to posted/ whose upload job is still waiting
+        for j in glob.glob("tools/yt-push/uploads/bp/*.json"):
+            p = "queue/posted/" + os.path.basename(j)[11:]
+            if os.path.exists(p):
+                files.append(p)
     cache, held = {}, 0
     for f in files:
         item = json.load(open(f))

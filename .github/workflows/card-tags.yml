@@ -18,6 +18,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
+          ref: main   # newest main: a run waits behind the feeder, its trigger commit is already old
           sparse-checkout: |
             tools/iqvid
             tools/yt-push
@@ -29,4 +30,5 @@ jobs:
           git add -A queue tools/yt-push/queue tools/yt-push/uploads
           git diff --cached --quiet && exit 0
           git commit -q -m "IQ Vid card tags ${{ github.run_id }}"
-          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 6; done
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep 6; done
+          echo 'tags were NOT saved'; exit 1

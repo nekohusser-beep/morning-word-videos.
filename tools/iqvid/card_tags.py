@@ -50,6 +50,7 @@ OK = set("a an and the to of for in on at with from my your our me you i god god
          "bed sleep before today daily short powerful when feel are is peace peaceful calm mind strength healing hope faith comfort "
          "protection guidance wisdom direction anxiety worry fear stress overthinking tonight good day start week new "
          "family home children help trust waiting forgiveness thanksgiving gratitude christmas eve kids deep".split())
+BAD = re.compile(r"rest in peace|for the dead")      # funeral searches, not bedtime ones
 MAXCHARS = 470
 
 
@@ -65,6 +66,8 @@ def verse_of(text):
         out.append(re.sub(r"[^A-Za-z']", "", w).lower())
         if re.search(r"[,;:.]$", w) and len(out) >= 4:
             break
+    while len(out) > 4 and out[-1] in ("as", "that", "and", "the", "of", "to", "with", "all", "which", "a", "in", "for", "toward"):
+        out.pop()
     return "%s %s:%s" % (book, ch, v), "%s %s %s" % (book, ch, v), " ".join(out)
 
 
@@ -103,7 +106,7 @@ def tags_for(item, cache):
     cand = list(seeds)
     for s in seeds:
         try:
-            got = [k for k in iq.expand(s, deep=False) if set(re.findall(r"[^\s]+", k)) <= vocab and len(k) < 55]
+            got = [k for k in iq.expand(s, deep=False) if set(re.findall(r"[^\s]+", k)) <= vocab and len(k) < 55 and not BAD.search(k)]
         except Exception as e:  # noqa
             print("  no suggestions:", s, e)
             got = []

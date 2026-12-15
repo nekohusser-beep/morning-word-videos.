@@ -40,7 +40,6 @@
   "dirt_sunrise": "https://videos.pexels.com/video-files/18089239/18089239-hd_2048_1080_30fps.mp4",
   "door_open_man": "https://videos.pexels.com/video-files/4101574/4101574-hd_1920_1080_25fps.mp4",
   "eagle2": "https://videos.pexels.com/video-files/3635378/3635378-hd_1920_1080_30fps.mp4",
-  "elder_hands_walk": "https://videos.pexels.com/video-files/5642693/5642693-hd_1920_1080_30fps.mp4",
   "factory1": "https://videos.pexels.com/video-files/15459705/15459705-hd_1920_1080_24fps.mp4",
   "factory2": "https://videos.pexels.com/video-files/15459709/15459709-hd_1920_1080_24fps.mp4",
   "factory_night": "https://videos.pexels.com/video-files/856627/856627-hd_1920_1080_24fps.mp4",
@@ -204,7 +203,7 @@
    "hosp_wait1@0.2"
   ],
   [
-   "elder_hands_walk@0.05",
+   "hosp_hall1@0.7",
    "waves_crash@0.3",
    "rays2@0.1"
   ],
@@ -271,7 +270,7 @@
    "cross1@0.05"
   ],
   [
-   "cross_a@0.1",
+   "cross_a@0.75",
    "pray_bible@0.75"
   ],
   [

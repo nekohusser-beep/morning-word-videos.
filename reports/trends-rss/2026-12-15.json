@@ -1,0 +1,206 @@
+{
+ "geo": "US",
+ "made_utc": "2026-12-15T08:00:01",
+ "items": [
+  {
+   "query": "what is the mystery virus going around",
+   "traffic": "200+",
+   "pubDate": "Mon, 14 Dec 2026 23:30:00 -0800",
+   "news": [
+    {
+     "title": "What Is the 'Mystery Virus' That's Going Around?",
+     "source": "Time Magazine"
+    },
+    {
+     "title": "What's really behind the \"mystery cold\" making everyone sick",
+     "source": "Axios"
+    },
+    {
+     "title": "What You Need to Know About the 2026 Mystery Illness",
+     "source": "EMJ"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "xqc",
+   "traffic": "100+",
+   "pubDate": "Mon, 14 Dec 2026 23:20:00 -0800",
+   "news": [
+    {
+     "title": "xQc Builds Game with AI Swarms and Zero Code",
+     "source": "X"
+    },
+    {
+     "title": "Qc Deletes His Upcoming Unreal Engine 5 Snowboarding Game And Fires His AI Agents, Calling It 'Basically A Virus'",
+     "source": "NDTV Sports"
+    },
+    {
+     "title": "xQc, Who Raged at AI, Got Unlimited Access\u2014What This Generation of AI Lacks Is a \"Human Feel\"",
+     "source": "\u6df1\u6f6eTechFlow"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "fitness",
+   "traffic": "2000+",
+   "pubDate": "Mon, 14 Dec 2026 23:10:00 -0800",
+   "news": [
+    {
+     "title": "Want to Get Stronger in 2027? Sign Up for Well\u2019s January Challenge.",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Which Healthy Aging Trends of 2026 Will Stick, Split or Quit in 2027?",
+     "source": "Newswire"
+    },
+    {
+     "title": "Twenty-Somethings Are Already Training for the Body They\u2019ll Have at Eighty",
+     "source": "Runlovers"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "restaurant",
+   "traffic": "500+",
+   "pubDate": "Mon, 14 Dec 2026 23:10:00 -0800",
+   "news": [
+    {
+     "title": "Boston stays a one-star city with no new Michelin-starred restaurants added. Here\u2019s how the night unfolded.",
+     "source": "The Boston Globe"
+    },
+    {
+     "title": "These Are the 2026 New York City Michelin-Starred Restaurants",
+     "source": "Eater New York"
+    },
+    {
+     "title": "Michelin Awards New Stars for New York, Chicago and Washington",
+     "source": "The New York Times"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "james harden",
+   "traffic": "200+",
+   "pubDate": "Mon, 14 Dec 2026 23:00:00 -0800",
+   "news": [
+    {
+     "title": "Cavs reportedly blame James Harden for negative vibe shift: \u2018This era ended in February\u2019",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "James Harden Called Out by NBA Exec and Former Players, Latest Rumors Inside Cavs' Meetings",
+     "source": "Bleacher Report"
+    },
+    {
+     "title": "Cavaliers nearing James Harden breaking point reinforces Clippers' trade decision",
+     "source": "Clipperholics"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "jfk airport",
+   "traffic": "500+",
+   "pubDate": "Mon, 14 Dec 2026 22:50:00 -0800",
+   "news": [
+    {
+     "title": "Two planes collide on JFK airport tarmac, officials say",
+     "source": "CNN"
+    },
+    {
+     "title": "At Least 2 Injured in Plane Collision at J.F.K.",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Two aircraft collide on taxiway at New York's JFK airport, CNN reports",
+     "source": "Reuters"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "gta 6 march 2027",
+   "traffic": "2000+",
+   "pubDate": "Mon, 14 Dec 2026 22:40:00 -0800",
+   "news": [
+    {
+     "title": "\u2018GTA 6\u2019 Officially Sets a Brand-New Release for March 2027",
+     "source": "Yahoo Tech"
+    },
+    {
+     "title": "Rockstar Sets Vice City Dreamin Album for March 2027",
+     "source": "Demokratis.co.id"
+    },
+    {
+     "title": "Rockstar Confirms New GTA 6 Album for March 2027",
+     "source": "IMDb"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "snow weather forecast",
+   "traffic": "1000+",
+   "pubDate": "Mon, 14 Dec 2026 22:40:00 -0800",
+   "news": [
+    {
+     "title": "Winter weather advisory issued for parts of area as snow continues to fall",
+     "source": "NBC 5 Chicago"
+    },
+    {
+     "title": "Monday forecast: Chicagoland\u2019s first accumulating snowfall of the season",
+     "source": "WGN-TV"
+    },
+    {
+     "title": "Chicago weather forecast: City officially records 1st snow of season",
+     "source": "ABC7 Chicago"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "zendaya tom holland costume battle",
+   "traffic": "2000+",
+   "pubDate": "Mon, 14 Dec 2026 22:30:00 -0800",
+   "news": [
+    {
+     "title": "Zendaya Reveals the \u201cOngoing Battle\u201d Between Her and Tom Holland",
+     "source": "The Hollywood Reporter"
+    },
+    {
+     "title": "Zendaya Tom Holland Costume Battle: she says her suit is harder",
+     "source": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629"
+    },
+    {
+     "title": "Zendaya Reveals the \u201cOngoing Battle\u201d Between Her and Tom Holland",
+     "source": "IMDb"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "rotten tomatoes",
+   "traffic": "1000+",
+   "pubDate": "Mon, 14 Dec 2026 22:10:00 -0800",
+   "news": [
+    {
+     "title": "Who Is Doctor Doom And Why Does He Matter So Much?",
+     "source": "Rotten Tomatoes"
+    },
+    {
+     "title": "Will AVENGERS: DOOMSDAY Make Us Cheer for Doctor Doom?",
+     "source": "Nerdist"
+    },
+    {
+     "title": "Before Doomsday, Marvel's Scariest Doctor Doom Was In A Canceled Avengers Cartoon",
+     "source": "TVLine"
+    }
+   ],
+   "hook": false
+  }
+ ]
+}

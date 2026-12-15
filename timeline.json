@@ -1,0 +1,1570 @@
+[
+ {
+  "i": 0,
+  "sec": 1,
+  "screen": "NO WAY OUT?",
+  "text": "No way out. That is how it looks from where you are standing right now.",
+  "t0": 0.0,
+  "t1": 4.42,
+  "sents": [
+   {
+    "text": "No way out.",
+    "t0": 0.0,
+    "t1": 1.027,
+    "quote": false
+   },
+   {
+    "text": "That is how it looks from where you are standing right now.",
+    "t0": 1.407,
+    "t1": 4.42,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "THE BILL",
+  "text": "The bill is due before the check comes.",
+  "t0": 5.17,
+  "t1": 7.387,
+  "sents": [
+   {
+    "text": "The bill is due before the check comes.",
+    "t0": 5.17,
+    "t1": 7.387,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "THE SHUT DOOR",
+  "text": "The door at work just closed.",
+  "t0": 8.137,
+  "t1": 9.989,
+  "sents": [
+   {
+    "text": "The door at work just closed.",
+    "t0": 8.137,
+    "t1": 9.989,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 1,
+  "screen": "THE HOSPITAL",
+  "text": "Someone you love is sick.",
+  "t0": 10.739,
+  "t1": 12.29,
+  "sents": [
+   {
+    "text": "Someone you love is sick.",
+    "t0": 10.739,
+    "t1": 12.29,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "THE SILENCE",
+  "text": "Someone you love stopped calling.",
+  "t0": 13.04,
+  "t1": 14.927,
+  "sents": [
+   {
+    "text": "Someone you love stopped calling.",
+    "t0": 13.04,
+    "t1": 14.927,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "GOD BUILDS ROADS",
+  "text": "But listen. God does not need a door to get you through. He builds roads where there are none. He said it Himself.",
+  "t0": 15.677,
+  "t1": 23.797,
+  "sents": [
+   {
+    "text": "But listen.",
+    "t0": 15.677,
+    "t1": 16.601,
+    "quote": false
+   },
+   {
+    "text": "God does not need a door to get you through.",
+    "t0": 16.981,
+    "t1": 19.699,
+    "quote": false
+   },
+   {
+    "text": "He builds roads where there are none.",
+    "t0": 20.079,
+    "t1": 22.046,
+    "quote": false
+   },
+   {
+    "text": "He said it Himself.",
+    "t0": 22.426,
+    "t1": 23.797,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 1,
+  "screen": "ISAIAH 43:19",
+  "text": "\"Behold, I will do a new thing; now it shall spring forth; shall ye not know it? I will even make a way in the wilderness, and rivers in the desert.\"",
+  "t0": 24.547,
+  "t1": 33.756,
+  "sents": [
+   {
+    "text": "\"Behold, I will do a new thing; now it shall spring forth; shall ye not know it?",
+    "t0": 24.547,
+    "t1": 29.197,
+    "quote": true
+   },
+   {
+    "text": "I will even make a way in the wilderness, and rivers in the desert.\"",
+    "t0": 29.577,
+    "t1": 33.756,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "sec": 2,
+  "screen": "ONE WALL AT A TIME",
+  "text": "Stay with me for the next few minutes. We are going to take your walls one at a time and hand each one to the God who puts roads in the desert.",
+  "t0": 34.906,
+  "t1": 43.755,
+  "sents": [
+   {
+    "text": "Stay with me for the next few minutes.",
+    "t0": 34.906,
+    "t1": 36.914,
+    "quote": false
+   },
+   {
+    "text": "We are going to take your walls one at a time and hand each one to the God who puts roads in the desert.",
+    "t0": 37.294,
+    "t1": 43.755,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "sec": 3,
+  "screen": "WHO HEARD THIS FIRST?",
+  "text": "First, who heard these words the first time? Not people with an easy life. God spoke this through Isaiah to His people Israel, and the time was coming when they would be carried off to Babylon. Far from home. Hundreds of miles of dry ground between them and Jerusalem. No army. No money. No way back.",
+  "t0": 44.905,
+  "t1": 67.405,
+  "sents": [
+   {
+    "text": "First, who heard these words the first time?",
+    "t0": 44.905,
+    "t1": 47.343,
+    "quote": false
+   },
+   {
+    "text": "Not people with an easy life.",
+    "t0": 47.723,
+    "t1": 49.684,
+    "quote": false
+   },
+   {
+    "text": "God spoke this through Isaiah to His people Israel, and the time was coming when they would be carried off to Babylon.",
+    "t0": 50.064,
+    "t1": 57.193,
+    "quote": false
+   },
+   {
+    "text": "Far from home.",
+    "t0": 57.573,
+    "t1": 58.703,
+    "quote": false
+   },
+   {
+    "text": "Hundreds of miles of dry ground between them and Jerusalem.",
+    "t0": 59.083,
+    "t1": 63.427,
+    "quote": false
+   },
+   {
+    "text": "No army.",
+    "t0": 63.807,
+    "t1": 64.719,
+    "quote": false
+   },
+   {
+    "text": "No money.",
+    "t0": 65.099,
+    "t1": 65.959,
+    "quote": false
+   },
+   {
+    "text": "No way back.",
+    "t0": 66.339,
+    "t1": 67.405,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 9,
+  "sec": 3,
+  "screen": "HE OPENED THE SEA ONCE",
+  "text": "And God reminds them who He is. Just before our verse, He says, \"Thus saith the LORD, which maketh a way in the sea, and a path in the mighty waters;\" They knew that story. Their fathers walked through the Red Sea on dry ground.",
+  "t0": 68.155,
+  "t1": 83.508,
+  "sents": [
+   {
+    "text": "And God reminds them who He is.",
+    "t0": 68.155,
+    "t1": 70.356,
+    "quote": false
+   },
+   {
+    "text": "Just before our verse, He says, \"Thus saith the LORD, which maketh a way in the sea, and a path in the mighty waters;\" They knew that story.",
+    "t0": 70.736,
+    "t1": 79.931,
+    "quote": false
+   },
+   {
+    "text": "Their fathers walked through the Red Sea on dry ground.",
+    "t0": 80.311,
+    "t1": 83.508,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 10,
+  "sec": 3,
+  "screen": "DON'T WAIT FOR THE OLD WAY",
+  "text": "Then He says something strange. \"Remember ye not the former things, neither consider the things of old.\" He is not telling them to forget what He did. He is telling them not to wait for Him to do it the same way twice. Last time it was a sea. This time it would be a desert. Last time He split the water. This time He would bring water to the dry places.",
+  "t0": 84.258,
+  "t1": 108.227,
+  "sents": [
+   {
+    "text": "Then He says something strange.",
+    "t0": 84.258,
+    "t1": 86.023,
+    "quote": false
+   },
+   {
+    "text": "\"Remember ye not the former things, neither consider the things of old.\"",
+    "t0": 86.403,
+    "t1": 90.822,
+    "quote": true
+   },
+   {
+    "text": "He is not telling them to forget what He did.",
+    "t0": 91.202,
+    "t1": 93.924,
+    "quote": false
+   },
+   {
+    "text": "He is telling them not to wait for Him to do it the same way twice.",
+    "t0": 94.304,
+    "t1": 98.521,
+    "quote": false
+   },
+   {
+    "text": "Last time it was a sea.",
+    "t0": 98.901,
+    "t1": 100.414,
+    "quote": false
+   },
+   {
+    "text": "This time it would be a desert.",
+    "t0": 100.794,
+    "t1": 102.578,
+    "quote": false
+   },
+   {
+    "text": "Last time He split the water.",
+    "t0": 102.958,
+    "t1": 104.804,
+    "quote": false
+   },
+   {
+    "text": "This time He would bring water to the dry places.",
+    "t0": 105.184,
+    "t1": 108.227,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 11,
+  "sec": 3,
+  "screen": "YOUR WAY MAY LOOK NEW",
+  "text": "So maybe you have been watching the old door, the one that used to open. God may be making a road you have not seen yet. \"Shall ye not know it?\" Ask Him for eyes to see it.",
+  "t0": 108.977,
+  "t1": 120.718,
+  "sents": [
+   {
+    "text": "So maybe you have been watching the old door, the one that used to open.",
+    "t0": 108.977,
+    "t1": 113.496,
+    "quote": false
+   },
+   {
+    "text": "God may be making a road you have not seen yet.",
+    "t0": 113.876,
+    "t1": 116.899,
+    "quote": false
+   },
+   {
+    "text": "\"Shall ye not know it?\"",
+    "t0": 117.279,
+    "t1": 118.565,
+    "quote": true
+   },
+   {
+    "text": "Ask Him for eyes to see it.",
+    "t0": 118.945,
+    "t1": 120.718,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 12,
+  "sec": 4,
+  "screen": "WHAT IS YOUR WALL?",
+  "text": "Right now, before we pray, tell me your wall in one word. Money. Work. Health. Family. Waiting. Type that one word in the comments. Somebody reading it will pray with you, and you will see you are not the only one standing here.",
+  "t0": 121.868,
+  "t1": 139.341,
+  "sents": [
+   {
+    "text": "Right now, before we pray, tell me your wall in one word.",
+    "t0": 121.868,
+    "t1": 125.423,
+    "quote": false
+   },
+   {
+    "text": "Money.",
+    "t0": 125.803,
+    "t1": 126.458,
+    "quote": false
+   },
+   {
+    "text": "Work.",
+    "t0": 126.838,
+    "t1": 127.519,
+    "quote": false
+   },
+   {
+    "text": "Health.",
+    "t0": 127.899,
+    "t1": 128.561,
+    "quote": false
+   },
+   {
+    "text": "Family.",
+    "t0": 128.941,
+    "t1": 129.723,
+    "quote": false
+   },
+   {
+    "text": "Waiting.",
+    "t0": 130.103,
+    "t1": 130.871,
+    "quote": false
+   },
+   {
+    "text": "Type that one word in the comments.",
+    "t0": 131.251,
+    "t1": 133.262,
+    "quote": false
+   },
+   {
+    "text": "Somebody reading it will pray with you, and you will see you are not the only one standing here.",
+    "t0": 133.642,
+    "t1": 139.341,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 13,
+  "sec": 5,
+  "screen": "WALL 1: MONEY",
+  "text": "Let's start with money, because for a lot of us that is the loudest wall. The rent. The car note. The light bill with the red letters on it. Doing the math at the kitchen table at two in the morning and it never comes out right.",
+  "t0": 140.491,
+  "t1": 155.734,
+  "sents": [
+   {
+    "text": "Let's start with money, because for a lot of us that is the loudest wall.",
+    "t0": 140.491,
+    "t1": 144.918,
+    "quote": false
+   },
+   {
+    "text": "The rent.",
+    "t0": 145.298,
+    "t1": 146.065,
+    "quote": false
+   },
+   {
+    "text": "The car note.",
+    "t0": 146.445,
+    "t1": 147.499,
+    "quote": false
+   },
+   {
+    "text": "The light bill with the red letters on it.",
+    "t0": 147.879,
+    "t1": 150.169,
+    "quote": false
+   },
+   {
+    "text": "Doing the math at the kitchen table at two in the morning and it never comes out right.",
+    "t0": 150.549,
+    "t1": 155.734,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 14,
+  "sec": 5,
+  "screen": "PHILIPPIANS 4:19",
+  "text": "Here is what God says. \"But my God shall supply all your need according to his riches in glory by Christ Jesus.\" Not your wants. Your need. And not out of what you have. Out of what He has.",
+  "t0": 156.484,
+  "t1": 171.494,
+  "sents": [
+   {
+    "text": "Here is what God says.",
+    "t0": 156.484,
+    "t1": 158.038,
+    "quote": false
+   },
+   {
+    "text": "\"But my God shall supply all your need according to his riches in glory by Christ Jesus.\"",
+    "t0": 158.418,
+    "t1": 164.978,
+    "quote": true
+   },
+   {
+    "text": "Not your wants.",
+    "t0": 165.358,
+    "t1": 166.473,
+    "quote": false
+   },
+   {
+    "text": "Your need.",
+    "t0": 166.853,
+    "t1": 167.731,
+    "quote": false
+   },
+   {
+    "text": "And not out of what you have.",
+    "t0": 168.111,
+    "t1": 169.888,
+    "quote": false
+   },
+   {
+    "text": "Out of what He has.",
+    "t0": 170.268,
+    "t1": 171.494,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 15,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "text": "Pray with me.",
+  "t0": 172.394,
+  "t1": 173.287,
+  "sents": [
+   {
+    "text": "Pray with me.",
+    "t0": 172.394,
+    "t1": 173.287,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 16,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "text": "Father, You see the numbers. You know what is in the account and what is due. I am tired of carrying this by myself. Give me today what I need for today. Show me the bill I can call about, the shift I can pick up, the help I am too proud to ask for. Keep me honest when I am tempted to cut corners. Supply what I cannot, by Christ Jesus. And when the way comes, let me know it came from You. In Jesus' name, Amen.",
+  "t0": 174.187,
+  "t1": 204.869,
+  "sents": [
+   {
+    "text": "Father, You see the numbers.",
+    "t0": 174.187,
+    "t1": 175.851,
+    "quote": false
+   },
+   {
+    "text": "You know what is in the account and what is due.",
+    "t0": 176.401,
+    "t1": 179.112,
+    "quote": false
+   },
+   {
+    "text": "I am tired of carrying this by myself.",
+    "t0": 179.662,
+    "t1": 182.179,
+    "quote": false
+   },
+   {
+    "text": "Give me today what I need for today.",
+    "t0": 182.729,
+    "t1": 185.167,
+    "quote": false
+   },
+   {
+    "text": "Show me the bill I can call about, the shift I can pick up, the help I am too proud to ask for.",
+    "t0": 185.717,
+    "t1": 192.03,
+    "quote": false
+   },
+   {
+    "text": "Keep me honest when I am tempted to cut corners.",
+    "t0": 192.58,
+    "t1": 195.597,
+    "quote": false
+   },
+   {
+    "text": "Supply what I cannot, by Christ Jesus.",
+    "t0": 196.147,
+    "t1": 198.917,
+    "quote": false
+   },
+   {
+    "text": "And when the way comes, let me know it came from You.",
+    "t0": 199.467,
+    "t1": 202.561,
+    "quote": false
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "t0": 203.111,
+    "t1": 204.869,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 17,
+  "sec": 5,
+  "screen": "TYPE \"SUPPLIED\"",
+  "text": "Are you trusting Him for a need today? Type the word supplied, and let that be your faith on record.",
+  "t0": 205.619,
+  "t1": 211.899,
+  "sents": [
+   {
+    "text": "Are you trusting Him for a need today?",
+    "t0": 205.619,
+    "t1": 207.729,
+    "quote": false
+   },
+   {
+    "text": "Type the word supplied, and let that be your faith on record.",
+    "t0": 208.109,
+    "t1": 211.899,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 18,
+  "sec": 6,
+  "screen": "WALL 2: THE SHUT DOOR",
+  "text": "The second wall is the door that closed. You did not get the job. The promotion went to someone else. They cut your hours, or they let you go with a box and a handshake. You gave that place years, and it hurts.",
+  "t0": 213.049,
+  "t1": 227.416,
+  "sents": [
+   {
+    "text": "The second wall is the door that closed.",
+    "t0": 213.049,
+    "t1": 215.565,
+    "quote": false
+   },
+   {
+    "text": "You did not get the job.",
+    "t0": 215.945,
+    "t1": 217.568,
+    "quote": false
+   },
+   {
+    "text": "The promotion went to someone else.",
+    "t0": 217.948,
+    "t1": 220.001,
+    "quote": false
+   },
+   {
+    "text": "They cut your hours, or they let you go with a box and a handshake.",
+    "t0": 220.381,
+    "t1": 224.694,
+    "quote": false
+   },
+   {
+    "text": "You gave that place years, and it hurts.",
+    "t0": 225.074,
+    "t1": 227.416,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 19,
+  "sec": 6,
+  "screen": "REVELATION 3:8",
+  "text": "Jesus said this to a small church that felt weak. \"I know thy works: behold, I have set before thee an open door, and no man can shut it: for thou hast a little strength, and hast kept my word, and hast not denied my name.\" A little strength was enough. The door He opens, no boss and no system can shut.",
+  "t0": 228.166,
+  "t1": 249.729,
+  "sents": [
+   {
+    "text": "Jesus said this to a small church that felt weak.",
+    "t0": 228.166,
+    "t1": 231.162,
+    "quote": false
+   },
+   {
+    "text": "\"I know thy works: behold, I have set before thee an open door, and no man can shut it: for thou hast a little strength, and hast kept my word, and hast not denied my name.\"",
+    "t0": 231.542,
+    "t1": 243.952,
+    "quote": true
+   },
+   {
+    "text": "A little strength was enough.",
+    "t0": 244.332,
+    "t1": 245.909,
+    "quote": false
+   },
+   {
+    "text": "The door He opens, no boss and no system can shut.",
+    "t0": 246.289,
+    "t1": 249.729,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 20,
+  "sec": 6,
+  "screen": "PRAY WITH ME",
+  "text": "Lord, that door hurt. I wanted it, and it closed. I give You the anger and the shame that came with it. I only have a little strength left, but I am still holding on to Your word. Open the door You want for me, and give me the courage to walk through it when I see it. In Jesus' name, Amen.",
+  "t0": 250.479,
+  "t1": 270.798,
+  "sents": [
+   {
+    "text": "Lord, that door hurt.",
+    "t0": 250.479,
+    "t1": 251.91,
+    "quote": false
+   },
+   {
+    "text": "I wanted it, and it closed.",
+    "t0": 252.46,
+    "t1": 254.216,
+    "quote": false
+   },
+   {
+    "text": "I give You the anger and the shame that came with it.",
+    "t0": 254.766,
+    "t1": 257.815,
+    "quote": false
+   },
+   {
+    "text": "I only have a little strength left, but I am still holding on to Your word.",
+    "t0": 258.365,
+    "t1": 262.844,
+    "quote": false
+   },
+   {
+    "text": "Open the door You want for me, and give me the courage to walk through it when I see it.",
+    "t0": 263.394,
+    "t1": 268.489,
+    "quote": false
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "t0": 269.039,
+    "t1": 270.798,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 21,
+  "sec": 7,
+  "screen": "TYPE AMEN",
+  "text": "If a door shut on you this year and you are still standing, type Amen. That is not nothing. That is the little strength He was talking about.",
+  "t0": 271.948,
+  "t1": 280.817,
+  "sents": [
+   {
+    "text": "If a door shut on you this year and you are still standing, type Amen.",
+    "t0": 271.948,
+    "t1": 276.226,
+    "quote": false
+   },
+   {
+    "text": "That is not nothing.",
+    "t0": 276.606,
+    "t1": 277.945,
+    "quote": false
+   },
+   {
+    "text": "That is the little strength He was talking about.",
+    "t0": 278.325,
+    "t1": 280.817,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 22,
+  "sec": 8,
+  "screen": "WALL 3: SOMEONE YOU LOVE IS SICK",
+  "text": "The third wall might be the hardest. Someone you love is sick. Maybe you are sitting in a hospital chair while you listen to this. Maybe you are waiting on test results, or watching a parent forget your name. You cannot fix it, and you would trade places if you could.",
+  "t0": 281.967,
+  "t1": 300.139,
+  "sents": [
+   {
+    "text": "The third wall might be the hardest.",
+    "t0": 281.967,
+    "t1": 284.108,
+    "quote": false
+   },
+   {
+    "text": "Someone you love is sick.",
+    "t0": 284.488,
+    "t1": 286.039,
+    "quote": false
+   },
+   {
+    "text": "Maybe you are sitting in a hospital chair while you listen to this.",
+    "t0": 286.419,
+    "t1": 290.574,
+    "quote": false
+   },
+   {
+    "text": "Maybe you are waiting on test results, or watching a parent forget your name.",
+    "t0": 290.954,
+    "t1": 296.247,
+    "quote": false
+   },
+   {
+    "text": "You cannot fix it, and you would trade places if you could.",
+    "t0": 296.627,
+    "t1": 300.139,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 23,
+  "sec": 8,
+  "screen": "PSALM 46:1",
+  "text": "\"God is our refuge and strength, a very present help in trouble.\" Very present. Not far off. Not coming later. In the room.",
+  "t0": 300.889,
+  "t1": 311.042,
+  "sents": [
+   {
+    "text": "\"God is our refuge and strength, a very present help in trouble.\"",
+    "t0": 300.889,
+    "t1": 305.157,
+    "quote": true
+   },
+   {
+    "text": "Very present.",
+    "t0": 305.537,
+    "t1": 306.639,
+    "quote": false
+   },
+   {
+    "text": "Not far off.",
+    "t0": 307.019,
+    "t1": 308.171,
+    "quote": false
+   },
+   {
+    "text": "Not coming later.",
+    "t0": 308.551,
+    "t1": 309.801,
+    "quote": false
+   },
+   {
+    "text": "In the room.",
+    "t0": 310.181,
+    "t1": 311.042,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 24,
+  "sec": 8,
+  "screen": "1 PETER 5:7",
+  "text": "And He asks for the whole weight of it. \"Casting all your care upon him; for he careth for you.\"",
+  "t0": 311.792,
+  "t1": 317.646,
+  "sents": [
+   {
+    "text": "And He asks for the whole weight of it.",
+    "t0": 311.792,
+    "t1": 313.783,
+    "quote": false
+   },
+   {
+    "text": "\"Casting all your care upon him; for he careth for you.\"",
+    "t0": 314.163,
+    "t1": 317.646,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 25,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "text": "Father, I bring You the one I love. You know their name, their body, and every cell in it. I ask You to heal them. Give the doctors wisdom and the nurses patience. Give them rest tonight, without fear. And give me strength to sit with them, to keep my voice calm, to hold their hand. Whatever comes, be very present in that room. I cast this care on You, because You care for them more than I do. In Jesus' name, Amen.",
+  "t0": 318.396,
+  "t1": 348.862,
+  "sents": [
+   {
+    "text": "Father, I bring You the one I love.",
+    "t0": 318.396,
+    "t1": 320.593,
+    "quote": false
+   },
+   {
+    "text": "You know their name, their body, and every cell in it.",
+    "t0": 321.143,
+    "t1": 324.153,
+    "quote": false
+   },
+   {
+    "text": "I ask You to heal them.",
+    "t0": 324.703,
+    "t1": 326.138,
+    "quote": false
+   },
+   {
+    "text": "Give the doctors wisdom and the nurses patience.",
+    "t0": 326.688,
+    "t1": 330.012,
+    "quote": false
+   },
+   {
+    "text": "Give them rest tonight, without fear.",
+    "t0": 330.562,
+    "t1": 332.666,
+    "quote": false
+   },
+   {
+    "text": "And give me strength to sit with them, to keep my voice calm, to hold their hand.",
+    "t0": 333.216,
+    "t1": 338.477,
+    "quote": false
+   },
+   {
+    "text": "Whatever comes, be very present in that room.",
+    "t0": 339.027,
+    "t1": 341.81,
+    "quote": false
+   },
+   {
+    "text": "I cast this care on You, because You care for them more than I do.",
+    "t0": 342.36,
+    "t1": 346.553,
+    "quote": false
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "t0": 347.103,
+    "t1": 348.862,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 26,
+  "sec": 8,
+  "screen": "WHO ARE YOU PRAYING FOR?",
+  "text": "Type the first name of the one you are praying for. Let everyone who reads it pray for them too.",
+  "t0": 349.612,
+  "t1": 355.433,
+  "sents": [
+   {
+    "text": "Type the first name of the one you are praying for.",
+    "t0": 349.612,
+    "t1": 352.337,
+    "quote": false
+   },
+   {
+    "text": "Let everyone who reads it pray for them too.",
+    "t0": 352.717,
+    "t1": 355.433,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 27,
+  "sec": 9,
+  "screen": "WALL 4: THE BROKEN BOND",
+  "text": "The fourth wall is a person. A marriage gone cold. A son who will not answer. A sister you have not spoken to since the funeral. A friend who said the thing that cannot be unsaid. Some of these walls you built. Some were built against you. Most of them, a little of both.",
+  "t0": 356.583,
+  "t1": 375.165,
+  "sents": [
+   {
+    "text": "The fourth wall is a person.",
+    "t0": 356.583,
+    "t1": 358.321,
+    "quote": false
+   },
+   {
+    "text": "A marriage gone cold.",
+    "t0": 358.701,
+    "t1": 360.197,
+    "quote": false
+   },
+   {
+    "text": "A son who will not answer.",
+    "t0": 360.577,
+    "t1": 362.205,
+    "quote": false
+   },
+   {
+    "text": "A sister you have not spoken to since the funeral.",
+    "t0": 362.585,
+    "t1": 365.775,
+    "quote": false
+   },
+   {
+    "text": "A friend who said the thing that cannot be unsaid.",
+    "t0": 366.155,
+    "t1": 368.959,
+    "quote": false
+   },
+   {
+    "text": "Some of these walls you built.",
+    "t0": 369.339,
+    "t1": 370.976,
+    "quote": false
+   },
+   {
+    "text": "Some were built against you.",
+    "t0": 371.356,
+    "t1": 372.867,
+    "quote": false
+   },
+   {
+    "text": "Most of them, a little of both.",
+    "t0": 373.247,
+    "t1": 375.165,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 28,
+  "sec": 9,
+  "screen": "ROMANS 12:18",
+  "text": "God gives us a word that is honest about it. \"If it be possible, as much as lieth in you, live peaceably with all men.\" As much as lieth in you. Your part. You cannot control their heart. You can bring yours.",
+  "t0": 375.915,
+  "t1": 391.184,
+  "sents": [
+   {
+    "text": "God gives us a word that is honest about it.",
+    "t0": 375.915,
+    "t1": 378.664,
+    "quote": false
+   },
+   {
+    "text": "\"If it be possible, as much as lieth in you, live peaceably with all men.\"",
+    "t0": 379.044,
+    "t1": 383.951,
+    "quote": true
+   },
+   {
+    "text": "As much as lieth in you.",
+    "t0": 384.331,
+    "t1": 385.927,
+    "quote": false
+   },
+   {
+    "text": "Your part.",
+    "t0": 386.307,
+    "t1": 387.21,
+    "quote": false
+   },
+   {
+    "text": "You cannot control their heart.",
+    "t0": 387.59,
+    "t1": 389.438,
+    "quote": false
+   },
+   {
+    "text": "You can bring yours.",
+    "t0": 389.818,
+    "t1": 391.184,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 29,
+  "sec": 9,
+  "screen": "PRAY WITH ME",
+  "text": "Lord, You know who I am thinking of right now. Show me my part in this, even the part I do not want to see. Soften what is hard in me. If I need to say I'm sorry, give me the words and the timing. If I need to forgive, help me let go of the debt, even if they never ask. Make a way between us where right now there is only silence. In Jesus' name, Amen.",
+  "t0": 391.934,
+  "t1": 418.306,
+  "sents": [
+   {
+    "text": "Lord, You know who I am thinking of right now.",
+    "t0": 391.934,
+    "t1": 394.683,
+    "quote": false
+   },
+   {
+    "text": "Show me my part in this, even the part I do not want to see.",
+    "t0": 395.233,
+    "t1": 399.346,
+    "quote": false
+   },
+   {
+    "text": "Soften what is hard in me.",
+    "t0": 399.896,
+    "t1": 401.569,
+    "quote": false
+   },
+   {
+    "text": "If I need to say I'm sorry, give me the words and the timing.",
+    "t0": 402.119,
+    "t1": 406.084,
+    "quote": false
+   },
+   {
+    "text": "If I need to forgive, help me let go of the debt, even if they never ask.",
+    "t0": 406.634,
+    "t1": 411.569,
+    "quote": false
+   },
+   {
+    "text": "Make a way between us where right now there is only silence.",
+    "t0": 412.119,
+    "t1": 415.997,
+    "quote": false
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "t0": 416.547,
+    "t1": 418.306,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 30,
+  "sec": 10,
+  "screen": "STILL WITH ME?",
+  "text": "Still with me? Take one slow breath. In. And out. We have one more wall, and it may be the one you have lived beside the longest.",
+  "t0": 419.456,
+  "t1": 431.981,
+  "sents": [
+   {
+    "text": "Still with me?",
+    "t0": 419.456,
+    "t1": 420.429,
+    "quote": false
+   },
+   {
+    "text": "Take one slow breath.",
+    "t0": 420.809,
+    "t1": 422.274,
+    "quote": false
+   },
+   {
+    "text": "In.",
+    "t0": 422.654,
+    "t1": 423.235,
+    "quote": false
+   },
+   {
+    "text": "And out.",
+    "t0": 424.835,
+    "t1": 425.638,
+    "quote": false
+   },
+   {
+    "text": "We have one more wall, and it may be the one you have lived beside the longest.",
+    "t0": 427.238,
+    "t1": 431.981,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 31,
+  "sec": 11,
+  "screen": "WALL 5: WAITING",
+  "text": "The fifth wall is waiting. You prayed, and nothing moved. Months. Maybe years. The healing, the child, the spouse, the breakthrough. Everyone else seems to get their answer, and you are still standing in the same spot.",
+  "t0": 433.131,
+  "t1": 448.078,
+  "sents": [
+   {
+    "text": "The fifth wall is waiting.",
+    "t0": 433.131,
+    "t1": 434.724,
+    "quote": false
+   },
+   {
+    "text": "You prayed, and nothing moved.",
+    "t0": 435.104,
+    "t1": 436.92,
+    "quote": false
+   },
+   {
+    "text": "Months.",
+    "t0": 437.3,
+    "t1": 438.016,
+    "quote": false
+   },
+   {
+    "text": "Maybe years.",
+    "t0": 438.396,
+    "t1": 439.469,
+    "quote": false
+   },
+   {
+    "text": "The healing, the child, the spouse, the breakthrough.",
+    "t0": 439.849,
+    "t1": 442.721,
+    "quote": false
+   },
+   {
+    "text": "Everyone else seems to get their answer, and you are still standing in the same spot.",
+    "t0": 443.101,
+    "t1": 448.078,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 32,
+  "sec": 11,
+  "screen": "ISAIAH 40:31",
+  "text": "\"But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.\" Waiting on God is not wasted time. It is where He puts new strength in you.",
+  "t0": 448.828,
+  "t1": 465.319,
+  "sents": [
+   {
+    "text": "\"But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.\"",
+    "t0": 448.828,
+    "t1": 459.798,
+    "quote": true
+   },
+   {
+    "text": "Waiting on God is not wasted time.",
+    "t0": 460.178,
+    "t1": 462.902,
+    "quote": false
+   },
+   {
+    "text": "It is where He puts new strength in you.",
+    "t0": 463.282,
+    "t1": 465.319,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 33,
+  "sec": 11,
+  "screen": "PHILIPPIANS 4:6",
+  "text": "So while you wait, do this. \"Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God.\"",
+  "t0": 466.069,
+  "t1": 476.563,
+  "sents": [
+   {
+    "text": "So while you wait, do this.",
+    "t0": 466.069,
+    "t1": 467.573,
+    "quote": false
+   },
+   {
+    "text": "\"Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God.\"",
+    "t0": 467.953,
+    "t1": 476.563,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 34,
+  "sec": 11,
+  "screen": "PRAY WITH ME",
+  "text": "Father, I am tired of waiting. You already know that. I will not pretend. Here is my request again, and I thank You that You hear it every time. Renew my strength for today. If I cannot run, help me walk. If I cannot walk, help me not faint. In Jesus' name, Amen.",
+  "t0": 477.313,
+  "t1": 498.86,
+  "sents": [
+   {
+    "text": "Father, I am tired of waiting.",
+    "t0": 477.313,
+    "t1": 479.289,
+    "quote": false
+   },
+   {
+    "text": "You already know that.",
+    "t0": 479.839,
+    "t1": 481.17,
+    "quote": false
+   },
+   {
+    "text": "I will not pretend.",
+    "t0": 481.72,
+    "t1": 483.13,
+    "quote": false
+   },
+   {
+    "text": "Here is my request again, and I thank You that You hear it every time.",
+    "t0": 483.68,
+    "t1": 488.334,
+    "quote": false
+   },
+   {
+    "text": "Renew my strength for today.",
+    "t0": 488.884,
+    "t1": 490.589,
+    "quote": false
+   },
+   {
+    "text": "If I cannot run, help me walk.",
+    "t0": 491.139,
+    "t1": 493.421,
+    "quote": false
+   },
+   {
+    "text": "If I cannot walk, help me not faint.",
+    "t0": 493.971,
+    "t1": 496.551,
+    "quote": false
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "t0": 497.101,
+    "t1": 498.86,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 35,
+  "sec": 11,
+  "screen": "DID HE FORGET YOU?",
+  "text": "Has the waiting made you wonder if God forgot you? He did not. He knows the exact spot where you are standing.",
+  "t0": 499.61,
+  "t1": 507.028,
+  "sents": [
+   {
+    "text": "Has the waiting made you wonder if God forgot you?",
+    "t0": 499.61,
+    "t1": 502.675,
+    "quote": false
+   },
+   {
+    "text": "He did not.",
+    "t0": 503.055,
+    "t1": 504.076,
+    "quote": false
+   },
+   {
+    "text": "He knows the exact spot where you are standing.",
+    "t0": 504.456,
+    "t1": 507.028,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 36,
+  "sec": 12,
+  "screen": "THE BIGGEST WALL",
+  "text": "Now here is the wall under all the others. It is the one between us and God. We have all done wrong. The Bible calls it sin, and it cuts us off from Him. No amount of trying harder gets us over it.",
+  "t0": 508.178,
+  "t1": 522.055,
+  "sents": [
+   {
+    "text": "Now here is the wall under all the others.",
+    "t0": 508.178,
+    "t1": 510.779,
+    "quote": false
+   },
+   {
+    "text": "It is the one between us and God.",
+    "t0": 511.159,
+    "t1": 513.417,
+    "quote": false
+   },
+   {
+    "text": "We have all done wrong.",
+    "t0": 513.797,
+    "t1": 515.151,
+    "quote": false
+   },
+   {
+    "text": "The Bible calls it sin, and it cuts us off from Him.",
+    "t0": 515.531,
+    "t1": 518.772,
+    "quote": false
+   },
+   {
+    "text": "No amount of trying harder gets us over it.",
+    "t0": 519.152,
+    "t1": 522.055,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 37,
+  "sec": 12,
+  "screen": "JOHN 14:6",
+  "text": "So God made the way Himself. Jesus said, \"I am the way, the truth, and the life: no man cometh unto the Father, but by me.\" Jesus did not just show us a road. He is the road. He died on the cross for our sins and rose again on the third day. That road cost Him everything, and it costs you nothing but trust.",
+  "t0": 522.805,
+  "t1": 545.043,
+  "sents": [
+   {
+    "text": "So God made the way Himself.",
+    "t0": 522.805,
+    "t1": 524.767,
+    "quote": false
+   },
+   {
+    "text": "Jesus said, \"I am the way, the truth, and the life: no man cometh unto the Father, but by me.\"",
+    "t0": 525.147,
+    "t1": 531.656,
+    "quote": false
+   },
+   {
+    "text": "Jesus did not just show us a road.",
+    "t0": 532.036,
+    "t1": 534.378,
+    "quote": false
+   },
+   {
+    "text": "He is the road.",
+    "t0": 534.758,
+    "t1": 535.895,
+    "quote": false
+   },
+   {
+    "text": "He died on the cross for our sins and rose again on the third day.",
+    "t0": 536.275,
+    "t1": 540.532,
+    "quote": false
+   },
+   {
+    "text": "That road cost Him everything, and it costs you nothing but trust.",
+    "t0": 540.912,
+    "t1": 545.043,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 38,
+  "sec": 12,
+  "screen": "HE IS THE WAY",
+  "text": "If you have never come to Him, you can do it right now, wherever you are. Tell Him, Lord Jesus, I have sinned. I believe You died for me and rose again. I turn to You. Be my Lord. Be my way. He will not turn you away.",
+  "t0": 545.793,
+  "t1": 562.026,
+  "sents": [
+   {
+    "text": "If you have never come to Him, you can do it right now, wherever you are.",
+    "t0": 545.793,
+    "t1": 549.955,
+    "quote": false
+   },
+   {
+    "text": "Tell Him, Lord Jesus, I have sinned.",
+    "t0": 550.335,
+    "t1": 552.564,
+    "quote": false
+   },
+   {
+    "text": "I believe You died for me and rose again.",
+    "t0": 552.944,
+    "t1": 555.803,
+    "quote": false
+   },
+   {
+    "text": "I turn to You.",
+    "t0": 556.183,
+    "t1": 557.37,
+    "quote": false
+   },
+   {
+    "text": "Be my Lord.",
+    "t0": 557.75,
+    "t1": 558.795,
+    "quote": false
+   },
+   {
+    "text": "Be my way.",
+    "t0": 559.175,
+    "t1": 560.129,
+    "quote": false
+   },
+   {
+    "text": "He will not turn you away.",
+    "t0": 560.509,
+    "t1": 562.026,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 39,
+  "sec": 13,
+  "screen": "THROUGH THE WATERS",
+  "text": "And whatever wall you walked in with today, hear this last promise from the same chapter. \"When thou passest through the waters, I will be with thee; and through the rivers, they shall not overflow thee: when thou walkest through the fire, thou shalt not be burned; neither shall the flame kindle upon thee.\" Through. Not around. Through. And not alone.",
+  "t0": 563.176,
+  "t1": 587.933,
+  "sents": [
+   {
+    "text": "And whatever wall you walked in with today, hear this last promise from the same chapter.",
+    "t0": 563.176,
+    "t1": 568.613,
+    "quote": false
+   },
+   {
+    "text": "\"When thou passest through the waters, I will be with thee; and through the rivers, they shall not overflow thee: when thou walkest through the fire, thou shalt not be burned; neither shall the flame kindle upon thee.\"",
+    "t0": 568.993,
+    "t1": 582.903,
+    "quote": true
+   },
+   {
+    "text": "Through.",
+    "t0": 583.283,
+    "t1": 583.955,
+    "quote": false
+   },
+   {
+    "text": "Not around.",
+    "t0": 584.335,
+    "t1": 585.339,
+    "quote": false
+   },
+   {
+    "text": "Through.",
+    "t0": 585.719,
+    "t1": 586.392,
+    "quote": false
+   },
+   {
+    "text": "And not alone.",
+    "t0": 586.772,
+    "t1": 587.933,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 40,
+  "sec": 14,
+  "screen": "SUBSCRIBE TO PRAY WITH US",
+  "text": "If this prayer helped you today, subscribe, so the next prayer can find you on a hard day. And send it to one person who is standing in front of a wall right now.",
+  "t0": 589.083,
+  "t1": 599.534,
+  "sents": [
+   {
+    "text": "If this prayer helped you today, subscribe, so the next prayer can find you on a hard day.",
+    "t0": 589.083,
+    "t1": 594.743,
+    "quote": false
+   },
+   {
+    "text": "And send it to one person who is standing in front of a wall right now.",
+    "t0": 595.123,
+    "t1": 599.534,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 41,
+  "sec": 15,
+  "screen": "THE LORD BLESS THEE",
+  "text": "Now receive this blessing.",
+  "t0": 600.684,
+  "t1": 602.289,
+  "sents": [
+   {
+    "text": "Now receive this blessing.",
+    "t0": 600.684,
+    "t1": 602.289,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 42,
+  "sec": 15,
+  "screen": "THE LORD BLESS THEE",
+  "text": "\"The LORD bless thee, and keep thee: The LORD make his face shine upon thee, and be gracious unto thee: The LORD lift up his countenance upon thee, and give thee peace.\"",
+  "t0": 603.039,
+  "t1": 613.683,
+  "sents": [
+   {
+    "text": "\"The LORD bless thee, and keep thee: The LORD make his face shine upon thee, and be gracious unto thee: The LORD lift up his countenance upon thee, and give thee peace.\"",
+    "t0": 603.039,
+    "t1": 613.683,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 43,
+  "sec": 15,
+  "screen": "HE MAKES A WAY",
+  "text": "Go in peace. He is already making the way. Amen.",
+  "t0": 614.433,
+  "t1": 618.856,
+  "sents": [
+   {
+    "text": "Go in peace.",
+    "t0": 614.433,
+    "t1": 615.489,
+    "quote": false
+   },
+   {
+    "text": "He is already making the way.",
+    "t0": 615.869,
+    "t1": 617.65,
+    "quote": false
+   },
+   {
+    "text": "Amen.",
+    "t0": 618.03,
+    "t1": 618.856,
+    "quote": false
+   }
+  ]
+ }
+]

@@ -1,59 +1,58 @@
 {
- "9jxJYoSoKNo-202612132150.json": [
+ "4RXqbhTwEX8-202612142155.json": [
   {
-   "video_id": "9jxJYoSoKNo",
+   "video_id": "4RXqbhTwEX8",
    "mode": "apply",
-   "time_utc": "2026-12-14T02:46:41",
-   "changed": [
-    "tags"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "Big Decision Today? Morning Prayer for Guidance | Psalm 32:8 KJV",
-   "rollback": "reports/yt-push/rollback/9jxJYoSoKNo-20261214-024641.json"
-  }
- ],
- "GORipL94L0E-202612132150.json": [
-  {
-   "video_id": "GORipL94L0E",
-   "mode": "apply",
-   "time_utc": "2026-12-14T02:47:10",
-   "changed": [
-    "categoryId",
-    "tags"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "Christian Hoodies for Men and Women | Faith Apparel and Christian Clothing",
-   "rollback": "reports/yt-push/rollback/GORipL94L0E-20261214-024710.json"
-  }
- ],
- "Qa9xRFFIrDk-202612132150.json": [
-  {
-   "video_id": "Qa9xRFFIrDk",
-   "mode": "apply",
-   "time_utc": "2026-12-14T02:47:39",
-   "changed": [
-    "tags"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "Night Prayer Before Sleep | Psalm 131:2 KJV",
-   "rollback": "reports/yt-push/rollback/Qa9xRFFIrDk-20261214-024739.json"
-  }
- ],
- "QmoTggMyIqU-202612132150.json": [
-  {
-   "video_id": "QmoTggMyIqU",
-   "mode": "apply",
-   "time_utc": "2026-12-14T02:47:49",
+   "time_utc": "2026-12-15T02:46:40",
    "changed": [
     "categoryId"
    ],
    "skipped": [],
    "errors": [],
-   "live_title": "That's My Hoodie | Christian Hoodies, Faith Apparel and Christian Clothing",
-   "rollback": "reports/yt-push/rollback/QmoTggMyIqU-20261214-024749.json"
+   "live_title": "Step Out With Your Faith on Display | Christian T-Shirts, Faith Apparel and Christian Clothing",
+   "rollback": "reports/yt-push/rollback/4RXqbhTwEX8-20261215-024641.json"
+  }
+ ],
+ "8Zq4RM4R02U-202612142155.json": [
+  {
+   "video_id": "8Zq4RM4R02U",
+   "mode": "apply",
+   "time_utc": "2026-12-15T02:46:50",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Hard to Feel Thankful? Morning Prayer for Today | Psalm 92:1-2 KJV",
+   "rollback": "reports/yt-push/rollback/8Zq4RM4R02U-20261215-024650.json"
+  }
+ ],
+ "g3I7m__adTw-202612142155.json": [
+  {
+   "video_id": "g3I7m__adTw",
+   "mode": "apply",
+   "time_utc": "2026-12-15T02:46:59",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer Today | Psalm 139:11-12 KJV",
+   "rollback": "reports/yt-push/rollback/g3I7m__adTw-20261215-024659.json"
+  }
+ ],
+ "gA72Pay8Ye0-202612142155.json": [
+  {
+   "video_id": "gA72Pay8Ye0",
+   "mode": "apply",
+   "time_utc": "2026-12-15T02:47:28",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Can't Sleep at 2 AM? Pray This Before Bed",
+   "rollback": "reports/yt-push/rollback/gA72Pay8Ye0-20261215-024728.json"
   }
  ]
 }

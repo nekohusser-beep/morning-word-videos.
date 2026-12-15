@@ -1,0 +1,35 @@
+{
+ "job": {
+  "video_id": "g3I7m__adTw",
+  "tags": [
+   "psalm 139:11-12",
+   "psalm 139:12",
+   "psalm 139 12",
+   "the darkness and the light are both alike to thee",
+   "night prayer today",
+   "night prayer before sleep",
+   "prayer when you are afraid",
+   "prayer when you feel in the dark",
+   "evening prayer today",
+   "psalm 139 kjv",
+   "kjv bible verses",
+   "kjv",
+   "bible verse of the day",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "g3I7m__adTw",
+   "mode": "apply",
+   "time_utc": "2026-12-15T02:46:59",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer Today | Psalm 139:11-12 KJV",
+   "rollback": "reports/yt-push/rollback/g3I7m__adTw-20261215-024659.json"
+  }
+ ]
+}

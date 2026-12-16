@@ -1,0 +1,1342 @@
+[
+ {
+  "i": 0,
+  "sec": 1,
+  "screen": "STILL AWAKE?",
+  "text": "Still awake. The lights are off, but your mind is not.",
+  "t0": 0.0,
+  "t1": 3.976,
+  "sents": [
+   {
+    "text": "Still awake.",
+    "t0": 0.0,
+    "t1": 1.065,
+    "quote": false
+   },
+   {
+    "text": "The lights are off, but your mind is not.",
+    "t0": 1.445,
+    "t1": 3.976,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "THE BILLS",
+  "text": "The money you don't have yet.",
+  "t0": 4.726,
+  "t1": 6.51,
+  "sents": [
+   {
+    "text": "The money you don't have yet.",
+    "t0": 4.726,
+    "t1": 6.51,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "TOMORROW",
+  "text": "The conversation you have to have tomorrow.",
+  "t0": 7.26,
+  "t1": 9.995,
+  "sents": [
+   {
+    "text": "The conversation you have to have tomorrow.",
+    "t0": 7.26,
+    "t1": 9.995,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 1,
+  "screen": "THE TEST RESULTS",
+  "text": "The test results you are waiting on.",
+  "t0": 10.745,
+  "t1": 12.8,
+  "sents": [
+   {
+    "text": "The test results you are waiting on.",
+    "t0": 10.745,
+    "t1": 12.8,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "YOUR CHILD",
+  "text": "The child who will not answer the phone.",
+  "t0": 13.55,
+  "t1": 15.9,
+  "sents": [
+   {
+    "text": "The child who will not answer the phone.",
+    "t0": 13.55,
+    "t1": 15.9,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "HE CARES",
+  "text": "You were never meant to carry that to bed. God said so.",
+  "t0": 16.65,
+  "t1": 20.509,
+  "sents": [
+   {
+    "text": "You were never meant to carry that to bed.",
+    "t0": 16.65,
+    "t1": 19.005,
+    "quote": false
+   },
+   {
+    "text": "God said so.",
+    "t0": 19.385,
+    "t1": 20.509,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 1,
+  "screen": "1 PETER 5:7",
+  "text": "\"Casting all your care upon him; for he careth for you.\"",
+  "t0": 21.259,
+  "t1": 24.996,
+  "sents": [
+   {
+    "text": "\"Casting all your care upon him; for he careth for you.\"",
+    "t0": 21.259,
+    "t1": 24.996,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "sec": 2,
+  "screen": "ONE WORRY AT A TIME",
+  "text": "So tonight we are not going to pretend the worry is gone. We are going to pick it up, one piece at a time, and put it in His hands. By the end of this prayer, your hands should be empty. Stay with me.",
+  "t0": 26.146,
+  "t1": 39.828,
+  "sents": [
+   {
+    "text": "So tonight we are not going to pretend the worry is gone.",
+    "t0": 26.146,
+    "t1": 30.031,
+    "quote": false
+   },
+   {
+    "text": "We are going to pick it up, one piece at a time, and put it in His hands.",
+    "t0": 30.411,
+    "t1": 34.823,
+    "quote": false
+   },
+   {
+    "text": "By the end of this prayer, your hands should be empty.",
+    "t0": 35.203,
+    "t1": 38.44,
+    "quote": false
+   },
+   {
+    "text": "Stay with me.",
+    "t0": 38.82,
+    "t1": 39.828,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "sec": 3,
+  "screen": "\"CASTING\"",
+  "text": "Look at that first word. Casting. Not setting down gently. Not mentioning. Casting. Throwing it off of you, the way a fisherman throws a net out of the boat, the way you would throw off a coat that is soaked through and freezing you.",
+  "t0": 40.978,
+  "t1": 58.109,
+  "sents": [
+   {
+    "text": "Look at that first word.",
+    "t0": 40.978,
+    "t1": 42.591,
+    "quote": false
+   },
+   {
+    "text": "Casting.",
+    "t0": 42.971,
+    "t1": 43.808,
+    "quote": false
+   },
+   {
+    "text": "Not setting down gently.",
+    "t0": 44.188,
+    "t1": 45.853,
+    "quote": false
+   },
+   {
+    "text": "Not mentioning.",
+    "t0": 46.233,
+    "t1": 47.382,
+    "quote": false
+   },
+   {
+    "text": "Casting.",
+    "t0": 47.762,
+    "t1": 48.599,
+    "quote": false
+   },
+   {
+    "text": "Throwing it off of you, the way a fisherman throws a net out of the boat, the way you would throw off a coat that is soaked through and freezing you.",
+    "t0": 48.979,
+    "t1": 58.109,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 9,
+  "sec": 3,
+  "screen": "\"ALL\"",
+  "text": "And look at the second word. All. Not the big worries only. Not the ones that seem spiritual enough to pray about. All of it. The rent. The car noise. The thing your boss said. The ache you have not told anyone about.",
+  "t0": 58.859,
+  "t1": 75.954,
+  "sents": [
+   {
+    "text": "And look at the second word.",
+    "t0": 58.859,
+    "t1": 60.562,
+    "quote": false
+   },
+   {
+    "text": "All.",
+    "t0": 60.942,
+    "t1": 61.62,
+    "quote": false
+   },
+   {
+    "text": "Not the big worries only.",
+    "t0": 62.0,
+    "t1": 63.718,
+    "quote": false
+   },
+   {
+    "text": "Not the ones that seem spiritual enough to pray about.",
+    "t0": 64.098,
+    "t1": 67.276,
+    "quote": false
+   },
+   {
+    "text": "All of it.",
+    "t0": 67.656,
+    "t1": 68.536,
+    "quote": false
+   },
+   {
+    "text": "The rent.",
+    "t0": 68.916,
+    "t1": 69.726,
+    "quote": false
+   },
+   {
+    "text": "The car noise.",
+    "t0": 70.106,
+    "t1": 71.278,
+    "quote": false
+   },
+   {
+    "text": "The thing your boss said.",
+    "t0": 71.658,
+    "t1": 73.067,
+    "quote": false
+   },
+   {
+    "text": "The ache you have not told anyone about.",
+    "t0": 73.447,
+    "t1": 75.954,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 10,
+  "sec": 3,
+  "screen": "THE REASON",
+  "text": "And then He gives the reason. Not because you prayed the right way. Not because you have been good this week. \"For he careth for you.\" That is the whole reason. He cares.",
+  "t0": 76.704,
+  "t1": 89.214,
+  "sents": [
+   {
+    "text": "And then He gives the reason.",
+    "t0": 76.704,
+    "t1": 78.435,
+    "quote": false
+   },
+   {
+    "text": "Not because you prayed the right way.",
+    "t0": 78.815,
+    "t1": 81.195,
+    "quote": false
+   },
+   {
+    "text": "Not because you have been good this week.",
+    "t0": 81.575,
+    "t1": 84.08,
+    "quote": false
+   },
+   {
+    "text": "\"For he careth for you.\"",
+    "t0": 84.46,
+    "t1": 85.934,
+    "quote": true
+   },
+   {
+    "text": "That is the whole reason.",
+    "t0": 86.314,
+    "t1": 87.869,
+    "quote": false
+   },
+   {
+    "text": "He cares.",
+    "t0": 88.249,
+    "t1": 89.214,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 11,
+  "sec": 3,
+  "screen": "WHO WROTE THIS?",
+  "text": "Do you know who wrote those words? Peter. The same Peter who sank in the waves when he took his eyes off Jesus. The same Peter who said he never knew Him, three times, by a fire, at night. If anybody knew what it was like to lie awake with a heavy heart, it was Peter. And Jesus came back for him anyway. So when Peter tells you God cares for you, he is not guessing. He is a witness.",
+  "t0": 89.964,
+  "t1": 118.2,
+  "sents": [
+   {
+    "text": "Do you know who wrote those words?",
+    "t0": 89.964,
+    "t1": 91.947,
+    "quote": false
+   },
+   {
+    "text": "Peter.",
+    "t0": 92.327,
+    "t1": 93.024,
+    "quote": false
+   },
+   {
+    "text": "The same Peter who sank in the waves when he took his eyes off Jesus.",
+    "t0": 93.404,
+    "t1": 98.237,
+    "quote": false
+   },
+   {
+    "text": "The same Peter who said he never knew Him, three times, by a fire, at night.",
+    "t0": 98.617,
+    "t1": 103.7,
+    "quote": false
+   },
+   {
+    "text": "If anybody knew what it was like to lie awake with a heavy heart, it was Peter.",
+    "t0": 104.08,
+    "t1": 109.294,
+    "quote": false
+   },
+   {
+    "text": "And Jesus came back for him anyway.",
+    "t0": 109.674,
+    "t1": 112.115,
+    "quote": false
+   },
+   {
+    "text": "So when Peter tells you God cares for you, he is not guessing.",
+    "t0": 112.495,
+    "t1": 116.614,
+    "quote": false
+   },
+   {
+    "text": "He is a witness.",
+    "t0": 116.994,
+    "t1": 118.2,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 12,
+  "sec": 4,
+  "screen": "LET'S PRAY",
+  "text": "Let's pray. Get comfortable. Breathe out slowly. You do not have to say anything out loud. Just agree in your heart.",
+  "t0": 119.35,
+  "t1": 128.437,
+  "sents": [
+   {
+    "text": "Let's pray.",
+    "t0": 119.35,
+    "t1": 120.36,
+    "quote": false
+   },
+   {
+    "text": "Get comfortable.",
+    "t0": 120.74,
+    "t1": 121.793,
+    "quote": false
+   },
+   {
+    "text": "Breathe out slowly.",
+    "t0": 122.173,
+    "t1": 123.502,
+    "quote": false
+   },
+   {
+    "text": "You do not have to say anything out loud.",
+    "t0": 123.882,
+    "t1": 126.429,
+    "quote": false
+   },
+   {
+    "text": "Just agree in your heart.",
+    "t0": 126.809,
+    "t1": 128.437,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 13,
+  "sec": 5,
+  "screen": "THANK YOU FIRST",
+  "text": "Father, before we ask You for anything, we thank You. Thank You for carrying us through this day. Some of it was hard, and You were there for the hard parts too. Thank You for the breath in our lungs right now. Thank You for the food we ate today, even if it was not much. Thank You for the roof over this bed. And thank You most of all for Jesus, who paid for every sin we committed today, so we do not have to lie here carrying guilt. We come to You tonight as Your children, not as strangers.",
+  "t0": 129.587,
+  "t1": 163.166,
+  "sents": [
+   {
+    "text": "Father, before we ask You for anything, we thank You.",
+    "t0": 129.587,
+    "t1": 132.848,
+    "quote": false
+   },
+   {
+    "text": "Thank You for carrying us through this day.",
+    "t0": 133.228,
+    "t1": 135.59,
+    "quote": false
+   },
+   {
+    "text": "Some of it was hard, and You were there for the hard parts too.",
+    "t0": 135.97,
+    "t1": 139.778,
+    "quote": false
+   },
+   {
+    "text": "Thank You for the breath in our lungs right now.",
+    "t0": 140.158,
+    "t1": 142.875,
+    "quote": false
+   },
+   {
+    "text": "Thank You for the food we ate today, even if it was not much.",
+    "t0": 143.255,
+    "t1": 147.48,
+    "quote": false
+   },
+   {
+    "text": "Thank You for the roof over this bed.",
+    "t0": 147.86,
+    "t1": 150.148,
+    "quote": false
+   },
+   {
+    "text": "And thank You most of all for Jesus, who paid for every sin we committed today, so we do not have to lie here carrying guilt.",
+    "t0": 150.528,
+    "t1": 158.988,
+    "quote": false
+   },
+   {
+    "text": "We come to You tonight as Your children, not as strangers.",
+    "t0": 159.368,
+    "t1": 163.166,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 14,
+  "sec": 6,
+  "screen": "THE MONEY",
+  "text": "Lord, we bring You the money worry first, because for many of us it is the loudest one at night. You see the account. You see the bills on the counter. You see the math that does not add up. We are not hiding it from You. We cast it on You right now. You fed Israel in the wilderness with bread from heaven. You can provide for this house. Give us wisdom with what we have, open the doors we need, and let us sleep tonight knowing You are our Provider, not our paycheck.",
+  "t0": 164.316,
+  "t1": 197.023,
+  "sents": [
+   {
+    "text": "Lord, we bring You the money worry first, because for many of us it is the loudest one at night.",
+    "t0": 164.316,
+    "t1": 170.551,
+    "quote": false
+   },
+   {
+    "text": "You see the account.",
+    "t0": 170.931,
+    "t1": 172.221,
+    "quote": false
+   },
+   {
+    "text": "You see the bills on the counter.",
+    "t0": 172.601,
+    "t1": 174.55,
+    "quote": false
+   },
+   {
+    "text": "You see the math that does not add up.",
+    "t0": 174.93,
+    "t1": 177.11,
+    "quote": false
+   },
+   {
+    "text": "We are not hiding it from You.",
+    "t0": 177.49,
+    "t1": 179.333,
+    "quote": false
+   },
+   {
+    "text": "We cast it on You right now.",
+    "t0": 179.713,
+    "t1": 181.679,
+    "quote": false
+   },
+   {
+    "text": "You fed Israel in the wilderness with bread from heaven.",
+    "t0": 182.059,
+    "t1": 185.581,
+    "quote": false
+   },
+   {
+    "text": "You can provide for this house.",
+    "t0": 185.961,
+    "t1": 187.824,
+    "quote": false
+   },
+   {
+    "text": "Give us wisdom with what we have, open the doors we need, and let us sleep tonight knowing You are our Provider, not our paycheck.",
+    "t0": 188.204,
+    "t1": 197.023,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 15,
+  "sec": 7,
+  "screen": "TOMORROW",
+  "text": "Lord, we bring You tomorrow. The meeting. The phone call. The shift. The appointment. Our minds keep running ahead and practicing conversations that have not happened yet. Jesus, You told us plainly, \"Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof.\" Tomorrow is Yours. You will already be there when we wake up. We leave it with You tonight.",
+  "t0": 198.173,
+  "t1": 230.372,
+  "sents": [
+   {
+    "text": "Lord, we bring You tomorrow.",
+    "t0": 198.173,
+    "t1": 199.99,
+    "quote": false
+   },
+   {
+    "text": "The meeting.",
+    "t0": 200.37,
+    "t1": 201.279,
+    "quote": false
+   },
+   {
+    "text": "The phone call.",
+    "t0": 201.659,
+    "t1": 202.715,
+    "quote": false
+   },
+   {
+    "text": "The shift.",
+    "t0": 203.095,
+    "t1": 203.983,
+    "quote": false
+   },
+   {
+    "text": "The appointment.",
+    "t0": 204.363,
+    "t1": 205.467,
+    "quote": false
+   },
+   {
+    "text": "Our minds keep running ahead and practicing conversations that have not happened yet.",
+    "t0": 205.847,
+    "t1": 211.408,
+    "quote": false
+   },
+   {
+    "text": "Jesus, You told us plainly, \"Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself.",
+    "t0": 211.788,
+    "t1": 220.011,
+    "quote": false
+   },
+   {
+    "text": "Sufficient unto the day is the evil thereof.\"",
+    "t0": 220.391,
+    "t1": 223.584,
+    "quote": true
+   },
+   {
+    "text": "Tomorrow is Yours.",
+    "t0": 223.964,
+    "t1": 225.481,
+    "quote": false
+   },
+   {
+    "text": "You will already be there when we wake up.",
+    "t0": 225.861,
+    "t1": 228.204,
+    "quote": false
+   },
+   {
+    "text": "We leave it with You tonight.",
+    "t0": 228.584,
+    "t1": 230.372,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 16,
+  "sec": 8,
+  "screen": "STILL THINKING?",
+  "text": "If your mind wandered just now, that is all right. Come back. You are not doing this wrong. Breathe in. Breathe out. We keep going.",
+  "t0": 231.522,
+  "t1": 242.361,
+  "sents": [
+   {
+    "text": "If your mind wandered just now, that is all right.",
+    "t0": 231.522,
+    "t1": 234.891,
+    "quote": false
+   },
+   {
+    "text": "Come back.",
+    "t0": 235.271,
+    "t1": 236.119,
+    "quote": false
+   },
+   {
+    "text": "You are not doing this wrong.",
+    "t0": 236.499,
+    "t1": 238.238,
+    "quote": false
+   },
+   {
+    "text": "Breathe in.",
+    "t0": 238.618,
+    "t1": 239.488,
+    "quote": false
+   },
+   {
+    "text": "Breathe out.",
+    "t0": 239.868,
+    "t1": 240.827,
+    "quote": false
+   },
+   {
+    "text": "We keep going.",
+    "t0": 241.207,
+    "t1": 242.361,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 17,
+  "sec": 9,
+  "screen": "OUR BODIES",
+  "text": "Father, we bring You our bodies. The pain that gets louder when the room gets quiet. The results we are waiting on. The diagnosis we are afraid to say out loud. For some of us it is not our body but the body of someone we love, in a hospital bed tonight or in the next room. You are the God who heals. We ask You for healing. And while we wait, we ask You for peace, because we cannot heal ourselves by staying awake and worrying. We place our health, and the health of the ones we love, in Your hands.",
+  "t0": 243.511,
+  "t1": 279.278,
+  "sents": [
+   {
+    "text": "Father, we bring You our bodies.",
+    "t0": 243.511,
+    "t1": 245.566,
+    "quote": false
+   },
+   {
+    "text": "The pain that gets louder when the room gets quiet.",
+    "t0": 245.946,
+    "t1": 249.087,
+    "quote": false
+   },
+   {
+    "text": "The results we are waiting on.",
+    "t0": 249.467,
+    "t1": 251.237,
+    "quote": false
+   },
+   {
+    "text": "The diagnosis we are afraid to say out loud.",
+    "t0": 251.617,
+    "t1": 254.874,
+    "quote": false
+   },
+   {
+    "text": "For some of us it is not our body but the body of someone we love, in a hospital bed tonight or in the next room.",
+    "t0": 255.254,
+    "t1": 262.846,
+    "quote": false
+   },
+   {
+    "text": "You are the God who heals.",
+    "t0": 263.226,
+    "t1": 264.994,
+    "quote": false
+   },
+   {
+    "text": "We ask You for healing.",
+    "t0": 265.374,
+    "t1": 266.86,
+    "quote": false
+   },
+   {
+    "text": "And while we wait, we ask You for peace, because we cannot heal ourselves by staying awake and worrying.",
+    "t0": 267.24,
+    "t1": 274.374,
+    "quote": false
+   },
+   {
+    "text": "We place our health, and the health of the ones we love, in Your hands.",
+    "t0": 274.754,
+    "t1": 279.278,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 18,
+  "sec": 10,
+  "screen": "THE PEOPLE WE LOVE",
+  "text": "Lord, we bring You the people we love. The son who stopped calling. The daughter who is making choices that scare us. The marriage that feels far apart tonight. The parent who is getting older. The friend who is going through something we cannot fix. We cannot follow them everywhere, but You can. Watch over them tonight. Go where we cannot go. Speak to them where they will not listen to us. And soften our hearts too, so that when they do come back, they find love waiting.",
+  "t0": 280.428,
+  "t1": 312.813,
+  "sents": [
+   {
+    "text": "Lord, we bring You the people we love.",
+    "t0": 280.428,
+    "t1": 282.837,
+    "quote": false
+   },
+   {
+    "text": "The son who stopped calling.",
+    "t0": 283.217,
+    "t1": 284.829,
+    "quote": false
+   },
+   {
+    "text": "The daughter who is making choices that scare us.",
+    "t0": 285.209,
+    "t1": 288.192,
+    "quote": false
+   },
+   {
+    "text": "The marriage that feels far apart tonight.",
+    "t0": 288.572,
+    "t1": 291.126,
+    "quote": false
+   },
+   {
+    "text": "The parent who is getting older.",
+    "t0": 291.506,
+    "t1": 293.344,
+    "quote": false
+   },
+   {
+    "text": "The friend who is going through something we cannot fix.",
+    "t0": 293.724,
+    "t1": 297.02,
+    "quote": false
+   },
+   {
+    "text": "We cannot follow them everywhere, but You can.",
+    "t0": 297.4,
+    "t1": 300.1,
+    "quote": false
+   },
+   {
+    "text": "Watch over them tonight.",
+    "t0": 300.48,
+    "t1": 302.0,
+    "quote": false
+   },
+   {
+    "text": "Go where we cannot go.",
+    "t0": 302.38,
+    "t1": 303.911,
+    "quote": false
+   },
+   {
+    "text": "Speak to them where they will not listen to us.",
+    "t0": 304.291,
+    "t1": 307.061,
+    "quote": false
+   },
+   {
+    "text": "And soften our hearts too, so that when they do come back, they find love waiting.",
+    "t0": 307.441,
+    "t1": 312.813,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 19,
+  "sec": 11,
+  "screen": "WHAT WE DID WRONG",
+  "text": "Father, we bring You the things we did wrong today. The words we should not have said. The patience we ran out of. The thing we did that nobody saw but You. We confess it. We will not drag it into tomorrow. You said if we confess, You are faithful to forgive. Wash it off of us tonight. We receive Your forgiveness, and we lay down the shame with it.",
+  "t0": 313.963,
+  "t1": 338.987,
+  "sents": [
+   {
+    "text": "Father, we bring You the things we did wrong today.",
+    "t0": 313.963,
+    "t1": 317.061,
+    "quote": false
+   },
+   {
+    "text": "The words we should not have said.",
+    "t0": 317.441,
+    "t1": 319.373,
+    "quote": false
+   },
+   {
+    "text": "The patience we ran out of.",
+    "t0": 319.753,
+    "t1": 321.578,
+    "quote": false
+   },
+   {
+    "text": "The thing we did that nobody saw but You.",
+    "t0": 321.958,
+    "t1": 324.577,
+    "quote": false
+   },
+   {
+    "text": "We confess it.",
+    "t0": 324.957,
+    "t1": 326.132,
+    "quote": false
+   },
+   {
+    "text": "We will not drag it into tomorrow.",
+    "t0": 326.512,
+    "t1": 328.811,
+    "quote": false
+   },
+   {
+    "text": "You said if we confess, You are faithful to forgive.",
+    "t0": 329.191,
+    "t1": 332.73,
+    "quote": false
+   },
+   {
+    "text": "Wash it off of us tonight.",
+    "t0": 333.11,
+    "t1": 334.845,
+    "quote": false
+   },
+   {
+    "text": "We receive Your forgiveness, and we lay down the shame with it.",
+    "t0": 335.225,
+    "t1": 338.987,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 20,
+  "sec": 12,
+  "screen": "THE FEAR WITH NO NAME",
+  "text": "And Lord, some of us are carrying a fear we cannot even name. Just a heaviness. A feeling that something bad is coming. We give You that too. David prayed, \"What time I am afraid, I will trust in thee.\" So tonight, Father, in the dark, we choose to trust You.",
+  "t0": 340.137,
+  "t1": 358.528,
+  "sents": [
+   {
+    "text": "And Lord, some of us are carrying a fear we cannot even name.",
+    "t0": 340.137,
+    "t1": 344.371,
+    "quote": false
+   },
+   {
+    "text": "Just a heaviness.",
+    "t0": 344.751,
+    "t1": 346.041,
+    "quote": false
+   },
+   {
+    "text": "A feeling that something bad is coming.",
+    "t0": 346.421,
+    "t1": 348.725,
+    "quote": false
+   },
+   {
+    "text": "We give You that too.",
+    "t0": 349.105,
+    "t1": 350.498,
+    "quote": false
+   },
+   {
+    "text": "David prayed, \"What time I am afraid, I will trust in thee.\"",
+    "t0": 350.878,
+    "t1": 354.688,
+    "quote": false
+   },
+   {
+    "text": "So tonight, Father, in the dark, we choose to trust You.",
+    "t0": 355.068,
+    "t1": 358.528,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 21,
+  "sec": 13,
+  "screen": "ASLEEP IN THE STORM",
+  "text": "Now picture this. A small fishing boat on the Sea of Galilee, at night. The wind comes down off the hills. The waves are breaking over the side. The boat is filling with water. Grown men, fishermen who knew that sea, are terrified. And where is Jesus? The Bible tells us exactly where. \"And he was in the hinder part of the ship, asleep on a pillow: and they awake him, and say unto him, Master, carest thou not that we perish?\"",
+  "t0": 359.678,
+  "t1": 390.58,
+  "sents": [
+   {
+    "text": "Now picture this.",
+    "t0": 359.678,
+    "t1": 360.926,
+    "quote": false
+   },
+   {
+    "text": "A small fishing boat on the Sea of Galilee, at night.",
+    "t0": 361.306,
+    "t1": 364.652,
+    "quote": false
+   },
+   {
+    "text": "The wind comes down off the hills.",
+    "t0": 365.032,
+    "t1": 367.228,
+    "quote": false
+   },
+   {
+    "text": "The waves are breaking over the side.",
+    "t0": 367.608,
+    "t1": 369.957,
+    "quote": false
+   },
+   {
+    "text": "The boat is filling with water.",
+    "t0": 370.337,
+    "t1": 372.226,
+    "quote": false
+   },
+   {
+    "text": "Grown men, fishermen who knew that sea, are terrified.",
+    "t0": 372.606,
+    "t1": 376.139,
+    "quote": false
+   },
+   {
+    "text": "And where is Jesus?",
+    "t0": 376.519,
+    "t1": 377.909,
+    "quote": false
+   },
+   {
+    "text": "The Bible tells us exactly where.",
+    "t0": 378.289,
+    "t1": 380.593,
+    "quote": false
+   },
+   {
+    "text": "\"And he was in the hinder part of the ship, asleep on a pillow: and they awake him, and say unto him, Master, carest thou not that we perish?\"",
+    "t0": 380.973,
+    "t1": 390.58,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 22,
+  "sec": 13,
+  "screen": "\"CAREST THOU NOT?\"",
+  "text": "Do you hear their question? Do You not care? That is the same question your worry has been asking all night. Do You not care, Lord?",
+  "t0": 391.33,
+  "t1": 400.502,
+  "sents": [
+   {
+    "text": "Do you hear their question?",
+    "t0": 391.33,
+    "t1": 392.764,
+    "quote": false
+   },
+   {
+    "text": "Do You not care?",
+    "t0": 393.144,
+    "t1": 394.289,
+    "quote": false
+   },
+   {
+    "text": "That is the same question your worry has been asking all night.",
+    "t0": 394.669,
+    "t1": 398.749,
+    "quote": false
+   },
+   {
+    "text": "Do You not care, Lord?",
+    "t0": 399.129,
+    "t1": 400.502,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 23,
+  "sec": 13,
+  "screen": "PEACE, BE STILL",
+  "text": "And here is what He did. \"And he arose, and rebuked the wind, and said unto the sea, Peace, be still. And the wind ceased, and there was a great calm.\"",
+  "t0": 401.252,
+  "t1": 411.606,
+  "sents": [
+   {
+    "text": "And here is what He did.",
+    "t0": 401.252,
+    "t1": 402.911,
+    "quote": false
+   },
+   {
+    "text": "\"And he arose, and rebuked the wind, and said unto the sea, Peace, be still.",
+    "t0": 403.291,
+    "t1": 408.235,
+    "quote": true
+   },
+   {
+    "text": "And the wind ceased, and there was a great calm.\"",
+    "t0": 408.615,
+    "t1": 411.606,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 24,
+  "sec": 13,
+  "screen": "HE CARES",
+  "text": "He cared the whole time. He was in the same boat. He was never in danger, and neither were they, because He was with them. Jesus could sleep in that storm because He knew who held the sea. Tonight, He is in your boat. You can rest for the same reason He rested.",
+  "t0": 412.356,
+  "t1": 429.919,
+  "sents": [
+   {
+    "text": "He cared the whole time.",
+    "t0": 412.356,
+    "t1": 413.972,
+    "quote": false
+   },
+   {
+    "text": "He was in the same boat.",
+    "t0": 414.352,
+    "t1": 415.869,
+    "quote": false
+   },
+   {
+    "text": "He was never in danger, and neither were they, because He was with them.",
+    "t0": 416.249,
+    "t1": 420.557,
+    "quote": false
+   },
+   {
+    "text": "Jesus could sleep in that storm because He knew who held the sea.",
+    "t0": 420.937,
+    "t1": 424.988,
+    "quote": false
+   },
+   {
+    "text": "Tonight, He is in your boat.",
+    "t0": 425.368,
+    "t1": 427.019,
+    "quote": false
+   },
+   {
+    "text": "You can rest for the same reason He rested.",
+    "t0": 427.399,
+    "t1": 429.919,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 25,
+  "sec": 14,
+  "screen": "EMPTY HANDS",
+  "text": "So let's finish. Open your hands, even just in your mind. Is there anything still in them? Whatever is left, give it to Him now. Say it in your heart: Lord, this is Yours too.",
+  "t0": 431.069,
+  "t1": 444.368,
+  "sents": [
+   {
+    "text": "So let's finish.",
+    "t0": 431.069,
+    "t1": 432.238,
+    "quote": false
+   },
+   {
+    "text": "Open your hands, even just in your mind.",
+    "t0": 432.618,
+    "t1": 435.733,
+    "quote": false
+   },
+   {
+    "text": "Is there anything still in them?",
+    "t0": 436.113,
+    "t1": 438.052,
+    "quote": false
+   },
+   {
+    "text": "Whatever is left, give it to Him now.",
+    "t0": 438.432,
+    "t1": 440.843,
+    "quote": false
+   },
+   {
+    "text": "Say it in your heart: Lord, this is Yours too.",
+    "t0": 441.223,
+    "t1": 444.368,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 26,
+  "sec": 15,
+  "screen": "HE NEVER SLEEPS",
+  "text": "Father, thank You that You are awake when we are not. Your word says, \"He will not suffer thy foot to be moved: he that keepeth thee will not slumber. Behold, he that keepeth Israel shall neither slumber nor sleep.\" You keep the night watch, so we do not have to. Guard this home. Guard our minds from bad dreams. Guard the people we love while they sleep.",
+  "t0": 445.518,
+  "t1": 470.443,
+  "sents": [
+   {
+    "text": "Father, thank You that You are awake when we are not.",
+    "t0": 445.518,
+    "t1": 448.791,
+    "quote": false
+   },
+   {
+    "text": "Your word says, \"He will not suffer thy foot to be moved: he that keepeth thee will not slumber.",
+    "t0": 449.171,
+    "t1": 455.588,
+    "quote": false
+   },
+   {
+    "text": "Behold, he that keepeth Israel shall neither slumber nor sleep.\"",
+    "t0": 455.968,
+    "t1": 460.067,
+    "quote": true
+   },
+   {
+    "text": "You keep the night watch, so we do not have to.",
+    "t0": 460.447,
+    "t1": 463.411,
+    "quote": false
+   },
+   {
+    "text": "Guard this home.",
+    "t0": 463.791,
+    "t1": 464.952,
+    "quote": false
+   },
+   {
+    "text": "Guard our minds from bad dreams.",
+    "t0": 465.332,
+    "t1": 467.606,
+    "quote": false
+   },
+   {
+    "text": "Guard the people we love while they sleep.",
+    "t0": 467.986,
+    "t1": 470.443,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 27,
+  "sec": 16,
+  "screen": "YOUR PEACE",
+  "text": "Jesus, You said, \"Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid.\" We receive that peace right now. Not peace because every problem is solved. Peace because You are holding every problem.",
+  "t0": 471.593,
+  "t1": 492.262,
+  "sents": [
+   {
+    "text": "Jesus, You said, \"Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you.",
+    "t0": 471.593,
+    "t1": 479.119,
+    "quote": false
+   },
+   {
+    "text": "Let not your heart be troubled, neither let it be afraid.\"",
+    "t0": 479.499,
+    "t1": 483.252,
+    "quote": true
+   },
+   {
+    "text": "We receive that peace right now.",
+    "t0": 483.632,
+    "t1": 485.594,
+    "quote": false
+   },
+   {
+    "text": "Not peace because every problem is solved.",
+    "t0": 485.974,
+    "t1": 488.845,
+    "quote": false
+   },
+   {
+    "text": "Peace because You are holding every problem.",
+    "t0": 489.225,
+    "t1": 492.262,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 28,
+  "sec": 17,
+  "screen": "LAY ME DOWN",
+  "text": "And so we pray the prayer David prayed with enemies all around him: \"I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.\"",
+  "t0": 493.412,
+  "t1": 505.456,
+  "sents": [
+   {
+    "text": "And so we pray the prayer David prayed with enemies all around him: \"I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.\"",
+    "t0": 493.412,
+    "t1": 505.456,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 29,
+  "sec": 18,
+  "screen": "NEW IN THE MORNING",
+  "text": "And when morning comes, we know Your mercy will be there before we are. \"It is of the LORD's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.\"",
+  "t0": 506.606,
+  "t1": 521.422,
+  "sents": [
+   {
+    "text": "And when morning comes, we know Your mercy will be there before we are.",
+    "t0": 506.606,
+    "t1": 511.147,
+    "quote": false
+   },
+   {
+    "text": "\"It is of the LORD's mercies that we are not consumed, because his compassions fail not.",
+    "t0": 511.527,
+    "t1": 517.476,
+    "quote": true
+   },
+   {
+    "text": "They are new every morning: great is thy faithfulness.\"",
+    "t0": 517.856,
+    "t1": 521.422,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 30,
+  "sec": 19,
+  "screen": "AMEN",
+  "text": "Father, we have put it all in Your hands, and we leave it there. In Jesus' name, Amen.",
+  "t0": 522.572,
+  "t1": 528.658,
+  "sents": [
+   {
+    "text": "Father, we have put it all in Your hands, and we leave it there.",
+    "t0": 522.572,
+    "t1": 526.461,
+    "quote": false
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "t0": 526.841,
+    "t1": 528.658,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 31,
+  "sec": 20,
+  "screen": "REST NOW",
+  "text": "If you are still listening, you do not have to do anything else tonight. You prayed. You handed it over. Let your shoulders drop. Let your jaw relax. If this prayer helped you, type amen, and send it to somebody else who is still awake. But for now, rest. He's got it. Good night.",
+  "t0": 529.808,
+  "t1": 551.71,
+  "sents": [
+   {
+    "text": "If you are still listening, you do not have to do anything else tonight.",
+    "t0": 529.808,
+    "t1": 534.259,
+    "quote": false
+   },
+   {
+    "text": "You prayed.",
+    "t0": 534.639,
+    "t1": 535.585,
+    "quote": false
+   },
+   {
+    "text": "You handed it over.",
+    "t0": 535.965,
+    "t1": 537.271,
+    "quote": false
+   },
+   {
+    "text": "Let your shoulders drop.",
+    "t0": 537.651,
+    "t1": 539.284,
+    "quote": false
+   },
+   {
+    "text": "Let your jaw relax.",
+    "t0": 539.664,
+    "t1": 541.245,
+    "quote": false
+   },
+   {
+    "text": "If this prayer helped you, type amen, and send it to somebody else who is still awake.",
+    "t0": 541.625,
+    "t1": 547.277,
+    "quote": false
+   },
+   {
+    "text": "But for now, rest.",
+    "t0": 547.657,
+    "t1": 549.053,
+    "quote": false
+   },
+   {
+    "text": "He's got it.",
+    "t0": 549.433,
+    "t1": 550.449,
+    "quote": false
+   },
+   {
+    "text": "Good night.",
+    "t0": 550.829,
+    "t1": 551.71,
+    "quote": false
+   }
+  ]
+ }
+]

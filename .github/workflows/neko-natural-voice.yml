@@ -7,7 +7,7 @@ on:
     inputs:
       in: {description: "input branch (ref/neko.wav + lines.txt)", required: true}
       out: {description: "output branch", required: true}
-      voices: {description: "Edge voices, comma separated", required: false, default: "en-US-AndrewMultilingualNeural,en-US-BrianMultilingualNeural"}
+      voices: {description: "Edge voices, comma separated", required: false, default: "chatterbox-0.45"}
       steps: {description: "Seed-VC diffusion steps", required: false, default: "30"}
 permissions:
   contents: write
@@ -24,7 +24,7 @@ jobs:
         run: |
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc || true
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg libsndfile1 >/dev/null
-          pip install -q edge-tts
+          pip install -q edge-tts chatterbox-tts soundfile
           git clone -q https://github.com/Plachtaa/seed-vc.git sv && git -C sv checkout -q 51383efd || true
           pip install -q torch==2.4.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cpu
           grep -v -i -E '^(--extra-index-url|torch|torchvision|torchaudio)' sv/requirements.txt > req2.txt
@@ -44,8 +44,19 @@ jobs:
             n=0
             while IFS= read -r L; do
               [ -z "$L" ] && continue; n=$((n+1)); id=$(printf "%02d" $n)
-              edge-tts --voice "$V" --rate=-6% --text "$L" --write-media "src_$V/$id.mp3"
-              ffmpeg -nostdin -v error -y -i "src_$V/$id.mp3" -ac 1 -ar 22050 "src_$V/$id.wav"
+              if [[ "$V" == chatterbox* ]]; then
+                EX="${V#chatterbox-}"; [ "$EX" == "$V" ] && EX=0.45
+                python -c "
+          import sys, soundfile as sf
+          from chatterbox.tts import ChatterboxTTS
+          m = ChatterboxTTS.from_pretrained(device='cpu')
+          w = m.generate(sys.argv[1], exaggeration=float(sys.argv[3]), cfg_weight=0.5)
+          sf.write(sys.argv[2], w.squeeze(0).numpy(), m.sr)" "$L" "src_$V/$id.raw.wav" "$EX"
+                ffmpeg -nostdin -v error -y -i "src_$V/$id.raw.wav" -af "atempo=0.95" -ac 1 -ar 22050 "src_$V/$id.wav"
+              else
+                edge-tts --voice "$V" --rate=-6% --text "$L" --write-media "src_$V/$id.mp3"
+                ffmpeg -nostdin -v error -y -i "src_$V/$id.mp3" -ac 1 -ar 22050 "src_$V/$id.wav"
+              fi
             done < w/lines.txt
             # all lines in one file (one timbre), 0.6 s between lines
             ls src_$V/*.wav | sed "s/^/file '/;s/$/'/" > list.txt

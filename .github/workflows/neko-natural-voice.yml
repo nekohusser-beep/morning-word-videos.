@@ -24,7 +24,8 @@ jobs:
         run: |
           sudo rm -rf /usr/share/dotnet /usr/local/lib/android /opt/ghc || true
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg libsndfile1 >/dev/null
-          pip install -q edge-tts chatterbox-tts soundfile
+          pip install -q edge-tts
+          python -m venv cb && cb/bin/pip install -q chatterbox-tts soundfile
           git clone -q https://github.com/Plachtaa/seed-vc.git sv && git -C sv checkout -q 51383efd || true
           pip install -q torch==2.4.0 torchaudio==2.4.0 --index-url https://download.pytorch.org/whl/cpu
           grep -v -i -E '^(--extra-index-url|torch|torchvision|torchaudio)' sv/requirements.txt > req2.txt
@@ -46,7 +47,7 @@ jobs:
               [ -z "$L" ] && continue; n=$((n+1)); id=$(printf "%02d" $n)
               if [[ "$V" == chatterbox* ]]; then
                 EX="${V#chatterbox-}"; [ "$EX" == "$V" ] && EX=0.45
-                python -c "
+                cb/bin/python -c "
           import sys, soundfile as sf
           from chatterbox.tts import ChatterboxTTS
           m = ChatterboxTTS.from_pretrained(device='cpu')

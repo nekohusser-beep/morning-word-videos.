@@ -1,17 +1,34 @@
 {
- "TIjXxGeUl0I-202612152145.json": [
+ "GORipL94L0E-202612152356.json": [
   {
-   "video_id": "TIjXxGeUl0I",
+   "video_id": "GORipL94L0E",
    "mode": "apply",
-   "time_utc": "2026-12-16T02:41:04",
+   "time_utc": "2026-12-16T04:56:22",
    "changed": [
-    "playlist PLfekl8f8NgP0"
+    "privacy -> private, schedule cleared"
    ],
    "skipped": [
     "metadata already matches"
    ],
    "errors": [],
-   "live_title": "No Way Out? God Will Make a Way | Prayer for a Breakthrough | Isaiah 43:19"
+   "live_title": "Christian Hoodies for Men and Women | Faith Apparel and Christian Clothing",
+   "rollback": "reports/yt-push/rollback/GORipL94L0E-20261216-045622.json"
+  }
+ ],
+ "QmoTggMyIqU-202612152356.json": [
+  {
+   "video_id": "QmoTggMyIqU",
+   "mode": "apply",
+   "time_utc": "2026-12-16T04:56:24",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "That's My Hoodie | Christian Hoodies, Faith Apparel and Christian Clothing",
+   "rollback": "reports/yt-push/rollback/QmoTggMyIqU-20261216-045624.json"
   }
  ]
 }

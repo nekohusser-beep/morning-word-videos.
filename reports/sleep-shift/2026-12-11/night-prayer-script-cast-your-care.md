@@ -51,7 +51,7 @@ Father, before we ask You for anything, we thank You. Thank You for carrying us 
 
 (3:18)
 [ON SCREEN: THE MONEY]
-Lord, we bring You the money worry first, because for many of us it is the loudest one at night. You see the account. You see the bills on the counter. You see the math that does not add up. We are not hiding it from You. We cast it on You right now. You fed Israel in the wilderness with bread that fell every morning. You can provide for this house. Give us wisdom with what we have, open the doors we need, and let us sleep tonight knowing You are our Provider, not our paycheck.
+Lord, we bring You the money worry first, because for many of us it is the loudest one at night. You see the account. You see the bills on the counter. You see the math that does not add up. We are not hiding it from You. We cast it on You right now. You fed Israel in the wilderness with bread from heaven. You can provide for this house. Give us wisdom with what we have, open the doors we need, and let us sleep tonight knowing You are our Provider, not our paycheck.
 
 (4:02)
 [ON SCREEN: TOMORROW]
@@ -109,11 +109,11 @@ And when morning comes, we know Your mercy will be there before we are. "It is o
 
 (10:26)
 [ON SCREEN: AMEN]
-We pray all of this in the name of Jesus, who calmed the sea and who cares for us. Amen.
+Father, we have put it all in Your hands, and we leave it there. In Jesus' name, Amen.
 
 (10:36)
 [ON SCREEN: REST NOW]
-If you are still listening, you do not have to do anything else tonight. You prayed. You handed it over. Let your shoulders drop. Let your jaw relax. If this prayer helped you, leave a simple "amen" in the comments, and come back tomorrow night. We will pray again before you sleep. But for now, rest. He's got it. Good night.
+If you are still listening, you do not have to do anything else tonight. You prayed. You handed it over. Let your shoulders drop. Let your jaw relax. If this prayer helped you, type amen, and send it to somebody else who is still awake. But for now, rest. He's got it. Good night.
 ```
 
 ## Titles for IQ Vid (pain first, verse after)
@@ -145,7 +145,7 @@ In this night prayer we hand God every worry by name, one at a time, and end wit
 
 Scriptures (KJV): 1 Peter 5:7, Matthew 6:34, Psalm 56:3, Mark 4:38-39, Psalm 121:3-4, John 14:27, Psalm 4:8, Lamentations 3:22-23
 
-If this prayer helped, leave an "amen" and come pray with us again tomorrow night.
+If this prayer helped, leave an "amen" and send it to somebody who is still awake tonight.
 
 #nightprayer #prayerbeforesleep #1peter57
 ```

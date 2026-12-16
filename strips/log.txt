@@ -1,0 +1,6 @@
+ltg1|11025478|68.276542|1920x1080|https://videos.pexels.com/video-files/11025478/11025478-hd_1920_1080_24fps.mp4
+ltg2|5324177|31.253333|1280x720|https://videos.pexels.com/video-files/5324177/5324177-hd_1280_720_30fps.mp4
+ltg3|9711025|49.556667|1920x1080|https://videos.pexels.com/video-files/9711025/9711025-hd_1920_1080_24fps.mp4
+ltg4|6065794|6.000000|1920x1080|https://videos.pexels.com/video-files/6065794/6065794-hd_1920_1080_25fps.mp4
+ltg5|6877513|8.320000|1920x1080|https://videos.pexels.com/video-files/6877513/6877513-hd_1920_1080_30fps.mp4
+ltg6|3052162|23.040000|1920x1080|https://videos.pexels.com/video-files/3052162/3052162-hd_1920_1080_24fps.mp4

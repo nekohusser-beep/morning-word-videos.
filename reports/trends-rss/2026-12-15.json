@@ -1,203 +1,191 @@
 {
  "geo": "US",
- "made_utc": "2026-12-15T15:09:17",
+ "made_utc": "2026-12-16T04:54:20",
  "items": [
   {
-   "query": "2027 footwear predictions amal clooney",
+   "query": "black panther",
    "traffic": "200+",
-   "pubDate": "Tue, 15 Dec 2026 06:40:00 -0800",
+   "pubDate": "Tue, 15 Dec 2026 20:40:00 -0800",
    "news": [
     {
-     "title": "Amal Clooney is already wearing the shoes that will be everywhere in 2027",
-     "source": "Vogue Adria"
+     "title": "Letitia Wright had plenty to say about the massive scale of 'Avengers: Doomsday'",
+     "source": "ABC7 New York"
     },
     {
-     "title": "Amal Clooney Embraces Two-Toned Trend in Lanvin Slingbacks While Receiving the \u2018Peace & Education\u2019 Award with George Clooney",
+     "title": "Black Panther 2 Would Have Set the Stage for One of T\u2019Challa\u2019s Best Stories",
+     "source": "Den of Geek"
+    },
+    {
+     "title": "Letitia Wright\u2019s Crystal Prada Dress for \u2018Avengers: Doomsday\u2019",
+     "source": "Red Carpet Fashion Awards"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "jarred shaw",
+   "traffic": "200+",
+   "pubDate": "Tue, 15 Dec 2026 20:30:00 -0800",
+   "news": [
+    {
+     "title": "Former Carter HS basketball star Jarred Shaw returns to D-FW after Indonesian prison pardon",
+     "source": "Dallas News"
+    },
+    {
+     "title": "Basketball player Jarred Shaw returns to US after 19 months in Indonesia prison",
+     "source": "USA Today"
+    },
+    {
+     "title": "Dallas basketball player returns to mother's embrace after 19 months in Indonesian prison",
+     "source": "WFAA"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "deni avdija",
+   "traffic": "2000+",
+   "pubDate": "Tue, 15 Dec 2026 20:20:00 -0800",
+   "news": [
+    {
+     "title": "Update: Jayson Kent to start Tuesday vs. Denver",
+     "source": "NBC Sports"
+    },
+    {
+     "title": "Luka Don\u010di\u0107 (calf) questionable Wednesday vs. MIN",
+     "source": "NBC Sports"
+    },
+    {
+     "title": "Dylan Harper (ankle) downgraded to out Tuesday",
+     "source": "NBC Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "demar derozan",
+   "traffic": "500+",
+   "pubDate": "Tue, 15 Dec 2026 20:20:00 -0800",
+   "news": [
+    {
+     "title": "Stephen Curry passes DeMar DeRozan in scoring",
+     "source": "HoopsHype"
+    },
+    {
+     "title": "Risers and fallers: Barnes, Williamson reaching new heights; Time to drop DeRozan",
+     "source": "ESPN"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "thunderbolts",
+   "traffic": "1000+",
+   "pubDate": "Tue, 15 Dec 2026 20:20:00 -0800",
+   "news": [
+    {
+     "title": "Unannounced Thunderbolts* & Superman Star Also Shot Scenes for Avengers: Doomsday",
      "source": "Yahoo"
     },
     {
-     "title": "Amal Clooney Wears Two-Toned Lanvin Heels In Rome With George Clooney",
-     "source": "WWD"
+     "title": "Wendell Pierce Wasn\u2019t Sure He Was Still in \u2018Avengers: Doomsday\u2019",
+     "source": "Creepy Catalog"
+    },
+    {
+     "title": "Wendell Pierce Confirms Avengers Doomsday Filming",
+     "source": "Demokratis.co.id"
     }
    ],
    "hook": false
   },
   {
-   "query": "ches",
-   "traffic": "2000+",
-   "pubDate": "Tue, 15 Dec 2026 06:30:00 -0800",
+   "query": "kendall jenner",
+   "traffic": "200+",
+   "pubDate": "Tue, 15 Dec 2026 20:20:00 -0800",
    "news": [
     {
-     "title": "Javokhir Sindarov Is the 21-Year-Old Who Rewrote the Book on Becoming World Chess Champion",
-     "source": "WSJ"
+     "title": "Kendall Jenner Wears Tiny Thong Bikini to Frolic on the Beach",
+     "source": "InStyle"
     },
     {
-     "title": "Uzbekistan\u2019s Sindarov beats India\u2019s Gukesh to become chess world champion",
-     "source": "CNN"
+     "title": "Kendall Jenner Goes Nearly Bare in a Thong Bikini That Offers Next to No Coverage",
+     "source": "www.mandatory.com"
     },
     {
-     "title": "Javokhir Sindarov, world chess champion: \u2018I want to be like Carlsen, enjoying chess and life\u2019",
-     "source": "EL PA\u00cdS English"
+     "title": "Kendall Jenner strips down to just a thong bikini and flaunts her incredible figure in photos taken by sister Kylie",
+     "source": "The Sun"
     }
    ],
    "hook": false
   },
   {
-   "query": "us housing market mortgage rates",
-   "traffic": "5000+",
-   "pubDate": "Tue, 15 Dec 2026 06:20:00 -0800",
+   "query": "aaron gordon",
+   "traffic": "200+",
+   "pubDate": "Tue, 15 Dec 2026 20:20:00 -0800",
    "news": [
     {
-     "title": "\u20182027 is going to be worse than 2026\u2019: America\u2019s housing market shows few signs of relief",
-     "source": "CNN"
+     "title": "Kings eye $103 million star in risky trade pursuit",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "A Housing Recession Is Taking Hold Across the US, Hurting Both Buyers and Sellers",
-     "source": "Bloomberg"
+     "title": "Kings among teams interested in Aaron Gordon",
+     "source": "The Kings Herald"
     },
     {
-     "title": "A housing recession is taking hold, hurting both buyers and sellers",
-     "source": "The Seattle Times"
+     "title": "Denver Nuggets expected to make a trade, Aaron Gordon draws interest",
+     "source": "BasketNews.com"
     }
    ],
    "hook": false
   },
   {
-   "query": "al-hazem vs al qadsiah",
-   "traffic": "1000+",
-   "pubDate": "Tue, 15 Dec 2026 06:20:00 -0800",
-   "news": [
-    {
-     "title": "Al Hazem vs Al Qadsiah: Saudi Pro League stats & head-to-head",
-     "source": "BBC"
-    },
-    {
-     "title": "Al-Hazm vs Al-Qadisiyah FC Prediction: Opportunity to chase the top spot",
-     "source": "Vietnam.vn"
-    },
-    {
-     "title": "Al Hazem vs Al-Qadisiya head-to-head: Al-Qadisiya have won all 3 meetings",
-     "source": "\u61c2\u7403\u5e1d"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "colin farrell",
+   "query": "whitney thore pregnancy",
    "traffic": "500+",
-   "pubDate": "Tue, 15 Dec 2026 06:20:00 -0800",
+   "pubDate": "Tue, 15 Dec 2026 20:10:00 -0800",
    "news": [
     {
-     "title": "Colin Farrell to Star in Prime Video\u2019s A24 Adaptation of Hit Novel \u2018We Begin at the End\u2019 (EXCLUSIVE)",
-     "source": "Variety"
-    },
-    {
-     "title": "Colin Farrell To Headline \u2018We Begin At The End\u2019 Drama Series At Prime Video",
-     "source": "Deadline"
-    },
-    {
-     "title": "\u2018The Lincoln Lawyer\u2019 Creator Officially Leaves Netflix Series Behind for New Prime Video Adaptation",
-     "source": "Collider"
+     "title": "\u2018MBFFL\u2019 Whitney Way Thore Finally Pregnant After IUI With Fianc\u00e9?",
+     "source": "NewsBreak: Local News & Alerts"
     }
    ],
    "hook": false
   },
   {
-   "query": "las vegas raiders football",
-   "traffic": "200+",
-   "pubDate": "Tue, 15 Dec 2026 06:10:00 -0800",
-   "news": [
-    {
-     "title": "Bills 40-37 Packers (Dec 13, 2026) Final Score",
-     "source": "ESPN"
-    },
-    {
-     "title": "Raiders Week 15: Meet the Broncos",
-     "source": "Silver And Black Pride"
-    },
-    {
-     "title": "Broncos vs. Raiders odds: Opening lines for Week 15 matchup",
-     "source": "Mile High Report"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "devin cochran",
+   "query": "waiver wire week 15",
    "traffic": "1000+",
-   "pubDate": "Tue, 15 Dec 2026 06:00:00 -0800",
+   "pubDate": "Tue, 15 Dec 2026 20:10:00 -0800",
    "news": [
     {
-     "title": "Lions right tackle Miller to miss six weeks with knee injury",
+     "title": "Week 15 Fantasy Football Waiver Wire: Ted Hurst III, Anthony Richardson Sr. headline pickups as playoffs open",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Fantasy football flex and superflex rankings for Week 15",
      "source": "ESPN"
     },
     {
-     "title": "Detroit Lions lose a third offensive tackle to long-term injury",
-     "source": "Pride Of Detroit"
-    },
-    {
-     "title": "Blake Miller injury: Lions OT to miss several weeks with ailing knee",
-     "source": "The Detroit News"
+     "title": "Waiver Wire Analysis: Week 15",
+     "source": "Establish The Run"
     }
    ],
    "hook": false
   },
   {
-   "query": "minnesota",
-   "traffic": "200+",
-   "pubDate": "Tue, 15 Dec 2026 06:00:00 -0800",
+   "query": "alex ovechkin",
+   "traffic": "500+",
+   "pubDate": "Tue, 15 Dec 2026 20:00:00 -0800",
    "news": [
     {
-     "title": "Trump Administration Halts Disaster Aid to Minnesota",
-     "source": "The New York Times"
+     "title": "Wizards to honor Alex Ovechkin with Wizard of Gr8ness Night",
+     "source": "NBA.com"
     },
     {
-     "title": "Russ Vought Launches a New Attack on a Blue State",
-     "source": "Talking Points Memo"
+     "title": "NBA\u2019s Wizards to honor Ovechkin on \u2018Gr8ness Night\u2019",
+     "source": "NHL.com"
     },
     {
-     "title": "What to know to start your day",
-     "source": "The Washington Post"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "regina king",
-   "traffic": "200+",
-   "pubDate": "Tue, 15 Dec 2026 05:50:00 -0800",
-   "news": [
-    {
-     "title": "Regina King Discusses Fantasy Film Children of Blood and Bone",
-     "source": "cwibc.co.id"
-    },
-    {
-     "title": "Regina King Talks Children of Blood and Bone Ahead of January 2027 Release",
-     "source": "Aktualita.co"
-    },
-    {
-     "title": "Regina King Discusses CHILDREN OF BLOOD AND BONE Shoot in South Africa, Dentist Dreams",
-     "source": "BroadwayWorld"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "ppi data",
-   "traffic": "200+",
-   "pubDate": "Tue, 15 Dec 2026 05:50:00 -0800",
-   "news": [
-    {
-     "title": "Calls to \u2018Sell America\u2019 Give Way to Global Rush Into the Dollar",
-     "source": "Bloomberg"
-    },
-    {
-     "title": "Dollar rises into slew of central bank meetings",
-     "source": "Reuters"
-    },
-    {
-     "title": "Dollar edges higher as traders await slew of key central bank decisions",
-     "source": "CNBC"
+     "title": "Stars players get Alex Ovechkin \u2018The Great 8\u2019 cowboy boots ahead of farewell tour game in Dallas, Mikko Rantanen jokes he might need Ovi\u2019s diet plan",
+     "source": "RMNB"
     }
    ],
    "hook": false

@@ -1,0 +1,9 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+2026-12-18-Blessed-Morning-2026-12-18.json -> RAZ0wwMy3ts uploaded; goes public 2026-12-18T10:00:00Z 
+2026-12-19-Rest-In-The-Word-2026-12-18.json -> T_eEAYGeG08 uploaded; goes public 2026-12-19T00:30:00Z 
+
+SUMMARY upload profile=bp done=2 failed=0 still queued=0
+=== profile bigskip ===
+profile: bigskip channel: Big Skip UCw_zfZtPSIg_LjQURb3o6MQ
+Nothing to upload.

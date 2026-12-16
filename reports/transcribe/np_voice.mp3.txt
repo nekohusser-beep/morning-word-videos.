@@ -1,0 +1,19 @@
+# np_voice.mp3 lang=en
+  0.00-  8.42 So let's finish, so let's finish, so let us finish, so let us finish.
+   words: So@0.00 let's@0.34 finish,@0.66 so@1.36 let's@2.72 finish,@3.04 so@3.70 let@5.14 us@5.40 finish,@5.58 so@6.30 let@7.66 us@7.92 finish.@8.08
+  9.40- 14.06 And so we pray the prayer David prayed with enemies all around him.
+   words: And@9.40 so@10.08 we@10.28 pray@10.46 the@10.72 prayer@10.90 David@11.22 prayed@11.60 with@12.08 enemies@12.42 all@12.88 around@13.34 him.@13.76
+ 14.28- 22.26 I will both lay me down in peace and sleep, for Thou, Lord, only makest me dwell in safety.
+   words: I@14.28 will@14.86 both@15.00 lay@15.36 me@15.64 down@15.82 in@16.18 peace@16.40 and@16.92 sleep,@17.28 for@18.06 Thou,@18.64 Lord,@19.34 only@20.06 makest@20.48 me@20.96 dwell@21.14 in@21.50 safety.@21.74
+ 23.00- 27.44 And so we pray the prayer David prayed with enemies all around him.
+   words: And@23.00 so@23.68 we@23.88 pray@24.06 the@24.30 prayer@24.48 David@24.76 prayed@25.14 with@25.58 enemies@25.90 all@26.38 around@26.78 him.@27.16
+ 27.44- 35.22 I will both lay me down in peace and sleep, for Thou, Lord, only makest me dwell in safety.
+   words: I@27.44 will@28.20 both@28.36 lay@28.70 me@28.96 down@29.14 in@29.46 peace@29.68 and@30.16 sleep,@30.52 for@31.22 Thou,@31.80 Lord,@32.44 only@33.16 makest@33.54 me@33.98 dwell@34.16 in@34.48 safety.@34.70
+ 36.00- 40.54 And so we pray the prayer David prayed with enemies all around him.
+   words: And@36.00 so@36.64 we@36.82 pray@37.00 the@37.24 prayer@37.44 David@37.74 prayed@38.12 with@38.60 enemies@38.92 all@39.42 around@39.86 him.@40.26
+ 40.78- 48.94 I will both lay me down in peace and sleep, for Thou, Lord, only makest me dwell in safety.
+   words: I@40.78 will@41.34 both@41.50 lay@41.84 me@42.10 down@42.28 in@42.80 peace@43.14 and@43.70 sleep,@44.02 for@44.72 Thou,@45.34 Lord,@46.02 only@46.52 makest@47.16 me@47.66 dwell@47.82 in@48.20 safety.@48.44
+ 49.74- 54.08 And so we pray the prayer David prayed with enemies all around him.
+   words: And@49.74 so@50.38 we@50.56 pray@50.74 the@50.96 prayer@51.14 David@51.42 prayed@51.82 with@52.24 enemies@52.56 all@53.00 around@53.42 him.@53.78
+ 54.08- 61.96 I will both lay me down in peace and sleep, for Thou, Lord, only makest me dwell in safety.
+   words: I@54.08 will@54.82 both@54.98 lay@55.32 me@55.56 down@55.74 in@56.18 peace@56.50 and@57.02 sleep,@57.30 for@58.06 Thou,@58.58 Lord,@59.20 only@59.98 makest@60.26 me@60.72 dwell@60.88 in@61.22 safety.@61.44

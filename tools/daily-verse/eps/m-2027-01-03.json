@@ -1,0 +1,41 @@
+{
+ "style": "winners",
+ "ref": "Psalms 122:1",
+ "kjv": "I was glad when they said unto me, Let us go into the house of the LORD.",
+ "title": "Been Away From Church? Sunday Morning Prayer | Psalm 122:1 KJV",
+ "date": "2027-01-03",
+ "brand": "BLESSED MORNING",
+ "lines": [
+  {
+   "k": "hook",
+   "say": "Been away from church a while?",
+   "big": "Been away from church a while?"
+  },
+  {
+   "k": "verse",
+   "say": "I was glad when they said unto me, Let us go into the house of the Lord.",
+   "big": "I was glad when they said unto me, Let us go into the house of the LORD."
+  },
+  {
+   "k": "ref",
+   "say": "Psalm one twenty two, verse one.",
+   "big": "Psalm 122:1"
+  },
+  {
+   "k": "line",
+   "say": "The door's still open. Nobody in there has it all together either.",
+   "big": "The door's still open. Nobody in there has it all together either."
+  },
+  {
+   "k": "prayer",
+   "say": "Lord, it's Sunday, and I'm glad about it. Whether I'm in a pew, in my car, or still in bed, meet me. If I've been gone a long time, bring me back. If somebody in church hurt me, heal that. Make me hungry for your word today. In Jesus' name, amen.",
+   "big": "Lord, it's Sunday, and I'm glad about it. Whether I'm in a pew, in my car, or still in bed, meet me. If I've been gone a long time, bring me back. If somebody in church hurt me, heal that. Make me hungry for your word today. In Jesus' name, amen."
+  },
+  {
+   "k": "cta",
+   "say": "Have a blessed day. Type amen, and send this to somebody starting their day.",
+   "big": "Have a blessed day.",
+   "small": "Type amen, and send this to somebody starting their day"
+  }
+ ]
+}

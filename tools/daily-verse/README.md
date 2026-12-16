@@ -1,3 +1,15 @@
+# CURRENT WAY (Dec 16 2026, Neko: "look at which ones got the most views and make them in that style", "I don't want to repeat over and over same pictures")
+Two looks, taken from the best performers on the channel that day:
+- MORNING = "Morning prayer for divine favor" (Fo3Afmh5nWU, 1,700 views): golden moving footage, every word on screen, the spoken word lit gold, a full prayer.
+- NIGHT = "Psalm 91:1 Bible verse for sleep" (rA180i1cg_E, 951 views): near black, candle gold, serif words arriving as they are said, quiet rain underneath.
+Order of every video: pain question, the verse (KJV word for word), the reference, one personal line (mornings), the prayer with its words on screen, the close. 32 to 49 seconds.
+RULE: no clip is used twice in a batch and no clip from an earlier batch comes back. `clips_*.json` lists what is used up; the old 12 morning and 11 night loops are retired.
+
+Steps: 1) scripts in week_<date>.py, humanize gate PASS. 2) mkeps2.py writes eps. 3) voicecheck.py PASS. 4) footage: pexels-portrait.yml (names|paths) to temp branches, look at the sheets, pick, write clips json.
+5) build2.py <ep> <clips json> <footage dir> <out> (`--still 1.5,6` for a look, `--audio-only` for sound). 6) transcribe.yml on all the audio: every word must match, timing within about 0.3 s; align/<id>.json fixes a drifted phrase.
+7) cards2.py writes queue/ready cards; push; card-tags.yml runs IQ Vid; feeder.yml sends them to YouTube, TikTok and Instagram.
+
+---
 # Daily Verse Shorts (Neko, Nov 17 2026)
 BLESSED MORNING = 5:00 AM ET, ends "Have a blessed day."
 REST IN THE WORD = 7:30 PM ET, ends pointing to the KJV audio Bible readings (Psalms sleep reading, link in description).

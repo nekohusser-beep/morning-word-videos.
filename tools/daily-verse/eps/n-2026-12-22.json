@@ -1,52 +1,40 @@
 {
- "brand": "REST IN THE WORD",
- "speed": 0.9,
+ "style": "winners",
  "ref": "Psalms 85:8",
  "kjv": "I will hear what God the LORD will speak: for he will speak peace unto his people, and to his saints: but let them not turn again to folly.",
+ "title": "Mind Too Loud to Sleep? Night Prayer for Peace | Psalm 85:8 KJV",
+ "date": "2026-12-22",
+ "brand": "REST IN THE WORD",
+ "label": "For when your head is loud",
+ "speed": 0.9,
  "audio_bible": "https://www.youtube.com/watch?v=9omyQM3ULPU",
  "audio_range": "79–104",
  "lines": [
   {
-   "say": "Too much noise in your head tonight? Hear this.",
-   "big": "Too much noise in your head tonight",
-   "small": "",
-   "clip": "n-moon0.mp4",
-   "ss": 0.5
+   "k": "hook",
+   "say": "Too much noise in your head tonight?",
+   "big": "Too much noise in your head tonight?"
   },
   {
-   "say": "I will hear what God the LORD will speak: for he will speak peace unto his people,",
-   "big": "I will hear what God the LORD will speak: for he will speak peace unto his people,",
-   "small": "",
-   "clip": "n-moon2.mp4",
-   "ss": 0.5
+   "k": "verse",
+   "say": "I will hear what God the Lord will speak: for he will speak peace unto his people, and to his saints: but let them not turn again to folly.",
+   "big": "I will hear what God the LORD will speak: for he will speak peace unto his people, and to his saints: but let them not turn again to folly."
   },
   {
-   "say": "and to his saints: but let them not turn again to folly. Psalm eighty five, verse eight.",
-   "big": "and to his saints: but let them not turn again to folly.",
-   "small": "Psalm 85:8 (KJV)",
-   "clip": "n-stars2.mp4",
-   "ss": 0.5
+   "k": "ref",
+   "say": "Psalm eighty five, verse eight.",
+   "big": "Psalm 85:8"
   },
   {
-   "say": "Turn the noise down and listen. He speaks peace to his people.",
-   "big": "Turn the noise down and listen. He speaks peace to his people.",
-   "small": "",
-   "clip": "n-candle1.mp4",
-   "ss": 0.5
+   "k": "prayer",
+   "say": "Lord, it's loud in here tonight. Turn it all down, the news, the arguments, the things I should have said, because I want to hear you. Speak peace over me, and let yours be the last voice I hear before I sleep. In Jesus' name, amen.",
+   "big": "Lord, it's loud in here tonight. Turn it all down, the news, the arguments, the things I should have said, because I want to hear you. Speak peace over me, and let yours be the last voice I hear before I sleep. In Jesus' name, amen."
   },
   {
-   "say": "Lord, speak peace to me tonight. I'm listening. In Jesus' name, amen.",
-   "big": "In Jesus' name, amen.",
-   "small": "",
-   "clip": "n-moon1.mp4",
-   "ss": 0.5
-  },
-  {
-   "say": "Want the Word playing while you sleep? Psalms 79 through 104, read slowly, is on our channel. The link is in the description.",
-   "big": "Fall asleep to the Word",
-   "small": "Psalms 79–104, read slowly. Link in the description.",
-   "clip": "n-lake0.mp4",
-   "ss": 0.5
+   "k": "cta",
+   "say": "Rest well tonight. Type amen, and send this to someone who can't sleep.",
+   "big": "Rest well tonight.",
+   "small": "Type amen, and send this to someone who can't sleep"
   }
  ]
 }

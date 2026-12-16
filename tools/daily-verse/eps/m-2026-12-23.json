@@ -1,49 +1,41 @@
 {
- "brand": "BLESSED MORNING",
+ "style": "winners",
  "ref": "Luke 2:10-11",
  "kjv": "And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people. For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
+ "title": "Holidays Feel Heavy? Morning Prayer for Joy | Luke 2:10-11 KJV",
+ "date": "2026-12-23",
+ "brand": "BLESSED MORNING",
  "lines": [
   {
-   "say": "Holidays feel heavy this year? Hear what the angel said.",
-   "big": "Holidays feel heavy this year?",
-   "small": "",
-   "clip": "m-eagle1.mp4",
-   "ss": 0.5
+   "k": "hook",
+   "say": "Do the holidays feel heavy?",
+   "big": "Do the holidays feel heavy?"
   },
   {
-   "say": "And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy,",
-   "big": "And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy,",
-   "small": "",
-   "clip": "m-birds2.mp4",
-   "ss": 0.5
+   "k": "verse",
+   "say": "And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people. For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
+   "big": "And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people. For unto you is born this day in the city of David a Saviour, which is Christ the Lord."
   },
   {
-   "say": "which shall be to all people. For unto you is born this day in the city of David a Saviour, which is Christ the Lord. Luke two, verses ten and eleven.",
-   "big": "which shall be to all people. For unto you is born this day in the city of David a Saviour, which is Christ the Lord.",
-   "small": "Luke 2:10-11 (KJV)",
-   "clip": "m-birds0.mp4",
-   "ss": 0.5
+   "k": "ref",
+   "say": "Luke two, verses ten and eleven.",
+   "big": "Luke 2:10-11"
   },
   {
-   "say": "The first Christmas news started with fear not. It still does.",
-   "big": "The first Christmas news started with fear not. It still does.",
-   "small": "",
-   "clip": "m-lake0.mp4",
-   "ss": 0.5
+   "k": "line",
+   "say": "The first thing the angel said was fear not. He said it to men working the night shift.",
+   "big": "The first thing the angel said was fear not. He said it to men working the night shift."
   },
   {
-   "say": "Lord, thank you for the good tidings. Give me your joy today. In Jesus' name, amen.",
-   "big": "In Jesus' name, amen.",
-   "small": "",
-   "clip": "m-water1.mp4",
-   "ss": 0.5
+   "k": "prayer",
+   "say": "Lord, thank you for good tidings on a hard day. Be with everybody who's missing somebody right now, and with the ones working through the holiday. Take the fear out of my chest, and put your joy there. Remind me that the Saviour came for me too. In Jesus' name, amen.",
+   "big": "Lord, thank you for good tidings on a hard day. Be with everybody who's missing somebody right now, and with the ones working through the holiday. Take the fear out of my chest, and put your joy there. Remind me that the Saviour came for me too. In Jesus' name, amen."
   },
   {
+   "k": "cta",
    "say": "Have a blessed day. Type amen, and send this to somebody starting their day.",
    "big": "Have a blessed day.",
-   "small": "Type amen, and send this to somebody starting their day",
-   "clip": "m-forest1.mp4",
-   "ss": 0.5
+   "small": "Type amen, and send this to somebody starting their day"
   }
  ]
 }

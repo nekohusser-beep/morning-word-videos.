@@ -1,0 +1,40 @@
+{
+ "style": "winners",
+ "ref": "1 Peter 5:7",
+ "kjv": "Casting all your care upon him; for he careth for you.",
+ "title": "What's Keeping You Up? Night Prayer for Anxiety | 1 Peter 5:7 KJV",
+ "date": "2026-12-29",
+ "brand": "REST IN THE WORD",
+ "label": "For when worry keeps you up",
+ "speed": 0.9,
+ "audio_bible": "https://www.youtube.com/watch?v=BFwsZGyPw70",
+ "audio_range": "1–31",
+ "lines": [
+  {
+   "k": "hook",
+   "say": "What's keeping you up tonight?",
+   "big": "What's keeping you up tonight?"
+  },
+  {
+   "k": "verse",
+   "say": "Casting all your care upon him; for he careth for you.",
+   "big": "Casting all your care upon him; for he careth for you."
+  },
+  {
+   "k": "ref",
+   "say": "1 Peter five, verse seven.",
+   "big": "1 Peter 5:7"
+  },
+  {
+   "k": "prayer",
+   "say": "Lord, here it is. All of it. The thing I've been carrying since this morning, and the thing I haven't told anybody. I'm putting it in your hands, because you care about me. Help me not pick it back up at two in the morning. In Jesus' name, amen.",
+   "big": "Lord, here it is. All of it. The thing I've been carrying since this morning, and the thing I haven't told anybody. I'm putting it in your hands, because you care about me. Help me not pick it back up at two in the morning. In Jesus' name, amen."
+  },
+  {
+   "k": "cta",
+   "say": "Rest well tonight. Type amen, and send this to someone who can't sleep.",
+   "big": "Rest well tonight.",
+   "small": "Type amen, and send this to someone who can't sleep"
+  }
+ ]
+}

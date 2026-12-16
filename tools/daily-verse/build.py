@@ -28,6 +28,8 @@ FIX = {
     'hast': 'hˈæst',               # rhymes with "fast", not "haste"
     'strengtheneth': 'stɹˈɛŋθənəθ',  # STRENGTH-en-eth, not "streng-THEE-neth"
     'zephaniah': 'zˌɛfənˈaɪə',     # zef-uh-NYE-uh
+    'liest': 'lˈaɪɪst',            # LIE-ist, not "leest" (Dec 16 2026)
+    'careth': 'kˈɛɹəθ',             # CARE-eth, not "car-eth" (Dec 16 2026)
     'commune': 'kəmjˈuːn',         # the verb: kuh-MYOON
     # words with two pronunciations that the voice picks wrong in OUR lines (phrase-level so other uses stay as they are)
     'wind down': 'wˈaɪnd dˌaʊn',           # not the wind that blows

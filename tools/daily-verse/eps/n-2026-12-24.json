@@ -1,52 +1,40 @@
 {
- "brand": "REST IN THE WORD",
- "speed": 0.9,
+ "style": "winners",
  "ref": "Psalms 130:5-6",
  "kjv": "I wait for the LORD, my soul doth wait, and in his word do I hope. My soul waiteth for the Lord more than they that watch for the morning: I say, more than they that watch for the morning.",
+ "title": "Still Waiting on God? Christmas Eve Night Prayer | Psalm 130:5-6 KJV",
+ "date": "2026-12-24",
+ "brand": "REST IN THE WORD",
+ "label": "For when you're still waiting",
+ "speed": 0.9,
  "audio_bible": "https://www.youtube.com/watch?v=2V6mjKBs0yo",
  "audio_range": "125–150",
  "lines": [
   {
-   "say": "It's Christmas Eve. Waiting on something tonight? This is for you.",
-   "big": "It's Christmas Eve",
-   "small": "",
-   "clip": "n-stars2.mp4",
-   "ss": 0.5
+   "k": "hook",
+   "say": "Still waiting on God tonight?",
+   "big": "Still waiting on God tonight?"
   },
   {
-   "say": "I wait for the LORD, my soul doth wait, and in his word do I hope. My soul waiteth for the Lord more than they that watch for the morning:",
-   "big": "I wait for the LORD, my soul doth wait, and in his word do I hope. My soul waiteth for the Lord more than they that watch for the morning:",
-   "small": "",
-   "clip": "n-candle1.mp4",
-   "ss": 0.5
+   "k": "verse",
+   "say": "I wait for the Lord, my soul doth wait, and in his word do I hope. My soul waiteth for the Lord more than they that watch for the morning: I say, more than they that watch for the morning.",
+   "big": "I wait for the LORD, my soul doth wait, and in his word do I hope. My soul waiteth for the Lord more than they that watch for the morning: I say, more than they that watch for the morning."
   },
   {
-   "say": "I say, more than they that watch for the morning. Psalm one thirty, verses five and six.",
-   "big": "I say, more than they that watch for the morning.",
-   "small": "Psalm 130:5-6 (KJV)",
-   "clip": "n-moon1.mp4",
-   "ss": 0.5
+   "k": "ref",
+   "say": "Psalm one thirty, verses five and six.",
+   "big": "Psalm 130:5-6"
   },
   {
-   "say": "The watchmen waited all night for morning. Morning always came. So did he.",
-   "big": "The watchmen waited all night for morning. Morning always came. So did he.",
-   "small": "",
-   "clip": "n-lake0.mp4",
-   "ss": 0.5
+   "k": "prayer",
+   "say": "Lord, it's Christmas Eve, and I'm still waiting on a few things. You know what they are. Your people waited a long time too, and you came. Help me hope in your word tonight. Whatever morning brings, let me find you in it. In Jesus' name, amen.",
+   "big": "Lord, it's Christmas Eve, and I'm still waiting on a few things. You know what they are. Your people waited a long time too, and you came. Help me hope in your word tonight. Whatever morning brings, let me find you in it. In Jesus' name, amen."
   },
   {
-   "say": "Lord, I'm waiting on you tonight. Thank you for keeping every promise. In Jesus' name, amen.",
-   "big": "In Jesus' name, amen.",
-   "small": "",
-   "clip": "n-ocean1.mp4",
-   "ss": 0.5
-  },
-  {
-   "say": "Want the Word playing while you sleep? Psalms 125 through 150, read slowly, is on our channel. The link is in the description.",
-   "big": "Fall asleep to the Word",
-   "small": "Psalms 125–150, read slowly. Link in the description.",
-   "clip": "n-stars0.mp4",
-   "ss": 0.5
+   "k": "cta",
+   "say": "Rest well tonight. Type amen, and send this to someone who can't sleep.",
+   "big": "Rest well tonight.",
+   "small": "Type amen, and send this to someone who can't sleep"
   }
  ]
 }

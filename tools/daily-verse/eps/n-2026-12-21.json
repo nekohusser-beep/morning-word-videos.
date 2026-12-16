@@ -1,45 +1,40 @@
 {
- "brand": "REST IN THE WORD",
- "speed": 0.9,
+ "style": "winners",
  "ref": "Psalms 121:7",
  "kjv": "The LORD shall preserve thee from all evil: he shall preserve thy soul.",
+ "title": "Worried About Your Family? Night Prayer | Psalm 121:7 KJV",
+ "date": "2026-12-21",
+ "brand": "REST IN THE WORD",
+ "label": "For when you can't stop worrying",
+ "speed": 0.9,
  "audio_bible": "https://www.youtube.com/watch?v=JJQjAr3xG0g",
  "audio_range": "105–124",
  "lines": [
   {
-   "say": "Before you close your eyes, hear this over your house.",
-   "big": "Before you close your eyes, hear this over your house",
-   "small": "",
-   "clip": "n-stars1.mp4",
-   "ss": 0.5
+   "k": "hook",
+   "say": "Worried about your family tonight?",
+   "big": "Worried about your family tonight?"
   },
   {
-   "say": "The LORD shall preserve thee from all evil: he shall preserve thy soul. Psalm one twenty one, verse seven.",
-   "big": "The LORD shall preserve thee from all evil: he shall preserve thy soul.",
-   "small": "Psalm 121:7 (KJV)",
-   "clip": "n-moon0.mp4",
-   "ss": 0.5
+   "k": "verse",
+   "say": "The Lord shall preserve thee from all evil: he shall preserve thy soul.",
+   "big": "The LORD shall preserve thee from all evil: he shall preserve thy soul."
   },
   {
-   "say": "All evil. Not some of it. He keeps your soul tonight.",
-   "big": "All evil. Not some of it. He keeps your soul tonight.",
-   "small": "",
-   "clip": "n-moon2.mp4",
-   "ss": 0.5
+   "k": "ref",
+   "say": "Psalm one twenty one, verse seven.",
+   "big": "Psalm 121:7"
   },
   {
-   "say": "Lord, preserve me and my family tonight from all evil. In Jesus' name, amen.",
-   "big": "In Jesus' name, amen.",
-   "small": "",
-   "clip": "n-stars2.mp4",
-   "ss": 0.5
+   "k": "prayer",
+   "say": "Lord, watch over everybody I love tonight. The ones in this house, and the ones I can't get to. Keep evil off our doorstep, keep our bodies safe, and keep our souls close to you. I can go to sleep now, because you don't. In Jesus' name, amen.",
+   "big": "Lord, watch over everybody I love tonight. The ones in this house, and the ones I can't get to. Keep evil off our doorstep, keep our bodies safe, and keep our souls close to you. I can go to sleep now, because you don't. In Jesus' name, amen."
   },
   {
-   "say": "Want the Word playing while you sleep? Psalms 105 through 124, read slowly, is on our channel. The link is in the description.",
-   "big": "Fall asleep to the Word",
-   "small": "Psalms 105–124, read slowly. Link in the description.",
-   "clip": "n-candle1.mp4",
-   "ss": 0.5
+   "k": "cta",
+   "say": "Rest well tonight. Type amen, and send this to someone who can't sleep.",
+   "big": "Rest well tonight.",
+   "small": "Type amen, and send this to someone who can't sleep"
   }
  ]
 }

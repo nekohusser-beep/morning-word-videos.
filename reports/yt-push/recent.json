@@ -1,6 +1,54 @@
 {
- "made_utc": "2026-12-17T02:58:16.709929Z",
+ "made_utc": "2026-12-17T10:19:47.435276Z",
  "videos": [
+  {
+   "id": "nZMdxy1xNQ8",
+   "title": "She Asked Him to Leave So She Could Talk to AI | Matthew 6:6",
+   "published_utc": "2026-12-17T10:17:54Z",
+   "publish_at_utc": "2026-12-18T22:00:00Z",
+   "privacy": "private",
+   "kind": "short",
+   "seconds": 63,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 17
+  },
+  {
+   "id": "3BncGI1UPoA",
+   "title": "Running Low on Hope? Morning Prayer for Today | Romans 15:13 KJV",
+   "published_utc": "2026-12-17T10:00:00Z",
+   "publish_at_utc": null,
+   "privacy": "public",
+   "kind": "short",
+   "seconds": 34,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 16
+  },
+  {
+   "id": "tKifQEsOQTQ",
+   "title": "Trouble On Your Mind? Night Prayer Before Sleep | Psalm 50:15 KJV",
+   "published_utc": "2026-12-17T09:25:46Z",
+   "publish_at_utc": "2026-12-20T00:30:00Z",
+   "privacy": "private",
+   "kind": "short",
+   "seconds": 34,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 14
+  },
+  {
+   "id": "snPuF9vyHcE",
+   "title": "Why God's Mercy Shows Up 26 Times in Psalm 136 KJV",
+   "published_utc": "2026-12-17T09:25:42Z",
+   "publish_at_utc": "2026-12-17T17:00:00Z",
+   "privacy": "private",
+   "kind": "short",
+   "seconds": 35,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 14
+  },
   {
    "id": "mosbtsFGDRk",
    "title": "Night Prayer Today | Psalm 147:3 KJV",
@@ -134,18 +182,6 @@
    "tag_count": 15
   },
   {
-   "id": "3BncGI1UPoA",
-   "title": "Running Low on Hope? Morning Prayer for Today | Romans 15:13 KJV",
-   "published_utc": "2026-12-15T05:11:57Z",
-   "publish_at_utc": "2026-12-17T10:00:00Z",
-   "privacy": "private",
-   "kind": "short",
-   "seconds": 34,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 16
-  },
-  {
    "id": "0w0Qt8BwGw8",
    "title": "Tired of Waiting on God? Morning Prayer for Strength | Isaiah 40:31 KJV",
    "published_utc": "2026-12-15T02:16:05Z",
@@ -201,18 +237,6 @@
    "privacy": "public",
    "kind": "short",
    "seconds": 81,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 14
-  },
-  {
-   "id": "8Zq4RM4R02U",
-   "title": "Hard to Feel Thankful? Morning Prayer for Today | Psalm 92:1-2 KJV",
-   "published_utc": "2026-12-14T10:00:06Z",
-   "publish_at_utc": null,
-   "privacy": "public",
-   "kind": "short",
-   "seconds": 39,
    "categoryId": "22",
    "language": "en",
    "tag_count": 14

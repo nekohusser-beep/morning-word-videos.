@@ -1,0 +1,14 @@
+name: freevid
+on: {push: {branches: ['freevid-*']}}
+permissions: {contents: write}
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q gradio_client huggingface_hub
+      - run: mkdir -p out; python t/run.py 2>&1 | tee out/log.txt || true
+      - run: |
+          git config user.name bot; git config user.email actions@github.com
+          git add -f out; git commit -qm "out [skip ci]"; git push origin HEAD:${GITHUB_REF_NAME}

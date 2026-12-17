@@ -1,0 +1,20 @@
+name: sellbird-try
+on:
+  push:
+    branches: ['sb-*']
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: |
+          git clone -q https://github.com/ethanplusai/sellbird /tmp/sb && git -C /tmp/sb checkout -q $(cat sha.txt)
+          pip install -q httpx pydantic pyyaml beautifulsoup4 python-dotenv dnspython aiosqlite pytz aiosmtplib keyring 2>&1 | tail -1
+          PYTHONPATH=/tmp/sb python try.py > out.txt 2>&1 || true
+          git config user.name github-actions; git config user.email actions@github.com
+          git add out.txt leads.json 2>/dev/null || git add out.txt; git commit -qm "try [skip ci]"; git push origin HEAD:${GITHUB_REF_NAME}

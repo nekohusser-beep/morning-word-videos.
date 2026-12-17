@@ -32,6 +32,12 @@ wf = {
  "19": {"class_type": "SaveImage", "inputs": {"images": ["17", 0], "filename_prefix": prefix}},
  "20": {"class_type": "SaveAudio", "inputs": {"audio": ["18", 0], "filename_prefix": "audio/" + prefix}},
 }
+# Dec 17 2026: IMG=<file in ComfyUI/input> makes it image-to-video (first frame = the picture)
+if os.environ.get("IMG"):
+    wf["21"] = {"class_type": "LoadImage", "inputs": {"image": os.environ["IMG"]}}
+    wf["22"] = {"class_type": "LTXVPreprocess", "inputs": {"image": ["21", 0], "img_compression": 18}}
+    wf["23"] = {"class_type": "LTXVImgToVideoInplace", "inputs": {"vae": ["3", 0], "image": ["22", 0], "latent": ["8", 0], "strength": float(os.environ.get("ISTR", "1.0")), "bypass": False}}
+    wf["10"]["inputs"]["video_latent"] = ["23", 0]
 base = "http://127.0.0.1:8188"
 def post(path, obj):
     req = urllib.request.Request(base + path, data=json.dumps(obj).encode(), headers={"Content-Type": "application/json"})

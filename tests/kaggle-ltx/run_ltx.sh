@@ -82,7 +82,10 @@ if [ -n "${SCENES:-}" ]; then
   }
   # fd 3 for the scene list: ffmpeg/python inside the loop must not eat it (a stdin read swallowed scenes 4-5 on the first run)
   while IFS='|' read -r NAME PROMPT <&3; do
-    [ -z "$NAME" ] && continue; i=$((i + 1)); S0=$(date +%s); log "SCENE $i $NAME start"
+    [ -z "$NAME" ] && continue
+    # NAME@picture.png|prompt = image-to-video from tests/kaggle-ltx/img/picture.png
+    export IMG=""; case "$NAME" in *@*) IMG="${NAME#*@}"; NAME="${NAME%%@*}"; mkdir -p ComfyUI/input; curl -sfL "$RAW/img/$IMG" -o "ComfyUI/input/$IMG" || { log "FAIL fetch img $IMG"; continue; };; esac
+    i=$((i + 1)); S0=$(date +%s); log "SCENE $i $NAME start"
     # host RAM sits near the 31 GB kill line after a clip: between scenes restart the server if more than 22 GB is in use
     USED=$(free -g | awk 'NR==2{print $3}'); [ "$USED" -gt 22 ] && { log "RAM ${USED} GB used, restarting server between scenes"; start_server fresh; }
     [ "${WARM:-0}" = "1" ] && warm "$PROMPT" "$NAME"
@@ -106,7 +109,7 @@ PY
 )
     NAME="$NAME" NOPUSH=1 python post_ltx.py ComfyUI/output "ltx/$NAME" /kaggle/working </dev/null || log "POST FAILED $NAME"
     echo "$NAME,$((S1 - S0)),$GEN,$ATT,$PEAKS" >> "$CSV"
-    log "SCENE $NAME done: $((S1 - S0)) s total, $GEN s final generation, attempt $ATT, peaks gpu0,ram = $PEAKS"
+    log "SCENE $NAME done img=${IMG:-none}: $((S1 - S0)) s total, $GEN s final generation, attempt $ATT, peaks gpu0,ram = $PEAKS"
   done 3< scenes.txt
   kill $MEMPID; echo "TIMINGS"; cat "$CSV"; cp mem.log "/kaggle/working/ltx_mem${TAG:-}.log"; log "DONE scenes"; exit 0
 fi

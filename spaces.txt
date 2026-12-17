@@ -1,0 +1,72 @@
+ltx-2 | alexnasa/ltx-2-TURBO | RUNNING | zero-a10g | 560
+ltx-2 | Lightricks/LTX-2-3 | RUNNING | zero-a10g | 527
+ltx-2 | techfreakworm/LTX2.3-Studio | RUNNING | zero-a10g | 357
+ltx-2 | Lightricks/ltx-2-distilled | RUNTIME_ERROR | None | 219
+ltx-2 | linoyts/LTX-2-3-sync | RUNNING | zero-a10g | 173
+ltx-2 | linoyts/LTX-2-3-First-Last-Frame | RUNNING | zero-a10g | 165
+ltx-2 | rahul7star/LTX-2.3-Lora | PAUSED | None | 137
+ltx-2 | Lightricks/LTX-2.5 | RUNNING | zero-a10g | 126
+ltx-2 | multimodalart/ltx2-audio-to-video | RUNNING | zero-a10g | 97
+ltx-2 | Karaikalv/LTX-2.3-10Eros_I2V | RUNNING | zero-a10g | 80
+ltx-2 | Lightricks/ltx-2 | RUNTIME_ERROR | None | 79
+ltx-2 | amisima/LTX-2.3-Studio | PAUSED | None | 79
+ltx 2.3 | techfreakworm/LTX2.3-Studio | RUNNING | zero-a10g | 357
+ltx 2.3 | rahul7star/LTX-2.3-Lora | PAUSED | None | 137
+ltx 2.3 | Karaikalv/LTX-2.3-10Eros_I2V | RUNNING | zero-a10g | 80
+ltx 2.3 | amisima/LTX-2.3-Studio | PAUSED | None | 79
+ltx 2.3 | QuantizedHuman/LTX-2.3-turbo | PAUSED | None | 40
+ltx 2.3 | ltx-community/ltx-2.3-ingredients-distilled | RUNNING | zero-a10g | 32
+ltx 2.3 | akshat2512/LTX-2.3-10Eros_I2V | RUNNING | zero-a10g | 14
+ltx 2.3 | WeReCooking/ltx-2.3-cpu | RUNNING | cpu-basic | 12
+ltx 2.3 | ltx-community/ltx-2.3-water-simulation | RUNNING | zero-a10g | 11
+ltx 2.3 | Phamthihong/LTX-2.3-turbo | RUNTIME_ERROR | None | 8
+ltx 2.3 | ltx-community/ltx-2.3-decompress | RUNNING | zero-a10g | 8
+ltx 2.3 | ltx-community/ltx-2.3-upscaler | RUNTIME_ERROR | None | 8
+ltx-2.5 | Lightricks/LTX-2.5 | RUNNING | zero-a10g | 126
+ltx-2.5 | amisima/LTX_2.5_Turbo_Studio | PAUSED | None | 59
+ltx-2.5 | RioShiina/LTX-2.5 | RUNNING | zero-a10g | 38
+ltx-2.5 | akhaliq/LTX-2.5-workflow | RUNTIME_ERROR | None | 27
+ltx-2.5 | ibyteohdear/LTX-2.5-Multi-Pipe | RUNNING | zero-a10g | 5
+ltx-2.5 | raubatz/ltx2.5-eros-i2v | PAUSED | None | 2
+ltx-2.5 | ceorevolutionresources/LTX-2.5 | RUNTIME_ERROR | None | 1
+ltx-2.5 | duongsd/LTX-2.5-First-Last-Frame | PAUSED | None | 1
+ltx-2.5 | Bluechopper/LTX_2.5_Turbo_Studio | RUNNING | zero-a10g | 1
+ltx-2.5 | Hfdtddyc/LTX-2.5-Video | RUNNING | None | 1
+ltx-2.5 | hp-l33/ltx-2.5-b200-benchmark | RUNNING | None | 0
+ltx-2.5 | jensstens/ltx-2.5-demo | RUNTIME_ERROR | None | 0
+wan 2.2 | Wan-AI/Wan2.2-S2V | RUNNING | cpu-basic | 461
+wan 2.2 | Saravutw/WAN2.2_I2V_LIGHTNING_4-8step_custom | RUNNING | zero-a10g | 460
+wan 2.2 | alexnasa/Wan2.2-Animate-ZEROGPU | RUNNING | zero-a10g | 397
+wan 2.2 | amisima/Wan_2.2_I2V_Studio | PAUSED | None | 173
+wan 2.2 | prashant-AI-ML/Wan-2.2-pro-Superb | RUNNING | zero-a10g | 164
+wan 2.2 | AST-1320/Wan-2.2-14B-Image-to-Video-Lightning | RUNNING | zero-a10g | 95
+wan 2.2 | Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora | RUNNING | zero-a10g | 64
+wan 2.2 | prithivMLmods/Wan2.2-Fast | RUNNING | zero-a10g | 51
+wan 2.2 | tmtanu/wan2.2_14b_i2v_480p_lightning_nsfw_diffusers | RUNNING | zero-a10g | 48
+wan 2.2 | vivienfanghua/wan2.2_enhanced_amd | RUNNING | cpu-basic | 47
+wan 2.2 | ginigen/Wan-2.2-Enhanced | PAUSED | None | 24
+wan 2.2 | rahul7star/Wan2.2-T2V-A14B | PAUSED | None | 24
+text to video | ali-vilab/modelscope-text-to-video-synthesis | RUNTIME_ERROR | None | 1451
+text to video | SteveDigital/free-fast-youtube-url-video-to-text-using-openai-whisper | RUNTIME_ERROR | None | 411
+text to video | NeuralInternet/Text-to-Video_Playground | PAUSED | None | 134
+text to video | bestoai/text-to-video | RUNTIME_ERROR | None | 90
+text to video | ysharma/text-to-ner-to-image-to-video | RUNTIME_ERROR | None | 46
+text to video | liuyuyuil/Wanx2.1_Text_to_Video | RUNTIME_ERROR | None | 37
+text to video | mediasynthesismuseum/modelscope-text-to-video | RUNNING | zero-a10g | 31
+text to video | ruslanmv/TextToVideo-Dalle | BUILD_ERROR | None | 30
+text to video | orderlymirror/Text-to-Video | RUNTIME_ERROR | None | 29
+text to video | mrcuddle/I2VGenXL-Text-Image-To-Video | BUILD_ERROR | None | 28
+text to video | ysharma/text-to-image-to-video | RUNTIME_ERROR | None | 21
+text to video | abil-ml/Text-To-Video | RUNTIME_ERROR | None | 21
+image to video | guardiancc/image-to-video-cog | RUNTIME_ERROR | None | 166
+image to video | Mnichal/uncensored-image-to-video-alchemist | RUNNING | None | 155
+image to video | Upsampler/wan-2-2-14b-image-to-video | RUNNING | zero-a10g | 123
+image to video | AST-1320/Wan-2.2-14B-Image-to-Video-Lightning | RUNNING | zero-a10g | 95
+image to video | preSalesAIAutomation/imagetovideo | RUNNING | zero-a10g | 74
+image to video | mrcuddle/SDXT-Image-To-Video | BUILD_ERROR | None | 56
+image to video | ysharma/text-to-ner-to-image-to-video | RUNTIME_ERROR | None | 46
+image to video | peterpeter8585/image-to-video-cog | RUNTIME_ERROR | None | 45
+image to video | kazuk/image-to-video-film | BUILD_ERROR | None | 42
+image to video | mrcuddle/I2VGenXL-Text-Image-To-Video | BUILD_ERROR | None | 28
+image to video | waloneai/SDXT-Image-To-Video | RUNNING | cpu-basic | 27
+image to video | jacksrim/uncensored-image-to-video-alchemist | RUNNING | None | 25

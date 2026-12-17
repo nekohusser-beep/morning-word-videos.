@@ -1,0 +1,74 @@
+[
+ {
+  "name": "ltx23",
+  "space": "Lightricks/LTX-2-3",
+  "stage": "RUNNING",
+  "hardware": "zero-a10g",
+  "endpoints": [
+   "/on_image_upload",
+   "/on_highres_toggle",
+   "/generate_video"
+  ],
+  "api_name": "/generate_video",
+  "args": [
+   "None",
+   "Cinematic wide shot at sunrise. Priests in white robes blow ",
+   "3.0",
+   "False",
+   "42",
+   "False",
+   "1024",
+   "1536"
+  ],
+  "seconds": 60.9,
+  "files": [
+   "out/ltx23/out0.mp4",
+   null
+  ],
+  "result": "OK",
+  "type": "space"
+ },
+ {
+  "name": "ltx2_turbo",
+  "result": "ERROR AppError: Invalid file type. Please upload a file that is one of these formats: ['audio']",
+  "type": "space"
+ },
+ {
+  "name": "ltx_distilled",
+  "space": "Lightricks/ltx-video-distilled",
+  "stage": "RUNNING",
+  "hardware": "zero-a10g",
+  "endpoints": [
+   "/handle_image_upload_for_dims",
+   "/handle_video_upload_for_dims",
+   "/update_task_image",
+   "/update_task_text",
+   "/text_to_video",
+   "/image_to_video",
+   "/video_to_video"
+  ],
+  "api_name": "/text_to_video",
+  "args": [
+   "Cinematic wide shot at sunrise: priests in white robes blowi",
+   "worst quality, blurry, jittery, distorted",
+   "None",
+   "None",
+   "1216",
+   "704",
+   "text-to-video",
+   "5.0",
+   "9",
+   "42",
+   "True",
+   "3.0",
+   "True"
+  ],
+  "seconds": 60.9,
+  "files": [
+   "out/ltx_distilled/out0.mp4",
+   null
+  ],
+  "result": "OK",
+  "type": "space"
+ }
+]

@@ -1,0 +1,25 @@
+10:51:19 ==> ltx23
+10:51:20 Lightricks/LTX-2-3 stage RUNNING hw zero-a10g
+10:52:21 {"name": "ltx23", "space": "Lightricks/LTX-2-3", "stage": "RUNNING", "hardware": "zero-a10g", "endpoints": ["/on_image_upload", "/on_highres_toggle", "/generate_video"], "api_name": "/generate_video", "args": ["None", "Cinematic wide shot at sunrise. Priests in white robes blow ", "3.0", "False", "42", "False", "1024", "1536"], "seconds": 60.9, "files": ["out/ltx23/out0.mp4", null], "result": "OK", "type": "space"}
+10:52:21 ==> ltx2_turbo
+10:52:21 alexnasa/ltx-2-TURBO stage RUNNING hw zero-a10g
+10:52:27     return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "/usr/lib/python3.14/concurrent/futures/_base.py", line 395, in __get_result
+    raise self._exception
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "/usr/lib/python3.14/concurrent/futures/thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "/home/runner/.local/lib/python3.14/site-packages/gradio_client/client.py", line 1233, in _inner
+    predictions = _predict(*data, **kwargs)
+  File "/home/runner/.local/lib/python3.14/site-packages/gradio_client/client.py", line 1356, in _predict
+    raise AppError(message=message, **result)
+gradio_client.exceptions.AppError: Invalid file type. Please upload a file that is one of these formats: ['audio']
+
+10:52:27 {"name": "ltx2_turbo", "result": "ERROR AppError: Invalid file type. Please upload a file that is one of these formats: ['audio']", "type": "space"}
+10:52:27 ==> ltx_distilled
+10:52:27 Lightricks/ltx-video-distilled stage RUNNING hw zero-a10g
+10:53:28 {"name": "ltx_distilled", "space": "Lightricks/ltx-video-distilled", "stage": "RUNNING", "hardware": "zero-a10g", "endpoints": ["/handle_image_upload_for_dims", "/handle_video_upload_for_dims", "/update_task_image", "/update_task_text", "/text_to_video", "/image_to_video", "/video_to_video"], "api_name": "/text_to_video", "args": ["Cinematic wide shot at sunrise: priests in white robes blowi", "worst quality, blurry, jittery, distorted", "None", "None", "1216", "704", "text-to-video", "5.0", "9", "42", "True", "3.0", "True"], "seconds": 60.9, "files": ["out/ltx_distilled/out0.mp4", null], "res
+
+WORKING: ['ltx23', 'ltx_distilled']

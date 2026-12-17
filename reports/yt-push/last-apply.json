@@ -1,17 +1,17 @@
 {
- "O_xzO6CgiRY-202612162200.json": [
+ "nZMdxy1xNQ8-thumb.json": [
   {
-   "video_id": "O_xzO6CgiRY",
+   "video_id": "nZMdxy1xNQ8",
    "mode": "apply",
-   "time_utc": "2026-12-17T02:53:20",
+   "time_utc": "2026-12-17T10:19:17",
    "changed": [
-    "categoryId",
-    "tags"
+    "thumbnail"
    ],
-   "skipped": [],
+   "skipped": [
+    "metadata already matches"
+   ],
    "errors": [],
-   "live_title": "The Mark Of The Beast Nobody Tells Kids About",
-   "rollback": "reports/yt-push/rollback/O_xzO6CgiRY-20261217-025320.json"
+   "live_title": "She Asked Him to Leave So She Could Talk to AI | Matthew 6:6"
   }
  ]
 }

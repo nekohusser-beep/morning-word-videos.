@@ -1,0 +1,16 @@
+['BACKOFF', 'ENDPOINTS', 'HTTP_TIMEOUT', 'MIN_INTERVAL', 'RETRY_STATUSES', 'SERVER_TIMEOUT', 'TAG_MAP', '_tags', 'blurb', 'caveat', 'complete', 'configured', 'cost_note', 'env_keys', 'estimate', 'fetch', 'free_tier', 'key', 'kind', 'label', 'last_cost', 'last_error', 'missing_keys', 'needs_coordinates', 'rank_codes', 'remaining_budget', 'signup_url', 'stop_reason']
+(self, /, *args, **kwargs)
+['fetch']
+fetch (self, client, env, query)
+Kinston, NC restaurant ERR TypeError OpenStreetMap.fetch() missing 2 required positional arguments: 'env' and 'query'
+Kinston, NC auto repair ERR TypeError OpenStreetMap.fetch() missing 2 required positional arguments: 'env' and 'query'
+Kinston, NC hair salon ERR TypeError OpenStreetMap.fetch() missing 2 required positional arguments: 'env' and 'query'
+Kinston, NC plumber ERR TypeError OpenStreetMap.fetch() missing 2 required positional arguments: 'env' and 'query'
+Kinston, NC landscaping ERR TypeError OpenStreetMap.fetch() missing 2 required positional arguments: 'env' and 'query'
+Kinston, NC dentist ERR TypeError OpenStreetMap.fetch() missing 2 required positional arguments: 'env' and 'query'
+Summerville, SC restaurant ERR TypeError OpenStreetMap.fetch() missing 2 required positional arguments: 'env' and 'query'
+Summerville, SC auto repair ERR TypeError OpenStreetMap.fetch() missing 2 required positional arguments: 'env' and 'query'
+Summerville, SC hair salon ERR TypeError OpenStreetMap.fetch() missing 2 required positional arguments: 'env' and 'query'
+Summerville, SC plumber ERR TypeError OpenStreetMap.fetch() missing 2 required positional arguments: 'env' and 'query'
+Summerville, SC landscaping ERR TypeError OpenStreetMap.fetch() missing 2 required positional arguments: 'env' and 'query'
+Summerville, SC dentist ERR TypeError OpenStreetMap.fetch() missing 2 required positional arguments: 'env' and 'query'

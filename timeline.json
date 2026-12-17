@@ -503,12 +503,12 @@
   "screen": "JOSHUA 24:15",
   "text": "\"Choose you this day whom ye will serve,\" he told them, \"but as for me and my house, we will serve the LORD.\"",
   "t0": 227.863,
-  "t1": 234.611,
+  "t1": 234.943,
   "sents": [
    {
     "text": "\"Choose you this day whom ye will serve,\" he told them, \"but as for me and my house, we will serve the LORD.\"",
     "t0": 227.863,
-    "t1": 234.611,
+    "t1": 234.943,
     "quote": true
    }
   ]
@@ -650,7 +650,7 @@
    {
     "text": "Show us what to cut, what to pay first, and who to ask for help.",
     "t0": 294.461,
-    "t1": 298.401,
+    "t1": 298.581,
     "quote": false
    },
    {

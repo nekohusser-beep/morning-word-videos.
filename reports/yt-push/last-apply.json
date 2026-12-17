@@ -1,17 +1,19 @@
 {
- "nZMdxy1xNQ8-thumb.json": [
+ "xlSudTHk5cM-20261217-070117.json": [
   {
-   "video_id": "nZMdxy1xNQ8",
+   "video_id": "xlSudTHk5cM",
    "mode": "apply",
-   "time_utc": "2026-12-17T10:19:17",
+   "time_utc": "2026-12-17T12:01:29",
    "changed": [
     "thumbnail"
    ],
    "skipped": [
     "metadata already matches"
    ],
-   "errors": [],
-   "live_title": "She Asked Him to Leave So She Could Talk to AI | Matthew 6:6"
+   "errors": [
+    "captions: 403 {'error': {'code': 403, 'message': 'Request had insufficient authentication scopes.', 'errors': [{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}], 'stat"
+   ],
+   "live_title": "When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer"
   }
  ]
 }

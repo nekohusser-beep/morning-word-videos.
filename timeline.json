@@ -5,12 +5,12 @@
   "screen": "A YEAR YOU'VE NEVER SEEN",
   "text": "You are walking into a year you have never seen.",
   "t0": 0.0,
-  "t1": 2.767,
+  "t1": 2.954,
   "sents": [
    {
     "text": "You are walking into a year you have never seen.",
     "t0": 0.0,
-    "t1": 2.767,
+    "t1": 2.954,
     "quote": false
    }
   ]
@@ -20,13 +20,13 @@
   "sec": 1,
   "screen": "WHAT WILL THE DOCTOR SAY?",
   "text": "You don't know what the doctor is going to say in March.",
-  "t0": 3.517,
-  "t1": 6.521,
+  "t0": 3.704,
+  "t1": 6.403,
   "sents": [
    {
     "text": "You don't know what the doctor is going to say in March.",
-    "t0": 3.517,
-    "t1": 6.521,
+    "t0": 3.704,
+    "t1": 6.403,
     "quote": false
    }
   ]
@@ -36,13 +36,13 @@
   "sec": 1,
   "screen": "WILL THE JOB BE THERE?",
   "text": "You don't know if the job will still be there in June.",
-  "t0": 7.271,
-  "t1": 10.226,
+  "t0": 7.153,
+  "t1": 10.056,
   "sents": [
    {
     "text": "You don't know if the job will still be there in June.",
-    "t0": 7.271,
-    "t1": 10.226,
+    "t0": 7.153,
+    "t1": 10.056,
     "quote": false
    }
   ]
@@ -52,13 +52,13 @@
   "sec": 1,
   "screen": "WHO WILL BE MISSING?",
   "text": "You don't know who will be missing from the table next Christmas.",
-  "t0": 10.976,
-  "t1": 14.677,
+  "t0": 10.806,
+  "t1": 14.129,
   "sents": [
    {
     "text": "You don't know who will be missing from the table next Christmas.",
-    "t0": 10.976,
-    "t1": 14.677,
+    "t0": 10.806,
+    "t1": 14.129,
     "quote": false
    }
   ]
@@ -68,19 +68,19 @@
   "sec": 1,
   "screen": "HE'S ALREADY THERE",
   "text": "But God is already there. Moses said it this way.",
-  "t0": 15.427,
-  "t1": 19.002,
+  "t0": 14.879,
+  "t1": 18.156,
   "sents": [
    {
     "text": "But God is already there.",
-    "t0": 15.427,
-    "t1": 17.037,
+    "t0": 14.879,
+    "t1": 16.275,
     "quote": false
    },
    {
     "text": "Moses said it this way.",
-    "t0": 17.417,
-    "t1": 19.002,
+    "t0": 16.529,
+    "t1": 18.156,
     "quote": false
    }
   ]
@@ -90,13 +90,13 @@
   "sec": 1,
   "screen": "DEUTERONOMY 31:8",
   "text": "\"And the LORD, he it is that doth go before thee; he will be with thee, he will not fail thee, neither forsake thee: fear not, neither be dismayed.\"",
-  "t0": 19.752,
-  "t1": 29.481,
+  "t0": 18.906,
+  "t1": 28.581,
   "sents": [
    {
     "text": "\"And the LORD, he it is that doth go before thee; he will be with thee, he will not fail thee, neither forsake thee: fear not, neither be dismayed.\"",
-    "t0": 19.752,
-    "t1": 29.481,
+    "t0": 18.906,
+    "t1": 28.581,
     "quote": true
    }
   ]
@@ -106,37 +106,37 @@
   "sec": 2,
   "screen": "WHO HEARD THIS FIRST?",
   "text": "The man who heard those words first was named Joshua. Moses was a hundred and twenty years old and close to dying. Joshua was about to lead a whole nation across a river, onto ground he had never lived on, and the man he had followed for forty years was not coming with him. Nobody gave him a map of the next twelve months. Moses told him who was going in first.",
-  "t0": 30.631,
-  "t1": 55.574,
+  "t0": 29.731,
+  "t1": 54.263,
   "sents": [
    {
     "text": "The man who heard those words first was named Joshua.",
-    "t0": 30.631,
-    "t1": 34.16,
+    "t0": 29.731,
+    "t1": 33.524,
     "quote": false
    },
    {
     "text": "Moses was a hundred and twenty years old and close to dying.",
-    "t0": 34.54,
-    "t1": 38.62,
+    "t0": 33.865,
+    "t1": 38.316,
     "quote": false
    },
    {
     "text": "Joshua was about to lead a whole nation across a river, onto ground he had never lived on, and the man he had followed for forty years was not coming with him.",
-    "t0": 39.0,
-    "t1": 49.405,
+    "t0": 38.766,
+    "t1": 48.44,
     "quote": false
    },
    {
     "text": "Nobody gave him a map of the next twelve months.",
-    "t0": 49.785,
-    "t1": 52.587,
+    "t0": 48.89,
+    "t1": 51.273,
     "quote": false
    },
    {
     "text": "Moses told him who was going in first.",
-    "t0": 52.967,
-    "t1": 55.574,
+    "t0": 51.81,
+    "t1": 54.263,
     "quote": false
    }
   ]
@@ -146,67 +146,67 @@
   "sec": 2,
   "screen": "HOW WE'LL PRAY",
   "text": "So that is how we are going to pray today. First we set down what is left of last year. Then we put five things in God's hands by name. Your home. Your money. Your body. Your people. And your own walk with Him. If you are hearing this on New Year's morning, good. If it is the middle of February and the year already got away from you, this prayer is for you too.",
-  "t0": 56.324,
-  "t1": 82.606,
+  "t0": 55.013,
+  "t1": 80.156,
   "sents": [
    {
     "text": "So that is how we are going to pray today.",
-    "t0": 56.324,
-    "t1": 58.948,
+    "t0": 55.013,
+    "t1": 57.677,
     "quote": false
    },
    {
     "text": "First we set down what is left of last year.",
-    "t0": 59.328,
-    "t1": 62.314,
+    "t0": 58.105,
+    "t1": 61.133,
     "quote": false
    },
    {
     "text": "Then we put five things in God's hands by name.",
-    "t0": 62.694,
-    "t1": 65.787,
+    "t0": 61.279,
+    "t1": 64.503,
     "quote": false
    },
    {
     "text": "Your home.",
-    "t0": 66.167,
-    "t1": 66.996,
+    "t0": 64.909,
+    "t1": 65.72,
     "quote": false
    },
    {
     "text": "Your money.",
-    "t0": 67.376,
-    "t1": 68.206,
+    "t0": 65.974,
+    "t1": 66.785,
     "quote": false
    },
    {
     "text": "Your body.",
-    "t0": 68.586,
-    "t1": 69.45,
+    "t0": 67.235,
+    "t1": 67.937,
     "quote": false
    },
    {
     "text": "Your people.",
-    "t0": 69.83,
-    "t1": 70.779,
+    "t0": 68.431,
+    "t1": 69.374,
     "quote": false
    },
    {
     "text": "And your own walk with Him.",
-    "t0": 71.159,
-    "t1": 72.81,
+    "t0": 69.824,
+    "t1": 71.213,
     "quote": false
    },
    {
     "text": "If you are hearing this on New Year's morning, good.",
-    "t0": 73.19,
-    "t1": 76.038,
+    "t0": 71.424,
+    "t1": 74.213,
     "quote": false
    },
    {
     "text": "If it is the middle of February and the year already got away from you, this prayer is for you too.",
-    "t0": 76.418,
-    "t1": 82.606,
+    "t0": 74.445,
+    "t1": 80.156,
     "quote": false
    }
   ]
@@ -216,31 +216,31 @@
   "sec": 3,
   "screen": "SET IT DOWN",
   "text": "Let's start with last year. Maybe you said something you can't take back. Maybe you buried somebody. Maybe you made God a promise last January, and it was gone by the second week.",
-  "t0": 83.756,
-  "t1": 96.255,
+  "t0": 81.306,
+  "t1": 92.736,
   "sents": [
    {
     "text": "Let's start with last year.",
-    "t0": 83.756,
-    "t1": 85.42,
+    "t0": 81.306,
+    "t1": 83.012,
     "quote": false
    },
    {
     "text": "Maybe you said something you can't take back.",
-    "t0": 85.8,
-    "t1": 88.355,
+    "t0": 83.549,
+    "t1": 85.577,
     "quote": false
    },
    {
     "text": "Maybe you buried somebody.",
-    "t0": 88.735,
-    "t1": 90.508,
+    "t0": 85.853,
+    "t1": 87.425,
     "quote": false
    },
    {
     "text": "Maybe you made God a promise last January, and it was gone by the second week.",
-    "t0": 90.888,
-    "t1": 96.255,
+    "t0": 87.831,
+    "t1": 92.736,
     "quote": false
    }
   ]
@@ -250,19 +250,19 @@
   "sec": 3,
   "screen": "PHILIPPIANS 3:13-14",
   "text": "The apostle Paul had plenty to look back on, good and bad. He wrote, \"Brethren, I count not myself to have apprehended: but this one thing I do, forgetting those things which are behind, and reaching forth unto those things which are before, I press toward the mark for the prize of the high calling of God in Christ Jesus.\"",
-  "t0": 97.005,
-  "t1": 119.166,
+  "t0": 93.486,
+  "t1": 115.894,
   "sents": [
    {
     "text": "The apostle Paul had plenty to look back on, good and bad.",
-    "t0": 97.005,
-    "t1": 100.902,
+    "t0": 93.486,
+    "t1": 98.041,
     "quote": false
    },
    {
     "text": "He wrote, \"Brethren, I count not myself to have apprehended: but this one thing I do, forgetting those things which are behind, and reaching forth unto those things which are before, I press toward the mark for the prize of the high calling of God in Christ Jesus.\"",
-    "t0": 101.282,
-    "t1": 119.166,
+    "t0": 98.491,
+    "t1": 115.894,
     "quote": false
    }
   ]
@@ -272,19 +272,19 @@
   "sec": 3,
   "screen": "LAMENTATIONS 3:22-23",
   "text": "And when Jeremiah was looking at a city that had been burned to the ground, he wrote, \"It is of the LORD's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.\"",
-  "t0": 119.916,
-  "t1": 135.395,
+  "t0": 116.644,
+  "t1": 131.55,
   "sents": [
    {
     "text": "And when Jeremiah was looking at a city that had been burned to the ground, he wrote, \"It is of the LORD's mercies that we are not consumed, because his compassions fail not.",
-    "t0": 119.916,
-    "t1": 131.518,
+    "t0": 116.644,
+    "t1": 127.295,
     "quote": false
    },
    {
     "text": "They are new every morning: great is thy faithfulness.\"",
-    "t0": 131.898,
-    "t1": 135.395,
+    "t0": 127.745,
+    "t1": 131.55,
     "quote": true
    }
   ]
@@ -294,19 +294,19 @@
   "sec": 3,
   "screen": "NEW EVERY MORNING",
   "text": "Every morning. You never had to wait for January to get a fresh start from God.",
-  "t0": 136.145,
-  "t1": 141.791,
+  "t0": 132.3,
+  "t1": 137.283,
   "sents": [
    {
     "text": "Every morning.",
-    "t0": 136.145,
-    "t1": 137.231,
+    "t0": 132.3,
+    "t1": 133.004,
     "quote": false
    },
    {
     "text": "You never had to wait for January to get a fresh start from God.",
-    "t0": 137.611,
-    "t1": 141.791,
+    "t0": 133.715,
+    "t1": 137.283,
     "quote": false
    }
   ]
@@ -315,14 +315,14 @@
   "i": 12,
   "sec": 3,
   "screen": "PRAY WITH ME",
-  "text": "Pray with me.",
-  "t0": 142.691,
-  "t1": 143.583,
+  "text": "Now, pray with me.",
+  "t0": 138.033,
+  "t1": 139.333,
   "sents": [
    {
-    "text": "Pray with me.",
-    "t0": 142.691,
-    "t1": 143.583,
+    "text": "Now, pray with me.",
+    "t0": 138.033,
+    "t1": 139.333,
     "quote": false
    }
   ]
@@ -332,49 +332,49 @@
   "sec": 3,
   "screen": "PRAY WITH ME",
   "text": "Father, thank You for getting us here. Some of us were not sure we would see this year. We confess what we did wrong in the last one, the things people know about and the things only You know about. Forgive us through the blood of Jesus. We miss the people we lost, and we thank You for the time we had with them. Take the regret out of our hands, so we have room for what You give us next. In Jesus' name, Amen.",
-  "t0": 144.483,
-  "t1": 172.712,
+  "t0": 140.083,
+  "t1": 167.207,
   "sents": [
    {
     "text": "Father, thank You for getting us here.",
-    "t0": 144.483,
-    "t1": 146.588,
+    "t0": 140.083,
+    "t1": 142.271,
     "quote": false
    },
    {
     "text": "Some of us were not sure we would see this year.",
-    "t0": 147.138,
-    "t1": 149.879,
+    "t0": 142.699,
+    "t1": 145.544,
     "quote": false
    },
    {
     "text": "We confess what we did wrong in the last one, the things people know about and the things only You know about.",
-    "t0": 150.429,
-    "t1": 157.119,
+    "t0": 146.144,
+    "t1": 152.631,
     "quote": false
    },
    {
     "text": "Forgive us through the blood of Jesus.",
-    "t0": 157.669,
-    "t1": 159.952,
+    "t0": 152.755,
+    "t1": 154.95,
     "quote": false
    },
    {
     "text": "We miss the people we lost, and we thank You for the time we had with them.",
-    "t0": 160.502,
-    "t1": 165.004,
+    "t0": 155.55,
+    "t1": 159.812,
     "quote": false
    },
    {
     "text": "Take the regret out of our hands, so we have room for what You give us next.",
-    "t0": 165.554,
-    "t1": 170.403,
+    "t0": 160.219,
+    "t1": 164.66,
     "quote": false
    },
    {
     "text": "In Jesus' name, Amen.",
-    "t0": 170.953,
-    "t1": 172.712,
+    "t0": 164.828,
+    "t1": 167.207,
     "quote": false
    }
   ]
@@ -384,31 +384,31 @@
   "sec": 4,
   "screen": "THE ONE THING HE WOULDN'T DO WITHOUT",
   "text": "Now here is something Moses prayed years earlier, out in the desert. The promised land was waiting. Good land, flowing with milk and honey. And Moses told God he would rather stay in the desert than go there without Him.",
-  "t0": 173.862,
-  "t1": 188.481,
+  "t0": 168.357,
+  "t1": 182.712,
   "sents": [
    {
     "text": "Now here is something Moses prayed years earlier, out in the desert.",
-    "t0": 173.862,
-    "t1": 178.072,
+    "t0": 168.357,
+    "t1": 172.575,
     "quote": false
    },
    {
     "text": "The promised land was waiting.",
-    "t0": 178.452,
-    "t1": 180.189,
+    "t0": 172.808,
+    "t1": 174.532,
     "quote": false
    },
    {
     "text": "Good land, flowing with milk and honey.",
-    "t0": 180.569,
-    "t1": 182.866,
+    "t0": 174.829,
+    "t1": 177.825,
     "quote": false
    },
    {
     "text": "And Moses told God he would rather stay in the desert than go there without Him.",
-    "t0": 183.246,
-    "t1": 188.481,
+    "t0": 178.275,
+    "t1": 182.712,
     "quote": false
    }
   ]
@@ -418,19 +418,19 @@
   "sec": 4,
   "screen": "EXODUS 33:14-15",
   "text": "God said, \"My presence shall go with thee, and I will give thee rest.\" And Moses answered, \"If thy presence go not with me, carry us not up hence.\"",
-  "t0": 189.231,
-  "t1": 198.98,
+  "t0": 183.462,
+  "t1": 193.819,
   "sents": [
    {
     "text": "God said, \"My presence shall go with thee, and I will give thee rest.\"",
-    "t0": 189.231,
-    "t1": 193.347,
+    "t0": 183.462,
+    "t1": 188.066,
     "quote": false
    },
    {
     "text": "And Moses answered, \"If thy presence go not with me, carry us not up hence.\"",
-    "t0": 193.727,
-    "t1": 198.98,
+    "t0": 188.233,
+    "t1": 193.819,
     "quote": false
    }
   ]
@@ -440,31 +440,31 @@
   "sec": 4,
   "screen": "LORD, GO WITH ME",
   "text": "Write that on the first page of your calendar, before the birthdays and the bills. Lord, if You are not going, I don't want to go either. If that is your prayer this year, type four words in the comments right now. Lord, go with me.",
-  "t0": 199.73,
-  "t1": 214.985,
+  "t0": 194.569,
+  "t1": 210.149,
   "sents": [
    {
     "text": "Write that on the first page of your calendar, before the birthdays and the bills.",
-    "t0": 199.73,
-    "t1": 204.511,
+    "t0": 194.569,
+    "t1": 199.277,
     "quote": false
    },
    {
     "text": "Lord, if You are not going, I don't want to go either.",
-    "t0": 204.891,
-    "t1": 208.33,
+    "t0": 199.814,
+    "t1": 203.286,
     "quote": false
    },
    {
     "text": "If that is your prayer this year, type four words in the comments right now.",
-    "t0": 208.71,
-    "t1": 213.374,
+    "t0": 203.736,
+    "t1": 208.105,
     "quote": false
    },
    {
     "text": "Lord, go with me.",
-    "t0": 213.754,
-    "t1": 214.985,
+    "t0": 208.272,
+    "t1": 210.149,
     "quote": false
    }
   ]
@@ -474,25 +474,25 @@
   "sec": 5,
   "screen": "1. YOUR HOME",
   "text": "First, your home. Joshua did make it into that land. And when he was an old man, he stood up in front of everybody and settled the matter for his own front door.",
-  "t0": 216.135,
-  "t1": 227.113,
+  "t0": 211.299,
+  "t1": 222.313,
   "sents": [
    {
     "text": "First, your home.",
-    "t0": 216.135,
-    "t1": 217.256,
+    "t0": 211.299,
+    "t1": 213.023,
     "quote": false
    },
    {
     "text": "Joshua did make it into that land.",
-    "t0": 217.636,
-    "t1": 220.068,
+    "t0": 213.799,
+    "t1": 215.849,
     "quote": false
    },
    {
     "text": "And when he was an old man, he stood up in front of everybody and settled the matter for his own front door.",
-    "t0": 220.448,
-    "t1": 227.113,
+    "t0": 215.995,
+    "t1": 222.313,
     "quote": false
    }
   ]
@@ -502,13 +502,13 @@
   "sec": 5,
   "screen": "JOSHUA 24:15",
   "text": "\"Choose you this day whom ye will serve,\" he told them, \"but as for me and my house, we will serve the LORD.\"",
-  "t0": 227.863,
-  "t1": 234.943,
+  "t0": 223.063,
+  "t1": 230.563,
   "sents": [
    {
     "text": "\"Choose you this day whom ye will serve,\" he told them, \"but as for me and my house, we will serve the LORD.\"",
-    "t0": 227.863,
-    "t1": 234.943,
+    "t0": 223.063,
+    "t1": 230.563,
     "quote": true
    }
   ]
@@ -518,49 +518,49 @@
   "sec": 5,
   "screen": "PRAY WITH ME",
   "text": "Lord, go before us into this house. Teach us to talk to each other like we still like each other. Where there has been yelling, bring quiet. Where there has been silence, give somebody the courage to go first. For the person who lives alone and dreads coming home to it, sit down at the table with them. Let Your name be spoken with love in these rooms this year. In Jesus' name, Amen.",
-  "t0": 235.361,
-  "t1": 261.745,
+  "t0": 231.313,
+  "t1": 258.09,
   "sents": [
    {
     "text": "Lord, go before us into this house.",
-    "t0": 235.361,
-    "t1": 237.659,
+    "t0": 231.313,
+    "t1": 233.618,
     "quote": false
    },
    {
     "text": "Teach us to talk to each other like we still like each other.",
-    "t0": 238.209,
-    "t1": 241.634,
+    "t0": 233.894,
+    "t1": 236.878,
     "quote": false
    },
    {
     "text": "Where there has been yelling, bring quiet.",
-    "t0": 242.184,
-    "t1": 244.357,
+    "t0": 237.328,
+    "t1": 240.507,
     "quote": false
    },
    {
     "text": "Where there has been silence, give somebody the courage to go first.",
-    "t0": 244.907,
-    "t1": 249.154,
+    "t0": 241.107,
+    "t1": 245.406,
     "quote": false
    },
    {
     "text": "For the person who lives alone and dreads coming home to it, sit down at the table with them.",
-    "t0": 249.704,
-    "t1": 255.246,
+    "t0": 245.791,
+    "t1": 251.662,
     "quote": false
    },
    {
     "text": "Let Your name be spoken with love in these rooms this year.",
-    "t0": 255.796,
-    "t1": 259.436,
+    "t0": 252.262,
+    "t1": 255.579,
     "quote": false
    },
    {
     "text": "In Jesus' name, Amen.",
-    "t0": 259.986,
-    "t1": 261.745,
+    "t0": 255.725,
+    "t1": 258.09,
     "quote": false
    }
   ]
@@ -570,19 +570,19 @@
   "sec": 6,
   "screen": "2. YOUR MONEY",
   "text": "Second, your money. For a lot of us the new year shows up with last year's bills still in the mailbox.",
-  "t0": 262.895,
-  "t1": 269.578,
+  "t0": 259.24,
+  "t1": 266.075,
   "sents": [
    {
     "text": "Second, your money.",
-    "t0": 262.895,
-    "t1": 264.05,
+    "t0": 259.24,
+    "t1": 260.691,
     "quote": false
    },
    {
     "text": "For a lot of us the new year shows up with last year's bills still in the mailbox.",
-    "t0": 264.43,
-    "t1": 269.578,
+    "t0": 261.359,
+    "t1": 266.075,
     "quote": false
    }
   ]
@@ -592,25 +592,25 @@
   "sec": 6,
   "screen": "MATTHEW 6:11",
   "text": "Jesus taught us to pray, \"Give us this day our daily bread.\" He told us to ask for today. December's rent is not something you have to solve by January second.",
-  "t0": 270.328,
-  "t1": 281.633,
+  "t0": 266.825,
+  "t1": 277.808,
   "sents": [
    {
     "text": "Jesus taught us to pray, \"Give us this day our daily bread.\"",
-    "t0": 270.328,
-    "t1": 274.179,
+    "t0": 266.825,
+    "t1": 270.802,
     "quote": false
    },
    {
     "text": "He told us to ask for today.",
-    "t0": 274.559,
-    "t1": 276.381,
+    "t0": 271.121,
+    "t1": 272.845,
     "quote": false
    },
    {
     "text": "December's rent is not something you have to solve by January second.",
-    "t0": 276.761,
-    "t1": 281.633,
+    "t0": 273.839,
+    "t1": 277.808,
     "quote": false
    }
   ]
@@ -620,55 +620,55 @@
   "sec": 6,
   "screen": "PRAY WITH ME",
   "text": "Father, You see the numbers. You see who is working two jobs and still coming up short. Give us this day our daily bread. Give us honest work and the strength to do it. Show us what to cut, what to pay first, and who to ask for help. Keep us from signing something in a panic that we will regret by summer. And when there is extra, point us to somebody who is hungry. In Jesus' name, Amen.",
-  "t0": 282.383,
-  "t1": 309.785,
+  "t0": 278.558,
+  "t1": 306.014,
   "sents": [
    {
     "text": "Father, You see the numbers.",
-    "t0": 282.383,
-    "t1": 284.048,
+    "t0": 278.558,
+    "t1": 280.43,
     "quote": false
    },
    {
     "text": "You see who is working two jobs and still coming up short.",
-    "t0": 284.598,
-    "t1": 288.059,
+    "t0": 280.706,
+    "t1": 284.169,
     "quote": false
    },
    {
     "text": "Give us this day our daily bread.",
-    "t0": 288.609,
-    "t1": 290.735,
+    "t0": 284.467,
+    "t1": 286.734,
     "quote": false
    },
    {
     "text": "Give us honest work and the strength to do it.",
-    "t0": 291.285,
-    "t1": 293.911,
+    "t0": 287.163,
+    "t1": 289.52,
     "quote": false
    },
    {
     "text": "Show us what to cut, what to pay first, and who to ask for help.",
-    "t0": 294.461,
-    "t1": 298.581,
+    "t0": 290.12,
+    "t1": 294.484,
     "quote": false
    },
    {
     "text": "Keep us from signing something in a panic that we will regret by summer.",
-    "t0": 298.951,
-    "t1": 303.211,
+    "t0": 294.955,
+    "t1": 299.356,
     "quote": false
    },
    {
     "text": "And when there is extra, point us to somebody who is hungry.",
-    "t0": 303.761,
-    "t1": 307.476,
+    "t0": 299.956,
+    "t1": 303.56,
     "quote": false
    },
    {
     "text": "In Jesus' name, Amen.",
-    "t0": 308.026,
-    "t1": 309.785,
+    "t0": 303.793,
+    "t1": 306.014,
     "quote": false
    }
   ]
@@ -678,25 +678,25 @@
   "sec": 7,
   "screen": "3. YOUR BODY",
   "text": "Third, your body. Somebody listening is starting this year with an appointment they are scared of. Somebody is so tired that sleep doesn't fix it anymore.",
-  "t0": 310.935,
-  "t1": 321.114,
+  "t0": 307.164,
+  "t1": 317.304,
   "sents": [
    {
     "text": "Third, your body.",
-    "t0": 310.935,
-    "t1": 312.138,
+    "t0": 307.164,
+    "t1": 308.762,
     "quote": false
    },
    {
     "text": "Somebody listening is starting this year with an appointment they are scared of.",
-    "t0": 312.518,
-    "t1": 317.272,
+    "t0": 309.43,
+    "t1": 313.436,
     "quote": false
    },
    {
     "text": "Somebody is so tired that sleep doesn't fix it anymore.",
-    "t0": 317.652,
-    "t1": 321.114,
+    "t0": 313.886,
+    "t1": 317.304,
     "quote": false
    }
   ]
@@ -706,25 +706,25 @@
   "sec": 7,
   "screen": "PSALM 46:1",
   "text": "\"God is our refuge and strength, a very present help in trouble.\" Very present. Already in the waiting room when you get there.",
-  "t0": 321.864,
-  "t1": 330.579,
+  "t0": 318.054,
+  "t1": 327.154,
   "sents": [
    {
     "text": "\"God is our refuge and strength, a very present help in trouble.\"",
-    "t0": 321.864,
-    "t1": 326.132,
+    "t0": 318.054,
+    "t1": 322.528,
     "quote": true
    },
    {
     "text": "Very present.",
-    "t0": 326.512,
-    "t1": 327.615,
+    "t0": 323.151,
+    "t1": 324.375,
     "quote": false
    },
    {
     "text": "Already in the waiting room when you get there.",
-    "t0": 327.995,
-    "t1": 330.579,
+    "t0": 324.695,
+    "t1": 327.154,
     "quote": false
    }
   ]
@@ -734,43 +734,43 @@
   "sec": 7,
   "screen": "PRAY WITH ME",
   "text": "Lord, You made these bodies, and You know what is going on inside them. We ask You to heal. Guide the hands of the doctors and the nurses. Help us take the medicine, make the call, and quit the thing we know is hurting us. And if the answer is slow, or it is not the one we wanted, do not let us go through one hour of it thinking You left. In Jesus' name, Amen.",
-  "t0": 331.329,
-  "t1": 357.883,
+  "t0": 327.904,
+  "t1": 355.471,
   "sents": [
    {
     "text": "Lord, You made these bodies, and You know what is going on inside them.",
-    "t0": 331.329,
-    "t1": 335.892,
+    "t0": 327.904,
+    "t1": 332.747,
     "quote": false
    },
    {
     "text": "We ask You to heal.",
-    "t0": 336.442,
-    "t1": 337.757,
+    "t0": 332.98,
+    "t1": 334.899,
     "quote": false
    },
    {
     "text": "Guide the hands of the doctors and the nurses.",
-    "t0": 338.307,
-    "t1": 341.152,
+    "t0": 335.219,
+    "t1": 338.065,
     "quote": false
    },
    {
     "text": "Help us take the medicine, make the call, and quit the thing we know is hurting us.",
-    "t0": 341.702,
-    "t1": 346.944,
+    "t0": 338.665,
+    "t1": 344.043,
     "quote": false
    },
    {
     "text": "And if the answer is slow, or it is not the one we wanted, do not let us go through one hour of it thinking You left.",
-    "t0": 347.494,
-    "t1": 355.575,
+    "t0": 344.643,
+    "t1": 352.122,
     "quote": false
    },
    {
     "text": "In Jesus' name, Amen.",
-    "t0": 356.125,
-    "t1": 357.883,
+    "t0": 352.854,
+    "t1": 355.471,
     "quote": false
    }
   ]
@@ -780,37 +780,37 @@
   "sec": 8,
   "screen": "4. YOUR PEOPLE",
   "text": "Fourth, your people. There is probably one name that came to your mind before I finished that sentence. The son who doesn't call. The sister you haven't spoken to since the funeral. The friend who used to love God and doesn't want to hear about Him now.",
-  "t0": 359.033,
-  "t1": 375.601,
+  "t0": 356.621,
+  "t1": 372.677,
   "sents": [
    {
     "text": "Fourth, your people.",
-    "t0": 359.033,
-    "t1": 360.316,
+    "t0": 356.621,
+    "t1": 358.109,
     "quote": false
    },
    {
     "text": "There is probably one name that came to your mind before I finished that sentence.",
-    "t0": 360.696,
-    "t1": 365.679,
+    "t0": 358.363,
+    "t1": 362.696,
     "quote": false
    },
    {
     "text": "The son who doesn't call.",
-    "t0": 366.059,
-    "t1": 367.524,
+    "t0": 362.95,
+    "t1": 364.783,
     "quote": false
    },
    {
     "text": "The sister you haven't spoken to since the funeral.",
-    "t0": 367.904,
-    "t1": 370.97,
+    "t0": 365.037,
+    "t1": 368.143,
     "quote": false
    },
    {
     "text": "The friend who used to love God and doesn't want to hear about Him now.",
-    "t0": 371.35,
-    "t1": 375.601,
+    "t0": 368.593,
+    "t1": 372.677,
     "quote": false
    }
   ]
@@ -820,19 +820,19 @@
   "sec": 8,
   "screen": "LUKE 15:20",
   "text": "Jesus told a story about a boy like that, and about the father who kept looking down the road. \"But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.\"",
-  "t0": 376.351,
-  "t1": 390.382,
+  "t0": 373.427,
+  "t1": 386.983,
   "sents": [
    {
     "text": "Jesus told a story about a boy like that, and about the father who kept looking down the road.",
-    "t0": 376.351,
-    "t1": 382.513,
+    "t0": 373.427,
+    "t1": 378.701,
     "quote": false
    },
    {
     "text": "\"But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.\"",
-    "t0": 382.893,
-    "t1": 390.382,
+    "t0": 379.151,
+    "t1": 386.983,
     "quote": true
    }
   ]
@@ -842,25 +842,25 @@
   "sec": 8,
   "screen": "THE FATHER RAN",
   "text": "The father ran. He did not stand on the porch and wait for an apology. That is how Jesus described God.",
-  "t0": 391.132,
-  "t1": 398.566,
+  "t0": 387.733,
+  "t1": 395.303,
   "sents": [
    {
     "text": "The father ran.",
-    "t0": 391.132,
-    "t1": 392.264,
+    "t0": 387.733,
+    "t1": 388.542,
     "quote": false
    },
    {
     "text": "He did not stand on the porch and wait for an apology.",
-    "t0": 392.644,
-    "t1": 395.959,
+    "t0": 388.731,
+    "t1": 391.977,
     "quote": false
    },
    {
     "text": "That is how Jesus described God.",
-    "t0": 396.339,
-    "t1": 398.566,
+    "t0": 392.601,
+    "t1": 395.303,
     "quote": false
    }
   ]
@@ -870,49 +870,49 @@
   "sec": 8,
   "screen": "PRAY WITH ME",
   "text": "Father, we say that name to You right now. You can go where we can't go, and You can say what they won't hear from us. Follow them this year. Put one believer in their path who is kind. Keep us from slamming the door with our own mouths. And if they come up the road this year, let them find us watching for them. In Jesus' name, Amen.",
-  "t0": 399.316,
-  "t1": 422.67,
+  "t0": 396.053,
+  "t1": 418.102,
   "sents": [
    {
     "text": "Father, we say that name to You right now.",
-    "t0": 399.316,
-    "t1": 401.889,
+    "t0": 396.053,
+    "t1": 399.007,
     "quote": false
    },
    {
     "text": "You can go where we can't go, and You can say what they won't hear from us.",
-    "t0": 402.439,
-    "t1": 406.773,
+    "t0": 399.24,
+    "t1": 403.507,
     "quote": false
    },
    {
     "text": "Follow them this year.",
-    "t0": 407.323,
-    "t1": 408.696,
+    "t0": 403.783,
+    "t1": 405.203,
     "quote": false
    },
    {
     "text": "Put one believer in their path who is kind.",
-    "t0": 409.246,
-    "t1": 411.821,
+    "t0": 405.414,
+    "t1": 408.202,
     "quote": false
    },
    {
     "text": "Keep us from slamming the door with our own mouths.",
-    "t0": 412.371,
-    "t1": 415.296,
+    "t0": 408.802,
+    "t1": 411.24,
     "quote": false
    },
    {
     "text": "And if they come up the road this year, let them find us watching for them.",
-    "t0": 415.846,
-    "t1": 420.362,
+    "t0": 411.24,
+    "t1": 415.175,
     "quote": false
    },
    {
     "text": "In Jesus' name, Amen.",
-    "t0": 420.912,
-    "t1": 422.67,
+    "t0": 415.669,
+    "t1": 418.102,
     "quote": false
    }
   ]
@@ -922,43 +922,43 @@
   "sec": 9,
   "screen": "5. YOUR WALK WITH GOD",
   "text": "And last, your own walk with God. Please don't make Him a big promise this morning that you can't keep past Friday. Pick a chair. Pick a time of day. Open the Bible to one chapter, and talk to Him about what you read. If you miss a day, sit back down the next day.",
-  "t0": 423.82,
-  "t1": 442.543,
+  "t0": 419.252,
+  "t1": 437.291,
   "sents": [
    {
     "text": "And last, your own walk with God.",
-    "t0": 423.82,
-    "t1": 425.955,
+    "t0": 419.252,
+    "t1": 421.801,
     "quote": false
    },
    {
     "text": "Please don't make Him a big promise this morning that you can't keep past Friday.",
-    "t0": 426.335,
-    "t1": 431.448,
+    "t0": 422.099,
+    "t1": 426.214,
     "quote": false
    },
    {
     "text": "Pick a chair.",
-    "t0": 431.828,
-    "t1": 432.774,
+    "t0": 426.534,
+    "t1": 427.54,
     "quote": false
    },
    {
     "text": "Pick a time of day.",
-    "t0": 433.154,
-    "t1": 434.422,
+    "t0": 427.795,
+    "t1": 429.211,
     "quote": false
    },
    {
     "text": "Open the Bible to one chapter, and talk to Him about what you read.",
-    "t0": 434.802,
-    "t1": 439.198,
+    "t0": 429.661,
+    "t1": 433.822,
     "quote": false
    },
    {
     "text": "If you miss a day, sit back down the next day.",
-    "t0": 439.578,
-    "t1": 442.543,
+    "t0": 434.054,
+    "t1": 437.291,
     "quote": false
    }
   ]
@@ -968,19 +968,19 @@
   "sec": 9,
   "screen": "PSALM 90:14",
   "text": "There is a prayer of Moses in the Psalms, and it fits right here. \"O satisfy us early with thy mercy; that we may rejoice and be glad all our days.\"",
-  "t0": 443.293,
-  "t1": 453.554,
+  "t0": 438.041,
+  "t1": 447.38,
   "sents": [
    {
     "text": "There is a prayer of Moses in the Psalms, and it fits right here.",
-    "t0": 443.293,
-    "t1": 447.188,
+    "t0": 438.041,
+    "t1": 441.41,
     "quote": false
    },
    {
     "text": "\"O satisfy us early with thy mercy; that we may rejoice and be glad all our days.\"",
-    "t0": 447.568,
-    "t1": 453.554,
+    "t0": 441.751,
+    "t1": 447.38,
     "quote": true
    }
   ]
@@ -990,37 +990,37 @@
   "sec": 9,
   "screen": "PRAY WITH ME",
   "text": "Lord, wake us up hungry for You. When the phone is the first thing we reach for, remind us who we meant to talk to. Help us pray when we feel it, and help us pray when we feel nothing at all. Make us a little more like Jesus by next December, enough that the people who live with us can tell. In Jesus' name, Amen.",
-  "t0": 454.304,
-  "t1": 475.925,
+  "t0": 448.13,
+  "t1": 468.97,
   "sents": [
    {
     "text": "Lord, wake us up hungry for You.",
-    "t0": 454.304,
-    "t1": 456.412,
+    "t0": 448.13,
+    "t1": 450.255,
     "quote": false
    },
    {
     "text": "When the phone is the first thing we reach for, remind us who we meant to talk to.",
-    "t0": 456.962,
-    "t1": 461.861,
+    "t0": 450.466,
+    "t1": 455.059,
     "quote": false
    },
    {
     "text": "Help us pray when we feel it, and help us pray when we feel nothing at all.",
-    "t0": 462.411,
-    "t1": 466.875,
+    "t0": 455.661,
+    "t1": 460.563,
     "quote": false
    },
    {
     "text": "Make us a little more like Jesus by next December, enough that the people who live with us can tell.",
-    "t0": 467.425,
-    "t1": 473.616,
+    "t0": 461.163,
+    "t1": 466.028,
     "quote": false
    },
    {
     "text": "In Jesus' name, Amen.",
-    "t0": 474.166,
-    "t1": 475.925,
+    "t0": 466.283,
+    "t1": 468.97,
     "quote": false
    }
   ]
@@ -1029,20 +1029,20 @@
   "i": 33,
   "sec": 10,
   "screen": "NEVER TRUSTED HIM?",
-  "text": "Maybe you have been nodding along, but you have never actually trusted Jesus for yourself. You have turned over a new leaf every January, and by spring you were the same person with a newer calendar.",
-  "t0": 477.075,
-  "t1": 490.205,
+  "text": "Maybe you have been nodding along, but you have never actually trusted Jesus for yourself. You have turned over a new leaf every January, and by spring nothing had changed but the calendar.",
+  "t0": 470.12,
+  "t1": 482.684,
   "sents": [
    {
     "text": "Maybe you have been nodding along, but you have never actually trusted Jesus for yourself.",
-    "t0": 477.075,
-    "t1": 482.805,
+    "t0": 470.12,
+    "t1": 475.492,
     "quote": false
    },
    {
-    "text": "You have turned over a new leaf every January, and by spring you were the same person with a newer calendar.",
-    "t0": 483.185,
-    "t1": 490.205,
+    "text": "You have turned over a new leaf every January, and by spring nothing had changed but the calendar.",
+    "t0": 475.942,
+    "t1": 482.684,
     "quote": false
    }
   ]
@@ -1052,19 +1052,19 @@
   "sec": 10,
   "screen": "2 CORINTHIANS 5:17",
   "text": "God offers you something better than a resolution. \"Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.\"",
-  "t0": 490.955,
-  "t1": 502.751,
+  "t0": 483.434,
+  "t1": 494.661,
   "sents": [
    {
     "text": "God offers you something better than a resolution.",
-    "t0": 490.955,
-    "t1": 494.198,
+    "t0": 483.434,
+    "t1": 486.09,
     "quote": false
    },
    {
     "text": "\"Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.\"",
-    "t0": 494.578,
-    "t1": 502.751,
+    "t0": 486.692,
+    "t1": 494.661,
     "quote": true
    }
   ]
@@ -1074,19 +1074,19 @@
   "sec": 10,
   "screen": "ROMANS 10:9",
   "text": "Jesus died on the cross for your sins, and on the third day He got up. The Bible says, \"That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.\"",
-  "t0": 503.501,
-  "t1": 519.951,
+  "t0": 495.411,
+  "t1": 511.575,
   "sents": [
    {
     "text": "Jesus died on the cross for your sins, and on the third day He got up.",
-    "t0": 503.501,
-    "t1": 508.212,
+    "t0": 495.411,
+    "t1": 500.137,
     "quote": false
    },
    {
     "text": "The Bible says, \"That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.\"",
-    "t0": 508.592,
-    "t1": 519.951,
+    "t0": 500.587,
+    "t1": 511.575,
     "quote": false
    }
   ]
@@ -1096,43 +1096,43 @@
   "sec": 10,
   "screen": "TELL HIM",
   "text": "Tell Him now, in your own words, or use these. Lord Jesus, I have sinned, and I can't fix me. I believe You died for me and rose again. Come and be my Lord. I'm Yours. In Jesus' name, Amen.",
-  "t0": 520.701,
-  "t1": 535.34,
+  "t0": 512.325,
+  "t1": 527.424,
   "sents": [
    {
     "text": "Tell Him now, in your own words, or use these.",
-    "t0": 520.701,
-    "t1": 523.577,
+    "t0": 512.325,
+    "t1": 515.494,
     "quote": false
    },
    {
     "text": "Lord Jesus, I have sinned, and I can't fix me.",
-    "t0": 523.957,
-    "t1": 526.936,
+    "t0": 515.77,
+    "t1": 519.255,
     "quote": false
    },
    {
     "text": "I believe You died for me and rose again.",
-    "t0": 527.316,
-    "t1": 530.175,
+    "t0": 519.509,
+    "t1": 522.277,
     "quote": false
    },
    {
     "text": "Come and be my Lord.",
-    "t0": 530.555,
-    "t1": 531.878,
+    "t0": 522.596,
+    "t1": 524.081,
     "quote": false
    },
    {
     "text": "I'm Yours.",
-    "t0": 532.258,
-    "t1": 533.201,
+    "t0": 524.27,
+    "t1": 524.973,
     "quote": false
    },
    {
     "text": "In Jesus' name, Amen.",
-    "t0": 533.581,
-    "t1": 535.34,
+    "t0": 525.249,
+    "t1": 527.424,
     "quote": false
    }
   ]
@@ -1142,13 +1142,13 @@
   "sec": 11,
   "screen": "ONE LAST PRAYER",
   "text": "One last prayer, over the whole year.",
-  "t0": 536.49,
-  "t1": 538.818,
+  "t0": 528.574,
+  "t1": 531.131,
   "sents": [
    {
     "text": "One last prayer, over the whole year.",
-    "t0": 536.49,
-    "t1": 538.818,
+    "t0": 528.574,
+    "t1": 531.131,
     "quote": false
    }
   ]
@@ -1158,61 +1158,61 @@
   "sec": 11,
   "screen": "PRAY WITH ME",
   "text": "Father, we can't see around the corner. You can. Go before us into every month with a name we already dread. Go before us into the good days too, so we don't forget You when things are easy. We are not asking to see the whole road. We are asking You to walk it with us. Keep our feet when it is slick, and pick us up when we fall. We give You this year, the part we planned and the part we never would have picked. In Jesus' name, Amen.",
-  "t0": 539.568,
-  "t1": 570.644,
+  "t0": 531.881,
+  "t1": 565.27,
   "sents": [
    {
     "text": "Father, we can't see around the corner.",
-    "t0": 539.568,
-    "t1": 541.785,
+    "t0": 531.881,
+    "t1": 534.416,
     "quote": false
    },
    {
     "text": "You can.",
-    "t0": 542.335,
-    "t1": 543.141,
+    "t0": 534.627,
+    "t1": 535.286,
     "quote": false
    },
    {
     "text": "Go before us into every month with a name we already dread.",
-    "t0": 543.691,
-    "t1": 547.84,
+    "t0": 535.584,
+    "t1": 539.438,
     "quote": false
    },
    {
     "text": "Go before us into the good days too, so we don't forget You when things are easy.",
-    "t0": 548.39,
-    "t1": 553.576,
+    "t0": 539.736,
+    "t1": 545.657,
     "quote": false
    },
    {
     "text": "We are not asking to see the whole road.",
-    "t0": 554.126,
-    "t1": 556.435,
+    "t0": 546.257,
+    "t1": 548.683,
     "quote": false
    },
    {
     "text": "We are asking You to walk it with us.",
-    "t0": 556.985,
-    "t1": 559.082,
+    "t0": 548.981,
+    "t1": 552.248,
     "quote": false
    },
    {
     "text": "Keep our feet when it is slick, and pick us up when we fall.",
-    "t0": 559.632,
-    "t1": 563.218,
+    "t0": 552.524,
+    "t1": 556.273,
     "quote": false
    },
    {
     "text": "We give You this year, the part we planned and the part we never would have picked.",
-    "t0": 563.768,
-    "t1": 568.335,
+    "t0": 556.873,
+    "t1": 562.646,
     "quote": false
    },
    {
     "text": "In Jesus' name, Amen.",
-    "t0": 568.885,
-    "t1": 570.644,
+    "t0": 562.9,
+    "t1": 565.27,
     "quote": false
    }
   ]
@@ -1222,19 +1222,19 @@
   "sec": 11,
   "screen": "PASS IT ON",
   "text": "If this prayer helped you, send it to one person who is walking into this year scared. And subscribe, so you have somebody to pray with.",
-  "t0": 571.394,
-  "t1": 579.953,
+  "t0": 566.02,
+  "t1": 574.552,
   "sents": [
    {
     "text": "If this prayer helped you, send it to one person who is walking into this year scared.",
-    "t0": 571.394,
-    "t1": 576.617,
+    "t0": 566.02,
+    "t1": 570.966,
     "quote": false
    },
    {
     "text": "And subscribe, so you have somebody to pray with.",
-    "t0": 576.997,
-    "t1": 579.953,
+    "t0": 570.966,
+    "t1": 574.552,
     "quote": false
    }
   ]
@@ -1244,19 +1244,19 @@
   "sec": 11,
   "screen": "PSALM 121:7-8",
   "text": "\"The LORD shall preserve thee from all evil: he shall preserve thy soul. The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore.\"",
-  "t0": 580.703,
-  "t1": 591.817,
+  "t0": 575.302,
+  "t1": 587.046,
   "sents": [
    {
     "text": "\"The LORD shall preserve thee from all evil: he shall preserve thy soul.",
-    "t0": 580.703,
-    "t1": 585.256,
+    "t0": 575.302,
+    "t1": 579.652,
     "quote": true
    },
    {
     "text": "The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore.\"",
-    "t0": 585.636,
-    "t1": 591.817,
+    "t0": 579.994,
+    "t1": 587.046,
     "quote": true
    }
   ]
@@ -1266,25 +1266,25 @@
   "sec": 11,
   "screen": "FEAR NOT",
   "text": "Go on in. He is already there. Have a blessed new year.",
-  "t0": 592.567,
-  "t1": 596.893,
+  "t0": 587.796,
+  "t1": 591.579,
   "sents": [
    {
     "text": "Go on in.",
-    "t0": 592.567,
-    "t1": 593.471,
+    "t0": 587.796,
+    "t1": 588.449,
     "quote": false
    },
    {
     "text": "He is already there.",
-    "t0": 593.851,
-    "t1": 595.205,
+    "t0": 588.616,
+    "t1": 589.949,
     "quote": false
    },
    {
     "text": "Have a blessed new year.",
-    "t0": 595.585,
-    "t1": 596.893,
+    "t0": 590.116,
+    "t1": 591.579,
     "quote": false
    }
   ]

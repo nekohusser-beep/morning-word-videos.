@@ -37,7 +37,7 @@ And when Jeremiah was looking at a city that had been burned to the ground, he w
 [ON SCREEN: NEW EVERY MORNING]
 Every morning. You never had to wait for January to get a fresh start from God.
 [ON SCREEN: PRAY WITH ME]
-Pray with me.
+Now, pray with me.
 [ON SCREEN: PRAY WITH ME]
 Father, thank You for getting us here. Some of us were not sure we would see this year. We confess what we did wrong in the last one, the things people know about and the things only You know about. Forgive us through the blood of Jesus. We miss the people we lost, and we thank You for the time we had with them. Take the regret out of our hands, so we have room for what You give us next. In Jesus' name, Amen.
 
@@ -93,7 +93,7 @@ Lord, wake us up hungry for You. When the phone is the first thing we reach for,
 
 (8:35)
 [ON SCREEN: NEVER TRUSTED HIM?]
-Maybe you have been nodding along, but you have never actually trusted Jesus for yourself. You have turned over a new leaf every January, and by spring you were the same person with a newer calendar.
+Maybe you have been nodding along, but you have never actually trusted Jesus for yourself. You have turned over a new leaf every January, and by spring nothing had changed but the calendar.
 [ON SCREEN: 2 CORINTHIANS 5:17]
 God offers you something better than a resolution. "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new."
 [ON SCREEN: ROMANS 10:9]

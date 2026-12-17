@@ -1,0 +1,24 @@
+name: j3d
+on:
+  push:
+    branches: ['j3d-*']
+permissions: {contents: write, actions: read}
+jobs:
+  join:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: p, run-id: 50026833806, github-token: "${{ github.token }}"}
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with: {path: p, run-id: 50030296336, github-token: "${{ github.token }}"}
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with: {path: p, run-id: 50031814389, github-token: "${{ github.token }}"}
+      - run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          find p -type f; for i in $(seq 0 14); do f=$(ls p/p$i/part.mp4 p/part.mp4 2>/dev/null | head -1); [ -s p/p$i/part.mp4 ] && echo "file 'p/p$i/part.mp4'"; done > l.txt || true; cat l.txt
+          ffmpeg -v error -f concat -i l.txt -c:v libx264 -crf 20 -pix_fmt yuv420p -movflags +faststart film.mp4
+          git config user.name bot; git config user.email actions@github.com
+          git add -f film.mp4 l.txt; git commit -qm "film [skip ci]"; git push origin HEAD:${GITHUB_REF_NAME}

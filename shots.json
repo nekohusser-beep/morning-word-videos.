@@ -23,7 +23,6 @@
   "bread2": "https://videos.pexels.com/video-files/3249450/3249450-hd_1920_1080_25fps.mp4",
   "bread4": "https://videos.pexels.com/video-files/3209831/3209831-hd_1920_1080_25fps.mp4",
   "bread6": "https://videos.pexels.com/video-files/11265881/11265881-hd_1920_1080_25fps.mp4",
-  "cal_circ": "https://videos.pexels.com/video-files/9057678/9057678-hd_1920_1080_25fps.mp4",
   "cal_mark": "https://videos.pexels.com/video-files/9057559/9057559-hd_1920_1080_25fps.mp4",
   "cal_wall": "https://videos.pexels.com/video-files/4378032/4378032-hd_1920_1080_25fps.mp4",
   "cal_write": "https://videos.pexels.com/video-files/9057693/9057693-hd_1920_1080_25fps.mp4",
@@ -66,6 +65,7 @@
   "food1": "https://videos.pexels.com/video-files/6646618/6646618-hd_1920_1080_30fps.mp4",
   "food4": "https://videos.pexels.com/video-files/6646727/6646727-hd_1920_1080_24fps.mp4",
   "fw1": "https://videos.pexels.com/video-files/6057470/6057470-hd_1920_1080_25fps.mp4",
+  "fw3": "https://videos.pexels.com/video-files/1721264/1721264-hd_1920_1080_25fps.mp4",
   "grave2": "https://videos.pexels.com/video-files/9644032/9644032-hd_1920_1080_25fps.mp4",
   "grave3": "https://videos.pexels.com/video-files/8865383/8865383-hd_1920_1080_30fps.mp4",
   "hallway": "https://videos.pexels.com/video-files/7578548/7578548-hd_1920_1080_30fps.mp4",
@@ -155,7 +155,7 @@
    "bibr5@0.2",
    "cl_sunset@0.2",
    "table_eat@0.4",
-   "cal_circ@0.3",
+   "fw3@0.5",
    "snowroad2@0.3"
   ],
   [

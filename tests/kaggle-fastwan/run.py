@@ -36,7 +36,7 @@ with torch.no_grad():
     for k,(n,i,p) in enumerate(sc):
         t1=time.time(); g=torch.Generator(dv).manual_seed(20261217+k)
         im=pipe.video_processor.preprocess(Image.open(i).convert("RGB"),height=H,width=W).to(dv,torch.float32)
-        x,c,m=pipe.prepare_latents(im,1,vae.config.z_dim,H,W,F,torch.float32,torch.device(dv),g,None,None); x,c,m=x.to(d),c.to(d),m.to(d); g=torch.Generator(d).manual_seed(20261217+k)
+        x,c,m=pipe.prepare_latents(im,1,vae.config.z_dim,H,W,F,torch.float32,torch.device(dv),g,None,None); x,c,m=x.to(d),c.to(d),m.to(d); g=torch.Generator(d).manual_seed(771000+k)
         pe=E[n].to(d,torch.float16); S=[1000,757,522]
         for j,t in enumerate(S):
             s=t/1000; inp=(1-m)*c+m*x

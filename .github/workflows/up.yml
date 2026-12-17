@@ -1,0 +1,15 @@
+name: up-parts
+on: {push: {branches: ['up-jer2911v3']}}
+permissions: {contents: write}
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          gh release download jer2911-v3 -R "${{ github.repository }}" -p 'not-how-you-planned-it-1080p.mp4' -O v.mp4
+          sha256sum v.mp4 | cut -d' ' -f1 > sha.txt; stat -c %s v.mp4 > size.txt
+          split -b 90000000 -d -a 2 v.mp4 p; rm v.mp4; ls -l p??
+          git config user.name bot; git config user.email actions@github.com
+          git add p?? sha.txt size.txt; git commit -qm "parts [skip ci]"; git push origin HEAD:up-jer2911v3

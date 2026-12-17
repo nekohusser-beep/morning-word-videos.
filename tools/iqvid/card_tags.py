@@ -17,7 +17,8 @@ import iqvid as iq  # noqa: E402
 
 RUN = os.environ.get("GITHUB_RUN_ID", "local")
 BASE = ["kjv bible verses", "kjv", "bible verse of the day", "blessed prayers"]
-LANES = {"morning": ["morning prayer for today", "morning prayer", "short morning prayer", "good morning prayer"],
+LANES = {"midday": ["midday prayer for today", "midday prayer", "afternoon prayer", "noon prayer", "prayer at work"],
+         "morning": ["morning prayer for today", "morning prayer", "short morning prayer", "good morning prayer"],
          "night": ["night prayer before sleep", "night prayer today", "prayer before bed", "bible verses for sleep"]}
 # pain words in the title or first line -> what people search for it
 TOPICS = [
@@ -90,7 +91,7 @@ def tags_for(item, cache):
     ref, ref2, phrase = verse_of(text)
     if not ref:
         return None, "no verse found in the card text"
-    lane = "night" if re.search(r"night|sleep|eve prayer before", title, re.I) else "morning"
+    lane = "midday" if re.search(r"midday|noon\b", title, re.I) else "night" if re.search(r"night|sleep|eve prayer before", title, re.I) else "morning"
     first = (title.split("|")[0] + " " + text.split("\n")[0]).lower()
     seeds = list(y.get("seeds") or [])
     if not seeds:
@@ -98,11 +99,11 @@ def tags_for(item, cache):
             if re.search(r"\b(?:%s)" % rx, first):
                 seeds += s
     if not seeds and "christmas" not in first:
-        seeds = ["night prayer for peace", "prayer to rest in god"] if lane == "night" else ["morning prayer for strength", "prayer to start your day"]
+        seeds = ["night prayer for peace", "prayer to rest in god"] if lane == "night" else ["midday prayer for strength", "prayer for work"] if lane == "midday" else ["morning prayer for strength", "prayer to start your day"]
     seeds = seeds[:4]
     if "christmas" in first:
         seeds += XMAS + (["christmas eve prayer"] if "christmas eve" in first else ["christmas morning prayer"] if lane == "morning" else [])
-    wrong = re.compile(r"sleep|night|bedtime|evening|christmas pray$" if lane == "morning" else r"morning|christmas pray$")
+    wrong = re.compile(r"sleep|night|bedtime|evening|morning" if lane == "midday" else r"sleep|night|bedtime|evening|christmas pray$" if lane == "morning" else r"morning|christmas pray$")
     vocab = OK | {w for s in seeds for w in s.split()}
     cand = list(seeds)
     for s in seeds:

@@ -1,0 +1,206 @@
+{
+ "geo": "US",
+ "made_utc": "2026-11-26T03:07:26",
+ "items": [
+  {
+   "query": "bono",
+   "traffic": "20000+",
+   "pubDate": "Wed, 25 Nov 2026 18:50:00 -0800",
+   "news": [
+    {
+     "title": "El Gobierno de Per\u00fa prev\u00e9 entregar bonos de setenta d\u00f3lares a damnificados por El Ni\u00f1o",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Produce articula medidas para apoyar a pescadores afectados por fen\u00f3meno El Ni\u00f1o",
+     "source": "notiper\u00fa"
+    },
+    {
+     "title": "Ministro Requejo consolida avances de Produce para reactivar la pesca y las mype frente a El Ni\u00f1o",
+     "source": "El Peruano"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "karl anthony towns",
+   "traffic": "1000+",
+   "pubDate": "Wed, 25 Nov 2026 18:50:00 -0800",
+   "news": [
+    {
+     "title": "NBA Power Rankings: Knicks making their move as Karl-Anthony Towns has taken center stage",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "Karl-Anthony Towns for MVP? Knicks star is making case as the best player in the East",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Knicks Are Losing Their Bet Against Karl-Anthony Towns in Huge Way",
+     "source": "Sports Illustrated"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "u2 bono",
+   "traffic": "500+",
+   "pubDate": "Wed, 25 Nov 2026 18:50:00 -0800",
+   "news": [
+    {
+     "title": "In 2000, U2 were too embarrassed to play their song. Now, it\u2019s been streamed over 770,000,000 times",
+     "source": "Far Out Magazine"
+    },
+    {
+     "title": "In 1987, U2 threw one of their best songs in the trash. Now, it\u2019s been heard over 1,000,000,000 times",
+     "source": "Far Out Magazine"
+    },
+    {
+     "title": "How old are U2\u2019s members? Bono, the Edge, Adam Clayton and Larry Mullen Jr\u2019s ages",
+     "source": "Bolavip US"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "halftime show 2027",
+   "traffic": "200+",
+   "pubDate": "Wed, 25 Nov 2026 18:50:00 -0800",
+   "news": [
+    {
+     "title": "The Greatest Show on Earth set for North America",
+     "source": "U2.com"
+    },
+    {
+     "title": "U2's new album is about 'defiant joy.' They'll tour it in North America next summer",
+     "source": "KSL"
+    },
+    {
+     "title": "U2 returns to Gillette Stadium for first time in a decade with \u2018The Greatest Show on Earth\u2019",
+     "source": "The Boston Globe"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "elizabeth debicki",
+   "traffic": "500+",
+   "pubDate": "Wed, 25 Nov 2026 18:50:00 -0800",
+   "news": [
+    {
+     "title": "Elizabeth Debicki Takes Another Walk on the Wild Side",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Elizabeth Debicki Embraces Animal Patterns in a Chic Tiger Print Ensemble",
+     "source": "WWD"
+    },
+    {
+     "title": "Elizabeth Debicki Veers Back to Animal Print",
+     "source": "Go Fug Yourself"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "cliff booth",
+   "traffic": "10000+",
+   "pubDate": "Wed, 25 Nov 2026 18:40:00 -0800",
+   "news": [
+    {
+     "title": "\u2018The Further Mis-Adventures of Cliff Booth\u2019 Review: Golden-Boy Fumes",
+     "source": "The New York Times"
+    },
+    {
+     "title": "A Bizarre Sequel to One of Tarantino\u2019s Best Movies",
+     "source": "The Atlantic"
+    },
+    {
+     "title": "Reeling in the years: how Hollywood fell for its own vanishing glories",
+     "source": "The Guardian"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "nhl standings",
+   "traffic": "2000+",
+   "pubDate": "Wed, 25 Nov 2026 18:40:00 -0800",
+   "news": [
+    {
+     "title": "NHL Thanksgiving Panic Index: Which teams should be most worried?",
+     "source": "ESPN"
+    },
+    {
+     "title": "Slafkovsk\u00fd\u2019s slow start, Maple Leafs\u2019 woes and more: A Thanksgiving concern-o-meter - The Athletic",
+     "source": "The New York Times"
+    },
+    {
+     "title": "NHL Power Rankings for Every Team at Thanksgiving 2026",
+     "source": "Bleacher Report"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "james wiseman",
+   "traffic": "500+",
+   "pubDate": "Wed, 25 Nov 2026 18:40:00 -0800",
+   "news": [
+    {
+     "title": "James Wiseman rises to finish the alley-oop",
+     "source": "NBA.com"
+    },
+    {
+     "title": "Knicks' James Wiseman: Returns to NBA team",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "James Wiseman elevates for slam dunk",
+     "source": "ESPN"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "zach edey",
+   "traffic": "500+",
+   "pubDate": "Wed, 25 Nov 2026 18:40:00 -0800",
+   "news": [
+    {
+     "title": "Grizzlies' Zach Edey leaves NBA Cup game vs Clippers with injury",
+     "source": "The Commercial Appeal"
+    },
+    {
+     "title": "Zach Edey (ankle) ruled out Thursday vs. Warriors",
+     "source": "NBC Sports"
+    },
+    {
+     "title": "Zach Edey Returns for Grizzlies Against Timberwolves",
+     "source": "bsinews.id"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "dillon danis",
+   "traffic": "200+",
+   "pubDate": "Wed, 25 Nov 2026 18:40:00 -0800",
+   "news": [
+    {
+     "title": "Jon Jones and Dillon Danis Cross the Line With Personal Attacks in Heated Instagram War",
+     "source": "MMA Sucka"
+    },
+    {
+     "title": "Dillon Danis exposed his DMs with Jon Jones on social media, and he questioned the former champion's sexuality",
+     "source": "Operation Sports"
+    },
+    {
+     "title": "Jon Jones and Dillon Danis Exchange Leaked DMs as Feud Escalates",
+     "source": "EssentiallySports"
+    }
+   ],
+   "hook": true
+  }
+ ]
+}

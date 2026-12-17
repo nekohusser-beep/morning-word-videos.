@@ -1,0 +1,36 @@
+{
+ "job": {
+  "video_id": "GORipL94L0E",
+  "tags": [
+   "christian hoodies",
+   "christian hoodies for men",
+   "christian hoodies for women",
+   "christian faith hoodie",
+   "best christian hoodies",
+   "christian streetwear hoodies",
+   "faith apparel",
+   "faith based apparel",
+   "christian clothing",
+   "christian clothing brands",
+   "where to buy christian clothing",
+   "christian sweatshirts",
+   "kingdom impact shop"
+  ],
+  "category_id": "22"
+ },
+ "results": [
+  {
+   "video_id": "GORipL94L0E",
+   "mode": "apply",
+   "time_utc": "2026-12-14T02:47:10",
+   "changed": [
+    "categoryId",
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Christian Hoodies for Men and Women | Faith Apparel and Christian Clothing",
+   "rollback": "reports/yt-push/rollback/GORipL94L0E-20261214-024710.json"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "job": {
+  "video_id": "9GP_x0myPE8",
+  "title": "Can't Turn Your Mind Off? Night Prayer Before Bed"
+ },
+ "results": [
+  {
+   "video_id": "9GP_x0myPE8",
+   "mode": "apply",
+   "time_utc": "2026-12-10T10:57:15",
+   "changed": [
+    "title"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer Before Going To Bed | Lay It Down And Rest In God's Peace",
+   "rollback": "reports/yt-push/rollback/9GP_x0myPE8-20261210-105715.json"
+  }
+ ]
+}

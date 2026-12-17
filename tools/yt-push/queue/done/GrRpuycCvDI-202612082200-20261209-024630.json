@@ -1,0 +1,35 @@
+{
+ "job": {
+  "video_id": "GrRpuycCvDI",
+  "tags": [
+   "psalm 107:29",
+   "psalm 107 29",
+   "he maketh the storm a calm",
+   "prayer to calm the storm",
+   "prayer for the storm",
+   "prayer for peace in the storm",
+   "night prayer today",
+   "night prayer before sleep",
+   "evening prayer today",
+   "bible verses for sleep",
+   "bedtime prayer",
+   "kjv bible verses",
+   "kjv",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "GrRpuycCvDI",
+   "mode": "apply",
+   "time_utc": "2026-12-09T02:46:01",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer Today | Psalm 107:29 KJV",
+   "rollback": "reports/yt-push/rollback/GrRpuycCvDI-20261209-024602.json"
+  }
+ ]
+}

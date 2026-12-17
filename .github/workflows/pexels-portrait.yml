@@ -1,0 +1,40 @@
+name: pexels-portrait
+# Portrait (9:16) Pexels clips for the daily morning and night prayer Shorts. The video CDN answers a runner (not the cloud shell).
+# items: name|<path after /video-files/>, one per line. Each clip is trimmed to 14 s, made 1080x1920 30 fps, audio dropped.
+# Also writes sheet frames (3 per clip) so the clips can be judged before use. Output: a temp branch, delete it after pulling.
+on:
+  workflow_dispatch:
+    inputs:
+      branch: {description: "temp branch (tmp-...)", required: true, type: string}
+      items: {description: "name|path, one per line", required: true, type: string}
+permissions:
+  contents: write
+jobs:
+  get:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      ITEMS: ${{ inputs.items }}
+      BRANCH: ${{ inputs.branch }}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: tools/daily-verse}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+      - shell: bash
+        run: |
+          case "$BRANCH" in tmp-*) ;; *) echo "branch must start with tmp-"; exit 1;; esac
+          git checkout --orphan "$BRANCH"; git rm -rf . >/dev/null 2>&1 || true; mkdir -p files frames raw
+          one() {
+            IFS='|' read -r n p <<< "$1"; [ -z "$n" ] && return 0
+            [[ "$n" =~ ^[A-Za-z0-9_-]+$ && "$p" =~ ^[A-Za-z0-9_./-]+$ ]] || { echo "$n BADNAME"; return 0; }
+            curl -fsSL --retry 3 -A "Mozilla/5.0" -o "raw/$n.mp4" "https://videos.pexels.com/video-files/$p" </dev/null || { echo "$n MISSING"; return 0; }
+            d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "raw/$n.mp4" </dev/null)
+            ffmpeg -nostdin -v error -y -i "raw/$n.mp4" -t 14 -an -vf "scale=1080:1920:force_original_aspect_ratio=increase,crop=1080:1920,fps=30,format=yuv420p" -c:v libx264 -crf 21 -preset veryfast -maxrate 9M -bufsize 18M "files/$n.mp4" || { echo "$n FFFAIL"; return 0; }
+            for k in 1 2 3; do t=$(python3 -c "print(round(min(14,float('$d'))*(0.05+0.4*($k-1)),2))"); ffmpeg -nostdin -v error -y -ss "$t" -i "files/$n.mp4" -frames:v 1 -vf scale=180:-1 "frames/$n-$k.jpg"; done
+            rm -f "raw/$n.mp4"; echo "$n OK $d"
+          }
+          export -f one
+          printf '%s\n' "$ITEMS" | xargs -d '\n' -P 4 -I{} bash -c 'one "$1"' _ {} | tee files/log.txt
+          du -sh files; rm -rf raw
+          git config user.name github-actions; git config user.email actions@github.com
+          git add --sparse -f files frames; git commit -qm "pexels portrait"; git push -qf origin "$BRANCH"

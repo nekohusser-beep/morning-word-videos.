@@ -1,0 +1,40 @@
+{
+ "style": "winners",
+ "ref": "Psalms 31:15",
+ "kjv": "My times are in thy hand: deliver me from the hand of mine enemies, and from them that persecute me.",
+ "title": "New Year's Eve Night Prayer for Your Family | Psalm 31:15 KJV",
+ "date": "2026-12-31",
+ "brand": "REST IN THE WORD",
+ "label": "For the last night of the year",
+ "speed": 0.9,
+ "audio_bible": "https://www.youtube.com/watch?v=BFwsZGyPw70",
+ "audio_range": "1–31",
+ "lines": [
+  {
+   "k": "hook",
+   "say": "Nervous about the new year?",
+   "big": "Nervous about the new year?"
+  },
+  {
+   "k": "verse",
+   "say": "My times are in thy hand: deliver me from the hand of mine enemies, and from them that persecute me.",
+   "big": "My times are in thy hand: deliver me from the hand of mine enemies, and from them that persecute me."
+  },
+  {
+   "k": "ref",
+   "say": "Psalm thirty one, verse fifteen.",
+   "big": "Psalm 31:15"
+  },
+  {
+   "k": "prayer",
+   "say": "Lord, my times are in your hand. This year, and the next one too. I don't know what's coming, and I don't have to. Cover my family at midnight. Keep us from harm, and from foolishness. Take me into this new year holding on to you. In Jesus' name, amen.",
+   "big": "Lord, my times are in your hand. This year, and the next one too. I don't know what's coming, and I don't have to. Cover my family at midnight. Keep us from harm, and from foolishness. Take me into this new year holding on to you. In Jesus' name, amen."
+  },
+  {
+   "k": "cta",
+   "say": "Rest well tonight. Type amen, and send this to someone who can't sleep.",
+   "big": "Rest well tonight.",
+   "small": "Type amen, and send this to someone who can't sleep"
+  }
+ ]
+}

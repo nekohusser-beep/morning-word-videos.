@@ -1,0 +1,51 @@
+=== KEYWORDS: christian books to read ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+christian books to read                | 41 medium    |   58.1K |    3.9K |  60% |  10%
+christian books to read in 2026        | 37 low       |    3.3K |     267 |  60% |  70%
+religious books to read                | 40 medium    |  106.9K |   13.1K |   0% |   0%
+christian novels to read               | 37 low       |   47.3K |    7.5K |  30% |  10%
+religious books to read during pregnan | 25 low       |   31.9K |    5.2K |   0% |  50%
+top christian books to read            | 40 medium    |  106.9K |    6.2K |  10% |  10%
+best christian books to read in 2026   | 32 low       |    4.5K |     299 |  10% |  70%
+great christian books to read          | 37 low       |   87.9K |     968 |   0% |   0%
+christian books read aloud             | 35 low       |   71.4K |    2.7K |  10% |  20%
+MATCHING (17): christian books to read in 2026 | top christian books to read | best christian books to read in 2026 | great christian books to read | christian books read aloud | christian books must read | best christian books to read | best books to read as a christian | must read christian books | the best christian books to read | books every christian should read | books to read as a christian | books to read for christian | best books to read for christian | good christian books to read | books christian should read | christian must read books
+QUESTIONS (0): 
+RELATED (8): religious books to read | christian novels to read | religious books to read during pregnancy | books for christian men | book recommendations for christians | christian books for women | christian books that changed my life | christian books on tape
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: printable prayer journal ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+printable prayer journal               | 29 low       |    4.2K |     934 |  30% |  70%
+prayer journal                         | 40 medium    |   32.9K |    4.4K |  90% |  20%
+prayer journal sections                | 25 low       |    8.5K |     243 |  10% |  50%
+how to write prayer journal            | 29 low       |   57.5K |    4.3K |   0% |   0%
+how to create prayer journal           | 30 low       |   73.5K |    4.3K |  10% |   0%
+how to use prayer journal              | 34 low       |   35.5K |    4.4K |  30% |  10%
+MATCHING (0): 
+QUESTIONS (8): how to write prayer journal | how to create prayer journal | how to use prayer journal | what is a prayer journal | what is prayer journaling | how to do a prayer journal | what to write in a prayer journal | how to do prayer journal
+RELATED (12): prayer journal | prayer journal sections | prayer journal for beginners | prayer journal for women | create a prayer journal | diy prayer journal ideas | prayer journal with me | prayer journal setup | prayer journal for kids | prayer journal flip through | prayer journal notebook | prayer journal ideas
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: devotional for women ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+devotional for women                   | 44 medium    |  431.6K |    7.9K |  30% |  10%
+devotional for women's bible study     | 39 low       |  431.6K |    7.4K |   0% |   0%
+daily devotional for women             | 39 low       |   67.5K |    2.7K |  60% |  20%
+devotional podcast for women           | 41 medium    |  483.3K |   12.2K |   0% |   0%
+devotional thoughts for women          | 37 low       |   55.1K |    2.7K |   0% |  10%
+devotional books for women             | 33 low       |   10.7K |    2.2K |  10% |  50%
+devotional songs for women             | 51 medium    |      6M |  461.3K |   0% |   0%
+daily devotional for women kjv         | 33 low       |   75.7K |    2.1K |   0% |  20%
+audio devotional for women             | 40 medium    |  354.4K |      7K |  10% |   0%
+why god made women                     | 35 low       |    9.1K |    2.2K |  20% |  50%
+MATCHING (23): daily devotional for women | devotional podcast for women | devotional thoughts for women | devotional books for women | devotional songs for women | daily devotional for women kjv | audio devotional for women | devotional dress for women | 10 minute devotional for women | devotional for young women | short devotional for women | daily devotional for women today | daily devotional for black women | everyday devotional bible for women | best devotional books for women | daily devotional for women 2026 | devotional song dance for women | morning devotional for women | morning devotional for young women | devotional songs for pregnant women | devotional songs for pregnant women telugu | devotional songs for pregnant women tamil | devotional for single women
+QUESTIONS (1): why god made women
+RELATED (8): devotional for women's bible study | women's devotional for today | devotionals for black women | morning devotion for black women | devotional women's ministry | devotional for girls | devotionals for women | devotions for women
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: christian shirt haul ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+christian shirt haul                   | 29 low       |   10.1K |     374 |   0% |  50%
+christian clothing haul                | 29 low       |    1.8K |    1.2K |  40% |  80%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (1): christian clothing haul
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

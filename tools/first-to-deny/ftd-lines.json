@@ -1,0 +1,754 @@
+[
+{
+"name": "j008a_C",
+"spk": "C",
+"text": "I, uh... I need help. Saw the cross from the road. Didn't know where else to go.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 1
+},
+{
+"name": "j009a_D",
+"spk": "D",
+"text": "Then you came to the right place, son. Come on in.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 1
+},
+{
+"name": "j013a_D",
+"spk": "D",
+"text": "Whatever it is you're carrying, you don't have to carry it alone. There's a Man who already paid for all of it. His name is Jesus.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 1
+},
+{
+"name": "j015a_C",
+"spk": "C",
+"text": "Nobody's ever... opened a door for me before.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 2
+},
+{
+"name": "j017a_R",
+"spk": "R",
+"text": "He's telling you the truth. Grace doesn't check where you've been. Only where you're going.",
+"ref": "ref/voices/F6-velvet-female-narrator.mp3",
+"exag": 0.48,
+"takes": 1
+},
+{
+"name": "j019a_C",
+"spk": "C",
+"text": "Maybe... maybe I could believe that. Maybe...",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 2
+},
+{
+"name": "j024a_C",
+"spk": "C",
+"text": "Nah. See, I don't believe a word of it.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 2
+},
+{
+"name": "j026a_C",
+"spk": "C",
+"text": "And here's the thing that's been killin' me, Preacher. Neither do you. None of y'all do. You sing about Him on Sunday and forget Him by Monday.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 1
+},
+{
+"name": "j027a_D",
+"spk": "D",
+"text": "Son...",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 4
+},
+{
+"name": "j028a_C",
+"spk": "C",
+"text": "On your knees. Both of you.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 2
+},
+{
+"name": "j030a_C",
+"spk": "C",
+"text": "Now I'm gonna prove it. You been tryin' to sell me somethin' you won't even die for. So here's the deal.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 1
+},
+{
+"name": "j031a_C",
+"spk": "C",
+"text": "The first one to deny Him, the first one to say they don't believe, walks out that door. Alive.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 1
+},
+{
+"name": "j033a_C",
+"spk": "C",
+"text": "Go on. Save yourself. Who's first?",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 2
+},
+{
+"name": "s005a_C",
+"spk": "C",
+"text": "On your knees. Both of you.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 2
+},
+{
+"name": "s013a_C",
+"spk": "C",
+"text": "I need help. I saw the cross from the road. I didn't know where else to go.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 1
+},
+{
+"name": "s014a_D",
+"spk": "D",
+"text": "Then you came to the right place, son. Come on in.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 1
+},
+{
+"name": "s015a_D",
+"spk": "D",
+"text": "Whatever you did, whatever was done to you, there is room for it here.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 1
+},
+{
+"name": "s018a_C",
+"spk": "C",
+"text": "Maybe...",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 4
+},
+{
+"name": "s020a_R",
+"spk": "R",
+"text": "We are glad you are here.",
+"ref": "ref/voices/F6-velvet-female-narrator.mp3",
+"exag": 0.48,
+"takes": 2
+},
+{
+"name": "s028a_C",
+"spk": "C",
+"text": "I don't believe a word of it. And I don't think you two do either.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 1
+},
+{
+"name": "s029a_D",
+"spk": "D",
+"text": "Son...",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 4
+},
+{
+"name": "s030a_C",
+"spk": "C",
+"text": "On your knees. Both of you.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 2
+},
+{
+"name": "s032a_C",
+"spk": "C",
+"text": "This is how it goes. I've got one round.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 2
+},
+{
+"name": "s033a_C",
+"spk": "C",
+"text": "The first one of you that says it out loud, says it isn't true, says you don't know Him, gets up and walks out that door. The other one stays.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 1
+},
+{
+"name": "s034a_R",
+"spk": "R",
+"text": "Lord have mercy.",
+"ref": "ref/voices/F6-velvet-female-narrator.mp3",
+"exag": 0.48,
+"takes": 3
+},
+{
+"name": "s035a_C",
+"spk": "C",
+"text": "You've been telling people for years you'd die for this. I want to see it.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 1
+},
+{
+"name": "s036a_C",
+"spk": "C",
+"text": "Who's first?",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 4
+},
+{
+"name": "s043a_C",
+"spk": "C",
+"text": "She's crying. You're shaking. If you're so sure where you're going, what are you scared of?",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 1
+},
+{
+"name": "s045a_D",
+"spk": "D",
+"text": "I'm not scared of where I'm going. I'm scared of the door. Those are not the same thing.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 1
+},
+{
+"name": "s046a_C",
+"spk": "C",
+"text": "That's a preacher answer.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 3
+},
+{
+"name": "s047a_D",
+"spk": "D",
+"text": "Jesus stood at a grave knowing He was about to empty it. And the Book says, Jesus wept. He knew the ending and He cried anyway. Tears are not unbelief.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 1
+},
+{
+"name": "s048a_C",
+"spk": "C",
+"text": "Then what are they?",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 3
+},
+{
+"name": "s049a_D",
+"spk": "D",
+"text": "Love. It costs something to leave people.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 2
+},
+{
+"name": "s057a_C",
+"spk": "C",
+"text": "Whose are they?",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 3
+},
+{
+"name": "s058a_R",
+"spk": "R",
+"text": "My grandbabies.",
+"ref": "ref/voices/F6-velvet-female-narrator.mp3",
+"exag": 0.48,
+"takes": 4
+},
+{
+"name": "s059a_C",
+"spk": "C",
+"text": "I had somebody.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 3
+},
+{
+"name": "s062a_C",
+"spk": "C",
+"text": "Marie got sick in the spring and she was gone by the fall. Church was packed. Every one of them shook my hand and said the same thing.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 1
+},
+{
+"name": "s063a_C",
+"spk": "C",
+"text": "She's in a better place. She's with the Lord now. Smiling at me.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 1
+},
+{
+"name": "s065a_C",
+"spk": "C",
+"text": "And I watched every one of them come apart. Grown men. The preacher too.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 1
+},
+{
+"name": "s066a_C",
+"spk": "C",
+"text": "And I stood there thinking, if you believe what you just told me, why does this look like the end?",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 1
+},
+{
+"name": "s067a_D",
+"spk": "D",
+"text": "Did you ask anybody that?",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 3
+},
+{
+"name": "s068a_C",
+"spk": "C",
+"text": "I asked the preacher. He put his hand on my shoulder and said he'd pray for me. Then he went to get a plate.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 1
+},
+{
+"name": "s081a_C",
+"spk": "C",
+"text": "Just show me somebody who means it.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 2
+},
+{
+"name": "s089a_C",
+"spk": "C",
+"text": "You. Preacher. You're too calm. You practiced this.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 2
+},
+{
+"name": "s090a_D",
+"spk": "D",
+"text": "No. I failed this.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 3
+},
+{
+"name": "s093a_D",
+"spk": "D",
+"text": "I was thirty-three. A mission trip. Six of us in a van, and men with rifles stopped us on a road I could not find again if you paid me.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 1
+},
+{
+"name": "s094a_D",
+"spk": "D",
+"text": "They went down the line and asked each of us one question. Are you a Christian.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 1
+},
+{
+"name": "s095a_C",
+"spk": "C",
+"text": "And?",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 4
+},
+{
+"name": "s096a_D",
+"spk": "D",
+"text": "I said no.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 3
+},
+{
+"name": "s098a_D",
+"spk": "D",
+"text": "It took less time than it takes to sneeze. They waved me back to the van. My friend Tom was next in line. Tom said yes.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 1
+},
+{
+"name": "s099a_R",
+"spk": "R",
+"text": "Pastor...",
+"ref": "ref/voices/F6-velvet-female-narrator.mp3",
+"exag": 0.48,
+"takes": 4
+},
+{
+"name": "s100a_D",
+"spk": "D",
+"text": "They kept Tom. I came home and they gave me a church.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 1
+},
+{
+"name": "s108a_C",
+"spk": "C",
+"text": "So you'll do it again. You've got practice.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 2
+},
+{
+"name": "s109a_D",
+"spk": "D",
+"text": "I have waited twenty-two years for somebody to ask me that question again. I used to pray nobody would. Then I started praying somebody would.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 1
+},
+{
+"name": "s111a_D",
+"spk": "D",
+"text": "So ask me.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 3
+},
+{
+"name": "s112a_C",
+"spk": "C",
+"text": "Is it true?",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 3
+},
+{
+"name": "s113a_D",
+"spk": "D",
+"text": "Jesus Christ is Lord. He was Lord on that road when I lied about it, and He is Lord in this room. You can have my answer for free.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 1
+},
+{
+"name": "s115a_C",
+"spk": "C",
+"text": "I believe you mean it. You've got nothing left to lose but a bad memory.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 1
+},
+{
+"name": "s117a_C",
+"spk": "C",
+"text": "I wasn't asking you first.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 3
+},
+{
+"name": "s123a_C",
+"spk": "C",
+"text": "What's your name?",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 3
+},
+{
+"name": "s124a_R",
+"spk": "R",
+"text": "Ruth.",
+"ref": "ref/voices/F6-velvet-female-narrator.mp3",
+"exag": 0.48,
+"takes": 4
+},
+{
+"name": "s125a_C",
+"spk": "C",
+"text": "How long you been here, Ruth?",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 2
+},
+{
+"name": "s130a_C",
+"spk": "C",
+"text": "What time do they get out?",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 2
+},
+{
+"name": "s131a_R",
+"spk": "R",
+"text": "Three.",
+"ref": "ref/voices/F6-velvet-female-narrator.mp3",
+"exag": 0.48,
+"takes": 4
+},
+{
+"name": "s132a_C",
+"spk": "C",
+"text": "Who picks them up if you don't?",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 2
+},
+{
+"name": "s142a_C",
+"spk": "C",
+"text": "I'm going to make this easy. He's old. He already told you he's ready. You've got two kids waiting on a curb.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 1
+},
+{
+"name": "s143a_R",
+"spk": "R",
+"text": "Don't you talk about my babies.",
+"ref": "ref/voices/F6-velvet-female-narrator.mp3",
+"exag": 0.48,
+"takes": 2
+},
+{
+"name": "s144a_C",
+"spk": "C",
+"text": "Then you talk about them. Say it isn't true. You don't even have to mean it.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 1
+},
+{
+"name": "s145a_C",
+"spk": "C",
+"text": "Say it, pick up your phone, and walk out. Go be on time.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 1
+},
+{
+"name": "s147a_C",
+"spk": "C",
+"text": "God'll understand. Isn't that what y'all say? He understands.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 2
+},
+{
+"name": "s154a_D",
+"spk": "D",
+"text": "Ruth. Wait.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 4
+},
+{
+"name": "s156a_C",
+"spk": "C",
+"text": "You don't get to coach her.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 2
+},
+{
+"name": "s157a_D",
+"spk": "D",
+"text": "I'm not going to tell her what to say. I don't have the right. I said the wrong thing once and walked back to the van.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 1
+},
+{
+"name": "s158a_D",
+"spk": "D",
+"text": "I'm going to tell you what happened to a man who said it three times.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 1
+},
+{
+"name": "s159a_D",
+"spk": "D",
+"text": "Peter said he didn't know Him, right there by the fire, with the Lord close enough to turn and look at him. And Peter went out and wept bitterly.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 1
+},
+{
+"name": "s160a_R",
+"spk": "R",
+"text": "I know the story.",
+"ref": "ref/voices/F6-velvet-female-narrator.mp3",
+"exag": 0.48,
+"takes": 3
+},
+{
+"name": "s161a_D",
+"spk": "D",
+"text": "Then you know the end of it. Jesus got up out of that grave and went and found him. Cooked him breakfast on the beach.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 1
+},
+{
+"name": "s162a_D",
+"spk": "D",
+"text": "Asked him one question three times, and gave him his work back.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 1
+},
+{
+"name": "s164a_D",
+"spk": "D",
+"text": "I can't say it for you, Ruth. I can only tell you He doesn't lose people that easy.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 1
+},
+{
+"name": "s170a_C",
+"spk": "C",
+"text": "That's enough. Time's up.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 3
+},
+{
+"name": "s171a_D",
+"spk": "D",
+"text": "Then hear me. You have one round. Use it on me. Let her go get those children.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 1
+},
+{
+"name": "s172a_R",
+"spk": "R",
+"text": "Pastor, no.",
+"ref": "ref/voices/F6-velvet-female-narrator.mp3",
+"exag": 0.48,
+"takes": 4
+},
+{
+"name": "s173a_D",
+"spk": "D",
+"text": "I owe one, son. I've owed it twenty-two years. Take mine and let her walk.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 1
+},
+{
+"name": "s175a_C",
+"spk": "C",
+"text": "That's not the deal. If you buy her way out, I never find out. Neither does she.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 1
+},
+{
+"name": "s176a_C",
+"spk": "C",
+"text": "I'm going to count. When I'm done, somebody says it or nobody walks.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 1
+},
+{
+"name": "s177a_C",
+"spk": "C",
+"text": "Five.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 4
+},
+{
+"name": "s179a_C",
+"spk": "C",
+"text": "Four.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 4
+},
+{
+"name": "s185a_C",
+"spk": "C",
+"text": "Three.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 4
+},
+{
+"name": "s187a_C",
+"spk": "C",
+"text": "Two.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 4
+},
+{
+"name": "s188a_R",
+"spk": "R",
+"text": "Stop counting. I'll go first.",
+"ref": "ref/voices/F6-velvet-female-narrator.mp3",
+"exag": 0.48,
+"takes": 3
+},
+{
+"name": "s190a_R",
+"spk": "R",
+"text": "Jesus Christ is Lord. I want to see my babies at three o'clock more than I want my next breath.",
+"ref": "ref/voices/F6-velvet-female-narrator.mp3",
+"exag": 0.48,
+"takes": 1
+},
+{
+"name": "s190b_R",
+"spk": "R",
+"text": "But I am not going to pick them up as a liar.",
+"ref": "ref/voices/F6-velvet-female-narrator.mp3",
+"exag": 0.48,
+"takes": 1
+},
+{
+"name": "s191a_D",
+"spk": "D",
+"text": "Jesus Christ is Lord.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 3
+},
+{
+"name": "s194a_C",
+"spk": "C",
+"text": "One.",
+"ref": "ref/voices/ftd-cal.wav",
+"exag": 0.5,
+"takes": 4
+}
+]

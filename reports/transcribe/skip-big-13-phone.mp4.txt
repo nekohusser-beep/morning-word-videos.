@@ -1,0 +1,13 @@
+# adhd/stack/skip-big-13-phone.mp4 lang=en
+  0.00-  3.70 New rule. Skip. No phones on the clock. Lock it up.
+   words: New@0.00 rule.@0.18 Skip.@0.86 No@1.72 phones@1.92 on@2.24 the@2.44 clock.@2.52 Lock@3.20 it@3.36 up.@3.54
+  4.20-  5.68 No phone at work! Got it!
+   words: No@4.20 phone@4.42 at@4.70 work!@4.82 Got@5.28 it!@5.50
+  6.14- 10.46 Skip, the truck is here and nobody's picking up. I need you in. Now.
+   words: Skip,@6.14 the@7.06 truck@7.20 is@7.44 here@7.62 and@7.80 nobody's@7.94 picking@8.28 up.@8.48 I@9.20 need@9.32 you@9.48 in.@9.68 Now.@10.20
+ 10.98- 14.32 Sorry, Dre! No phone at work means no work on my phone!
+   words: Sorry,@10.98 Dre!@11.52 No@12.16 phone@12.40 at@12.70 work@12.82 means@13.02 no@13.20 work@13.44 on@13.68 my@13.82 phone!@13.96
+ 14.88- 16.12 You're on the phone right now.
+   words: You're@14.88 on@15.16 the@15.24 phone@15.36 right@15.62 now.@15.84
+ 16.58- 17.96 Off the clock. Good night, Dre.
+   words: Off@16.58 the@16.84 clock.@16.96 Good@17.50 night,@17.62 Dre.@17.84

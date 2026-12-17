@@ -1,0 +1,74 @@
+[
+ {
+  "id": "rv1a",
+  "instruct": "An elderly Black Southern woman in her seventies, warm rich low alto, gentle South Carolina drawl, slow, kind and welcoming, a church mother greeting a visitor at the door",
+  "text": "We are glad you are here. Come on in out of that heat, and sit down a while. Pastor Davis will be right with you.",
+  "seed": 1
+ },
+ {
+  "id": "rv1b",
+  "instruct": "An elderly Black Southern woman in her seventies, warm rich low alto, gentle South Carolina drawl, slow, kind and welcoming, a church mother greeting a visitor at the door",
+  "text": "We are glad you are here. Come on in out of that heat, and sit down a while. Pastor Davis will be right with you.",
+  "seed": 2
+ },
+ {
+  "id": "rv2a",
+  "instruct": "An old African American grandmother from the Deep South, deep warm slightly husky voice with age in it, slow sweet Southern drawl, loving and calm",
+  "text": "We are glad you are here. Come on in out of that heat, and sit down a while. Pastor Davis will be right with you.",
+  "seed": 101
+ },
+ {
+  "id": "rv2b",
+  "instruct": "An old African American grandmother from the Deep South, deep warm slightly husky voice with age in it, slow sweet Southern drawl, loving and calm",
+  "text": "We are glad you are here. Come on in out of that heat, and sit down a while. Pastor Davis will be right with you.",
+  "seed": 102
+ },
+ {
+  "id": "rv3a",
+  "instruct": "A rich velvety Black American woman in her late sixties with a soft Southern drawl, deep soothing alto, wise and graceful, slow and warm, welcoming a guest at church",
+  "text": "We are glad you are here. Come on in out of that heat, and sit down a while. Pastor Davis will be right with you.",
+  "seed": 201
+ },
+ {
+  "id": "rv3b",
+  "instruct": "A rich velvety Black American woman in her late sixties with a soft Southern drawl, deep soothing alto, wise and graceful, slow and warm, welcoming a guest at church",
+  "text": "We are glad you are here. Come on in out of that heat, and sit down a while. Pastor Davis will be right with you.",
+  "seed": 202
+ },
+ {
+  "id": "rv4a",
+  "instruct": "A seventy-year-old Black church mother from Charleston South Carolina, low mellow contralto, honeyed Southern accent, unhurried, gracious and tender, a smile in her voice",
+  "text": "We are glad you are here. Come on in out of that heat, and sit down a while. Pastor Davis will be right with you.",
+  "seed": 301
+ },
+ {
+  "id": "rv4b",
+  "instruct": "A seventy-year-old Black church mother from Charleston South Carolina, low mellow contralto, honeyed Southern accent, unhurried, gracious and tender, a smile in her voice",
+  "text": "We are glad you are here. Come on in out of that heat, and sit down a while. Pastor Davis will be right with you.",
+  "seed": 302
+ },
+ {
+  "id": "rv5a",
+  "instruct": "An older Black Southern woman, about sixty-eight, full warm chest voice like a gospel choir alto, easy slow Carolina drawl, comforting and steady, like somebody's auntie at Sunday service",
+  "text": "We are glad you are here. Come on in out of that heat, and sit down a while. Pastor Davis will be right with you.",
+  "seed": 401
+ },
+ {
+  "id": "rv5b",
+  "instruct": "An older Black Southern woman, about sixty-eight, full warm chest voice like a gospel choir alto, easy slow Carolina drawl, comforting and steady, like somebody's auntie at Sunday service",
+  "text": "We are glad you are here. Come on in out of that heat, and sit down a while. Pastor Davis will be right with you.",
+  "seed": 402
+ },
+ {
+  "id": "rv6a",
+  "instruct": "An elderly Southern Black woman, gentle and motherly, low soft voice, slow old-fashioned Southern cadence, tender, sincere and full of kindness",
+  "text": "We are glad you are here. Come on in out of that heat, and sit down a while. Pastor Davis will be right with you.",
+  "seed": 501
+ },
+ {
+  "id": "rv6b",
+  "instruct": "An elderly Southern Black woman, gentle and motherly, low soft voice, slow old-fashioned Southern cadence, tender, sincere and full of kindness",
+  "text": "We are glad you are here. Come on in out of that heat, and sit down a while. Pastor Davis will be right with you.",
+  "seed": 502
+ }
+]

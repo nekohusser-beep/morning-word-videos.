@@ -1,0 +1,89 @@
+=== KEYWORDS: psalm 92:1 ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+psalm 92:1                             | 25 low       |     21K |     629 |  60% |  40%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: it is a good thing to give thanks unto the lord ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+it is a good thing to give thanks unto | 28 low       |      7K |     678 |  50% |  50%
+it is a good thing to give thanks unto | 28 low       |   22.7K |     456 |   0% |  40%
+it is a good thing to give thanks unto | 25 low       |     58K |     757 |   0% |  30%
+it is a good thing to give thanks unto | 30 low       |   51.6K |     696 |   0% |  40%
+it is a good thing to give thanks unto | 22 low       |   33.2K |     864 |   0% |  40%
+MATCHING (5): it is a good thing to give thanks unto the lord song | it is a good thing to give thanks unto the lord lyrics | it is a good thing to give thanks unto the lord and to sing praises | it is a good thing to give thanks unto the lord third exodus | it a good thing to give thanks unto the lord lyrics
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: morning prayer of thanksgiving ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+morning prayer of thanksgiving         | 44 medium    |  404.7K |    7.7K |  20% |   0%
+morning prayer of thanksgiving to god  | 44 medium    |  649.9K |     14K |   0% |  10%
+short morning prayer of thanksgiving   | 41 medium    |  421.9K |   12.9K |   0% |   0%
+morning prayer of gratitude            | 46 medium    |    382K |   12.7K |  40% |   0%
+morning prayer of gratitude thankful h | 43 medium    |  443.3K |   16.9K |   0% |   0%
+morning prayer of praise and thanksgiv | 39 low       |  122.5K |    4.3K |   0% |   0%
+morning prayer of thankfulness         | 43 medium    |  420.9K |   10.6K |   0% |   0%
+good morning prayer of gratitude       | 43 medium    |  649.9K |   15.4K |  10% |   0%
+MATCHING (5): morning prayer of thanksgiving to god | short morning prayer of thanksgiving | morning prayer of praise and thanksgiving | morning prayer for thanksgiving and protection | morning prayer with thanksgiving
+QUESTIONS (0): 
+RELATED (18): morning prayer of gratitude | morning prayer of gratitude thankful heart | morning prayer of thankfulness | good morning prayer of gratitude | prayer of thanksgiving song | prayer of thanksgiving to god | prayer of thanksgiving and praise | prayer of thanksgiving and praise to god | thanksgiving prayer for the day | thanks prayer for the day | prayer for thanking god for the day | morning prayer of thanks and praise | morning prayer and gratitude | morning prayer for gratitude | morning prayer of gratitude to god | morning prayer thanking god | morning prayer giving thanks to god | morning prayer with gratitude
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: hard to feel thankful ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+hard to feel thankful                  | 40 medium    |    4.8K |   33.5K |  10% |  60%
+when times are hard                    | 43 medium    |  572.1K |   15.3K |  10% |  10%
+when going through hard times          | 38 low       |  253.9K |    3.3K |   0% |   0%
+when hard times come motivation        | 45 medium    |    4.8M |   23.9K |   0% |   0%
+MATCHING (0): 
+QUESTIONS (3): when times are hard | when going through hard times | when hard times come motivation
+RELATED (8): hard times gillian welch | hard times will pass | the harder the heart the harder it breaks | the harder you work the harder it is to surrender | the pains of being pure at heart kelly | the rest and be thankful | hard for the heart duffy | hard to walk away trey songz
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: psalm 139:11-12 ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+psalm 139:11-12                        | 11 very low  |      84 |       7 |  90% | 100%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: night prayer today ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+night prayer today                     | 44 medium    |  127.5K |   19.3K |   0% |  10%
+night prayer today telugu              | 43 medium    |    6.7K |  202.2K |   0% |  70%
+night prayer today live                | 43 medium    |  158.2K |   17.9K |   0% |  10%
+night prayer today odia                | 32 low       |   28.6K |    1.7K |   0% |  30%
+night prayer today tamil               | 41 medium    |   53.2K |   56.8K |   0% |  40%
+night prayer today malayalam           | 41 medium    |   19.5K |    7.3K |   0% |  40%
+evening prayer today                   | 46 medium    |    378K |   25.1K |  20% |  20%
+evening prayer today breviary          | 29 low       |   10.8K |   17.3K |   0% |  40%
+evening prayer today catholic          | 42 medium    |  452.9K |   18.4K |   0% |  40%
+evening prayer today live              | 45 medium    |  153.4K |    255K |   0% |  10%
+why night prayer is important          | 37 low       |  179.2K |    4.6K |   0% |  10%
+MATCHING (53): night prayer today telugu | night prayer today live | night prayer today odia | night prayer today tamil | night prayer today malayalam | night prayer live today | god is love night prayer today | night prayer for today | all night prayer today live | today night prayer amrita masih | today night prayer ankur narula | all night prayer today | sister amrita night prayer today | anglican compline night prayer today | ankit sajwan night prayer today | ravi abraham night prayer today | all night prayer live today tamil | ankur narula live night prayer today | compline night prayer today bishop barron | night prayer catholic today | compline night prayer today | dunamis night prayer today | sister deepti night prayer today | divine mercy night prayer today | today night prayer pastor deepti | divine office night prayer today | catholic night prayer for today | good night prayer for today | divine office night prayer for today | grace oasis night prayer today | night prayer in hindi today | night prayer jesus in hindi today | night prayer liturgy of the hours today | today night prayer in tamil | today night prayer in telugu | today night prayer in hindi | night prayer in tamil live today | free indeed mid night prayer today | today night prayer jesus | night prayer live today telugu
+QUESTIONS (1): why night prayer is important
+RELATED (21): evening prayer today | evening prayer today breviary | evening prayer today catholic | evening prayer today live | morning and night prayer | night prayer night prayer | whole night prayer | night prayer with god | mystery of night prayers | night prayers catholic church | daily night prayer catholic | night prayer live stream | vespers evening prayer today english | evening prayer for today | evening prayer kreupasanam today | kreupasanam evening prayer today live | evening prayer malayalam today | night prayer monday | vespers evening prayer today sing the hours | vespers evening prayer today sda | night prayers live
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer when you feel in the dark ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer when you feel in the dark       | 40 medium    |  501.6K |   15.2K |   0% |  10%
+praying in the dark                    | 39 low       |    7.8K |     857 |  40% |  50%
+prayer when you are afraid             | 37 low       |   94.1K |    1.7K |   0% |   0%
+pray when you feel like worrying       | 38 low       |  752.9K |    8.7K |   0% |  10%
+prayer when your scared                | 39 low       |  406.4K |      7K |   0% |   0%
+when you feel far from allah           | 36 low       |   33.4K |    3.9K |  10% |  30%
+MATCHING (0): 
+QUESTIONS (1): when you feel far from allah
+RELATED (9): praying in the dark | prayer when you are afraid | pray when you feel like worrying | prayer when your scared | prayer when you are scared | prayer when in fear | pray in the dark | prayer to god when you are scared | prayer when you feel alone
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: darkness and light are both alike to thee ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+darkness and light are both alike to t | 46 medium    |   36.9K |   23.3K |  10% |  40%
+the light and darkness                 | 46 medium    |  751.7K |    4.9K |  90% |  10%
+where there is light there is shadow   | 32 low       |     820 |    3.4K |  70% |  70%
+where there's light there is shadow    | 28 low       |     963 |     930 |   0% |  80%
+when darkness comes to light           | 44 medium    |    1.4M |     39K |  20% |   0%
+MATCHING (0): 
+QUESTIONS (3): where there is light there is shadow | where there's light there is shadow | when darkness comes to light
+RELATED (10): the light and darkness | in light and darkness | the darkness and the light toy | darkness by lord byron | figurative light and darkness | the light in darkness | light of christ light in the darkness | darkness of the light | darkness and the light | light of darkness love in your heart
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

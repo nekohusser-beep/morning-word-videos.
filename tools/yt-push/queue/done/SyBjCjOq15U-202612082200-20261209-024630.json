@@ -1,0 +1,36 @@
+{
+ "job": {
+  "video_id": "SyBjCjOq15U",
+  "tags": [
+   "colossians 3:23",
+   "colossians 3 23",
+   "whatsoever ye do do it heartily",
+   "whatever you do do it heartily",
+   "morning prayer before work",
+   "prayer before work",
+   "prayer before work day",
+   "morning prayer for workplace",
+   "opening prayer before work",
+   "dreading work prayer",
+   "morning prayer for today",
+   "kjv bible verses",
+   "kjv",
+   "bible verse of the day",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "SyBjCjOq15U",
+   "mode": "apply",
+   "time_utc": "2026-12-09T02:46:21",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Dreading Work Today? Morning Prayer Before Work | Colossians 3:23 KJV",
+   "rollback": "reports/yt-push/rollback/SyBjCjOq15U-20261209-024621.json"
+  }
+ ]
+}

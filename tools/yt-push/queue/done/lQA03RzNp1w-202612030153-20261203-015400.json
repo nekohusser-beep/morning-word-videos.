@@ -1,0 +1,22 @@
+{
+ "job": {
+  "video_id": "lQA03RzNp1w",
+  "privacy": "private"
+ },
+ "results": [
+  {
+   "video_id": "lQA03RzNp1w",
+   "mode": "apply",
+   "time_utc": "2026-12-03T01:53:53",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Waiting on God Tonight? Prayer Before Sleep | Psalm 62:1",
+   "rollback": "reports/yt-push/rollback/lQA03RzNp1w-20261203-015353.json"
+  }
+ ]
+}

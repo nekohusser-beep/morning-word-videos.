@@ -1,0 +1,34 @@
+{
+ "job": {
+  "video_id": "pYkVpQKWdw0",
+  "tags": [
+   "jeremiah 29:11",
+   "jeremiah 29 11",
+   "for i know the thoughts that i think",
+   "god's plan for your life",
+   "trust god's plan for your life",
+   "prayer when plans fall apart",
+   "morning prayer for today",
+   "good morning prayer",
+   "morning prayer",
+   "kjv bible verses",
+   "kjv",
+   "bible verse of the day",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "pYkVpQKWdw0",
+   "mode": "apply",
+   "time_utc": "2026-12-15T05:08:06",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Plans Fell Apart? Morning Prayer for Today | Jeremiah 29:11 KJV",
+   "rollback": "reports/yt-push/rollback/pYkVpQKWdw0-20261215-050806.json"
+  }
+ ]
+}

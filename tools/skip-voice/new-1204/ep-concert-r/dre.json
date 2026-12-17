@@ -1,0 +1,16 @@
+[
+ {
+  "kind": "dre",
+  "text": "Forty dollars a ticket. Friends and family price.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 2
+ },
+ {
+  "kind": "dre",
+  "text": "That's the convenience fee. I'm the convenience.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 7
+ }
+]

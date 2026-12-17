@@ -1,0 +1,66 @@
+name: table-read
+# Nov 29 2026: Chatterbox clone, one reference clip per line (cast in ref/voices), sharded.
+# Each shard force-pushes its FLAC takes to an orphan branch <branch>-<shard> (main stays small).
+on:
+  workflow_dispatch:
+    inputs:
+      lines: {description: "json list of {name,spk,text,ref,exag,takes}", required: true}
+      who: {description: "comma list of spk keys to render", required: true}
+      branch: {description: "output branch prefix", required: true}
+      n: {description: "shards in use (1-8)", required: false, default: "6"}
+      seedoff: {description: "added to every seed", required: false, default: "0"}
+      only: {description: "comma list of names (optional)", required: false, default: ""}
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - id: plan
+        env: {LINES: "${{ inputs.lines }}", WHO: "${{ inputs.who }}", N: "${{ inputs.n }}", SHARD: "${{ matrix.shard }}", ONLY: "${{ inputs.only }}"}
+        run: |
+          python3 - <<'PY'
+          import json, os
+          L = json.load(open(os.environ["LINES"])); who = set(os.environ["WHO"].split(","))
+          only = [x for x in os.environ["ONLY"].split(",") if x]
+          L = [x for x in L if x["spk"] in who and (not only or x["name"] in only)]
+          n = int(os.environ["N"]); k = int(os.environ["SHARD"])
+          load = [0] * n; mine = []
+          for i in sorted(range(len(L)), key=lambda i: -len(L[i]["text"]) * L[i].get("takes", 1)):
+              j = min(range(n), key=lambda s: load[s]); load[j] += (len(L[i]["text"]) + 40) * L[i].get("takes", 1)
+              if j == k: mine.append(L[i])
+          json.dump(mine if k < n else [], open("mine.json", "w"))
+          open(os.environ["GITHUB_OUTPUT"], "a").write(f"count={len(mine) if k < n else 0}\n")
+          print(len(mine), "lines")
+          PY
+      - if: steps.plan.outputs.count != '0'
+        uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - if: steps.plan.outputs.count != '0'
+        run: pip install -q chatterbox-tts soundfile
+      - if: steps.plan.outputs.count != '0'
+        env: {SEEDOFF: "${{ inputs.seedoff }}"}
+        run: |
+          python - <<'PY'
+          import json, os, time, torch, soundfile as sf
+          from chatterbox.tts import ChatterboxTTS
+          m = ChatterboxTTS.from_pretrained(device="cpu")
+          os.makedirs("out", exist_ok=True); so = int(os.environ["SEEDOFF"])
+          for x in json.load(open("mine.json")):
+              for t in range(x.get("takes", 1)):
+                  t0 = time.time(); torch.manual_seed(1234 + 97 * t + so)
+                  w = m.generate(x["text"], audio_prompt_path=x["ref"], exaggeration=x.get("exag", 0.45), cfg_weight=x.get("cfg", 0.5), temperature=x.get("temp", 0.6))
+                  a = w.squeeze(0).numpy(); sf.write(f"out/{x['name']}_t{t + so}.flac", a, m.sr, format="FLAC")
+                  print("done", x["name"], t, f"{len(a) / m.sr:.1f}s audio in {time.time() - t0:.0f}s", flush=True)
+          PY
+      - if: steps.plan.outputs.count != '0'
+        env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          cd out && git init -q && git checkout -q -b o && git add . && git -c user.name=voice-bot -c user.email=noreply@github.com commit -qm "table read ${{ github.run_id }} shard ${{ matrix.shard }}"
+          for i in 1 2 3 4; do git push -q -f "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" "o:refs/heads/${{ inputs.branch }}-${{ matrix.shard }}" && break; sleep 5; done

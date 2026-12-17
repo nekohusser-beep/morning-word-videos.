@@ -1,0 +1,7 @@
+frames 454 at 30 fps = 15.133 s; darkest frame mean 69.4 (no black frame); cuts at frames [96, 196, 346]
+caption on, shot 1 (frames 0-95): [(0, 91)]
+caption on, shot 2 (frames 96-195): [(99, 190)]
+caption on, shot 3 (frames 196-345): [(200, 339)]
+QR decodes (zxing, every frame): [(96, 195), (346, 453)]; second reader (OpenCV) on end card frame 400: True
+AUDIO FIX at 7.0-7.16 s (the T of 'Tees'): peak 0.659 -> 0.534; largest sample-to-sample jump 0.477 -> 0.105. Whole file sample peak -3.2 dBFS (was -2.8).
+End card: lowest two lines span x=203-876 of 1080 and end near y=1460 of 1920.

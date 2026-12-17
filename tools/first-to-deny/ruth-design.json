@@ -1,0 +1,27 @@
+[
+ {
+  "id": "ruth1",
+  "instruct": "An elderly Black Southern woman in her early seventies, a church mother from South Carolina. Warm, rich, low alto with a gentle Southern drawl, slow and unhurried, kind and welcoming, a little age and a smile in her voice. Clear, natural words, like greeting a visitor at the church door.",
+  "text": "We are glad you are here. Come on in out of that heat, and sit down a while. Pastor Davis will be right with you."
+ },
+ {
+  "id": "ruth2",
+  "instruct": "An older African American woman in her late sixties from the Deep South, a longtime church secretary. Soft, motherly, mellow contralto with a honeyed Southern accent, easy slow rhythm, tender and sincere, never rushed.",
+  "text": "We are glad you are here. Come on in out of that heat, and sit down a while. Pastor Davis will be right with you."
+ },
+ {
+  "id": "ruth3",
+  "instruct": "A seventy-year-old Black grandmother from rural Georgia. Warm, slightly husky, weathered voice with a soft Southern lilt, gentle, loving and calm, speaking slowly as she welcomes a stranger into church.",
+  "text": "We are glad you are here. Come on in out of that heat, and sit down a while. Pastor Davis will be right with you."
+ },
+ {
+  "id": "ruth4",
+  "instruct": "An old Southern Black woman, about sixty-eight, deep warm chest voice, gospel-choir alto, slow sweet Carolina drawl, comforting and steady, like somebody's auntie at Sunday service. Natural and unforced.",
+  "text": "We are glad you are here. Come on in out of that heat, and sit down a while. Pastor Davis will be right with you."
+ },
+ {
+  "id": "ruth5",
+  "instruct": "An elderly African American woman from Charleston, South Carolina, in her seventies. Gentle, low, velvety voice with an old-fashioned Southern cadence, warm and gracious, a little slow, full of kindness.",
+  "text": "We are glad you are here. Come on in out of that heat, and sit down a while. Pastor Davis will be right with you."
+ }
+]

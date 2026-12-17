@@ -1,0 +1,38 @@
+name: voice-model-bundle
+# Packages PUBLIC text-to-speech and transcription model weights into the draft release `voice-models`,
+# so a private voice can be cloned in a private workspace where huggingface.co is not reachable.
+# No voices, no recordings, nothing personal goes through here.
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: tools/rel.sh, sparse-checkout-cone-mode: false}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: bash tools/rel.sh ensure voice-models
+  bundle:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {name: voxcpm2, repo: openbmb/VoxCPM2}
+          - {name: qwen3base, repo: Qwen/Qwen3-TTS-12Hz-1.7B-Base}
+          - {name: whisper, repo: Systran/faster-whisper-small.en}
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: tools/rel.sh, sparse-checkout-cone-mode: false}
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          pip install -q huggingface_hub
+          python -c "from huggingface_hub import snapshot_download as s; s('${{ matrix.repo }}', local_dir='m/${{ matrix.name }}')"
+          rm -rf m/${{ matrix.name }}/.cache; du -ah m | sort -h | tail -20
+          tar -C m -cf - ${{ matrix.name }} | split -b 1500m -d - ${{ matrix.name }}.tar.part
+          ls -la *.part*
+          bash tools/rel.sh up voice-models ${{ matrix.name }}.tar.part*

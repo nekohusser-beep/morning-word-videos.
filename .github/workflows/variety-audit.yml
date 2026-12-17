@@ -1,0 +1,56 @@
+name: variety-audit
+# Neko Dec 2 2026: "Let's not do the same mistakes over and over again." Twice a day: re-read the channel
+# (yt-push recent), then check the whole Blessed Prayers feed for DOUBLES (same verse/title within 36 h),
+# VERSE-30D repeats and SAME-LOOK runs. Doubles that have not gone out yet are removed on the spot
+# (Buffer YouTube copy deleted, or the upload job held). Report: reports/variety-audit/<date>.md.
+# Phone alert (ntfy) only if a double could not be removed.
+on:
+  schedule:
+    - cron: "41 9 * * *"    # 4:41 AM ET, before the 5 AM card
+    - cron: "41 22 * * *"   # 5:41 PM ET, before the 7:30 PM card
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: yt-push
+  cancel-in-progress: false
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YTP_PROFILE: bp
+      BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            tools
+            reports/yt-push
+            reports/variety-audit
+            queue/ready
+      - run: pip install -q cryptography
+      - name: Re-read the channel
+        run: python3 -u tools/yt-push/yt_push.py recent || echo "recent list failed; auditing the last saved list"
+      - name: Audit and fix
+        id: audit
+        shell: bash
+        run: |
+          set +e
+          python3 tools/yt-push/variety_audit.py --fix --report "reports/variety-audit/$(TZ=America/New_York date +%F-%H%M).md"
+          echo "rc=$?" >> "$GITHUB_OUTPUT"
+      - name: Commit report
+        if: always()
+        run: |
+          git config user.name "variety-audit-bot" && git config user.email "noreply@github.com"
+          git add -A reports/variety-audit reports/yt-push tools/yt-push/uploads tools/yt-push/hold 2>/dev/null
+          git diff --cached --quiet && exit 0
+          git commit -q -m "variety audit $(date -u +%F)"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && break; sleep 5; done
+      - name: Phone alert if a double is still headed out
+        if: steps.audit.outputs.rc != '0'
+        env: {NTFY_TOPIC: "${{ secrets.NTFY_TOPIC }}"}
+        run: |
+          [ -n "$NTFY_TOPIC" ] && curl -s -H "Priority: high" -H "Tags: warning" -d "$(cat variety_alert.txt)" "https://ntfy.sh/$NTFY_TOPIC" || echo "no NTFY_TOPIC"

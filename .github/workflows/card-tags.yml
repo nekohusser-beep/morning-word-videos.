@@ -1,0 +1,34 @@
+name: card-tags
+# IQ Vid runs on every card BEFORE it can go out (Neko Dec 14 2026). Fires when cards land in queue/ready/, and by hand.
+# feeder.yml runs the same script right before it feeds, so a card that missed this still gets read.
+on:
+  push:
+    branches: [main]
+    paths: ["queue/ready/*.json"]
+  workflow_dispatch:
+    inputs:
+      files: {description: "card files, space separated (blank = every unread card in queue/ready)", required: false, default: ""}
+permissions:
+  contents: write
+concurrency: {group: feeder, cancel-in-progress: false}
+jobs:
+  tags:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main   # newest main: a run waits behind the feeder, its trigger commit is already old
+          sparse-checkout: |
+            tools/iqvid
+            tools/yt-push
+            queue
+      - env: {FILES: "${{ inputs.files }}"}
+        run: python3 -u tools/iqvid/card_tags.py $FILES
+      - run: |
+          git config user.name "iqvid-bot" && git config user.email "noreply@github.com"
+          git add -A queue tools/yt-push/queue tools/yt-push/uploads
+          git diff --cached --quiet && exit 0
+          git commit -q -m "IQ Vid card tags ${{ github.run_id }}"
+          for i in 1 2 3 4 5; do git pull -q --rebase && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep 6; done
+          echo 'tags were NOT saved'; exit 1

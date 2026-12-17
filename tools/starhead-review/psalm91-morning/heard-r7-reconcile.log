@@ -1,0 +1,3 @@
+1x \bverses 5 8\b -> verses 5 through 8: ASR writes the spoken range "5 through 8" as "5-8" (both Parakeet and Whisper)
+1x \bhonor him\b -> honour him: KJV spelling of the same spoken word
+1x \bshow him my salvation\b -> shew him my salvation: KJV spelling: "shew" is pronounced "show"

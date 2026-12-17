@@ -1,0 +1,47 @@
+name: feeder
+# Feeder robot (Nov 12 2026): every day at about 3 AM ET, tops each Buffer channel back up from queue/ready/.
+# Free GitHub runner, no laptop, no Claude. Needs BUFFER_API_KEY (already set). Optional NTFY_TOPIC for phone alerts.
+on:
+  schedule:
+    - cron: "7 8 * * *"
+  workflow_dispatch:
+    inputs:
+      dry_run: {description: "true = only show what it would post", required: false, default: "false"}
+permissions:
+  contents: write
+concurrency: {group: feeder, cancel-in-progress: false}
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: IQ Vid on any card that has no record yet (before anything is fed)
+        if: inputs.dry_run != 'true'
+        run: timeout 600 python3 -u tools/iqvid/card_tags.py || true
+      - env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          CAP: ${{ vars.BUFFER_CAP || '10' }}
+        run: |
+          if [ "${{ inputs.dry_run }}" = "true" ]; then python3 tools/feeder.py --dry-run; else python3 tools/feeder.py; fi
+      - name: Variety audit (delete Buffer YouTube copies of yt-push cards)
+        if: inputs.dry_run != 'true'
+        env:
+          BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          python3 tools/yt-push/variety_audit.py --fix --report "reports/variety-audit/$(date -u +%F)-feeder.md" || \
+            { [ -n "$NTFY_TOPIC" ] && curl -s -H "Priority: high" -H "Tags: warning" -d "$(cat variety_alert.txt)" "https://ntfy.sh/$NTFY_TOPIC"; true; }
+      - if: hashFiles('low_stock.txt') != ''
+        env: {NTFY_TOPIC: "${{ secrets.NTFY_TOPIC }}"}
+        run: |
+          [ -n "$NTFY_TOPIC" ] && curl -s -H "Priority: high" -H "Tags: warning" -d "$(cat low_stock.txt)" "https://ntfy.sh/$NTFY_TOPIC" || echo "no NTFY_TOPIC set"
+      - if: inputs.dry_run != 'true'
+        run: |
+          git config user.name "feeder-bot" && git config user.email "noreply@github.com"
+          git add -A queue reports/variety-audit tools/yt-push/hold tools/yt-push/uploads
+          git diff --cached --quiet && exit 0
+          git commit -m "feeder: queue update $(date -u +%F)"
+          for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 7; done

@@ -1,0 +1,99 @@
+name: short-kit
+# Free Short kit on a runner ($0). art: stills (HF ZeroGPU FLUX.1-schnell, Pollinations fallback) + depth maps -> branch <branch>-art.
+# depth: Depth-Anything-V2 depth PNG for every <dir>/stills/*.jpg (stills made elsewhere, e.g. Gemini) -> branch <branch>-depth.
+# tx: Whisper word times for every <dir>/w16/*.wav -> branch <branch>-tx (transcript.json). Delete both branches after pulling (delete-branch.yml).
+on:
+  workflow_dispatch:
+    inputs:
+      dir: {description: "job folder with prompts.json and w16/*.wav", required: true}
+      branch: {description: "temp branch prefix", required: true}
+      what: {description: "art, tx, depth or both (art+tx)", required: false, default: "both"}
+permissions:
+  contents: write
+jobs:
+  art:
+    if: ${{ inputs.what == 'art' || inputs.what == 'both' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            tools/free-gen
+            ${{ inputs.dir }}
+      - run: |
+          pip install -q gradio_client pillow numpy
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q transformers
+      - env: {HF_TOKEN: "${{ secrets.HF_TOKEN }}"}
+        run: |
+          B="${{ inputs.branch }}-art"
+          python3 tools/free-gen/art_depth.py "${{ inputs.dir }}/prompts.json" /tmp/art & PID=$!
+          sleep 5
+          git config user.name github-actions; git config user.email actions@github.com
+          git checkout -q --orphan "$B"; git rm -rfq --cached . >/dev/null 2>&1 || true
+          snap() { mkdir -p art; cp -r /tmp/art/. art/ 2>/dev/null || true; git add --sparse art; git commit -qm "short-kit art" || true; git push -q -f origin "$B" || true; }
+          while kill -0 $PID 2>/dev/null; do sleep 75; snap; done
+          snap
+  tx:
+    if: ${{ inputs.what == 'tx' || inputs.what == 'both' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            ${{ inputs.dir }}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install -q faster-whisper
+      - run: |
+          python - <<'PY'
+          import json, glob, os
+          from faster_whisper import WhisperModel
+          m = WhisperModel("medium.en", device="cpu", compute_type="int8")
+          out = {}
+          for p in sorted(glob.glob("${{ inputs.dir }}/w16/*.wav")):
+              segs, _ = m.transcribe(p, word_timestamps=True, vad_filter=False)
+              words = [{"text": w.word.strip(), "start": round(w.start, 3), "end": round(w.end, 3)} for s in segs for w in s.words]
+              out[os.path.basename(p)[:-4]] = {"words": words, "text": " ".join(w["text"] for w in words)}
+              print(os.path.basename(p), out[os.path.basename(p)[:-4]]["text"], flush=True)
+          os.makedirs("/tmp/tx", exist_ok=True); json.dump(out, open("/tmp/tx/transcript.json", "w"), indent=1)
+          PY
+      - run: |
+          git checkout -q --orphan "${{ inputs.branch }}-tx"; git rm -rfq . >/dev/null 2>&1 || true
+          cp /tmp/tx/transcript.json .
+          git config user.name github-actions; git config user.email actions@github.com
+          git add transcript.json; git commit -qm "short-kit tx"; git push -f origin "${{ inputs.branch }}-tx"
+  depth:
+    if: ${{ inputs.what == 'depth' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          sparse-checkout: |
+            ${{ inputs.dir }}
+      - run: |
+          pip install -q pillow numpy
+          pip install -q torch --index-url https://download.pytorch.org/whl/cpu
+          pip install -q transformers
+      - run: |
+          python - <<'PY'
+          import glob, os
+          from PIL import Image
+          from transformers import pipeline
+          pipe = pipeline("depth-estimation", model="depth-anything/Depth-Anything-V2-Small-hf")
+          os.makedirs("/tmp/depth", exist_ok=True)
+          for f in sorted(glob.glob("${{ inputs.dir }}/stills/*.jpg")):
+              im = Image.open(f).convert("RGB"); d = pipe(im)["depth"].resize((im.width // 2, im.height // 2))
+              d.save("/tmp/depth/" + os.path.basename(f)[:-4] + "_d.png"); print("depth", f, flush=True)
+          PY
+      - run: |
+          git checkout -q --orphan "${{ inputs.branch }}-depth"; git rm -rfq --cached . >/dev/null 2>&1 || true
+          mkdir -p depth; cp /tmp/depth/*.png depth/
+          git config user.name github-actions; git config user.email actions@github.com
+          git add --sparse depth; git commit -qm "short-kit depth"; git push -f origin "${{ inputs.branch }}-depth"

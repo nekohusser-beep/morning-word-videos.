@@ -1,0 +1,206 @@
+{
+ "geo": "US",
+ "made_utc": "2026-12-17T17:00:21",
+ "items": [
+  {
+   "query": "estados unidos",
+   "traffic": "2000+",
+   "pubDate": "Thu, 17 Dec 2026 08:10:00 -0800",
+   "news": [
+    {
+     "title": "La econom\u00eda de Cuba ya empez\u00f3 a ser dominada por EE. UU.",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Afirman que Estados Unidos ha comenzado a tomar el control sobre partes vitales de la econom\u00eda de Cuba",
+     "source": "Clarin.com"
+    },
+    {
+     "title": "USA Today informa que el Gobierno de Trump presion\u00f3 a Cuba para que renunciara al control de sus industrias estatales",
+     "source": "Democracy Now!"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "senator kim",
+   "traffic": "1000+",
+   "pubDate": "Thu, 17 Dec 2026 08:10:00 -0800",
+   "news": [
+    {
+     "title": "Trahan unveils new draft of AI safety bill - Live Updates",
+     "source": "Politico"
+    },
+    {
+     "title": "Sen. Mark Kelly introduces sweeping AI safeguards as he sees potential for \u2018serious harm\u2019",
+     "source": "NBC News"
+    },
+    {
+     "title": "Exclusive / Bipartisan proposal could block AI models",
+     "source": "Semafor"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "truth social",
+   "traffic": "200+",
+   "pubDate": "Thu, 17 Dec 2026 08:10:00 -0800",
+   "news": [
+    {
+     "title": "Trump Media Explores Truth Social Spinoff After Closing Nuclear Fusion Merger",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market",
+     "source": "WSJ"
+    },
+    {
+     "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+     "source": "CNBC"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "senator britt",
+   "traffic": "1000+",
+   "pubDate": "Thu, 17 Dec 2026 08:00:00 -0800",
+   "news": [
+    {
+     "title": "Richard Shelby on Katie Britt presidential speculation: \u2018She\u2019s got a lot to offer\u2019",
+     "source": "AL.com"
+    },
+    {
+     "title": "Top Financial Regulators Testify on Oversight of U.S. Financial System",
+     "source": "C-SPAN"
+    },
+    {
+     "title": "Senate Banking Committee hears from top financial regulators",
+     "source": "The Hill"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "supreme",
+   "traffic": "5000+",
+   "pubDate": "Thu, 17 Dec 2026 07:50:00 -0800",
+   "news": [
+    {
+     "title": "Justices to Hear Appeal of Verdict Against Trump for Defaming E. Jean Carroll",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+     "source": "NPR"
+    },
+    {
+     "title": "Court agrees to decide whether federal government may take President Trump\u2019s place in E. Jean Carroll suit",
+     "source": "SCOTUSblog"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "clay higgins",
+   "traffic": "2000+",
+   "pubDate": "Thu, 17 Dec 2026 07:40:00 -0800",
+   "news": [
+    {
+     "title": "Trump says he\u2019d \u2018rather not focus on\u2019 Epstein files as he reviews bill seeking their release",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Trump says will look at Epstein bill, warns of 'very tricky territory'",
+     "source": "Reuters"
+    },
+    {
+     "title": "Nancy Mace reveals what killed her political career, says she would to do it again",
+     "source": "Fox News"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "al-hilal vs abha",
+   "traffic": "2000+",
+   "pubDate": "Thu, 17 Dec 2026 07:40:00 -0800",
+   "news": [
+    {
+     "title": "Al Hilal vs Abha: Saudi Pro League stats & head-to-head",
+     "source": "BBC"
+    },
+    {
+     "title": "Second meeting: Inzaghi takes on Ben Zekri ahead of Al-Hilal v Abha clash",
+     "source": "Goal.com"
+    },
+    {
+     "title": "Al Hilal vs Abha: Earlier Kick-Off as Hilal Chase Al Nassr\u2019s 40 Points",
+     "source": "https://houseofsaud.com/"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "lil uzi vans",
+   "traffic": "1000+",
+   "pubDate": "Thu, 17 Dec 2026 07:40:00 -0800",
+   "news": [
+    {
+     "title": "Lil Uzi Vert\u2019s Debut Vans Capsule Brings His Love of Pink to Two Classic Sneakers",
+     "source": "WWD"
+    },
+    {
+     "title": "Lil Uzi Vert Links Up With Vans for a Pink Sneaker Collab",
+     "source": "PAUSE Online"
+    },
+    {
+     "title": "Lil Uzi Vert Reworks Two Vans Classics in Cosmos Pink",
+     "source": "stupidDOPE"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "megaman dual override deluxe edition",
+   "traffic": "500+",
+   "pubDate": "Thu, 17 Dec 2026 07:40:00 -0800",
+   "news": [
+    {
+     "title": "Mega Man: Dual Override launches April 23 on PS5 & PS4",
+     "source": "PlayStation.Blog"
+    },
+    {
+     "title": "Mega Man: Dual Override Gets An April Launch Date, Two More Robot Masters Revealed",
+     "source": "Game Informer"
+    },
+    {
+     "title": "Mega Man: Dual Override Sees The Return Of Eight Robot Masters",
+     "source": "Nintendo Life"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "tammy bruce",
+   "traffic": "10000+",
+   "pubDate": "Thu, 17 Dec 2026 07:30:00 -0800",
+   "news": [
+    {
+     "title": "Trump dismisses Tammy Bruce as deputy US ambassador at the UN after turmoil, official says",
+     "source": "AP News"
+    },
+    {
+     "title": "Trump fires his deputy UN ambassador, who vows to soon \u2018tell my story\u2019",
+     "source": "The Times of Israel"
+    },
+    {
+     "title": "Top Trump official announces exit after months of clashes with Mike Waltz, vows to tell her story",
+     "source": "Fox News"
+    }
+   ],
+   "hook": false
+  }
+ ]
+}

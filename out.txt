@@ -1,0 +1,24 @@
+osm: https://overpass-api.de/api/interpreter unreachable (All connection attempts failed)
+osm: https://overpass-api.de/api/interpreter unreachable (All connection attempts failed)
+osm: https://overpass-api.de/api/interpreter unreachable (All connection attempts failed)
+osm: https://overpass-api.de/api/interpreter unreachable (All connection attempts failed)
+osm: https://overpass-api.de/api/interpreter unreachable (All connection attempts failed)
+osm: https://overpass-api.de/api/interpreter unreachable (All connection attempts failed)
+['BACKOFF', 'ENDPOINTS', 'HTTP_TIMEOUT', 'MIN_INTERVAL', 'RETRY_STATUSES', 'SERVER_TIMEOUT', 'TAG_MAP', '_tags', 'blurb', 'caveat', 'complete', 'configured', 'cost_note', 'env_keys', 'estimate', 'fetch', 'free_tier', 'key', 'kind', 'label', 'last_cost', 'last_error', 'missing_keys', 'needs_coordinates', 'rank_codes', 'remaining_budget', 'signup_url', 'stop_reason']
+(self, /, *args, **kwargs)
+['fetch']
+fetch (self, client, env, query)
+Kinston, NC restaurant ERR HTTPStatusError Client error '406 Not Acceptable' for url 'https://overpass-api.de/api/interpreter'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/406
+Kinston, NC auto repair ERR RuntimeError OpenStreetMap has no category for 'auto repair'. It can only search mapped trades (abasto, al mayor, attorney, cafe, clinica, clínica, coffee, contable, contad, contractor, dentist, distribuidora, ele
+Kinston, NC hair salon ERR RuntimeError OpenStreetMap has no category for 'hair salon'. It can only search mapped trades (abasto, al mayor, attorney, cafe, clinica, clínica, coffee, contable, contad, contractor, dentist, distribuidora, elec
+Kinston, NC plumber ERR HTTPStatusError Client error '406 Not Acceptable' for url 'https://overpass-api.de/api/interpreter'
+For more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/406
+Kinston, NC landscaping ERR RuntimeError Overpass answered with something other than JSON (often a mirror's error page). Re-run later or use a paid provider.
+Kinston, NC dentist ERR RuntimeError Overpass answered with something other than JSON (often a mirror's error page). Re-run later or use a paid provider.
+Summerville, SC restaurant ERR RuntimeError Overpass answered with something other than JSON (often a mirror's error page). Re-run later or use a paid provider.
+Summerville, SC auto repair ERR RuntimeError OpenStreetMap has no category for 'auto repair'. It can only search mapped trades (abasto, al mayor, attorney, cafe, clinica, clínica, coffee, contable, contad, contractor, dentist, distribuidora, ele
+Summerville, SC hair salon ERR RuntimeError OpenStreetMap has no category for 'hair salon'. It can only search mapped trades (abasto, al mayor, attorney, cafe, clinica, clínica, coffee, contable, contad, contractor, dentist, distribuidora, elec
+Summerville, SC plumber ERR RuntimeError Overpass answered with something other than JSON (often a mirror's error page). Re-run later or use a paid provider.
+Summerville, SC landscaping ERR RuntimeError Overpass answered with something other than JSON (often a mirror's error page). Re-run later or use a paid provider.
+Summerville, SC dentist ERR RuntimeError Overpass answered with something other than JSON (often a mirror's error page). Re-run later or use a paid provider.

@@ -1,0 +1,16 @@
+name: free-audio
+on:
+  push:
+    branches: ['kve-*']
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q edge-tts && python tools/free-audio/voice.py 2>&1 | tee run.log
+      - run: |
+          git config user.name github-actions; git config user.email actions@github.com
+          git add out run.log && git commit -qm "voice lines [skip ci]" && git push origin HEAD:${GITHUB_REF_NAME}

@@ -1,0 +1,21 @@
+name: freevid
+on: {push: {branches: ['freevid-*']}}
+permissions: {contents: write}
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q gradio_client huggingface_hub
+      - run: |
+          python - <<'P' | tee spaces.txt
+          from huggingface_hub import HfApi
+          for q in ("ltx-2","ltx 2.3","ltx-2.5","wan 2.2","text to video","image to video"):
+              for s in HfApi().list_spaces(search=q, sort="likes", limit=12, expand=["runtime","likes"]):
+                  r=s.runtime; print(q,"|",s.id,"|",getattr(r,"stage",None),"|",getattr(r,"hardware",None),"|",s.likes)
+          P
+      - run: python t/probe.py t/c.json out --per-sec 700 --prompt "Cinematic wide shot at sunrise. Priests in white robes blow long ram's horn trumpets and walk in front of a golden ark carried on poles, followed by a line of Israelite men, marching past the giant stone walls of ancient Jericho. Dust in warm light, robes moving in the wind, slow camera push forward, deep horn sound." 2>&1 | tee log.txt || true
+      - run: |
+          git config user.name bot; git config user.email actions@github.com
+          git add -f out log.txt spaces.txt; git commit -qm "out [skip ci]"; git push origin HEAD:${GITHUB_REF_NAME}

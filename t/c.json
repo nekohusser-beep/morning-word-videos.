@@ -1,0 +1,3 @@
+[{"name":"ltx23","type":"space","space":"Lightricks/LTX-2-3"},
+ {"name":"ltx2_turbo","type":"space","space":"alexnasa/ltx-2-TURBO"},
+ {"name":"ltx_distilled","type":"space","space":"Lightricks/ltx-video-distilled","api_name":"/text_to_video","args":["Cinematic wide shot at sunrise: priests in white robes blowing long ram's horn trumpets walk in front of a golden ark carried on poles, followed by a line of Israelite men, marching past the giant stone walls of ancient Jericho, dust in warm light, slow camera push forward","worst quality, blurry, jittery, distorted",null,null,1216,704,"text-to-video",5.0,9,42,true,3.0,true]}]

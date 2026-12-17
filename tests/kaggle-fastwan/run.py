@@ -49,16 +49,26 @@ with torch.no_grad():
         LAT[n]=((1-m)*c+m*x).cpu(); TM[n]={"denoise_s":round(time.time()-t1,1)}
 tr.to("cpu") if os.environ.get("KEEP") else None
 pipe.transformer=None; del tr; gc.collect(); torch.cuda.empty_cache()
-mean=torch.tensor(vae.config.latents_mean).view(1,-1,1,1,1).to(dv); std=torch.tensor(vae.config.latents_std).view(1,-1,1,1,1).to(dv)
-sheet=Image.new("RGB",(5*240,len(sc)*int(240*H/W)))
+torch.save({k:v.half() for k,v in LAT.items()},f"/tmp/lat_{W}x{H}.pt")
+# tiny decoder (TAEHV taew2_2, MIT) = seconds; the full decoder took 270 s a clip on a T4. FULL=1 also decodes the first clip with the full one (fp16) to compare
+subprocess.run("test -d /tmp/taehv || git clone -q --depth 1 https://github.com/madebyollin/taehv /tmp/taehv",shell=True); sys.path.insert(0,"/tmp/taehv")
+from taehv import TAEHV
+tae=TAEHV("/tmp/taehv/taew2_2.pth").to(d,torch.float16).eval()
+import numpy as np
+sh=int(240*H/W); rows=[]
+def save(n,fr,tag):
+    export_to_video([f/255. for f in fr],f"{OUT}/fw_{n}_{W}x{H}{tag}.mp4",fps=24,quality=9)
+    r=Image.new("RGB",(1200,sh))
+    for q in range(5): r.paste(Image.fromarray(fr[q*(len(fr)-1)//4]).resize((240,sh)),(q*240,0))
+    rows.append(r)
 with torch.no_grad():
-    for r,(n,_,_) in enumerate(sc):
-        t1=time.time()
-        try: v=vae.decode(LAT[n].to(dv)*std+mean,return_dict=False)[0]
-        except torch.cuda.OutOfMemoryError:
-            torch.cuda.empty_cache(); log("tiled decode"); vae.enable_tiling(); v=vae.decode(LAT[n].to(dv)*std+mean,return_dict=False)[0]
-        fr=pipe.video_processor.postprocess_video(v.cpu(),output_type="pil")[0]; del v; torch.cuda.empty_cache()
-        export_to_video(fr,f"{OUT}/fw_{n}_{W}x{H}.mp4",fps=24,quality=9); TM[n]["decode_s"]=round(time.time()-t1,1)
-        for q in range(5): sheet.paste(fr[min(len(fr)-1,q*(len(fr)-1)//4)].resize((240,int(240*H/W))),(q*240,r*int(240*H/W)))
-        log(n,TM[n])
+    for n,_,_ in sc:
+        t1=time.time(); v=tae.decode_video(LAT[n].to(d,torch.float16).transpose(1,2),parallel=False,show_progress_bar=False)[0]
+        save(n,(v.clamp(0,1).float().cpu().permute(0,2,3,1).numpy()*255).round().astype(np.uint8),""); TM[n]["decode_s"]=round(time.time()-t1,1); log(n,TM[n],len(v))
+    if os.environ.get("FULL"):
+        n=sc[-1][0]; t1=time.time(); vae=vae.half(); mean=torch.tensor(vae.config.latents_mean).view(1,-1,1,1,1).to(dv); std=torch.tensor(vae.config.latents_std).view(1,-1,1,1,1).to(dv)
+        v=vae.decode((LAT[n].to(dv)*std+mean).half(),return_dict=False)[0][0]
+        save(n,((v.float().clamp(-1,1)+1)*127.5).round().byte().permute(1,2,3,0).cpu().numpy(),"_full"); log("full decoder fp16",n,round(time.time()-t1,1))
+sheet=Image.new("RGB",(1200,sh*len(rows)))
+for k,r in enumerate(rows): sheet.paste(r,(0,k*sh))
 sheet.save(f"{OUT}/sheet_{W}x{H}.jpg",quality=88); json.dump(TM,open(f"{OUT}/times_{W}x{H}.json","w")); log("DONE",TM)

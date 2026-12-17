@@ -1,6 +1,66 @@
 {
- "made_utc": "2026-12-17T10:19:47.435276Z",
+ "made_utc": "2026-12-17T16:03:14.082681Z",
  "videos": [
+  {
+   "id": "xlSudTHk5cM",
+   "title": "When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer",
+   "published_utc": "2026-12-17T11:58:50Z",
+   "publish_at_utc": "2026-12-21T11:00:00Z",
+   "privacy": "private",
+   "kind": "long",
+   "seconds": 590,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 14
+  },
+  {
+   "id": "Q9kp-FIkcJM",
+   "title": "Lost Your Job? Morning Prayer for an Open Door | Revelation 3:8 KJV",
+   "published_utc": "2026-12-17T11:30:01Z",
+   "publish_at_utc": null,
+   "privacy": "public",
+   "kind": "short",
+   "seconds": 50,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 13
+  },
+  {
+   "id": "TMJk-O6V_Vo",
+   "title": "Busy Day Ahead? Morning Prayer Today | Colossians 3:17 KJV",
+   "published_utc": "2026-12-17T10:21:11Z",
+   "publish_at_utc": "2026-12-20T10:00:00Z",
+   "privacy": "private",
+   "kind": "short",
+   "seconds": 31,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 13
+  },
+  {
+   "id": "HfcOaNmNEyI",
+   "title": "Carrying Too Much Today? Midday Prayer | 1 Peter 5:7 KJV",
+   "published_utc": "2026-12-17T10:21:07Z",
+   "publish_at_utc": "2026-12-19T17:00:00Z",
+   "privacy": "private",
+   "kind": "short",
+   "seconds": 26,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 16
+  },
+  {
+   "id": "xgVRN-35UBs",
+   "title": "Tired Already? Midday Prayer for Today | Hebrews 13:5 KJV",
+   "published_utc": "2026-12-17T10:21:03Z",
+   "publish_at_utc": "2026-12-18T17:00:00Z",
+   "privacy": "private",
+   "kind": "short",
+   "seconds": 25,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 14
+  },
   {
    "id": "nZMdxy1xNQ8",
    "title": "She Asked Him to Leave So She Could Talk to AI | Matthew 6:6",
@@ -194,18 +254,6 @@
    "tag_count": 12
   },
   {
-   "id": "Q9kp-FIkcJM",
-   "title": "Lost Your Job? Morning Prayer for an Open Door | Revelation 3:8 KJV",
-   "published_utc": "2026-12-15T02:16:00Z",
-   "publish_at_utc": "2026-12-17T11:30:00Z",
-   "privacy": "private",
-   "kind": "short",
-   "seconds": 50,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 13
-  },
-  {
    "id": "g3I7m__adTw",
    "title": "Night Prayer Today | Psalm 139:11-12 KJV",
    "published_utc": "2026-12-15T00:30:30Z",
@@ -213,30 +261,6 @@
    "privacy": "public",
    "kind": "short",
    "seconds": 46,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 14
-  },
-  {
-   "id": "4RXqbhTwEX8",
-   "title": "Step Out With Your Faith on Display | Christian T-Shirts, Faith Apparel and Christian Clothing",
-   "published_utc": "2026-12-14T15:09:47Z",
-   "publish_at_utc": null,
-   "privacy": "private",
-   "kind": "short",
-   "seconds": 41,
-   "categoryId": "22",
-   "language": "en-US",
-   "tag_count": 10
-  },
-  {
-   "id": "gA72Pay8Ye0",
-   "title": "Can't Sleep at 2 AM? Pray This Before Bed",
-   "published_utc": "2026-12-14T12:32:06Z",
-   "publish_at_utc": null,
-   "privacy": "public",
-   "kind": "short",
-   "seconds": 81,
    "categoryId": "22",
    "language": "en",
    "tag_count": 14

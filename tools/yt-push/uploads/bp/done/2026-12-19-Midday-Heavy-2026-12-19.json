@@ -25,5 +25,10 @@
  "publish_at_utc": "2026-12-19T17:00:00Z",
  "made_for_kids": false,
  "synthetic": true,
- "iqvid_source": "card_tags run 50026262806"
+ "iqvid_source": "card_tags run 50026262806",
+ "result": {
+  "time_utc": "2026-12-17T10:21:07",
+  "video_id": "HfcOaNmNEyI",
+  "result": "uploaded; goes public 2026-12-19T17:00:00Z"
+ }
 }

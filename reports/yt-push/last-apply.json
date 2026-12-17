@@ -1,34 +1,17 @@
 {
- "GORipL94L0E-202612152356.json": [
+ "O_xzO6CgiRY-202612162200.json": [
   {
-   "video_id": "GORipL94L0E",
+   "video_id": "O_xzO6CgiRY",
    "mode": "apply",
-   "time_utc": "2026-12-16T04:56:22",
+   "time_utc": "2026-12-17T02:53:20",
    "changed": [
-    "privacy -> private, schedule cleared"
+    "categoryId",
+    "tags"
    ],
-   "skipped": [
-    "metadata already matches"
-   ],
+   "skipped": [],
    "errors": [],
-   "live_title": "Christian Hoodies for Men and Women | Faith Apparel and Christian Clothing",
-   "rollback": "reports/yt-push/rollback/GORipL94L0E-20261216-045622.json"
-  }
- ],
- "QmoTggMyIqU-202612152356.json": [
-  {
-   "video_id": "QmoTggMyIqU",
-   "mode": "apply",
-   "time_utc": "2026-12-16T04:56:24",
-   "changed": [
-    "privacy -> private, schedule cleared"
-   ],
-   "skipped": [
-    "metadata already matches"
-   ],
-   "errors": [],
-   "live_title": "That's My Hoodie | Christian Hoodies, Faith Apparel and Christian Clothing",
-   "rollback": "reports/yt-push/rollback/QmoTggMyIqU-20261216-045624.json"
+   "live_title": "The Mark Of The Beast Nobody Tells Kids About",
+   "rollback": "reports/yt-push/rollback/O_xzO6CgiRY-20261217-025320.json"
   }
  ]
 }

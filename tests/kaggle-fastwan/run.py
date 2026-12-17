@@ -56,7 +56,14 @@ from taehv import TAEHV
 tae=TAEHV("/tmp/taehv/taew2_2.pth").to(d,torch.float16).eval()
 import numpy as np
 sh=int(240*H/W); rows=[]
+import cv2
+def grade(fr):  # 3-step model drifts to heavy contrast after frame 1: pull every frame back to the still's own color (LAB mean/spread)
+    L=lambda f:cv2.cvtColor(f,cv2.COLOR_RGB2LAB).astype(np.float32)
+    m0,s0=cv2.meanStdDev(L(fr[0])); m1,s1=cv2.meanStdDev(L(fr[min(8,len(fr)-1)])); k=np.clip(s0/np.maximum(s1,1e-3),.6,1.3).T; o=[fr[0]]
+    for i,f in enumerate(fr[1:],1): o.append(cv2.cvtColor(np.clip((L(f)-m1.T)*k+m0.T,0,255).astype(np.uint8),cv2.COLOR_LAB2RGB))
+    return np.stack(o)
 def save(n,fr,tag):
+    fr=grade(fr) if os.environ.get("GRADE","1")=="1" else fr
     export_to_video([f/255. for f in fr],f"{OUT}/fw_{n}_{W}x{H}{tag}.mp4",fps=24,quality=9)
     r=Image.new("RGB",(1200,sh))
     for q in range(5): r.paste(Image.fromarray(fr[q*(len(fr)-1)//4]).resize((240,sh)),(q*240,0))

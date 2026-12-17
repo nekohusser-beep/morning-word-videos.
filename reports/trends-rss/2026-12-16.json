@@ -1,203 +1,203 @@
 {
  "geo": "US",
- "made_utc": "2026-12-16T20:08:32",
+ "made_utc": "2026-12-17T01:41:12",
  "items": [
   {
-   "query": "sant andreu - valencia c. f.",
-   "traffic": "500+",
-   "pubDate": "Wed, 16 Dec 2026 11:50:00 -0800",
+   "query": "anthony davis",
+   "traffic": "1000+",
+   "pubDate": "Wed, 16 Dec 2026 17:20:00 -0800",
    "news": [
     {
-     "title": "Javier Aguirre sobre el Valencia: \"no hemos hecho nada a\u00fan\"",
-     "source": "ESPN Deportes"
+     "title": "76ers' Nick Nurse dismisses Joel Embiid trade narrative amid Anthony Davis rumor",
+     "source": "ESPN"
     },
     {
-     "title": "La trampa del Narc\u00eds Sala",
-     "source": "El Desmarque"
+     "title": "Can the Wizards still get a big return for Anthony Davis?",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "L'INFORMATIU DEL VALENCIA CF - 16/12/26",
-     "source": "Valencia CF"
+     "title": "New Anthony Davis Rumors Reveal Which Warriors Star Is 'Most Likely' to Be Traded in Potential Deal",
+     "source": "Bleacher Report"
     }
    ],
    "hook": false
   },
   {
-   "query": "kim jong un",
+   "query": "terence crawford",
+   "traffic": "500+",
+   "pubDate": "Wed, 16 Dec 2026 17:20:00 -0800",
+   "news": [
+    {
+     "title": "Terence Crawford called out for a chance to win his old belt back but warned he'll get 'put down'",
+     "source": "Boxing News Online"
+    },
+    {
+     "title": "Terence Crawford Gives Update On If He Will Ever Return To Boxing: \"You Motivate Me\"",
+     "source": "SecondsOut"
+    },
+    {
+     "title": "Terence \u201cBud\u201d Crawford",
+     "source": "Hurrdat Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "canucks vs ducks",
+   "traffic": "500+",
+   "pubDate": "Wed, 16 Dec 2026 17:10:00 -0800",
+   "news": [
+    {
+     "title": "PREVIEW: Ducks Return Home to Face Canucks | Anaheim Ducks",
+     "source": "NHL.com"
+    },
+    {
+     "title": "12/16 Gameday Preview",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Vancouver Canucks vs Anaheim Ducks Prediction, Picks & Odds | 16 Dec 2026",
+     "source": "Sportsgambler"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "jim ross",
+   "traffic": "500+",
+   "pubDate": "Wed, 16 Dec 2026 17:10:00 -0800",
+   "news": [
+    {
+     "title": "AEW Dynamite & Collision Preview: December 16, 2026",
+     "source": "AEW"
+    },
+    {
+     "title": "AEW Dynamite, Collision Results, Winners, Live Grades, Reaction, Highlights Before Worlds End 2026",
+     "source": "Bleacher Report"
+    },
+    {
+     "title": "Legendary wrestling voice Jim Ross to be honored Wednesday night in Oklahoma City",
+     "source": "KOCO"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "detroit tigers",
+   "traffic": "500+",
+   "pubDate": "Wed, 16 Dec 2026 17:10:00 -0800",
+   "news": [
+    {
+     "title": "Tigers digging for depth, hidden gems while MLB free-agency is frozen",
+     "source": "The Detroit News"
+    },
+    {
+     "title": "Breaking Down the Detroit Tigers' Latest Minor-League Transactions",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Detroit Tigers News: Hall of Fame, MLB postseason, Tigers minor league deals, Topps cards",
+     "source": "Bless You Boys"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "stick season 2",
    "traffic": "200+",
-   "pubDate": "Wed, 16 Dec 2026 11:50:00 -0800",
+   "pubDate": "Wed, 16 Dec 2026 17:10:00 -0800",
    "news": [
     {
-     "title": "Kim Jong Un Wants North Koreans to Use an App to Send Him \u2018Donations\u2019",
-     "source": "WSJ"
+     "title": "The Boog Finally Shows Up on 'Stick'",
+     "source": "Pajiba"
     },
     {
-     "title": "Who really pays for Kim Jong Un's warships?",
-     "source": "Yahoo"
+     "title": "Owen Wilson's Near-Perfect 'Ted Lasso' Replacement Series Debuts New Look at This Week's Episode",
+     "source": "Collider"
     },
     {
-     "title": "North Korea\u2019s Push to Put Idle Money to Use",
-     "source": "38 North"
+     "title": "\u2018Stick\u2019 Recap: The Dreaded Flashback Episode Is A Bit Of A Waste Of Time",
+     "source": "Ready Steady Cut"
     }
    ],
    "hook": false
   },
   {
-   "query": "appling county football",
+   "query": "abdul el-sayed",
    "traffic": "200+",
-   "pubDate": "Wed, 16 Dec 2026 11:50:00 -0800",
+   "pubDate": "Wed, 16 Dec 2026 17:10:00 -0800",
    "news": [
     {
-     "title": "Appling County Varsity Football vs. KIPPAC",
-     "source": "MaxPreps"
+     "title": "Abdul El-Sayed Doubles-Down on Reparations: Here\u2019s How Much It Could Cost",
+     "source": "Newsweek"
     },
     {
-     "title": "GHSA football championships game scores, updates, livestream info",
-     "source": "The Atlanta Journal-Constitution"
+     "title": "El-Sayed says he \u2018absolutely\u2019 supports reparations",
+     "source": "FOX 10 Phoenix"
     },
     {
-     "title": "Appling County vs. KIPP Atlanta Collegiate: How to Watch Georgia 3A Football State Championship Live",
-     "source": "Sports Illustrated"
+     "title": "\u201cThen He Can Pay It\u201d: Sen.-Elect Abdul El-Sayed Backs Reparations for Descendants of Slaves \u2014 and Viewers Ask Who Writes the Cheque",
+     "source": "The Union Star"
     }
    ],
    "hook": false
   },
   {
-   "query": "psv - vitesse",
+   "query": "top 5 news",
    "traffic": "500+",
-   "pubDate": "Wed, 16 Dec 2026 11:40:00 -0800",
+   "pubDate": "Wed, 16 Dec 2026 17:00:00 -0800",
    "news": [
     {
-     "title": "Transferupdates | Vitesse zou Theo Janssen als coach willen aanstellen",
-     "source": "NU"
+     "title": "Praxis \u2018deeply disappointed\u2019 as FDA rejects epilepsy drug over trial design",
+     "source": "Fierce Biotech"
     },
     {
-     "title": "Het moest een waardig afscheid van R\u00fcdiger Rehm worden, maar onderweg verloor Vitesse de regie",
-     "source": "de Stentor"
+     "title": "Praxis Precision Medicines Provides Regulatory and Clinical Update",
+     "source": "Yahoo Finance"
     },
     {
-     "title": "Schreuder om trieste priv\u00e9redenen afwezig in bekerduel NEC",
-     "source": "Omroep Gelderland"
+     "title": "FDA rejects Praxis\u2019 rare epilepsy drug, company says agency \u2018inaccurate\u2019 in reasoning",
+     "source": "Endpoints News"
     }
    ],
    "hook": false
   },
   {
-   "query": "landman season 3 release date",
-   "traffic": "500+",
-   "pubDate": "Wed, 16 Dec 2026 11:40:00 -0800",
+   "query": "miami ohio basketball",
+   "traffic": "1000+",
+   "pubDate": "Wed, 16 Dec 2026 17:00:00 -0800",
    "news": [
     {
-     "title": "\u2018Landman\u2019 Reveals Season 3 First-Look Photos, Oil Industry Drama to Return in Early 2027",
+     "title": "Ohio State Uses Fourth-Quarter Surge To Defeat Miami (Ohio) 79-68",
+     "source": "Buckeye Sports Bulletin"
+    },
+    {
+     "title": "How to watch Miami (OH) vs. Ohio State women\u2019s basketball: TV channel and streaming options for December 16",
+     "source": "The New York Times"
+    },
+    {
+     "title": "RedHawks Take on Ohio State Wednesday Night",
+     "source": "Miami University RedHawks"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "um actually cancelled",
+   "traffic": "500+",
+   "pubDate": "Wed, 16 Dec 2026 17:00:00 -0800",
+   "news": [
+    {
+     "title": "\u2018Um, Actually\u2019 Canceled by Dropout After 11 Seasons",
      "source": "Variety"
     },
     {
-     "title": "\u2018Landman\u2019 Season 3 First Look Photos: Billy Bob Thornton, Demi Moore, Ali Larter & More In Paramount+ Series",
-     "source": "Deadline"
+     "title": "Dropout Quietly Cancels One of Its Longest-running Shows",
+     "source": "Polygon.com"
     },
     {
-     "title": "\u2018Landman\u2019 Season 3 Sets Early 2027 Return as Billy Bob Thornton and Sam Elliott Reunite in First-Look Photos",
-     "source": "People.com"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "oh leuven vs chelsea",
-   "traffic": "200+",
-   "pubDate": "Wed, 16 Dec 2026 11:40:00 -0800",
-   "news": [
-    {
-     "title": "Confirmed Chelsea line up vs OH Leuven | News | Official Site",
-     "source": "Chelsea Football Club"
-    },
-    {
-     "title": "OH Leuven vs. Chelsea, Women\u2019s Champions League: Confirmed lineups; how to watch",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Preview: OH Leuven W vs Chelsea Women - prediction, team news, lineups",
-     "source": "Sports Mole"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "severance",
-   "traffic": "500+",
-   "pubDate": "Wed, 16 Dec 2026 11:40:00 -0800",
-   "news": [
-    {
-     "title": "'Severance' & 'Silo' Are Good, But Apple's 6-Part Thriller Masterpiece Is a 700 Day Streaming Hit",
-     "source": "Yahoo"
-    },
-    {
-     "title": "'Severance' & 'Silo' Are Good, but Apple's New 8-Part Thriller Is Beating Both on Streaming",
-     "source": "MovieWeb"
-    },
-    {
-     "title": "Apple TV's 2-Season Sci-Fi Thriller Is the Perfect Holiday Escape",
-     "source": "Collider"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "aqib talib",
-   "traffic": "500+",
-   "pubDate": "Wed, 16 Dec 2026 11:30:00 -0800",
-   "news": [
-    {
-     "title": "Dobbins says Jaguars debut shows he was 'done dirty' by Broncos",
-     "source": "ESPN"
-    },
-    {
-     "title": "J.K. Dobbins runs for touchdown in Jaguars debut, says he was 'done dirty' by Broncos",
-     "source": "NFL.com"
-    },
-    {
-     "title": "J.K. Dobbins says he was \u2018done dirty\u2019 in Denver and loves his new role in Jaguars\u2019 Monday night win",
-     "source": "The Denver Post"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "psv vs vitesse",
-   "traffic": "500+",
-   "pubDate": "Wed, 16 Dec 2026 11:30:00 -0800",
-   "news": [
-    {
-     "title": "PSV vs Vitesse: Match Preview, Team News, Predicted Lineups",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Nick Olij is PSV's cup keeper again, Bosz confirms",
-     "source": "Tu Futbolero"
-    },
-    {
-     "title": "PSV Host Vitesse in KNVB Beker Second Round With Ricardo Pepi in Form",
-     "source": "\u61c2\u7403\u5e1d"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "alabama football schedule 2027",
-   "traffic": "1000+",
-   "pubDate": "Wed, 16 Dec 2026 11:30:00 -0800",
-   "news": [
-    {
-     "title": "SEC signals end of 'cupcake weekend' in 2027 schedule release",
-     "source": "ESPN"
-    },
-    {
-     "title": "SEC releases 2027 football schedule",
-     "source": "Southeastern Conference"
-    },
-    {
-     "title": "SEC releases 2027 football schedule",
-     "source": "Yahoo Sports"
+     "title": "Actually Cancelled: Dropout ends Um, Actually after 11 seasons",
+     "source": "\u0634\u0628\u0643\u0629 \u062a\u0648\u0627\u0635\u0644 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629"
     }
    ],
    "hook": false

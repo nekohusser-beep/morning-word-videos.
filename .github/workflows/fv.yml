@@ -1,0 +1,22 @@
+name: freevid
+on: {push: {branches: ['freevid-*']}}
+permissions: {contents: write}
+jobs:
+  go:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          pip install -q gradio_client "scrapling[fetchers]==0.5.4"
+          mkdir -p out
+          python t/sites.py 2>&1 | tail -15 | tee out/sites.log || true
+          openssl rand -hex 32 > /tmp/k
+          openssl enc -aes-256-cbc -pbkdf2 -in /tmp/s.csv -out out/s.enc -pass file:/tmp/k
+          openssl pkeyutl -encrypt -pubin -inkey t/leads_public.pem -pkeyopt rsa_padding_mode:oaep -in /tmp/k -out out/k.enc
+      - env: {HF_TOKEN: "${{ secrets.HF_TOKEN }}"}
+        run: python t/chain.py 2>&1 | tee out/chain.log || true
+      - if: always()
+        run: |
+          git config user.name bot; git config user.email actions@github.com
+          git add -f out; git commit -qm "out [skip ci]"; git push origin HEAD:${GITHUB_REF_NAME}

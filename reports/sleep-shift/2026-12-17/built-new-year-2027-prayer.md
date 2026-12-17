@@ -7,7 +7,7 @@ Date: 2026-12-17 | Blessed Prayers > Long prayer videos | Not posted, not schedu
 - Verses on our New Year cards (Psalm 65:11, Isaiah 43:19, Psalm 90:12, Psalm 91:2, Psalm 31:15) are not used here.
 - Thumbnail: new-year-2027-prayer-thumbnail.jpg ("SCARED OF 2027? HE'S ALREADY THERE").
 - Script: long-script-new-year-go-before-me.md. Every verse matched word for word.
-- Checked: first cut: Whisper medium matched 1,615 of 1,629 script words, one frame from all 111 shots looked at, loudness -14.1 LUFS, peak -2.9 dBFS. Then two lines were re-voiced (Joshua 24:15 and "who to ask for help") and one shot swapped. Final cut is rendering; its own check gets added here.
+- Checked: Whisper large-v3-turbo and medium both read the voice. Two lines it stumbled on (Joshua 24:15 and "who to ask for help") were re-voiced and now read clean. On the finished video, medium matched 1,614 of 1,629 script words; the leftovers are numbers written as digits and words the stronger checker heard correctly. One frame from all 111 shots looked at, and the one shot that didn't fit was swapped. No black or silent gaps. Loudness -14.1 LUFS.
 - To rebuild: long-broll.yml with work=tmp-ny-work2. Shot list: tools/long-broll/shotspec_newyear_deut318.py.
 - Cost: $0.
 

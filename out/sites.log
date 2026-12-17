@@ -1,0 +1,15 @@
+[2026-12-17 14:44:42] INFO: Fetched (200) <GET https://linktr.ee/coastalcarolinaautodetail> (referer: None)
+[2026-12-17 14:44:43] INFO: Fetched (200) <GET https://www.qualityyardcareandlandscaping.com/about_us.php> (referer: None)
+[2026-12-17 14:44:45] INFO: Fetched (200) <GET http://www.drakejanitorialservice.com/> (referer: None)
+[2026-12-17 14:44:46] INFO: Fetched (200) <GET https://glossgenius.com/> (referer: None)
+[2026-12-17 14:44:47] INFO: Fetched (403) <GET https://wpswastemanagement.com/> (referer: None)
+[2026-12-17 14:44:49] INFO: Fetched (200) <GET https://lenoircountync.gov/emergency-services-department/> (referer: None)
+[2026-12-17 14:44:50] INFO: Fetched (200) <GET https://king-of-kings-maintenance.ueniweb.com/> (referer: None)
+[2026-12-17 14:44:51] WARNING: Attempt 1 failed: Failed to perform, curl: (6) Could not resolve host: www.highkutz.net (Domain name not found). See https://curl.se/libcurl/c/libcurl-errors.html first for more details.. Retrying in 1 seconds...
+[2026-12-17 14:44:52] WARNING: Attempt 2 failed: Failed to perform, curl: (6) Could not resolve host: www.highkutz.net. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.. Retrying in 1 seconds...
+[2026-12-17 14:44:53] ERROR: Failed after 3 attempts: Failed to perform, curl: (6) Could not resolve host: www.highkutz.net. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+[2026-12-17 14:44:54] WARNING: Attempt 1 failed: Failed to perform, curl: (6) Could not resolve host: besavagex.com (Domain name not found). See https://curl.se/libcurl/c/libcurl-errors.html first for more details.. Retrying in 1 seconds...
+[2026-12-17 14:44:55] WARNING: Attempt 2 failed: Failed to perform, curl: (6) Could not resolve host: besavagex.com. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.. Retrying in 1 seconds...
+[2026-12-17 14:44:56] ERROR: Failed after 3 attempts: Failed to perform, curl: (6) Could not resolve host: besavagex.com. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+[2026-12-17 14:44:57] INFO: Fetched (200) <GET https://glossgenius.com/> (referer: None)
+52 read 49 ok

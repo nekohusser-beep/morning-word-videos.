@@ -762,3 +762,4 @@ Oct 31 2026 6:15 AM ET: J-006 DONE (YouTube Short 2QVNmnGV2Nw refreshed to SEO v
 - Dec 16 2026 9:59 PM ET: [BROWSER-PENDING] carried, not public yet: Q9kp-FIkcJM (public Dec 17 6:30 AM), 0w0Qt8BwGw8 (Dec 18 6:30 AM) related TIjXxGeUl0I / comment+pin the verse/prayer comment from reports/sleep-shift/2026-12-13/wednesday-spinoffs-god-makes-a-way.md.
 - Dec 16 2026 11:33 PM ET: [APPS] Straight Bill (pay-once invoice app, 21 checks pass) and Read It Know It (kids book study guide, 10 checks pass with stand-in, no real book run yet) built, both private. Nothing listed or posted. $0.
 - Dec 17 2026 6:55 AM ET | 4 YouTube links reviewed; 40 s 3D Short 'How Big Was Noah's Ark?' built for $0 and sent to Neko; not posted, waiting on his yes.
+- Dec 17 2026 7:38 AM ET: [MORNING NOTE] sent; need-you picks: SS-1212a, B-DEBTOPEN, SS-1216a (NEED YOU tab still falsely empty, SYS-3: col O #REF!; picked from Finish List status)

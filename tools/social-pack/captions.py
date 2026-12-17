@@ -82,6 +82,8 @@ def adapt(platform, text, title=""):
 
 
 def adapt_card(card):
+    if card.get("own_captions"):  # midday cartoons and extras keep the captions they came with (Dec 17 2026)
+        return card
     title = card.get("channels", {}).get("youtube", {}).get("title", "")
     changed = False
     for p in ("tiktok", "instagram"):

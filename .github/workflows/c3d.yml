@@ -1,0 +1,38 @@
+name: c3d
+on:
+  push:
+    branches: ['c3d-*']
+permissions:
+  contents: write
+jobs:
+  part:
+    runs-on: ubuntu-latest
+    timeout-minutes: 70
+    strategy:
+      fail-fast: false
+      max-parallel: 15
+      matrix: {n: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: {node-version: 22}
+      - run: npm i --ignore-scripts --legacy-peer-deps --no-audit --no-fund && npx remotion browser ensure
+      - run: |
+          a=$(( ${{ matrix.n }} * 135 )); b=$(( a + 134 ))
+          for t in 1 2 3; do npx remotion render src/index.ts BridgeShort part.mp4 --frames=$a-$b --scale=0.6667 --gl=swangle --concurrency=1 --timeout=240000 --crf=16 --muted && break; done
+      - uses: actions/upload-artifact@v4
+        with: {name: "p${{ matrix.n }}", path: part.mp4}
+  join:
+    needs: part
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: p}
+      - run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null
+          for i in $(seq 0 14); do [ -f p/p$i/part.mp4 ] && echo "file 'p/p$i/part.mp4'"; done > l.txt; cat l.txt
+          ffmpeg -v error -f concat -i l.txt -c:v libx264 -crf 20 -pix_fmt yuv420p -movflags +faststart film.mp4; ls -l film.mp4
+          git config user.name bot; git config user.email actions@github.com
+          git add -f film.mp4 l.txt; git commit -qm "film [skip ci]"; git push origin HEAD:${GITHUB_REF_NAME}

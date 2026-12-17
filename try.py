@@ -4,6 +4,7 @@ P=D.OpenStreetMap
 print([n for n,_ in inspect.getmembers(P) if not n.startswith('__')]); print(inspect.signature(P.__init__))
 m=[n for n in('search','fetch','discover','run','query') if hasattr(P,n)];print(m)
 for n in m:print(n,inspect.signature(getattr(P,n)))
+import httpx
 async def go():
     try:p=P({})
     except TypeError:p=P()
@@ -12,7 +13,7 @@ async def go():
         for term in("restaurant","auto repair","hair salon","plumber","landscaping","dentist"):
             q=D.DiscoveryQuery(term=term,location=town,coordinate=c,limit=60)
             try:
-                r=getattr(p,m[0])(q)
+                r=p.fetch(httpx.AsyncClient(headers={'User-Agent':'sellbird-trial'}),{},q)
                 if inspect.isasyncgen(r):r=[x async for x in r]
                 else:
                     r=await r

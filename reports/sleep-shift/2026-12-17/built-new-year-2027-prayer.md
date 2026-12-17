@@ -7,7 +7,7 @@ Date: 2026-12-17 | Blessed Prayers > Long prayer videos | Not posted, not schedu
 - Verses on our New Year cards (Psalm 65:11, Isaiah 43:19, Psalm 90:12, Psalm 91:2, Psalm 31:15) are not used here.
 - Thumbnail: new-year-2027-prayer-thumbnail.jpg ("SCARED OF 2027? HE'S ALREADY THERE").
 - Script: long-script-new-year-go-before-me.md. Every verse matched word for word.
-- Checked: large-v3-turbo heard every line of the new voice word for word (numbers aside). Two lines were reworded to read clean ("Now, pray with me" and "by spring nothing had changed but the calendar"). All 111 shots looked at on the earlier cut. The re-voiced cut is rendering; its own check gets added here.
+- Checked: large-v3-turbo heard every line of the new voice word for word (numbers aside). Two lines were reworded to read clean ("Now, pray with me" and "by spring nothing had changed but the calendar"). On the finished video, medium matched 1,616 of 1,627 words; the rest are numbers and spellings. All 111 shots looked at again. No black or silent gaps. Loudness -14.1 LUFS.
 - To rebuild: long-broll.yml with work=tmp-ny-work3. Shot list: tools/long-broll/shotspec_newyear_deut318.py.
 - Cost: $0.
 

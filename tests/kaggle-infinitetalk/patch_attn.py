@@ -29,7 +29,7 @@ old="""            self.text_encoder.model.to(self.device)
 new="""            _t5d=torch.device('cuda:1') if torch.cuda.device_count()>1 else self.device
             self.text_encoder.model.to(_t5d)
             context, context_null = self.text_encoder([input_prompt, n_prompt], _t5d)
-            context=[t.to(self.device) for t in context]; context_null=[t.to(self.device) for t in context_null]"""
+            context=context.to(self.device); context_null=context_null.to(self.device)"""
 if '_t5d' not in w:
     assert old in w; w=w.replace(old,new)
 old2="""        self.vae_stride = config.vae_stride"""

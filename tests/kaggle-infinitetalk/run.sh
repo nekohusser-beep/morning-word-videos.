@@ -5,7 +5,9 @@ SHA=${SHA:-main}; B=https://raw.githubusercontent.com/nekohusser-beep/morning-wo
 W=/tmp/it; OUT=/kaggle/working/it; mkdir -p $OUT
 cd /tmp && [ -d it ] || git clone -q --depth 1 https://github.com/MeiGen-AI/InfiniteTalk it
 cd $W
-pip install -q xformers==0.0.28.post1 --index-url https://download.pytorch.org/whl/cu121 2>&1|tail -1 || pip install -q xformers 2>&1|tail -1
+TV=$(python -c "import torch;print(torch.__version__.split('+')[0])"); echo "kaggle torch $TV"
+case $TV in 2.4.1) XV=0.0.28.post1;; 2.5.1) XV=0.0.28.post3;; 2.6.0) XV=0.0.29.post3;; 2.7.0) XV=0.0.30;; 2.7.1) XV=0.0.31.post1;; 2.8.0) XV=0.0.32.post2;; *) XV="";; esac
+if [ -n "$XV" ]; then pip install -q --no-deps xformers==$XV 2>&1|tail -2; else pip install -q xformers 2>&1|tail -2; fi
 pip install -q misaki[en] easydict ftfy dashscope imageio-ffmpeg scikit-image loguru pyloudnorm optimum-quanto==0.2.6 scenedetect moviepy==1.0.3 decord librosa "xfuser>=0.4.1" demucs 2>&1|tail -1
 python -c "import torch,xformers;print('torch',torch.__version__,'xformers',xformers.__version__)"
 curl -sL $B/tests/kaggle-infinitetalk/patch_attn.py -o /tmp/pa.py && python /tmp/pa.py $W

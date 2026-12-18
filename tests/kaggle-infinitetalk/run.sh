@@ -4,7 +4,7 @@ set -x
 SHA=${SHA:-main}; B=https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./$SHA
 W=/tmp/it; OUT=/kaggle/working/it; mkdir -p $OUT
 cd /tmp && [ -d it ] || git clone -q --depth 1 https://github.com/MeiGen-AI/InfiniteTalk it
-cd $W
+cd $W && git checkout -q -- . 
 curl -sL $B/tests/kaggle-infinitetalk/xformers_shim.py -o /tmp/xs.py && python /tmp/xs.py
 for p in "misaki[en]" easydict ftfy dashscope imageio-ffmpeg scikit-image loguru pyloudnorm optimum-quanto==0.2.6 scenedetect moviepy==1.0.3 decord librosa demucs; do pip install -q "$p" >/dev/null 2>&1 || pip install -q --no-deps "$p" >/dev/null 2>&1 || echo "PIPFAIL $p"; done; python -c "import optimum.quanto" || echo "PIPFAIL quanto import"; pip install -q --no-deps "xfuser>=0.4.1" 2>&1|tail -1; pip install -q yunchang distvae 2>&1|tail -1
 python -c "import torch,xformers;print('torch',torch.__version__,'xformers',xformers.__version__)"

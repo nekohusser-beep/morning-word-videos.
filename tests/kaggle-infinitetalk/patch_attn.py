@@ -40,3 +40,5 @@ w=m.read_text(); w=w.replace("from inspect import ArgSpec","from inspect import 
 # kokoro TTS is not used (we feed our own audio): make its import optional
 g=pathlib.Path(sys.argv[1])/'generate_infinitetalk.py'; t=g.read_text()
 t=t.replace("from kokoro import KPipeline\n","try:\n    from kokoro import KPipeline\nexcept Exception:\n    KPipeline=None\n",1); g.write_text(t); print('kokoro optional')
+# new transformers: wav2vec2 with output_attentions needs eager attention
+t=g.read_text(); t=t.replace("Wav2Vec2Model.from_pretrained(wav2vec, local_files_only=True)","Wav2Vec2Model.from_pretrained(wav2vec, local_files_only=True, attn_implementation='eager')"); g.write_text(t); print('w2v eager')

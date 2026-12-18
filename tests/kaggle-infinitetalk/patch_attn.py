@@ -37,3 +37,6 @@ if "import gc; gc.collect()" not in w: w=w.replace(old2,"""        if torch.cuda
 m.write_text(w); print('t5 patched')
 # Python 3.13 removed inspect.ArgSpec (only imported, never used)
 w=m.read_text(); w=w.replace("from inspect import ArgSpec","from inspect import FullArgSpec as ArgSpec"); m.write_text(w); print('argspec patched')
+# kokoro TTS is not used (we feed our own audio): make its import optional
+g=pathlib.Path(sys.argv[1])/'generate_infinitetalk.py'; t=g.read_text()
+t=t.replace("from kokoro import KPipeline\n","try:\n    from kokoro import KPipeline\nexcept Exception:\n    KPipeline=None\n",1); g.write_text(t); print('kokoro optional')

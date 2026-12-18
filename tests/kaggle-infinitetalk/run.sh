@@ -28,6 +28,7 @@ for n,img,a,b,p in json.load(open('/tmp/it/in/segs.json')):
     subprocess.run(['ffmpeg','-v','error','-y','-ss',str(a),'-to',str(b),'-i','/tmp/it/in/sep/htdemucs/ad2/vocals.wav','-ac','1','-ar','16000',f'/tmp/it/in/{n}.wav'],check=True)
     json.dump({"prompt":p,"cond_video":f"/tmp/it/in/{img}","cond_audio":{"person1":f"/tmp/it/in/{n}.wav"}},open(f'/tmp/it/in/{n}.json','w'))
 PY
+curl -sL $B/tests/kaggle-infinitetalk/importfix.sh -o /tmp/if.sh && bash /tmp/if.sh
 QT=weights/InfiniteTalk/quant_models/infinitetalk_single_int8_lora.safetensors
 for n in ${PICK:-b1 c1 b2 b3 c2 b4}; do
   date; python generate_infinitetalk.py --ckpt_dir weights/Wan2.1-I2V-14B-480P --wav2vec_dir weights/chinese-wav2vec2-base \

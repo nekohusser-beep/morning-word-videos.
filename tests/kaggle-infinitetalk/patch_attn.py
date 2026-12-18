@@ -16,3 +16,21 @@ p.write_text(s)
 c=pathlib.Path(sys.argv[1])/'wan/configs/shared_config.py'; t=c.read_text()
 t=t.replace("wan_shared_cfg.param_dtype = torch.bfloat16","wan_shared_cfg.param_dtype = torch.float16"); c.write_text(t)
 print("patched", 'FLASH' in s)
+# T5: always use the fp8 file (no t5_int8 is published) and keep it on the second T4 so CPU RAM holds only the DiT.
+t5=pathlib.Path(sys.argv[1])/'wan/modules/t5.py'; u=t5.read_text()
+u=u.replace('f"t5_{quant}.safetensors"','"t5_fp8.safetensors"').replace('f"t5_map_{quant}.json"','"t5_map_fp8.json"'); t5.write_text(u)
+m=pathlib.Path(sys.argv[1])/'wan/multitalk.py'; w=m.read_text()
+old="""            self.text_encoder.model.to(self.device)
+            context, context_null = self.text_encoder([input_prompt, n_prompt], self.device)
+            if offload_model:
+                self.text_encoder.model.cpu()"""
+new="""            _t5d=torch.device('cuda:1') if torch.cuda.device_count()>1 else self.device
+            self.text_encoder.model.to(_t5d)
+            context, context_null = self.text_encoder([input_prompt, n_prompt], _t5d)
+            context=[t.to(self.device) for t in context]; context_null=[t.to(self.device) for t in context_null]"""
+assert old in w; w=w.replace(old,new)
+old2="""        self.vae_stride = config.vae_stride"""
+w=w.replace(old2,"""        if torch.cuda.device_count()>1: self.text_encoder.model.to('cuda:1')
+        import gc; gc.collect()
+"""+old2,1)
+m.write_text(w); print('t5 patched')

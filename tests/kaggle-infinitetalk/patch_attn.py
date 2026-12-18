@@ -42,3 +42,49 @@ g=pathlib.Path(sys.argv[1])/'generate_infinitetalk.py'; t=g.read_text()
 t=t.replace("from kokoro import KPipeline\n","try:\n    from kokoro import KPipeline\nexcept Exception:\n    KPipeline=None\n",1); g.write_text(t); print('kokoro optional')
 # new transformers: wav2vec2 with output_attentions needs eager attention
 t=g.read_text(); t=t.replace("Wav2Vec2Model.from_pretrained(wav2vec, local_files_only=True)","Wav2Vec2Model.from_pretrained(wav2vec, local_files_only=True, attn_implementation='eager')"); g.write_text(t); print('w2v eager')
+# new transformers ignores output_hidden_states on the bare encoder: collect each layer's output with hooks
+wv=pathlib.Path(sys.argv[1])/'src/audio_analysis/wav2vec2.py'; v=wv.read_text()
+if '_hs_hooks' not in v:
+    a="""        encoder_outputs = self.encoder(
+            hidden_states,
+            attention_mask=attention_mask,
+            output_attentions=output_attentions,
+            output_hidden_states=output_hidden_states,
+            return_dict=return_dict,
+        )
+
+        hidden_states = encoder_outputs[0]
+
+        if self.adapter is not None:
+            hidden_states = self.adapter(hidden_states)
+
+        if not return_dict:
+            return (hidden_states, ) + encoder_outputs[1:]
+        return BaseModelOutput(
+            last_hidden_state=hidden_states,
+            hidden_states=encoder_outputs.hidden_states,"""
+    b="""        _col=[]
+        _hs_hooks=[l.register_forward_hook(lambda m,i,o: _col.append(o[0] if isinstance(o,(tuple,list)) else o)) for l in self.encoder.layers]
+        try:
+            encoder_outputs = self.encoder(
+                hidden_states,
+                attention_mask=attention_mask,
+                output_attentions=output_attentions,
+                output_hidden_states=output_hidden_states,
+                return_dict=True,
+            )
+        finally:
+            for h in _hs_hooks: h.remove()
+
+        hidden_states = encoder_outputs[0]
+        _hs = getattr(encoder_outputs,'hidden_states',None)
+        if _hs is None and output_hidden_states:
+            _hs = (None,) + tuple(_col)
+
+        if self.adapter is not None:
+            hidden_states = self.adapter(hidden_states)
+
+        return BaseModelOutput(
+            last_hidden_state=hidden_states,
+            hidden_states=_hs,"""
+    n=v.count(a); print('w2v blocks',n); v=v.replace(a,b); wv.write_text(v)

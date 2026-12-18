@@ -1,6 +1,30 @@
 {
- "made_utc": "2026-12-18T02:38:54.630441Z",
+ "made_utc": "2026-12-18T15:56:36.275998Z",
  "videos": [
+  {
+   "id": "0w0Qt8BwGw8",
+   "title": "Tired of Waiting on God? Morning Prayer for Strength | Isaiah 40:31 KJV",
+   "published_utc": "2026-12-18T11:30:35Z",
+   "publish_at_utc": null,
+   "privacy": "public",
+   "kind": "short",
+   "seconds": 50,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 12
+  },
+  {
+   "id": "RAZ0wwMy3ts",
+   "title": "Too Much On Your Plate? Morning Prayer Today | Proverbs 16:3 KJV",
+   "published_utc": "2026-12-18T10:00:21Z",
+   "publish_at_utc": null,
+   "privacy": "public",
+   "kind": "short",
+   "seconds": 29,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 13
+  },
   {
    "id": "n1TMXpHQ7Eg",
    "title": "Scared of 2027? New Year Morning Prayer | Deuteronomy 31:8",
@@ -218,18 +242,6 @@
    "tag_count": 16
   },
   {
-   "id": "RAZ0wwMy3ts",
-   "title": "Too Much On Your Plate? Morning Prayer Today | Proverbs 16:3 KJV",
-   "published_utc": "2026-12-16T06:59:56Z",
-   "publish_at_utc": "2026-12-18T10:00:00Z",
-   "privacy": "private",
-   "kind": "short",
-   "seconds": 29,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 13
-  },
-  {
    "id": "mWOTDP8eE2Q",
    "title": "Night Prayer Before Sleep | Psalm 141:2 KJV",
    "published_utc": "2026-12-16T00:30:02Z",
@@ -240,30 +252,6 @@
    "categoryId": "22",
    "language": "en",
    "tag_count": 15
-  },
-  {
-   "id": "oemCfcaUxqk",
-   "title": "No Time to Pray? Morning Prayer for Today | Mark 1:35 KJV",
-   "published_utc": "2026-12-15T10:00:04Z",
-   "publish_at_utc": null,
-   "privacy": "public",
-   "kind": "short",
-   "seconds": 33,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 16
-  },
-  {
-   "id": "0w0Qt8BwGw8",
-   "title": "Tired of Waiting on God? Morning Prayer for Strength | Isaiah 40:31 KJV",
-   "published_utc": "2026-12-15T02:16:05Z",
-   "publish_at_utc": "2026-12-18T11:30:00Z",
-   "privacy": "private",
-   "kind": "short",
-   "seconds": 50,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 12
   }
  ],
  "playlists": {

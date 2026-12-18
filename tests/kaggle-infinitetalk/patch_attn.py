@@ -28,9 +28,10 @@ new="""            _t5d=torch.device('cuda:1') if torch.cuda.device_count()>1 el
             self.text_encoder.model.to(_t5d)
             context, context_null = self.text_encoder([input_prompt, n_prompt], _t5d)
             context=[t.to(self.device) for t in context]; context_null=[t.to(self.device) for t in context_null]"""
-assert old in w; w=w.replace(old,new)
+if '_t5d' not in w:
+    assert old in w; w=w.replace(old,new)
 old2="""        self.vae_stride = config.vae_stride"""
-w=w.replace(old2,"""        if torch.cuda.device_count()>1: self.text_encoder.model.to('cuda:1')
+if "import gc; gc.collect()" not in w: w=w.replace(old2,"""        if torch.cuda.device_count()>1: self.text_encoder.model.to('cuda:1')
         import gc; gc.collect()
 """+old2,1)
 m.write_text(w); print('t5 patched')

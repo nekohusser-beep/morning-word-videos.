@@ -35,3 +35,5 @@ if "import gc; gc.collect()" not in w: w=w.replace(old2,"""        if torch.cuda
         import gc; gc.collect()
 """+old2,1)
 m.write_text(w); print('t5 patched')
+# Python 3.13 removed inspect.ArgSpec (only imported, never used)
+w=m.read_text(); w=w.replace("from inspect import ArgSpec","from inspect import FullArgSpec as ArgSpec"); m.write_text(w); print('argspec patched')

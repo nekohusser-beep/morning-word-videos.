@@ -1,18 +1,17 @@
 {
- "n1TMXpHQ7Eg-thumb-playlist.json": [
+ "xlSudTHk5cM-202612172145.json": [
   {
-   "video_id": "n1TMXpHQ7Eg",
+   "video_id": "xlSudTHk5cM",
    "mode": "apply",
-   "time_utc": "2026-12-18T01:39:08",
+   "time_utc": "2026-12-18T02:40:51",
    "changed": [
-    "playlist PLWCACU81qBPE",
-    "thumbnail"
+    "playlist PLWCACU81qBPE"
    ],
    "skipped": [
     "metadata already matches"
    ],
    "errors": [],
-   "live_title": "Scared of 2027? New Year Morning Prayer | Deuteronomy 31:8"
+   "live_title": "When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer"
   }
  ]
 }

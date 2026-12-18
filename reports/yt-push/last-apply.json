@@ -1,19 +1,18 @@
 {
- "xlSudTHk5cM-20261217-070117.json": [
+ "n1TMXpHQ7Eg-thumb-playlist.json": [
   {
-   "video_id": "xlSudTHk5cM",
+   "video_id": "n1TMXpHQ7Eg",
    "mode": "apply",
-   "time_utc": "2026-12-17T12:01:29",
+   "time_utc": "2026-12-18T01:39:08",
    "changed": [
+    "playlist PLWCACU81qBPE",
     "thumbnail"
    ],
    "skipped": [
     "metadata already matches"
    ],
-   "errors": [
-    "captions: 403 {'error': {'code': 403, 'message': 'Request had insufficient authentication scopes.', 'errors': [{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}], 'stat"
-   ],
-   "live_title": "When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer"
+   "errors": [],
+   "live_title": "Scared of 2027? New Year Morning Prayer | Deuteronomy 31:8"
   }
  ]
 }

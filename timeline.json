@@ -1,0 +1,160 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "NEVER SAID SORRY?",
+  "text": "They never said sorry. And they probably never will.",
+  "t0": 0.0,
+  "t1": 3.211,
+  "sents": [
+   {
+    "text": "They never said sorry.",
+    "t0": 0.0,
+    "t1": 1.185,
+    "quote": false
+   },
+   {
+    "text": "And they probably never will.",
+    "t0": 1.418,
+    "t1": 3.211,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "STILL WAITING",
+  "text": "You keep waiting for the phone call. The one where they finally say, I was wrong.",
+  "t0": 3.961,
+  "t1": 9.268,
+  "sents": [
+   {
+    "text": "You keep waiting for the phone call.",
+    "t0": 3.961,
+    "t1": 5.919,
+    "quote": false
+   },
+   {
+    "text": "The one where they finally say, I was wrong.",
+    "t0": 6.152,
+    "t1": 9.268,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "WHAT IF?",
+  "text": "What if it never comes?",
+  "t0": 10.018,
+  "t1": 11.503,
+  "sents": [
+   {
+    "text": "What if it never comes?",
+    "t0": 10.018,
+    "t1": 11.503,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "THE CROSS",
+  "text": "Look at who Jesus forgave from the cross. Not one of them had asked.",
+  "t0": 12.253,
+  "t1": 16.567,
+  "sents": [
+   {
+    "text": "Look at who Jesus forgave from the cross.",
+    "t0": 12.253,
+    "t1": 14.454,
+    "quote": false
+   },
+   {
+    "text": "Not one of them had asked.",
+    "t0": 14.774,
+    "t1": 16.567,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 0,
+  "screen": "LUKE 23:34",
+  "text": "\"Then said Jesus, Father, forgive them; for they know not what they do.\"",
+  "t0": 17.317,
+  "t1": 21.922,
+  "sents": [
+   {
+    "text": "\"Then said Jesus, Father, forgive them; for they know not what they do.\"",
+    "t0": 17.317,
+    "t1": 21.922,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 0,
+  "screen": "NOT ACCESS",
+  "text": "Forgiving them is not the same as giving them access. It is setting down the bill.",
+  "t0": 22.672,
+  "t1": 28.122,
+  "sents": [
+   {
+    "text": "Forgiving them is not the same as giving them access.",
+    "t0": 22.672,
+    "t1": 25.647,
+    "quote": false
+   },
+   {
+    "text": "It is setting down the bill.",
+    "t0": 25.988,
+    "t1": 28.122,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 0,
+  "screen": "IT CHANGES YOU",
+  "text": "The change happens in you, even if they never change.",
+  "t0": 28.872,
+  "t1": 32.448,
+  "sents": [
+   {
+    "text": "The change happens in you, even if they never change.",
+    "t0": 28.872,
+    "t1": 32.448,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "sec": 0,
+  "screen": "THE BOOK",
+  "text": "The Debt You're Still Collecting. The full book is linked in the description.",
+  "t0": 33.198,
+  "t1": 37.993,
+  "sents": [
+   {
+    "text": "The Debt You're Still Collecting.",
+    "t0": 33.198,
+    "t1": 35.269,
+    "quote": false
+   },
+   {
+    "text": "The full book is linked in the description.",
+    "t0": 35.371,
+    "t1": 37.993,
+    "quote": false
+   }
+  ]
+ }
+]

@@ -1,0 +1,132 @@
+[
+ {
+  "i": 0,
+  "sec": 1,
+  "screen": "NOT FEELING IT?",
+  "text": "You don't feel thankful this morning.",
+  "t0": 0.0,
+  "t1": 1.882,
+  "sents": [
+   {
+    "text": "You don't feel thankful this morning.",
+    "t0": 0.0,
+    "t1": 1.882,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "THE BILLS",
+  "text": "The bills are still there.",
+  "t0": 2.632,
+  "t1": 4.391,
+  "sents": [
+   {
+    "text": "The bills are still there.",
+    "t0": 2.632,
+    "t1": 4.391,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "THE PAIN",
+  "text": "The pain is still there.",
+  "t0": 5.141,
+  "t1": 6.538,
+  "sents": [
+   {
+    "text": "The pain is still there.",
+    "t0": 5.141,
+    "t1": 6.538,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 1,
+  "screen": "THE SILENCE",
+  "text": "The text you were waiting on still didn't come.",
+  "t0": 7.288,
+  "t1": 9.712,
+  "sents": [
+   {
+    "text": "The text you were waiting on still didn't come.",
+    "t0": 7.288,
+    "t1": 9.712,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "SAY IT ANYWAY",
+  "text": "Say thank You anyway. Not because everything is fine. Because God is still good.",
+  "t0": 10.462,
+  "t1": 16.08,
+  "sents": [
+   {
+    "text": "Say thank You anyway.",
+    "t0": 10.462,
+    "t1": 11.567,
+    "quote": false
+   },
+   {
+    "text": "Not because everything is fine.",
+    "t0": 12.191,
+    "t1": 13.871,
+    "quote": false
+   },
+   {
+    "text": "Because God is still good.",
+    "t0": 14.169,
+    "t1": 16.08,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "PSALM 100:4",
+  "text": "\"Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name.\"",
+  "t0": 16.83,
+  "t1": 23.77,
+  "sents": [
+   {
+    "text": "\"Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name.\"",
+    "t0": 16.83,
+    "t1": 23.77,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 2,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "text": "The full morning prayer of thanks is on our channel. Pray it with us.",
+  "t0": 24.919,
+  "t1": 28.917,
+  "sents": [
+   {
+    "text": "The full morning prayer of thanks is on our channel.",
+    "t0": 24.919,
+    "t1": 27.571,
+    "quote": false
+   },
+   {
+    "text": "Pray it with us.",
+    "t0": 27.804,
+    "t1": 28.917,
+    "quote": false
+   }
+  ]
+ }
+]

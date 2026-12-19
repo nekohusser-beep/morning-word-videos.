@@ -1,0 +1,176 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "STILL WAITING?",
+  "text": "There's a name in your head right now. Maybe two.",
+  "t0": 0.0,
+  "t1": 3.188,
+  "sents": [
+   {
+    "text": "There's a name in your head right now.",
+    "t0": 0.0,
+    "t1": 1.722,
+    "quote": false
+   },
+   {
+    "text": "Maybe two.",
+    "t0": 1.911,
+    "t1": 3.188,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "THE BILL",
+  "text": "A parent who owes you a childhood they never gave.",
+  "t0": 3.938,
+  "t1": 6.781,
+  "sents": [
+   {
+    "text": "A parent who owes you a childhood they never gave.",
+    "t0": 3.938,
+    "t1": 6.781,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "REAL HURT",
+  "text": "The hurt is real. Something was owed.",
+  "t0": 7.531,
+  "t1": 10.525,
+  "sents": [
+   {
+    "text": "The hurt is real.",
+    "t0": 7.531,
+    "t1": 8.856,
+    "quote": false
+   },
+   {
+    "text": "Something was owed.",
+    "t0": 9.154,
+    "t1": 10.525,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "BUT",
+  "text": "But you cannot collect this debt.",
+  "t0": 11.275,
+  "t1": 13.183,
+  "sents": [
+   {
+    "text": "But you cannot collect this debt.",
+    "t0": 11.275,
+    "t1": 13.183,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 0,
+  "screen": "10,000 TALENTS",
+  "text": "Jesus told of a servant forgiven ten thousand talents. Then he found a man who owed him a hundred pence.",
+  "t0": 13.933,
+  "t1": 20.98,
+  "sents": [
+   {
+    "text": "Jesus told of a servant forgiven ten thousand talents.",
+    "t0": 13.933,
+    "t1": 17.11,
+    "quote": false
+   },
+   {
+    "text": "Then he found a man who owed him a hundred pence.",
+    "t0": 17.451,
+    "t1": 20.98,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 0,
+  "screen": "MATTHEW 18:28",
+  "text": "\"And he laid hands on him, and took him by the throat, saying, Pay me that thou owest.\"",
+  "t0": 21.73,
+  "t1": 27.369,
+  "sents": [
+   {
+    "text": "\"And he laid hands on him, and took him by the throat, saying, Pay me that thou owest.\"",
+    "t0": 21.73,
+    "t1": 27.369,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 0,
+  "screen": "YOUR HAND",
+  "text": "Standing at the door with your hand out keeps you chained, not them.",
+  "t0": 28.119,
+  "t1": 32.378,
+  "sents": [
+   {
+    "text": "Standing at the door with your hand out keeps you chained, not them.",
+    "t0": 28.119,
+    "t1": 32.378,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "sec": 0,
+  "screen": "RELEASED",
+  "text": "Christ released a debt you could never pay. You can release this one.",
+  "t0": 33.128,
+  "t1": 37.573,
+  "sents": [
+   {
+    "text": "Christ released a debt you could never pay.",
+    "t0": 33.128,
+    "t1": 35.576,
+    "quote": false
+   },
+   {
+    "text": "You can release this one.",
+    "t0": 35.809,
+    "t1": 37.573,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "sec": 0,
+  "screen": "THE BOOK",
+  "text": "The Debt You're Still Collecting. The full book is linked in the description.",
+  "t0": 38.323,
+  "t1": 43.118,
+  "sents": [
+   {
+    "text": "The Debt You're Still Collecting.",
+    "t0": 38.323,
+    "t1": 40.394,
+    "quote": false
+   },
+   {
+    "text": "The full book is linked in the description.",
+    "t0": 40.496,
+    "t1": 43.118,
+    "quote": false
+   }
+  ]
+ }
+]

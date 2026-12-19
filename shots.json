@@ -8,14 +8,13 @@
   "dad_embrace": "https://videos.pexels.com/video-files/4297545/4297545-hd_1920_1080_25fps.mp4",
   "dine_alone": "https://videos.pexels.com/video-files/6263197/6263197-hd_2048_1080_25fps.mp4",
   "hug_mother": "https://videos.pexels.com/video-files/6296661/6296661-hd_1920_1080_25fps.mp4",
+  "pots_photo": "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./tmp-ki-assets/pots_photo.mp4",
   "rays3": "https://videos.pexels.com/video-files/18499673/18499673-hd_1920_1080_25fps.mp4",
   "riv1": "https://videos.pexels.com/video-files/9339071/9339071-hd_1920_1080_24fps.mp4",
   "sitbed": "https://videos.pexels.com/video-files/8862327/8862327-hd_2048_1080_25fps.mp4",
   "sunrise_tl2": "https://videos.pexels.com/video-files/5799104/5799104-hd_1920_1080_30fps.mp4",
   "table_set": "https://videos.pexels.com/video-files/5740029/5740029-hd_1920_1080_25fps.mp4",
-  "tuck1": "https://videos.pexels.com/video-files/6210002/6210002-hd_1920_1080_25fps.mp4",
-  "water2": "https://videos.pexels.com/video-files/5378535/5378535-hd_1920_1080_24fps.mp4",
-  "water4": "https://videos.pexels.com/video-files/19506580/19506580-hd_1920_1080_30fps.mp4"
+  "tuck1": "https://videos.pexels.com/video-files/6210002/6210002-hd_1920_1080_25fps.mp4"
  },
  "lines": [
   [
@@ -26,8 +25,7 @@
    "hug_mother@0.2"
   ],
   [
-   "water2@0.2",
-   "water4@0.3"
+   "pots_photo@0.0"
   ],
   [
    "sitbed@0.3"

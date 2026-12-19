@@ -21,6 +21,10 @@ Why this one: Etsy has a traffic problem, not a product problem. The book is liv
 
 "parents never apologized" low 35, 9.4K views a day landing on the top 10, 0% of titles use it. "healing from parents who hurt you" low 33, 5.1K a day, 0% use it. "forgive without an apology" low 39, 6.2K a day. "how to forgive your parents" low 36, 3.3K a day. "forgive your mother" low 36, 6.2K a day. "christian forgiveness and boundaries" low 33, 5.9K a day. "matthew 18:28" low 22 but 12.6K a day. Low competition across the board: room for a new channel.
 
+IQ Vid Shorts check (run 50501660619, proven Shorts by real views): "Why Some People Never Apologize" (169.2K), "How to Forgive Without an Apology" with Sarah Jakes Roberts (28.6K), "How to Move On Without Their Apology" (12.1K). The winners are plain questions about the parent who never says sorry. Almost none are faith-first, and none point to a book. Our titles keep the plain question and add the verse.
+
+Posting checklist (each Short): title, description with the Etsy link, 11-12 tags, category 22 People & Blogs, language English, synthetic-voice flag on, not made for kids, pinned comment. Related video: the Kingdom Impact channel's Debt Christmas Short (V7DEJreoElY) until a long exists.
+
 ## Short A
 
 Title:

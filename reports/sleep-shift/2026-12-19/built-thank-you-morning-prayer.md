@@ -59,4 +59,4 @@ morning prayer of gratitude, prayer when you don't feel thankful, thank you god 
 Type "Thank You" below and one thing you are thanking God for today, even a small one. We will pray for everyone here. In Jesus' name, Amen.
 ```
 
-Category 22, language English, synthetic-voice flag on. Related video once live: our gratitude Short 8Zq4RM4R02U ("Hard to Feel Thankful?"). Open long slot: the next public long is Dec 21 6 AM (xlSudTHk5cM), then Dec 31 (n1TMXpHQ7Eg); this one fits Sun Dec 27 or Tue Dec 29. Waits on your yes to schedule.
+Posting checklist: title, description with chapters, 15 tags, thumbnail, category 22, language English, synthetic-voice flag on, not made for kids, playlist 'Morning Prayers | Start Your Day with God (KJV)', pinned comment. Related video once live: our gratitude Short 8Zq4RM4R02U ("Hard to Feel Thankful?"). Open long slot: the next public long is Dec 21 6 AM (xlSudTHk5cM), then Dec 31 (n1TMXpHQ7Eg); this one fits Sun Dec 27 or Tue Dec 29. Waits on your yes to schedule.

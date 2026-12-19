@@ -1,0 +1,1404 @@
+[
+ {
+  "i": 0,
+  "sec": 1,
+  "screen": "NOT FEELING IT?",
+  "text": "You don't feel thankful this morning.",
+  "t0": 0.0,
+  "t1": 1.882,
+  "sents": [
+   {
+    "text": "You don't feel thankful this morning.",
+    "t0": 0.0,
+    "t1": 1.882,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "THE BILLS",
+  "text": "The bills are still there.",
+  "t0": 2.632,
+  "t1": 4.391,
+  "sents": [
+   {
+    "text": "The bills are still there.",
+    "t0": 2.632,
+    "t1": 4.391,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "THE PAIN",
+  "text": "The pain is still there.",
+  "t0": 5.141,
+  "t1": 6.538,
+  "sents": [
+   {
+    "text": "The pain is still there.",
+    "t0": 5.141,
+    "t1": 6.538,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 1,
+  "screen": "THE SILENCE",
+  "text": "The text you were waiting on still didn't come.",
+  "t0": 7.288,
+  "t1": 9.712,
+  "sents": [
+   {
+    "text": "The text you were waiting on still didn't come.",
+    "t0": 7.288,
+    "t1": 9.712,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "SAY IT ANYWAY",
+  "text": "Say thank You anyway. Not because everything is fine. Because God is still good.",
+  "t0": 10.462,
+  "t1": 16.08,
+  "sents": [
+   {
+    "text": "Say thank You anyway.",
+    "t0": 10.462,
+    "t1": 11.567,
+    "quote": false
+   },
+   {
+    "text": "Not because everything is fine.",
+    "t0": 12.191,
+    "t1": 13.871,
+    "quote": false
+   },
+   {
+    "text": "Because God is still good.",
+    "t0": 14.169,
+    "t1": 16.08,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "PSALM 100:4",
+  "text": "\"Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name.\"",
+  "t0": 16.83,
+  "t1": 23.77,
+  "sents": [
+   {
+    "text": "\"Enter into his gates with thanksgiving, and into his courts with praise: be thankful unto him, and bless his name.\"",
+    "t0": 16.83,
+    "t1": 23.77,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 2,
+  "screen": "FIVE THANK YOUS",
+  "text": "That is how we come to Him this morning. Through the gate called thank You. We are going to say it in five places before this day starts. Stay to the end, because the last one is the thank You that makes every other one possible.",
+  "t0": 24.919,
+  "t1": 40.842,
+  "sents": [
+   {
+    "text": "That is how we come to Him this morning.",
+    "t0": 24.919,
+    "t1": 26.928,
+    "quote": false
+   },
+   {
+    "text": "Through the gate called thank You.",
+    "t0": 27.444,
+    "t1": 29.45,
+    "quote": false
+   },
+   {
+    "text": "We are going to say it in five places before this day starts.",
+    "t0": 29.878,
+    "t1": 34.026,
+    "quote": false
+   },
+   {
+    "text": "Stay to the end, because the last one is the thank You that makes every other one possible.",
+    "t0": 34.476,
+    "t1": 40.842,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "sec": 3,
+  "screen": "THE WORST NIGHT",
+  "text": "Here is something most people miss. The biggest thank-yous in the Bible were not said on good days.",
+  "t0": 41.992,
+  "t1": 49.136,
+  "sents": [
+   {
+    "text": "Here is something most people miss.",
+    "t0": 41.992,
+    "t1": 44.269,
+    "quote": false
+   },
+   {
+    "text": "The biggest thank-yous in the Bible were not said on good days.",
+    "t0": 44.61,
+    "t1": 49.136,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "sec": 3,
+  "screen": "1 CORINTHIANS 11:23-24",
+  "text": "\"For I have received of the Lord that which also I delivered unto you, That the Lord Jesus the same night in which he was betrayed took bread: And when he had given thanks, he brake it, and said, Take, eat: this is my body, which is broken for you: this do in remembrance of me.\"",
+  "t0": 49.886,
+  "t1": 69.597,
+  "sents": [
+   {
+    "text": "\"For I have received of the Lord that which also I delivered unto you, That the Lord Jesus the same night in which he was betrayed took bread: And when he had given thanks, he brake it, and said, Take, eat: this is my body, which is broken for you: this do in remembrance of me.\"",
+    "t0": 49.886,
+    "t1": 69.597,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 9,
+  "sec": 3,
+  "screen": "THE SAME NIGHT",
+  "text": "The same night. Judas had already made his deal. The cross was hours away. And Jesus took bread and gave thanks.",
+  "t0": 70.347,
+  "t1": 78.737,
+  "sents": [
+   {
+    "text": "The same night.",
+    "t0": 70.347,
+    "t1": 71.453,
+    "quote": false
+   },
+   {
+    "text": "Judas had already made his deal.",
+    "t0": 71.729,
+    "t1": 73.8,
+    "quote": false
+   },
+   {
+    "text": "The cross was hours away.",
+    "t0": 73.968,
+    "t1": 75.757,
+    "quote": false
+   },
+   {
+    "text": "And Jesus took bread and gave thanks.",
+    "t0": 75.903,
+    "t1": 78.737,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 10,
+  "sec": 3,
+  "screen": "MIDNIGHT",
+  "text": "Paul and Silas had been beaten and locked in stocks.",
+  "t0": 79.487,
+  "t1": 82.855,
+  "sents": [
+   {
+    "text": "Paul and Silas had been beaten and locked in stocks.",
+    "t0": 79.487,
+    "t1": 82.855,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 11,
+  "sec": 3,
+  "screen": "ACTS 16:25",
+  "text": "\"And at midnight Paul and Silas prayed, and sang praises unto God: and the prisoners heard them.\"",
+  "t0": 83.605,
+  "t1": 89.68,
+  "sents": [
+   {
+    "text": "\"And at midnight Paul and Silas prayed, and sang praises unto God: and the prisoners heard them.\"",
+    "t0": 83.605,
+    "t1": 89.68,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 12,
+  "sec": 3,
+  "screen": "THEY HEARD",
+  "text": "The prisoners heard them. Somebody near you is listening to how you handle this season too.",
+  "t0": 90.43,
+  "t1": 95.732,
+  "sents": [
+   {
+    "text": "The prisoners heard them.",
+    "t0": 90.43,
+    "t1": 91.587,
+    "quote": false
+   },
+   {
+    "text": "Somebody near you is listening to how you handle this season too.",
+    "t0": 91.95,
+    "t1": 95.732,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 13,
+  "sec": 3,
+  "screen": "THANK YOU IS A DECISION",
+  "text": "So thank You is not a feeling you wait for. It is a door you walk through.",
+  "t0": 96.482,
+  "t1": 101.714,
+  "sents": [
+   {
+    "text": "So thank You is not a feeling you wait for.",
+    "t0": 96.482,
+    "t1": 99.475,
+    "quote": false
+   },
+   {
+    "text": "It is a door you walk through.",
+    "t0": 99.707,
+    "t1": 101.714,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 14,
+  "sec": 4,
+  "screen": "ONE WORD",
+  "text": "Before we pray, type two words in the comments: Thank You. Then one thing you are thanking Him for today, even a small one. Somebody will read it and be encouraged.",
+  "t0": 102.864,
+  "t1": 114.147,
+  "sents": [
+   {
+    "text": "Before we pray, type two words in the comments: Thank You.",
+    "t0": 102.864,
+    "t1": 107.07,
+    "quote": false
+   },
+   {
+    "text": "Then one thing you are thanking Him for today, even a small one.",
+    "t0": 107.629,
+    "t1": 111.613,
+    "quote": false
+   },
+   {
+    "text": "Somebody will read it and be encouraged.",
+    "t0": 111.781,
+    "t1": 114.147,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 15,
+  "sec": 5,
+  "screen": "1: YOU WOKE UP",
+  "text": "The first thank You is the simplest one. You woke up.",
+  "t0": 115.297,
+  "t1": 119.275,
+  "sents": [
+   {
+    "text": "The first thank You is the simplest one.",
+    "t0": 115.297,
+    "t1": 117.851,
+    "quote": false
+   },
+   {
+    "text": "You woke up.",
+    "t0": 118.04,
+    "t1": 119.275,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 16,
+  "sec": 5,
+  "screen": "PSALM 3:5",
+  "text": "\"I laid me down and slept; I awaked; for the LORD sustained me.\"",
+  "t0": 120.025,
+  "t1": 124.579,
+  "sents": [
+   {
+    "text": "\"I laid me down and slept; I awaked; for the LORD sustained me.\"",
+    "t0": 120.025,
+    "t1": 124.579,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 17,
+  "sec": 5,
+  "screen": "PSALM 3:5",
+  "text": "You didn't keep your own heart beating last night. He did. Somebody closed their eyes last night and did not open them this morning. You did.",
+  "t0": 125.329,
+  "t1": 134.139,
+  "sents": [
+   {
+    "text": "You didn't keep your own heart beating last night.",
+    "t0": 125.329,
+    "t1": 127.854,
+    "quote": false
+   },
+   {
+    "text": "He did.",
+    "t0": 128.109,
+    "t1": 128.985,
+    "quote": false
+   },
+   {
+    "text": "Somebody closed their eyes last night and did not open them this morning.",
+    "t0": 129.369,
+    "t1": 132.898,
+    "quote": false
+   },
+   {
+    "text": "You did.",
+    "t0": 133.174,
+    "t1": 134.139,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 18,
+  "sec": 5,
+  "screen": "LAMENTATIONS 3:22-23",
+  "text": "\"It is of the LORD's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.\"",
+  "t0": 134.889,
+  "t1": 144.018,
+  "sents": [
+   {
+    "text": "\"It is of the LORD's mercies that we are not consumed, because his compassions fail not.",
+    "t0": 134.889,
+    "t1": 140.068,
+    "quote": true
+   },
+   {
+    "text": "They are new every morning: great is thy faithfulness.\"",
+    "t0": 140.322,
+    "t1": 144.018,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 19,
+  "sec": 5,
+  "screen": "LAMENTATIONS 3:22-23",
+  "text": "Yesterday's mercy ran out with yesterday. This morning He handed you a new one.",
+  "t0": 144.768,
+  "t1": 149.798,
+  "sents": [
+   {
+    "text": "Yesterday's mercy ran out with yesterday.",
+    "t0": 144.768,
+    "t1": 147.042,
+    "quote": false
+   },
+   {
+    "text": "This morning He handed you a new one.",
+    "t0": 147.383,
+    "t1": 149.798,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 20,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "text": "Pray with me.",
+  "t0": 150.548,
+  "t1": 151.415,
+  "sents": [
+   {
+    "text": "Pray with me.",
+    "t0": 150.548,
+    "t1": 151.415,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 21,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "text": "Father, thank You for this breath. Thank You for a heartbeat I did not earn and a morning I did not make. Thank You for new mercy, sitting here waiting for me before I even opened my eyes. Let the first words out of my mouth today be about You. In Jesus' name, Amen.",
+  "t0": 152.165,
+  "t1": 171.349,
+  "sents": [
+   {
+    "text": "Father, thank You for this breath.",
+    "t0": 152.165,
+    "t1": 154.498,
+    "quote": false
+   },
+   {
+    "text": "Thank You for a heartbeat I did not earn and a morning I did not make.",
+    "t0": 154.839,
+    "t1": 159.563,
+    "quote": false
+   },
+   {
+    "text": "Thank You for new mercy, sitting here waiting for me before I even opened my eyes.",
+    "t0": 159.796,
+    "t1": 164.636,
+    "quote": false
+   },
+   {
+    "text": "Let the first words out of my mouth today be about You.",
+    "t0": 165.236,
+    "t1": 168.829,
+    "quote": false
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "t0": 168.829,
+    "t1": 171.349,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 22,
+  "sec": 6,
+  "screen": "2: THE PEOPLE",
+  "text": "The second thank You is for people. Not perfect people. Your people.",
+  "t0": 172.499,
+  "t1": 177.103,
+  "sents": [
+   {
+    "text": "The second thank You is for people.",
+    "t0": 172.499,
+    "t1": 174.233,
+    "quote": false
+   },
+   {
+    "text": "Not perfect people.",
+    "t0": 174.531,
+    "t1": 175.668,
+    "quote": false
+   },
+   {
+    "text": "Your people.",
+    "t0": 176.226,
+    "t1": 177.103,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 23,
+  "sec": 6,
+  "screen": "PHILIPPIANS 1:3",
+  "text": "\"I thank my God upon every remembrance of you,\"",
+  "t0": 177.853,
+  "t1": 181.05,
+  "sents": [
+   {
+    "text": "\"I thank my God upon every remembrance of you,\"",
+    "t0": 177.853,
+    "t1": 181.05,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 24,
+  "sec": 6,
+  "screen": "PHILIPPIANS 1:3",
+  "text": "Paul wrote that from chains, about a church that had real problems. He still thanked God for them.",
+  "t0": 181.8,
+  "t1": 187.902,
+  "sents": [
+   {
+    "text": "Paul wrote that from chains, about a church that had real problems.",
+    "t0": 181.8,
+    "t1": 185.46,
+    "quote": false
+   },
+   {
+    "text": "He still thanked God for them.",
+    "t0": 185.866,
+    "t1": 187.902,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 25,
+  "sec": 6,
+  "screen": "PHILIPPIANS 1:3",
+  "text": "Think of one face right now. The one who called when nobody else did. The one who gets on your nerves and still shows up. The one you lost, and you would give anything for one more Sunday dinner.",
+  "t0": 188.652,
+  "t1": 201.127,
+  "sents": [
+   {
+    "text": "Think of one face right now.",
+    "t0": 188.652,
+    "t1": 190.271,
+    "quote": false
+   },
+   {
+    "text": "The one who called when nobody else did.",
+    "t0": 190.829,
+    "t1": 192.923,
+    "quote": false
+   },
+   {
+    "text": "The one who gets on your nerves and still shows up.",
+    "t0": 193.329,
+    "t1": 196.05,
+    "quote": false
+   },
+   {
+    "text": "The one you lost, and you would give anything for one more Sunday dinner.",
+    "t0": 196.5,
+    "t1": 201.127,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 26,
+  "sec": 6,
+  "screen": "THEY WERE A GIFT",
+  "text": "Every one of them was a gift before they were ever a problem.",
+  "t0": 201.877,
+  "t1": 205.094,
+  "sents": [
+   {
+    "text": "Every one of them was a gift before they were ever a problem.",
+    "t0": 201.877,
+    "t1": 205.094,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 27,
+  "sec": 6,
+  "screen": "PRAY WITH ME",
+  "text": "Lord, thank You for the people You put in my life. Thank You for the ones who stayed, and thank You for the time I had with the ones who are gone. Forgive me for the times I treated a gift like a burden. Help me tell somebody today that I'm grateful for them, out loud. In Jesus' name, Amen.",
+  "t0": 205.844,
+  "t1": 226.368,
+  "sents": [
+   {
+    "text": "Lord, thank You for the people You put in my life.",
+    "t0": 205.844,
+    "t1": 209.484,
+    "quote": false
+   },
+   {
+    "text": "Thank You for the ones who stayed, and thank You for the time I had with the ones who are gone.",
+    "t0": 209.89,
+    "t1": 215.567,
+    "quote": false
+   },
+   {
+    "text": "Forgive me for the times I treated a gift like a burden.",
+    "t0": 216.167,
+    "t1": 219.336,
+    "quote": false
+   },
+   {
+    "text": "Help me tell somebody today that I'm grateful for them, out loud.",
+    "t0": 219.633,
+    "t1": 223.662,
+    "quote": false
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "t0": 223.938,
+    "t1": 226.368,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 28,
+  "sec": 7,
+  "screen": "3: THE HARD THING",
+  "text": "The third thank You is the hard one. Thank You in the middle of the thing you want gone.",
+  "t0": 227.518,
+  "t1": 233.536,
+  "sents": [
+   {
+    "text": "The third thank You is the hard one.",
+    "t0": 227.518,
+    "t1": 229.757,
+    "quote": false
+   },
+   {
+    "text": "Thank You in the middle of the thing you want gone.",
+    "t0": 229.99,
+    "t1": 233.536,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 29,
+  "sec": 7,
+  "screen": "PHILIPPIANS 4:6",
+  "text": "\"Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God.\"",
+  "t0": 234.286,
+  "t1": 242.396,
+  "sents": [
+   {
+    "text": "\"Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God.\"",
+    "t0": 234.286,
+    "t1": 242.396,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 30,
+  "sec": 7,
+  "screen": "PHILIPPIANS 4:6",
+  "text": "Look at where the thanksgiving goes. Right next to the request. God is not asking you to thank Him for the sickness, or the layoff, or the divorce papers. He is asking you to bring your request with thanks in the same hand. Thanks that He hears. Thanks that He is already there.",
+  "t0": 243.146,
+  "t1": 260.758,
+  "sents": [
+   {
+    "text": "Look at where the thanksgiving goes.",
+    "t0": 243.146,
+    "t1": 244.99,
+    "quote": false
+   },
+   {
+    "text": "Right next to the request.",
+    "t0": 245.309,
+    "t1": 246.968,
+    "quote": false
+   },
+   {
+    "text": "God is not asking you to thank Him for the sickness, or the layoff, or the divorce papers.",
+    "t0": 247.44,
+    "t1": 252.563,
+    "quote": false
+   },
+   {
+    "text": "He is asking you to bring your request with thanks in the same hand.",
+    "t0": 253.013,
+    "t1": 256.614,
+    "quote": false
+   },
+   {
+    "text": "Thanks that He hears.",
+    "t0": 257.021,
+    "t1": 258.354,
+    "quote": false
+   },
+   {
+    "text": "Thanks that He is already there.",
+    "t0": 258.934,
+    "t1": 260.758,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 31,
+  "sec": 7,
+  "screen": "HABAKKUK 3:17-18",
+  "text": "Listen to a prophet looking at a ruined harvest.",
+  "t0": 261.508,
+  "t1": 264.424,
+  "sents": [
+   {
+    "text": "Listen to a prophet looking at a ruined harvest.",
+    "t0": 261.508,
+    "t1": 264.424,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 32,
+  "sec": 7,
+  "screen": "HABAKKUK 3:17-18",
+  "text": "\"Although the fig tree shall not blossom, neither shall fruit be in the vines; the labour of the olive shall fail, and the fields shall yield no meat; the flock shall be cut off from the fold, and there shall be no herd in the stalls: Yet I will rejoice in the LORD, I will joy in the God of my salvation.\"",
+  "t0": 265.174,
+  "t1": 286.171,
+  "sents": [
+   {
+    "text": "\"Although the fig tree shall not blossom, neither shall fruit be in the vines; the labour of the olive shall fail, and the fields shall yield no meat; the flock shall be cut off from the fold, and there shall be no herd in the stalls: Yet I will rejoice in the LORD, I will joy in the God of my salvation.\"",
+    "t0": 265.174,
+    "t1": 286.171,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 33,
+  "sec": 7,
+  "screen": "YET",
+  "text": "Everything on his list was empty. And then one word. Yet.",
+  "t0": 286.921,
+  "t1": 291.849,
+  "sents": [
+   {
+    "text": "Everything on his list was empty.",
+    "t0": 286.921,
+    "t1": 288.548,
+    "quote": false
+   },
+   {
+    "text": "And then one word.",
+    "t0": 288.954,
+    "t1": 290.722,
+    "quote": false
+   },
+   {
+    "text": "Yet.",
+    "t0": 291.15,
+    "t1": 291.849,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 34,
+  "sec": 7,
+  "screen": "1 THESSALONIANS 5:18",
+  "text": "\"In every thing give thanks: for this is the will of God in Christ Jesus concerning you.\"",
+  "t0": 292.599,
+  "t1": 298.324,
+  "sents": [
+   {
+    "text": "\"In every thing give thanks: for this is the will of God in Christ Jesus concerning you.\"",
+    "t0": 292.599,
+    "t1": 298.324,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 35,
+  "sec": 7,
+  "screen": "1 THESSALONIANS 5:18",
+  "text": "In every thing. Not for every thing. In it.",
+  "t0": 299.074,
+  "t1": 301.967,
+  "sents": [
+   {
+    "text": "In every thing.",
+    "t0": 299.074,
+    "t1": 299.288,
+    "quote": false
+   },
+   {
+    "text": "Not for every thing.",
+    "t0": 300.108,
+    "t1": 300.593,
+    "quote": false
+   },
+   {
+    "text": "In it.",
+    "t0": 301.282,
+    "t1": 301.967,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 36,
+  "sec": 7,
+  "screen": "PRAY WITH ME",
+  "text": "Father, You know the thing I keep asking You to take away. I'm bringing it again this morning, but I'm bringing it with thanks. Thank You that You hear me. Thank You that I am not carrying this alone. Thank You that it does not get the last word. Even if the field is empty today, I will rejoice in You. In Jesus' name, Amen.",
+  "t0": 302.717,
+  "t1": 325.098,
+  "sents": [
+   {
+    "text": "Father, You know the thing I keep asking You to take away.",
+    "t0": 302.717,
+    "t1": 305.994,
+    "quote": false
+   },
+   {
+    "text": "I'm bringing it again this morning, but I'm bringing it with thanks.",
+    "t0": 306.227,
+    "t1": 309.581,
+    "quote": false
+   },
+   {
+    "text": "Thank You that You hear me.",
+    "t0": 310.118,
+    "t1": 312.356,
+    "quote": false
+   },
+   {
+    "text": "Thank You that I am not carrying this alone.",
+    "t0": 312.956,
+    "t1": 315.592,
+    "quote": false
+   },
+   {
+    "text": "Thank You that it does not get the last word.",
+    "t0": 315.825,
+    "t1": 318.548,
+    "quote": false
+   },
+   {
+    "text": "Even if the field is empty today, I will rejoice in You.",
+    "t0": 318.759,
+    "t1": 322.635,
+    "quote": false
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "t0": 322.846,
+    "t1": 325.098,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 37,
+  "sec": 8,
+  "screen": "4: DAILY BREAD",
+  "text": "The fourth thank You is for the ordinary things. The food on the table. The lights that came on. The car that started, even if it made that noise again.",
+  "t0": 326.248,
+  "t1": 335.281,
+  "sents": [
+   {
+    "text": "The fourth thank You is for the ordinary things.",
+    "t0": 326.248,
+    "t1": 328.698,
+    "quote": false
+   },
+   {
+    "text": "The food on the table.",
+    "t0": 328.996,
+    "t1": 330.393,
+    "quote": false
+   },
+   {
+    "text": "The lights that came on.",
+    "t0": 330.626,
+    "t1": 331.959,
+    "quote": false
+   },
+   {
+    "text": "The car that started, even if it made that noise again.",
+    "t0": 332.278,
+    "t1": 335.281,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 38,
+  "sec": 8,
+  "screen": "MATTHEW 6:11",
+  "text": "\"Give us this day our daily bread.\"",
+  "t0": 336.031,
+  "t1": 338.052,
+  "sents": [
+   {
+    "text": "\"Give us this day our daily bread.\"",
+    "t0": 336.031,
+    "t1": 338.052,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 39,
+  "sec": 8,
+  "screen": "MATTHEW 6:11",
+  "text": "Jesus taught us to ask for today's bread, not next year's. And every day that bread shows up, it deserves a thank You.",
+  "t0": 338.802,
+  "t1": 346.588,
+  "sents": [
+   {
+    "text": "Jesus taught us to ask for today's bread, not next year's.",
+    "t0": 338.802,
+    "t1": 342.736,
+    "quote": false
+   },
+   {
+    "text": "And every day that bread shows up, it deserves a thank You.",
+    "t0": 342.86,
+    "t1": 346.588,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 40,
+  "sec": 8,
+  "screen": "JAMES 1:17",
+  "text": "\"Every good gift and every perfect gift is from above, and cometh down from the Father of lights, with whom is no variableness, neither shadow of turning.\"",
+  "t0": 347.338,
+  "t1": 357.893,
+  "sents": [
+   {
+    "text": "\"Every good gift and every perfect gift is from above, and cometh down from the Father of lights, with whom is no variableness, neither shadow of turning.\"",
+    "t0": 347.338,
+    "t1": 357.893,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 41,
+  "sec": 8,
+  "screen": "JAMES 1:17",
+  "text": "The paycheck came through your job, but it came from Him. The meal came through your hands, but it came from Him.",
+  "t0": 358.643,
+  "t1": 365.951,
+  "sents": [
+   {
+    "text": "The paycheck came through your job, but it came from Him.",
+    "t0": 358.643,
+    "t1": 361.755,
+    "quote": false
+   },
+   {
+    "text": "The meal came through your hands, but it came from Him.",
+    "t0": 362.074,
+    "t1": 365.951,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 42,
+  "sec": 8,
+  "screen": "PSALM 103:2",
+  "text": "\"Bless the LORD, O my soul, and forget not all his benefits:\"",
+  "t0": 366.701,
+  "t1": 370.962,
+  "sents": [
+   {
+    "text": "\"Bless the LORD, O my soul, and forget not all his benefits:\"",
+    "t0": 366.701,
+    "t1": 370.962,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 43,
+  "sec": 8,
+  "screen": "PSALM 103:2",
+  "text": "We don't usually lose our blessings. We forget them.",
+  "t0": 371.712,
+  "t1": 374.944,
+  "sents": [
+   {
+    "text": "We don't usually lose our blessings.",
+    "t0": 371.712,
+    "t1": 373.298,
+    "quote": false
+   },
+   {
+    "text": "We forget them.",
+    "t0": 373.596,
+    "t1": 374.944,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 44,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "text": "Lord, thank You for the small things I walked past yesterday without a word. The water, the food, the roof, the job, the ride. Every good gift came down from You. Open my eyes today so I don't forget a single one. In Jesus' name, Amen.",
+  "t0": 375.694,
+  "t1": 393.235,
+  "sents": [
+   {
+    "text": "Lord, thank You for the small things I walked past yesterday without a word.",
+    "t0": 375.694,
+    "t1": 380.022,
+    "quote": false
+   },
+   {
+    "text": "The water, the food, the roof, the job, the ride.",
+    "t0": 380.233,
+    "t1": 384.196,
+    "quote": false
+   },
+   {
+    "text": "Every good gift came down from You.",
+    "t0": 384.603,
+    "t1": 386.953,
+    "quote": false
+   },
+   {
+    "text": "Open my eyes today so I don't forget a single one.",
+    "t0": 387.553,
+    "t1": 390.506,
+    "quote": false
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "t0": 390.717,
+    "t1": 393.235,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 45,
+  "sec": 9,
+  "screen": "ONE CAME BACK",
+  "text": "Ten men were healed by Jesus on one road. Ten.",
+  "t0": 394.385,
+  "t1": 397.883,
+  "sents": [
+   {
+    "text": "Ten men were healed by Jesus on one road.",
+    "t0": 394.385,
+    "t1": 397.13,
+    "quote": false
+   },
+   {
+    "text": "Ten.",
+    "t0": 397.254,
+    "t1": 397.883,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 46,
+  "sec": 9,
+  "screen": "LUKE 17:15-17",
+  "text": "\"And one of them, when he saw that he was healed, turned back, and with a loud voice glorified God, And fell down on his face at his feet, giving him thanks: and he was a Samaritan. And Jesus answering said, Were there not ten cleansed? but where are the nine?\"",
+  "t0": 398.633,
+  "t1": 416.838,
+  "sents": [
+   {
+    "text": "\"And one of them, when he saw that he was healed, turned back, and with a loud voice glorified God, And fell down on his face at his feet, giving him thanks: and he was a Samaritan.",
+    "t0": 398.633,
+    "t1": 411.401,
+    "quote": true
+   },
+   {
+    "text": "And Jesus answering said, Were there not ten cleansed? but where are the nine?\"",
+    "t0": 411.851,
+    "t1": 416.838,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 47,
+  "sec": 9,
+  "screen": "WHERE ARE THE NINE?",
+  "text": "Jesus noticed who came back. He still does. Be the one who turns around.",
+  "t0": 417.588,
+  "t1": 422.456,
+  "sents": [
+   {
+    "text": "Jesus noticed who came back.",
+    "t0": 417.588,
+    "t1": 419.153,
+    "quote": false
+   },
+   {
+    "text": "He still does.",
+    "t0": 419.277,
+    "t1": 420.327,
+    "quote": false
+   },
+   {
+    "text": "Be the one who turns around.",
+    "t0": 420.711,
+    "t1": 422.456,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 48,
+  "sec": 10,
+  "screen": "5: THE GIFT",
+  "text": "The last thank You is the one that makes all the others possible.",
+  "t0": 423.606,
+  "t1": 427.717,
+  "sents": [
+   {
+    "text": "The last thank You is the one that makes all the others possible.",
+    "t0": 423.606,
+    "t1": 427.717,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 49,
+  "sec": 10,
+  "screen": "2 CORINTHIANS 9:15",
+  "text": "\"Thanks be unto God for his unspeakable gift.\"",
+  "t0": 428.467,
+  "t1": 431.74,
+  "sents": [
+   {
+    "text": "\"Thanks be unto God for his unspeakable gift.\"",
+    "t0": 428.467,
+    "t1": 431.74,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 50,
+  "sec": 10,
+  "screen": "2 CORINTHIANS 9:15",
+  "text": "Unspeakable means you run out of words. That gift is Jesus. The bread He broke that night was His own body, broken for you. The next day He went to the cross and carried every sin you have ever been ashamed of. Three days later the grave was empty.",
+  "t0": 432.49,
+  "t1": 450.985,
+  "sents": [
+   {
+    "text": "Unspeakable means you run out of words.",
+    "t0": 432.49,
+    "t1": 434.887,
+    "quote": false
+   },
+   {
+    "text": "That gift is Jesus.",
+    "t0": 434.887,
+    "t1": 437.256,
+    "quote": false
+   },
+   {
+    "text": "The bread He broke that night was His own body, broken for you.",
+    "t0": 437.256,
+    "t1": 441.972,
+    "quote": false
+   },
+   {
+    "text": "The next day He went to the cross and carried every sin you have ever been ashamed of.",
+    "t0": 442.422,
+    "t1": 447.725,
+    "quote": false
+   },
+   {
+    "text": "Three days later the grave was empty.",
+    "t0": 447.979,
+    "t1": 450.985,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 51,
+  "sec": 10,
+  "screen": "ROMANS 10:9",
+  "text": "\"That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.\"",
+  "t0": 451.735,
+  "t1": 461.442,
+  "sents": [
+   {
+    "text": "\"That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.\"",
+    "t0": 451.735,
+    "t1": 461.442,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 52,
+  "sec": 10,
+  "screen": "ROMANS 10:9",
+  "text": "If you have never said yes to Him, say it this morning. That is the best thank You anyone ever gave.",
+  "t0": 462.192,
+  "t1": 469.628,
+  "sents": [
+   {
+    "text": "If you have never said yes to Him, say it this morning.",
+    "t0": 462.192,
+    "t1": 465.711,
+    "quote": false
+   },
+   {
+    "text": "That is the best thank You anyone ever gave.",
+    "t0": 466.183,
+    "t1": 469.628,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 53,
+  "sec": 10,
+  "screen": "PRAY WITH ME",
+  "text": "Jesus, thank You for the cross. Thank You for taking what I deserved and giving me what I never could earn. I believe God raised You from the dead, and I confess You as my Lord. Thank You that my sins are forgiven and my name is known. Walk with me into this day. In Jesus' name, Amen.",
+  "t0": 470.378,
+  "t1": 492.432,
+  "sents": [
+   {
+    "text": "Jesus, thank You for the cross.",
+    "t0": 470.378,
+    "t1": 472.816,
+    "quote": false
+   },
+   {
+    "text": "Thank You for taking what I deserved and giving me what I never could earn.",
+    "t0": 473.135,
+    "t1": 477.512,
+    "quote": false
+   },
+   {
+    "text": "I believe God raised You from the dead, and I confess You as my Lord.",
+    "t0": 478.092,
+    "t1": 483.39,
+    "quote": false
+   },
+   {
+    "text": "Thank You that my sins are forgiven and my name is known.",
+    "t0": 483.99,
+    "t1": 487.33,
+    "quote": false
+   },
+   {
+    "text": "Walk with me into this day.",
+    "t0": 487.606,
+    "t1": 489.635,
+    "quote": false
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "t0": 489.824,
+    "t1": 492.432,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 54,
+  "sec": 11,
+  "screen": "PSALM 136:1",
+  "text": "\"O give thanks unto the LORD; for he is good: for his mercy endureth for ever.\"",
+  "t0": 493.582,
+  "t1": 499.248,
+  "sents": [
+   {
+    "text": "\"O give thanks unto the LORD; for he is good: for his mercy endureth for ever.\"",
+    "t0": 493.582,
+    "t1": 499.248,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 55,
+  "sec": 11,
+  "screen": "START WITH THANK YOU",
+  "text": "Before you check your phone, before you look at the bank account, before you think about the hard thing, start with thank You. Say it out loud right now if you can. Thank You, God.",
+  "t0": 499.998,
+  "t1": 512.984,
+  "sents": [
+   {
+    "text": "Before you check your phone, before you look at the bank account, before you think about the hard thing, start with thank You.",
+    "t0": 499.998,
+    "t1": 507.386,
+    "quote": false
+   },
+   {
+    "text": "Say it out loud right now if you can.",
+    "t0": 508.009,
+    "t1": 510.733,
+    "quote": false
+   },
+   {
+    "text": "Thank You, God.",
+    "t0": 511.357,
+    "t1": 512.984,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 56,
+  "sec": 11,
+  "screen": "SEND IT TO ONE",
+  "text": "If this helped you, come back tomorrow morning and pray with us again, and send it to one person who is having a hard week. Let them hear it too.",
+  "t0": 513.734,
+  "t1": 523.458,
+  "sents": [
+   {
+    "text": "If this helped you, come back tomorrow morning and pray with us again, and send it to one person who is having a hard week.",
+    "t0": 513.734,
+    "t1": 521.374,
+    "quote": false
+   },
+   {
+    "text": "Let them hear it too.",
+    "t0": 521.693,
+    "t1": 523.458,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 57,
+  "sec": 12,
+  "screen": "FINAL PRAYER",
+  "text": "Father, I came in through the gate called thank You. Thank You for this morning, for my people, for being with me in the hard thing, for my daily bread, and most of all for Jesus. Whatever this day brings, let me be the one who comes back to say thank You. In Jesus' name, Amen.",
+  "t0": 524.607,
+  "t1": 542.968,
+  "sents": [
+   {
+    "text": "Father, I came in through the gate called thank You.",
+    "t0": 524.607,
+    "t1": 527.052,
+    "quote": false
+   },
+   {
+    "text": "Thank You for this morning, for my people, for being with me in the hard thing, for my daily bread, and most of all for Jesus.",
+    "t0": 527.241,
+    "t1": 535.539,
+    "quote": false
+   },
+   {
+    "text": "Whatever this day brings, let me be the one who comes back to say thank You.",
+    "t0": 535.989,
+    "t1": 540.497,
+    "quote": false
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "t0": 540.708,
+    "t1": 542.968,
+    "quote": false
+   }
+  ]
+ }
+]

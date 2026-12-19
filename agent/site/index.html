@@ -119,6 +119,21 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:30px 20px 50px
 .bubble{background:#fff;color:#0b1222;font-weight:700;font-size:13px;padding:9px 12px;border-radius:14px 14px 2px 14px;box-shadow:0 8px 24px rgba(0,0,0,.4);opacity:0;transform:translateY(8px);transition:.4s;margin-bottom:34px;white-space:nowrap}
 .mascot.show .bubble{opacity:1;transform:none}
 .pipe-head h3 .bot{width:26px;vertical-align:-6px;margin-right:8px;animation-duration:1.4s}
+
+/* FIVE PARTS (D22, house-style strip) */
+.five{display:flex;flex-direction:column;gap:12px;margin-top:36px;max-width:760px}
+.five .bar{display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin-top:22px;max-width:760px}
+.five .bar i{height:4px;border-radius:4px;background:var(--line);transition:background .5s}
+.part{--c:var(--tool);display:flex;gap:14px;align-items:flex-start;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--panel);opacity:.45;transition:opacity .5s,border-color .5s,box-shadow .5s}
+.part.on{opacity:1;border-color:var(--c);box-shadow:0 0 22px color-mix(in srgb,var(--c) 35%,transparent)}
+.part .n{flex:0 0 30px;height:30px;border-radius:8px;display:grid;place-items:center;font-weight:700;font-size:14px;color:#061226;background:var(--c)}
+.part h4{font-size:18px;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.part h4 .tag{font-family:"JetBrains Mono",monospace;font-size:10px;letter-spacing:1px;color:var(--c);border:1px solid var(--c);padding:1px 6px;border-radius:6px}
+.part p{color:var(--mute);font-size:15px;margin-top:3px}
+.part.p1{--c:var(--store)}.part.p2{--c:var(--tool)}.part.p3{--c:#ff8a3d}.part.p4{--c:var(--ai)}.part.p5{--c:var(--trig)}
+.tagline{margin-top:28px;font-size:clamp(24px,4vw,36px);font-weight:700;line-height:1.15}
+.tagline span{background:linear-gradient(90deg,var(--tool),var(--ai));-webkit-background-clip:text;background-clip:text;color:transparent}
+@media (prefers-reduced-motion:reduce){.part{opacity:1;transition:none}}
 </style>
 <script id="wix-site-script" src="https://manage.wix.com/_api/headless-business-setup/v1/headless-business/site-script.js" data-client-id="1c2d2ce2-25e1-4a1b-8b56-9747274a88e1" async></script></head>
 <body>
@@ -169,6 +184,24 @@ footer{text-align:center;color:var(--mute);font-size:13px;padding:30px 20px 50px
     <div class="card reveal"><div class="ic">📄</div><h4>Document Machine</h4><p>Resumes, quotes, invoices, reports. Data in, finished file out, saved where you need it.</p></div>
     <div class="card reveal"><div class="ic">🐳</div><h4>Your Own Stack</h4><p>n8n workflows self-hosted on Docker, so you own it instead of renting five subscriptions.</p></div>
   </div>
+</section>
+
+
+<section class="blk" id="how">
+  <div class="reveal">
+    <div class="eyebrow mono">// AUTOMATION, IN PLAIN ENGLISH</div>
+    <h2>How an AI agent actually works.</h2>
+    <p class="lead">Five parts. Like putting a new hire to work.</p>
+  </div>
+  <div class="bar" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="five" id="five">
+    <div class="part p1"><div class="n">1</div><div><h4>The Brain <span class="tag">LLM</span></h4><p>Sharp from day one. Reads, writes and answers. Knows nothing about your business yet.</p></div></div>
+    <div class="part p2"><div class="n">2</div><div><h4>The Filing Cabinet <span class="tag">RAG</span></h4><p>Your prices, policies and past jobs. It looks things up first, so it quits guessing.</p></div></div>
+    <div class="part p3"><div class="n">3</div><div><h4>The Keys <span class="tag">MCP</span></h4><p>Access to your email, calendar and booking system. No keys, and all it can do is talk.</p></div></div>
+    <div class="part p4"><div class="n">4</div><div><h4>The Training <span class="tag">SKILLS</span></h4><p>Your way of doing a job, written down once. Done the same way every time after.</p></div></div>
+    <div class="part p5"><div class="n">5</div><div><h4>On the Clock <span class="tag">AGENT</span></h4><p>All four working together. Takes a goal, works the steps, checks itself, finishes.</p></div></div>
+  </div>
+  <p class="tagline reveal">Chatbots talk. <span>Agents finish the job.</span></p>
 </section>
 
 <section class="blk">
@@ -429,6 +462,13 @@ document.querySelectorAll(".card").forEach(function(c){
   });
   c.addEventListener("pointerleave",function(){c.style.transform=""});
 });
+</script>
+<script>
+(function(){var box=document.getElementById('five');if(!box)return;var parts=box.querySelectorAll('.part'),bars=document.querySelectorAll('#how .bar i');
+var C=['var(--store)','var(--tool)','#ff8a3d','var(--ai)','var(--trig)'];
+function light(n){parts.forEach(function(p,i){p.classList.toggle('on',i<n)});bars.forEach(function(b,i){b.style.background=i<n?C[i]:''})}
+if(window.matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window)){light(5);return}
+var done=false;new IntersectionObserver(function(e,o){if(e[0].isIntersecting&&!done){done=true;o.disconnect();var n=0;var t=setInterval(function(){light(++n);if(n>=5)clearInterval(t)},650)}},{threshold:.35}).observe(box)})();
 </script>
 </body>
 </html>

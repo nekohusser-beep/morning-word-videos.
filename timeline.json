@@ -1,0 +1,200 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "ALL A'S",
+  "text": "Nine years old. All A's on the report card.",
+  "t0": 0.0,
+  "t1": 3.205,
+  "sents": [
+   {
+    "text": "Nine years old.",
+    "t0": 0.0,
+    "t1": 0.99,
+    "quote": false
+   },
+   {
+    "text": "All A's on the report card.",
+    "t0": 1.222,
+    "t1": 3.205,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "\"THAT'S GOOD\"",
+  "text": "Her mother said, that's good. Now go wash those dishes.",
+  "t0": 3.955,
+  "t1": 7.523,
+  "sents": [
+   {
+    "text": "Her mother said, that's good.",
+    "t0": 3.955,
+    "t1": 5.707,
+    "quote": false
+   },
+   {
+    "text": "Now go wash those dishes.",
+    "t0": 5.874,
+    "t1": 7.523,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "THE POTS",
+  "text": "She scrubbed the pots. Then her mother smiled. Look at you. That's my good girl.",
+  "t0": 8.273,
+  "t1": 13.744,
+  "sents": [
+   {
+    "text": "She scrubbed the pots.",
+    "t0": 8.273,
+    "t1": 9.403,
+    "quote": false
+   },
+   {
+    "text": "Then her mother smiled.",
+    "t0": 9.592,
+    "t1": 10.99,
+    "quote": false
+   },
+   {
+    "text": "Look at you.",
+    "t0": 11.223,
+    "t1": 12.121,
+    "quote": false
+   },
+   {
+    "text": "That's my good girl.",
+    "t0": 12.288,
+    "t1": 13.744,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "EARNED",
+  "text": "The report card hadn't done it. The pots had.",
+  "t0": 14.494,
+  "t1": 17.49,
+  "sents": [
+   {
+    "text": "The report card hadn't done it.",
+    "t0": 14.494,
+    "t1": 16.065,
+    "quote": false
+   },
+   {
+    "text": "The pots had.",
+    "t0": 16.255,
+    "t1": 17.49,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 0,
+  "screen": "LOVE HAD A PRICE",
+  "text": "If warmth in your house only came after the work, you learned that love has a price.",
+  "t0": 18.24,
+  "t1": 24.202,
+  "sents": [
+   {
+    "text": "If warmth in your house only came after the work, you learned that love has a price.",
+    "t0": 18.24,
+    "t1": 24.202,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 0,
+  "screen": "GOD'S ORDER",
+  "text": "God runs it the other way. Before Jesus did one miracle, the Father spoke.",
+  "t0": 24.952,
+  "t1": 30.549,
+  "sents": [
+   {
+    "text": "God runs it the other way.",
+    "t0": 24.952,
+    "t1": 26.51,
+    "quote": false
+   },
+   {
+    "text": "Before Jesus did one miracle, the Father spoke.",
+    "t0": 26.851,
+    "t1": 30.549,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 0,
+  "screen": "MATTHEW 3:17",
+  "text": "\"And lo a voice from heaven, saying, This is my beloved Son, in whom I am well pleased.\"",
+  "t0": 31.299,
+  "t1": 37.178,
+  "sents": [
+   {
+    "text": "\"And lo a voice from heaven, saying, This is my beloved Son, in whom I am well pleased.\"",
+    "t0": 31.299,
+    "t1": 37.178,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "sec": 0,
+  "screen": "BLESSING FIRST",
+  "text": "Blessing first. Then the work.",
+  "t0": 37.928,
+  "t1": 40.118,
+  "sents": [
+   {
+    "text": "Blessing first.",
+    "t0": 37.928,
+    "t1": 38.733,
+    "quote": false
+   },
+   {
+    "text": "Then the work.",
+    "t0": 39.052,
+    "t1": 40.118,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "sec": 0,
+  "screen": "THE BOOK",
+  "text": "The Debt You're Still Collecting. The full book is linked in the description.",
+  "t0": 40.868,
+  "t1": 45.663,
+  "sents": [
+   {
+    "text": "The Debt You're Still Collecting.",
+    "t0": 40.868,
+    "t1": 42.939,
+    "quote": false
+   },
+   {
+    "text": "The full book is linked in the description.",
+    "t0": 43.041,
+    "t1": 45.663,
+    "quote": false
+   }
+  ]
+ }
+]

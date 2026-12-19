@@ -1,0 +1,156 @@
+[
+ {
+  "i": 0,
+  "sec": 1,
+  "screen": "THE WORST NIGHT",
+  "text": "Here is something most people miss. The biggest thank-yous in the Bible were not said on good days.",
+  "t0": 0.0,
+  "t1": 7.145,
+  "sents": [
+   {
+    "text": "Here is something most people miss.",
+    "t0": 0.0,
+    "t1": 2.277,
+    "quote": false
+   },
+   {
+    "text": "The biggest thank-yous in the Bible were not said on good days.",
+    "t0": 2.618,
+    "t1": 7.145,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "THE SAME NIGHT",
+  "text": "The same night. Judas had already made his deal. The cross was hours away. And Jesus took bread and gave thanks.",
+  "t0": 7.895,
+  "t1": 16.284,
+  "sents": [
+   {
+    "text": "The same night.",
+    "t0": 7.895,
+    "t1": 9.0,
+    "quote": false
+   },
+   {
+    "text": "Judas had already made his deal.",
+    "t0": 9.276,
+    "t1": 11.348,
+    "quote": false
+   },
+   {
+    "text": "The cross was hours away.",
+    "t0": 11.515,
+    "t1": 13.304,
+    "quote": false
+   },
+   {
+    "text": "And Jesus took bread and gave thanks.",
+    "t0": 13.45,
+    "t1": 16.284,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "MIDNIGHT",
+  "text": "Paul and Silas had been beaten and locked in stocks.",
+  "t0": 17.034,
+  "t1": 20.403,
+  "sents": [
+   {
+    "text": "Paul and Silas had been beaten and locked in stocks.",
+    "t0": 17.034,
+    "t1": 20.403,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 1,
+  "screen": "ACTS 16:25",
+  "text": "\"And at midnight Paul and Silas prayed, and sang praises unto God: and the prisoners heard them.\"",
+  "t0": 21.153,
+  "t1": 27.228,
+  "sents": [
+   {
+    "text": "\"And at midnight Paul and Silas prayed, and sang praises unto God: and the prisoners heard them.\"",
+    "t0": 21.153,
+    "t1": 27.228,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "THEY HEARD",
+  "text": "The prisoners heard them. Somebody near you is listening to how you handle this season too.",
+  "t0": 27.978,
+  "t1": 33.279,
+  "sents": [
+   {
+    "text": "The prisoners heard them.",
+    "t0": 27.978,
+    "t1": 29.135,
+    "quote": false
+   },
+   {
+    "text": "Somebody near you is listening to how you handle this season too.",
+    "t0": 29.498,
+    "t1": 33.279,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "THANK YOU IS A DECISION",
+  "text": "So thank You is not a feeling you wait for. It is a door you walk through.",
+  "t0": 34.029,
+  "t1": 39.262,
+  "sents": [
+   {
+    "text": "So thank You is not a feeling you wait for.",
+    "t0": 34.029,
+    "t1": 37.022,
+    "quote": false
+   },
+   {
+    "text": "It is a door you walk through.",
+    "t0": 37.255,
+    "t1": 39.262,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 2,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "text": "The full morning prayer of thanks is on our channel. Pray it with us.",
+  "t0": 40.412,
+  "t1": 44.409,
+  "sents": [
+   {
+    "text": "The full morning prayer of thanks is on our channel.",
+    "t0": 40.412,
+    "t1": 43.063,
+    "quote": false
+   },
+   {
+    "text": "Pray it with us.",
+    "t0": 43.296,
+    "t1": 44.409,
+    "quote": false
+   }
+  ]
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "NOT CALLING",
+  "text": "Your father isn't calling. Again.",
+  "t0": 0.0,
+  "t1": 2.27,
+  "sents": [
+   {
+    "text": "Your father isn't calling.",
+    "t0": 0.0,
+    "t1": 1.365,
+    "quote": false
+   },
+   {
+    "text": "Again.",
+    "t0": 1.365,
+    "t1": 2.27,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "HIS NAMES",
+  "text": "Long before Jesus was born, Isaiah wrote down His names.",
+  "t0": 3.02,
+  "t1": 6.846,
+  "sents": [
+   {
+    "text": "Long before Jesus was born, Isaiah wrote down His names.",
+    "t0": 3.02,
+    "t1": 6.846,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "ISAIAH 9:6",
+  "text": "\"For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.\"",
+  "t0": 7.596,
+  "t1": 22.223,
+  "sents": [
+   {
+    "text": "\"For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.\"",
+    "t0": 7.596,
+    "t1": 22.223,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "EVERLASTING",
+  "text": "The everlasting Father. Not a weekend father. Not a promise that breaks.",
+  "t0": 22.973,
+  "t1": 28.375,
+  "sents": [
+   {
+    "text": "The everlasting Father.",
+    "t0": 22.973,
+    "t1": 24.477,
+    "quote": false
+   },
+   {
+    "text": "Not a weekend father.",
+    "t0": 25.188,
+    "t1": 26.325,
+    "quote": false
+   },
+   {
+    "text": "Not a promise that breaks.",
+    "t0": 26.819,
+    "t1": 28.375,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 0,
+  "screen": "TODAY",
+  "text": "Today, you are His.",
+  "t0": 29.125,
+  "t1": 31.268,
+  "sents": [
+   {
+    "text": "Today, you are His.",
+    "t0": 29.125,
+    "t1": 31.268,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "THE BOOK",
+  "text": "The Debt You're Still Collecting. The full book is linked in the description.",
+  "t0": 32.418,
+  "t1": 37.213,
+  "sents": [
+   {
+    "text": "The Debt You're Still Collecting.",
+    "t0": 32.418,
+    "t1": 34.488,
+    "quote": false
+   },
+   {
+    "text": "The full book is linked in the description.",
+    "t0": 34.591,
+    "t1": 37.213,
+    "quote": false
+   }
+  ]
+ }
+]

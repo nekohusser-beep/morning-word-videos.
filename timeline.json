@@ -1,0 +1,154 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "GOING HOME?",
+  "text": "Going home for Christmas to the parent who never said sorry?",
+  "t0": 0.0,
+  "t1": 3.22,
+  "sents": [
+   {
+    "text": "Going home for Christmas to the parent who never said sorry?",
+    "t0": 0.0,
+    "t1": 3.22,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "SAME TABLE",
+  "text": "Same table. Same plates. Same wait for the words.",
+  "t0": 3.97,
+  "t1": 8.189,
+  "sents": [
+   {
+    "text": "Same table.",
+    "t0": 3.97,
+    "t1": 4.75,
+    "quote": false
+   },
+   {
+    "text": "Same plates.",
+    "t0": 4.982,
+    "t1": 5.88,
+    "quote": false
+   },
+   {
+    "text": "Same wait for the words.",
+    "t0": 6.396,
+    "t1": 8.189,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "\"I WAS WRONG\"",
+  "text": "You keep waiting for them to finally say, I was wrong.",
+  "t0": 8.939,
+  "t1": 12.678,
+  "sents": [
+   {
+    "text": "You keep waiting for them to finally say, I was wrong.",
+    "t0": 8.939,
+    "t1": 12.678,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "MAYBE NEVER",
+  "text": "Maybe they never will.",
+  "t0": 13.428,
+  "t1": 14.724,
+  "sents": [
+   {
+    "text": "Maybe they never will.",
+    "t0": 13.428,
+    "t1": 14.724,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 0,
+  "screen": "PSALM 27:10",
+  "text": "\"When my father and my mother forsake me, then the LORD will take me up.\"",
+  "t0": 15.474,
+  "t1": 19.923,
+  "sents": [
+   {
+    "text": "\"When my father and my mother forsake me, then the LORD will take me up.\"",
+    "t0": 15.474,
+    "t1": 19.923,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 0,
+  "screen": "TAKEN UP",
+  "text": "You are not sitting at that table alone. The Lord already took you up.",
+  "t0": 20.673,
+  "t1": 25.019,
+  "sents": [
+   {
+    "text": "You are not sitting at that table alone.",
+    "t0": 20.673,
+    "t1": 22.801,
+    "quote": false
+   },
+   {
+    "text": "The Lord already took you up.",
+    "t0": 23.055,
+    "t1": 25.019,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 0,
+  "screen": "NOT ACCESS",
+  "text": "And forgiving them is not the same as giving them access.",
+  "t0": 25.769,
+  "t1": 29.368,
+  "sents": [
+   {
+    "text": "And forgiving them is not the same as giving them access.",
+    "t0": 25.769,
+    "t1": 29.368,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "sec": 1,
+  "screen": "THE BOOK",
+  "text": "The Debt You're Still Collecting. The full book is linked in the description.",
+  "t0": 30.518,
+  "t1": 35.312,
+  "sents": [
+   {
+    "text": "The Debt You're Still Collecting.",
+    "t0": 30.518,
+    "t1": 32.588,
+    "quote": false
+   },
+   {
+    "text": "The full book is linked in the description.",
+    "t0": 32.712,
+    "t1": 35.312,
+    "quote": false
+   }
+  ]
+ }
+]

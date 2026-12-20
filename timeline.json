@@ -1,0 +1,172 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "YOU PRAY IT",
+  "text": "You have prayed it a thousand times.",
+  "t0": 0.0,
+  "t1": 2.475,
+  "sents": [
+   {
+    "text": "You have prayed it a thousand times.",
+    "t0": 0.0,
+    "t1": 2.475,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "MATTHEW 6:12",
+  "text": "\"And forgive us our debts, as we forgive our debtors.\"",
+  "t0": 3.225,
+  "t1": 7.043,
+  "sents": [
+   {
+    "text": "\"And forgive us our debts, as we forgive our debtors.\"",
+    "t0": 3.225,
+    "t1": 7.043,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "DEBTS",
+  "text": "Debts. Jesus used that word on purpose.",
+  "t0": 7.793,
+  "t1": 10.562,
+  "sents": [
+   {
+    "text": "Debts.",
+    "t0": 7.793,
+    "t1": 8.275,
+    "quote": false
+   },
+   {
+    "text": "Jesus used that word on purpose.",
+    "t0": 8.421,
+    "t1": 10.562,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "THE BILL",
+  "text": "Somebody owes you. A father. A mother. A childhood.",
+  "t0": 11.312,
+  "t1": 15.519,
+  "sents": [
+   {
+    "text": "Somebody owes you.",
+    "t0": 11.312,
+    "t1": 12.444,
+    "quote": false
+   },
+   {
+    "text": "A father.",
+    "t0": 12.612,
+    "t1": 13.314,
+    "quote": false
+   },
+   {
+    "text": "A mother.",
+    "t0": 13.547,
+    "t1": 14.118,
+    "quote": false
+   },
+   {
+    "text": "A childhood.",
+    "t0": 14.373,
+    "t1": 15.519,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 0,
+  "screen": "INTEREST",
+  "text": "Every month that bill gathers interest. And you are the one paying it.",
+  "t0": 16.269,
+  "t1": 21.423,
+  "sents": [
+   {
+    "text": "Every month that bill gathers interest.",
+    "t0": 16.269,
+    "t1": 19.122,
+    "quote": false
+   },
+   {
+    "text": "And you are the one paying it.",
+    "t0": 19.398,
+    "t1": 21.423,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 0,
+  "screen": "RELEASE IT",
+  "text": "You cannot collect this debt. But you can release it.",
+  "t0": 22.173,
+  "t1": 25.403,
+  "sents": [
+   {
+    "text": "You cannot collect this debt.",
+    "t0": 22.173,
+    "t1": 23.629,
+    "quote": false
+   },
+   {
+    "text": "But you can release it.",
+    "t0": 23.905,
+    "t1": 25.403,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 0,
+  "screen": "NOT ACCESS",
+  "text": "Releasing it is not the same as giving them access.",
+  "t0": 26.153,
+  "t1": 28.996,
+  "sents": [
+   {
+    "text": "Releasing it is not the same as giving them access.",
+    "t0": 26.153,
+    "t1": 28.996,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "sec": 1,
+  "screen": "THE BOOK",
+  "text": "The Debt You're Still Collecting. The full book is linked in the description.",
+  "t0": 30.146,
+  "t1": 34.941,
+  "sents": [
+   {
+    "text": "The Debt You're Still Collecting.",
+    "t0": 30.146,
+    "t1": 32.216,
+    "quote": false
+   },
+   {
+    "text": "The full book is linked in the description.",
+    "t0": 32.318,
+    "t1": 34.941,
+    "quote": false
+   }
+  ]
+ }
+]

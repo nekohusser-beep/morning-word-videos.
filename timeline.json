@@ -1,0 +1,144 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "SAME BILL?",
+  "text": "A new year is coming. Are you carrying the same bill into it?",
+  "t0": 0.0,
+  "t1": 4.077,
+  "sents": [
+   {
+    "text": "A new year is coming.",
+    "t0": 0.0,
+    "t1": 1.173,
+    "quote": false
+   },
+   {
+    "text": "Are you carrying the same bill into it?",
+    "t0": 1.558,
+    "t1": 4.077,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "SAME WAIT",
+  "text": "Same name. Same wait. Same phone that doesn't ring.",
+  "t0": 4.827,
+  "t1": 8.324,
+  "sents": [
+   {
+    "text": "Same name.",
+    "t0": 4.827,
+    "t1": 5.521,
+    "quote": false
+   },
+   {
+    "text": "Same wait.",
+    "t0": 5.71,
+    "t1": 6.152,
+    "quote": false
+   },
+   {
+    "text": "Same phone that doesn't ring.",
+    "t0": 6.667,
+    "t1": 8.324,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "2 CORINTHIANS 5:17",
+  "text": "\"Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.\"",
+  "t0": 9.074,
+  "t1": 17.3,
+  "sents": [
+   {
+    "text": "\"Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.\"",
+    "t0": 9.074,
+    "t1": 17.3,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "OLD THINGS",
+  "text": "Old things are passed away. That includes the bill.",
+  "t0": 18.05,
+  "t1": 21.789,
+  "sents": [
+   {
+    "text": "Old things are passed away.",
+    "t0": 18.05,
+    "t1": 19.791,
+    "quote": false
+   },
+   {
+    "text": "That includes the bill.",
+    "t0": 20.001,
+    "t1": 21.789,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 0,
+  "screen": "THE DOOR",
+  "text": "You can forgive them and still keep the door locked.",
+  "t0": 22.539,
+  "t1": 25.303,
+  "sents": [
+   {
+    "text": "You can forgive them and still keep the door locked.",
+    "t0": 22.539,
+    "t1": 25.303,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 0,
+  "screen": "HAND OPEN",
+  "text": "Start the year with your hand open, not held out.",
+  "t0": 26.053,
+  "t1": 29.202,
+  "sents": [
+   {
+    "text": "Start the year with your hand open, not held out.",
+    "t0": 26.053,
+    "t1": 29.202,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 1,
+  "screen": "THE BOOK",
+  "text": "The Debt You're Still Collecting. The full book is linked in the description.",
+  "t0": 30.352,
+  "t1": 35.147,
+  "sents": [
+   {
+    "text": "The Debt You're Still Collecting.",
+    "t0": 30.352,
+    "t1": 32.423,
+    "quote": false
+   },
+   {
+    "text": "The full book is linked in the description.",
+    "t0": 32.525,
+    "t1": 35.147,
+    "quote": false
+   }
+  ]
+ }
+]

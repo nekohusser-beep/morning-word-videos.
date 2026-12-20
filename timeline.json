@@ -1,0 +1,108 @@
+[
+ {
+  "i": 0,
+  "sec": 5,
+  "screen": "2: THE MONEY",
+  "text": "The second heavy thing is money. The list is long and the account is short. You feel like you are letting your kids down, or your family, or yourself.",
+  "t0": 0.05,
+  "t1": 10.288,
+  "sents": [
+   {
+    "text": "The second heavy thing is money.",
+    "t0": 0.05,
+    "t1": 2.421,
+    "quote": false
+   },
+   {
+    "text": "The list is long and the account is short.",
+    "t0": 2.743,
+    "t1": 5.747,
+    "quote": false
+   },
+   {
+    "text": "You feel like you are letting your kids down, or your family, or yourself.",
+    "t0": 6.023,
+    "t1": 10.288,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 5,
+  "screen": "LUKE 2:7",
+  "text": "Look at how the Son of God came. \"And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn.\"",
+  "t0": 11.158,
+  "t1": 22.819,
+  "sents": [
+   {
+    "text": "Look at how the Son of God came.",
+    "t0": 11.158,
+    "t1": 13.058,
+    "quote": false
+   },
+   {
+    "text": "\"And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn.\"",
+    "t0": 13.241,
+    "t1": 22.819,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 5,
+  "screen": "NO ROOM. NO MONEY.",
+  "text": "No room. No money. A feed box for a bed. The first Christmas had no gifts under a tree, and it was still the greatest night the world has ever seen. Your Christmas is not ruined because it is small.",
+  "t0": 23.689,
+  "t1": 38.475,
+  "sents": [
+   {
+    "text": "No room.",
+    "t0": 23.689,
+    "t1": 24.468,
+    "quote": false
+   },
+   {
+    "text": "No money.",
+    "t0": 24.697,
+    "t1": 25.538,
+    "quote": false
+   },
+   {
+    "text": "A feed box for a bed.",
+    "t0": 25.906,
+    "t1": 27.515,
+    "quote": false
+   },
+   {
+    "text": "The first Christmas had no gifts under a tree, and it was still the greatest night the world has ever seen.",
+    "t0": 27.883,
+    "t1": 34.611,
+    "quote": false
+   },
+   {
+    "text": "Your Christmas is not ruined because it is small.",
+    "t0": 35.211,
+    "t1": 38.475,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 6,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "text": "The full night prayer for a hard Christmas is on our channel. Pray it with us tonight.",
+  "t0": 39.595,
+  "t1": 44.694,
+  "sents": [
+   {
+    "text": "The full night prayer for a hard Christmas is on our channel. Pray it with us tonight.",
+    "t0": 39.595,
+    "t1": 44.694,
+    "quote": false
+   }
+  ]
+ }
+]

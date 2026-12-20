@@ -1,0 +1,33 @@
+{
+ "hook_cuts": [],
+ "clips": {
+  "candle5": "https://videos.pexels.com/video-files/5675905/5675905-hd_1920_1080_30fps.mp4",
+  "xtree_presents": "https://videos.pexels.com/video-files/19403780/19403780-hd_1920_1080_30fps.mp4",
+  "calc1": "https://videos.pexels.com/video-files/6780089/6780089-hd_1920_1080_30fps.mp4",
+  "nativity": "https://videos.pexels.com/video-files/3321566/3321566-hd_1920_1080_25fps.mp4",
+  "livestock": "https://videos.pexels.com/video-files/5930408/5930408-hd_1920_1080_30fps.mp4",
+  "gift_wrap": "https://videos.pexels.com/video-files/3196685/3196685-hd_1920_1080_25fps.mp4",
+  "fire2": "https://videos.pexels.com/video-files/5596913/5596913-hd_1920_1080_24fps.mp4",
+  "xtree_lit": "https://videos.pexels.com/video-files/855167/855167-hd_1920_1080_30fps.mp4",
+  "man_paperwork": "https://videos.pexels.com/video-files/9464299/9464299-hd_2048_1080_30fps.mp4"
+ },
+ "lines": [
+  [
+   "calc1@0.2",
+   "man_paperwork@0.2"
+  ],
+  [
+   "nativity@0.2",
+   "livestock@0.2",
+   "candle5@0.3"
+  ],
+  [
+   "gift_wrap@0.2",
+   "xtree_presents@0.2",
+   "fire2@0.3"
+  ],
+  [
+   "xtree_lit@0.6"
+  ]
+ ]
+}

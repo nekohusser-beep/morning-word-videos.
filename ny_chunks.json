@@ -410,9 +410,10 @@
   "li": 33,
   "si": [
    3,
-   4
+   4,
+   5
   ],
-  "text": "I give You my life. Be my Savior and my Lord."
+  "text": "I give You my life. Be my Savior and my Lord. In Jesus' name, Amen."
  },
  {
   "id": "34_00",
@@ -492,5 +493,13 @@
    0
   ],
   "text": "The full night prayer before sleep is on our channel. Pray it with us tonight."
+ },
+ {
+  "id": "gm37_01",
+  "li": -1,
+  "si": [
+   0
+  ],
+  "text": "Save me, and make me new. In Jesus' name, Amen."
  }
 ]

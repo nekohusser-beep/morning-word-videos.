@@ -1,0 +1,41 @@
+{
+ "hook_cuts": [],
+ "clips": {
+  "bibr7": "https://videos.pexels.com/video-files/4329192/4329192-hd_1920_1080_30fps.mp4",
+  "gift_flat": "https://videos.pexels.com/video-files/5765774/5765774-hd_2048_1080_30fps.mp4",
+  "hug_mother": "https://videos.pexels.com/video-files/6296661/6296661-hd_1920_1080_25fps.mp4",
+  "mirror_tears": "https://videos.pexels.com/video-files/6654155/6654155-hd_1920_1080_25fps.mp4",
+  "phone6": "https://videos.pexels.com/video-files/8070886/8070886-hd_2048_1080_25fps.mp4",
+  "photo_xtree": "https://videos.pexels.com/video-files/3201316/3201316-hd_1920_1080_25fps.mp4",
+  "rain_win3": "https://videos.pexels.com/video-files/4786568/4786568-hd_1920_1080_30fps.mp4",
+  "sunrise_tl5": "https://videos.pexels.com/video-files/4982644/4982644-hd_1920_1080_30fps.mp4",
+  "wwin1": "https://videos.pexels.com/video-files/6951946/6951946-hd_2048_1080_25fps.mp4",
+  "wwin4": "https://videos.pexels.com/video-files/7280530/7280530-hd_1920_1080_25fps.mp4"
+ },
+ "lines": [
+  [
+   "mirror_tears@0.2",
+   "wwin1@0.2"
+  ],
+  [
+   "phone6@0.2",
+   "gift_flat@0.3"
+  ],
+  [
+   "hug_mother@0.2",
+   "rain_win3@0.2"
+  ],
+  [
+   "wwin4@0.2"
+  ],
+  [
+   "sunrise_tl5@0.2"
+  ],
+  [
+   "photo_xtree@0.2"
+  ],
+  [
+   "bibr7@0.2"
+  ]
+ ]
+}

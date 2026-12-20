@@ -1,0 +1,138 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "FORGOTTEN?",
+  "text": "Did your mother forget you?",
+  "t0": 0.0,
+  "t1": 1.79,
+  "sents": [
+   {
+    "text": "Did your mother forget you?",
+    "t0": 0.0,
+    "t1": 1.79,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "NO CALL",
+  "text": "No call. No card. Not even on your birthday.",
+  "t0": 2.54,
+  "t1": 5.968,
+  "sents": [
+   {
+    "text": "No call.",
+    "t0": 2.54,
+    "t1": 3.097,
+    "quote": false
+   },
+   {
+    "text": "No card.",
+    "t0": 3.374,
+    "t1": 4.271,
+    "quote": false
+   },
+   {
+    "text": "Not even on your birthday.",
+    "t0": 4.569,
+    "t1": 5.968,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "ISAIAH 49:15",
+  "text": "\"Can a woman forget her sucking child, that she should not have compassion on the son of her womb? yea, they may forget, yet will I not forget thee.\"",
+  "t0": 6.718,
+  "t1": 17.122,
+  "sents": [
+   {
+    "text": "\"Can a woman forget her sucking child, that she should not have compassion on the son of her womb? yea, they may forget, yet will I not forget thee.\"",
+    "t0": 6.718,
+    "t1": 17.122,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "THEY MAY",
+  "text": "God said it plainly. They may forget.",
+  "t0": 17.872,
+  "t1": 20.791,
+  "sents": [
+   {
+    "text": "God said it plainly.",
+    "t0": 17.872,
+    "t1": 19.172,
+    "quote": false
+   },
+   {
+    "text": "They may forget.",
+    "t0": 19.383,
+    "t1": 20.791,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 0,
+  "screen": "NOT HIM",
+  "text": "Yet will I not forget thee.",
+  "t0": 21.541,
+  "t1": 23.405,
+  "sents": [
+   {
+    "text": "Yet will I not forget thee.",
+    "t0": 21.541,
+    "t1": 23.405,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 0,
+  "screen": "WHAT THEY DIDN'T GIVE",
+  "text": "What they didn't give hurts more than what they did.",
+  "t0": 24.155,
+  "t1": 26.945,
+  "sents": [
+   {
+    "text": "What they didn't give hurts more than what they did.",
+    "t0": 24.155,
+    "t1": 26.945,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 1,
+  "screen": "THE BOOK",
+  "text": "The Debt You're Still Collecting. The full book is linked in the description.",
+  "t0": 28.095,
+  "t1": 32.89,
+  "sents": [
+   {
+    "text": "The Debt You're Still Collecting.",
+    "t0": 28.095,
+    "t1": 30.166,
+    "quote": false
+   },
+   {
+    "text": "The full book is linked in the description.",
+    "t0": 30.268,
+    "t1": 32.89,
+    "quote": false
+   }
+  ]
+ }
+]

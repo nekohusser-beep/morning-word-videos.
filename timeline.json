@@ -1,0 +1,126 @@
+[
+ {
+  "i": 0,
+  "sec": 1,
+  "screen": "YOU SAID IT AGAIN",
+  "text": "You said it again. The thing you promised yourself you would not say.",
+  "t0": 0.0,
+  "t1": 4.515,
+  "sents": [
+   {
+    "text": "You said it again.",
+    "t0": 0.0,
+    "t1": 0.929,
+    "quote": false
+   },
+   {
+    "text": "The thing you promised yourself you would not say.",
+    "t0": 1.314,
+    "t1": 4.515,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "THE KITCHEN",
+  "text": "Maybe it came out in the kitchen before anybody had coffee.",
+  "t0": 5.385,
+  "t1": 8.56,
+  "sents": [
+   {
+    "text": "Maybe it came out in the kitchen before anybody had coffee.",
+    "t0": 5.385,
+    "t1": 8.56,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "THE TEXT",
+  "text": "Maybe it was a text you sent too fast.",
+  "t0": 9.43,
+  "t1": 12.113,
+  "sents": [
+   {
+    "text": "Maybe it was a text you sent too fast.",
+    "t0": 9.43,
+    "t1": 12.113,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 1,
+  "screen": "THE MIRROR",
+  "text": "Maybe it was the thing you whispered to yourself in the mirror.",
+  "t0": 12.983,
+  "t1": 16.312,
+  "sents": [
+   {
+    "text": "Maybe it was the thing you whispered to yourself in the mirror.",
+    "t0": 12.983,
+    "t1": 16.312,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "GOD CAN GUARD IT",
+  "text": "And once a word is out, you cannot pull it back. But you can ask God to stand at the door before the next one leaves.",
+  "t0": 17.182,
+  "t1": 25.727,
+  "sents": [
+   {
+    "text": "And once a word is out, you cannot pull it back.",
+    "t0": 17.182,
+    "t1": 20.435,
+    "quote": false
+   },
+   {
+    "text": "But you can ask God to stand at the door before the next one leaves.",
+    "t0": 20.733,
+    "t1": 25.727,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "PSALM 141:3",
+  "text": "\"Set a watch, O LORD, before my mouth; keep the door of my lips.\"",
+  "t0": 26.597,
+  "t1": 31.076,
+  "sents": [
+   {
+    "text": "\"Set a watch, O LORD, before my mouth; keep the door of my lips.\"",
+    "t0": 26.597,
+    "t1": 31.076,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 2,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "text": "The full morning prayer to guard your words is on our channel. Pray it with us.",
+  "t0": 32.196,
+  "t1": 37.116,
+  "sents": [
+   {
+    "text": "The full morning prayer to guard your words is on our channel. Pray it with us.",
+    "t0": 32.196,
+    "t1": 37.116,
+    "quote": false
+   }
+  ]
+ }
+]

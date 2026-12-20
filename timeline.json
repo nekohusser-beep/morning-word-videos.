@@ -1,0 +1,1134 @@
+[
+ {
+  "i": 0,
+  "sec": 1,
+  "screen": "CHRISTMAS HURTS?",
+  "text": "Everybody else seems happy this week.",
+  "t0": 0.0,
+  "t1": 2.131,
+  "sents": [
+   {
+    "text": "Everybody else seems happy this week.",
+    "t0": 0.0,
+    "t1": 2.131,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "THE EMPTY CHAIR",
+  "text": "But there is an empty chair at your table this year.",
+  "t0": 3.131,
+  "t1": 6.581,
+  "sents": [
+   {
+    "text": "But there is an empty chair at your table this year.",
+    "t0": 3.131,
+    "t1": 6.581,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "THE MONEY",
+  "text": "The money is not there for the gifts.",
+  "t0": 7.581,
+  "t1": 10.06,
+  "sents": [
+   {
+    "text": "The money is not there for the gifts.",
+    "t0": 7.581,
+    "t1": 10.06,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 1,
+  "screen": "THE QUIET HOUSE",
+  "text": "And when the lights go off tonight, the house gets very quiet.",
+  "t0": 11.06,
+  "t1": 15.405,
+  "sents": [
+   {
+    "text": "And when the lights go off tonight, the house gets very quiet.",
+    "t0": 11.06,
+    "t1": 15.405,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "YOU ARE NOT LEFT OUT",
+  "text": "If Christmas hurts this year, you are not left out of it. The very first Christmas news came at night, to people who were tired.",
+  "t0": 16.405,
+  "t1": 25.547,
+  "sents": [
+   {
+    "text": "If Christmas hurts this year, you are not left out of it.",
+    "t0": 16.405,
+    "t1": 20.179,
+    "quote": false
+   },
+   {
+    "text": "The very first Christmas news came at night, to people who were tired.",
+    "t0": 20.501,
+    "t1": 25.547,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "LUKE 2:8",
+  "text": "\"And there were in the same country shepherds abiding in the field, keeping watch over their flock by night.\"",
+  "t0": 26.547,
+  "t1": 33.342,
+  "sents": [
+   {
+    "text": "\"And there were in the same country shepherds abiding in the field, keeping watch over their flock by night.\"",
+    "t0": 26.547,
+    "t1": 33.342,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 2,
+  "screen": "THE NIGHT SHIFT",
+  "text": "Think about who those shepherds were. Men working the night shift. Out in the cold, away from home, while the town slept. Nobody threw them a party. Nobody thought they mattered. And that is exactly where God sent His angel first.",
+  "t0": 34.942,
+  "t1": 50.625,
+  "sents": [
+   {
+    "text": "Think about who those shepherds were.",
+    "t0": 34.942,
+    "t1": 36.772,
+    "quote": false
+   },
+   {
+    "text": "Men working the night shift.",
+    "t0": 37.257,
+    "t1": 39.028,
+    "quote": false
+   },
+   {
+    "text": "Out in the cold, away from home, while the town slept.",
+    "t0": 39.303,
+    "t1": 42.725,
+    "quote": false
+   },
+   {
+    "text": "Nobody threw them a party.",
+    "t0": 43.047,
+    "t1": 44.702,
+    "quote": false
+   },
+   {
+    "text": "Nobody thought they mattered.",
+    "t0": 45.21,
+    "t1": 46.792,
+    "quote": false
+   },
+   {
+    "text": "And that is exactly where God sent His angel first.",
+    "t0": 47.392,
+    "t1": 50.625,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "sec": 2,
+  "screen": "LUKE 2:10-11",
+  "text": "\"And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people. For unto you is born this day in the city of David a Saviour, which is Christ the Lord.\"",
+  "t0": 51.625,
+  "t1": 69.02,
+  "sents": [
+   {
+    "text": "\"And the angel said unto them, Fear not: for, behold, I bring you good tidings of great joy, which shall be to all people.",
+    "t0": 51.625,
+    "t1": 61.148,
+    "quote": true
+   },
+   {
+    "text": "For unto you is born this day in the city of David a Saviour, which is Christ the Lord.\"",
+    "t0": 61.748,
+    "t1": 69.02,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "sec": 2,
+  "screen": "TO ALL PEOPLE",
+  "text": "To all people. That means the one sitting in the dark tonight too. So before you sleep, we are going to lay down five heavy things, one at a time, and leave each one at the manger.",
+  "t0": 70.02,
+  "t1": 83.116,
+  "sents": [
+   {
+    "text": "To all people.",
+    "t0": 70.02,
+    "t1": 71.13,
+    "quote": false
+   },
+   {
+    "text": "That means the one sitting in the dark tonight too.",
+    "t0": 71.569,
+    "t1": 74.851,
+    "quote": false
+   },
+   {
+    "text": "So before you sleep, we are going to lay down five heavy things, one at a time, and leave each one at the manger.",
+    "t0": 75.103,
+    "t1": 83.116,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 9,
+  "sec": 3,
+  "screen": "ONE WORD",
+  "text": "Before we pray, type one word in the comments. The thing that makes this Christmas hard. Somebody will read it and pray for you tonight.",
+  "t0": 84.716,
+  "t1": 93.61,
+  "sents": [
+   {
+    "text": "Before we pray, type one word in the comments.",
+    "t0": 84.716,
+    "t1": 87.749,
+    "quote": false
+   },
+   {
+    "text": "The thing that makes this Christmas hard.",
+    "t0": 88.164,
+    "t1": 90.632,
+    "quote": false
+   },
+   {
+    "text": "Somebody will read it and pray for you tonight.",
+    "t0": 91.024,
+    "t1": 93.61,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 10,
+  "sec": 4,
+  "screen": "1: THE EMPTY CHAIR",
+  "text": "The first heavy thing is the empty chair. Somebody you love will not be there this year. Maybe they passed. Maybe they moved away. Maybe you are not speaking. The songs on the radio make it worse, not better.",
+  "t0": 95.21,
+  "t1": 109.157,
+  "sents": [
+   {
+    "text": "The first heavy thing is the empty chair.",
+    "t0": 95.21,
+    "t1": 97.759,
+    "quote": false
+   },
+   {
+    "text": "Somebody you love will not be there this year.",
+    "t0": 98.198,
+    "t1": 100.643,
+    "quote": false
+   },
+   {
+    "text": "Maybe they passed.",
+    "t0": 100.942,
+    "t1": 101.968,
+    "quote": false
+   },
+   {
+    "text": "Maybe they moved away.",
+    "t0": 102.151,
+    "t1": 103.248,
+    "quote": false
+   },
+   {
+    "text": "Maybe you are not speaking.",
+    "t0": 103.477,
+    "t1": 105.087,
+    "quote": false
+   },
+   {
+    "text": "The songs on the radio make it worse, not better.",
+    "t0": 105.687,
+    "t1": 109.157,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 11,
+  "sec": 4,
+  "screen": "PSALM 147:3",
+  "text": "\"He healeth the broken in heart, and bindeth up their wounds.\" He does not tell you to stop missing them. He binds the wound while you still feel it.",
+  "t0": 110.157,
+  "t1": 120.077,
+  "sents": [
+   {
+    "text": "\"He healeth the broken in heart, and bindeth up their wounds.\"",
+    "t0": 110.157,
+    "t1": 114.341,
+    "quote": true
+   },
+   {
+    "text": "He does not tell you to stop missing them.",
+    "t0": 114.593,
+    "t1": 116.783,
+    "quote": false
+   },
+   {
+    "text": "He binds the wound while you still feel it.",
+    "t0": 117.012,
+    "t1": 120.077,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 12,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "text": "Now, pray with me.",
+  "t0": 121.077,
+  "t1": 122.648,
+  "sents": [
+   {
+    "text": "Now, pray with me.",
+    "t0": 121.077,
+    "t1": 122.648,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 13,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "text": "Father, You see the chair nobody is sitting in. You know the name I am thinking of right now. I hand You this ache tonight. Heal my broken heart the way only You can. Let me remember the good without being crushed by it. And hold the people I love who are far from me. In Jesus' name, Amen.",
+  "t0": 123.648,
+  "t1": 148.134,
+  "sents": [
+   {
+    "text": "Father, You see the chair nobody is sitting in.",
+    "t0": 123.648,
+    "t1": 126.851,
+    "quote": false
+   },
+   {
+    "text": "You know the name I am thinking of right now.",
+    "t0": 127.406,
+    "t1": 130.27,
+    "quote": false
+   },
+   {
+    "text": "I hand You this ache tonight.",
+    "t0": 130.569,
+    "t1": 132.595,
+    "quote": false
+   },
+   {
+    "text": "Heal my broken heart the way only You can.",
+    "t0": 133.452,
+    "t1": 137.194,
+    "quote": false
+   },
+   {
+    "text": "Let me remember the good without being crushed by it.",
+    "t0": 137.994,
+    "t1": 141.559,
+    "quote": false
+   },
+   {
+    "text": "And hold the people I love who are far from me.",
+    "t0": 141.927,
+    "t1": 145.256,
+    "quote": false
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "t0": 145.532,
+    "t1": 148.134,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 14,
+  "sec": 5,
+  "screen": "2: THE MONEY",
+  "text": "The second heavy thing is money. The list is long and the account is short. You feel like you are letting your kids down, or your family, or yourself.",
+  "t0": 149.734,
+  "t1": 159.972,
+  "sents": [
+   {
+    "text": "The second heavy thing is money.",
+    "t0": 149.734,
+    "t1": 152.105,
+    "quote": false
+   },
+   {
+    "text": "The list is long and the account is short.",
+    "t0": 152.427,
+    "t1": 155.431,
+    "quote": false
+   },
+   {
+    "text": "You feel like you are letting your kids down, or your family, or yourself.",
+    "t0": 155.707,
+    "t1": 159.972,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 15,
+  "sec": 5,
+  "screen": "LUKE 2:7",
+  "text": "Look at how the Son of God came. \"And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn.\"",
+  "t0": 160.972,
+  "t1": 172.633,
+  "sents": [
+   {
+    "text": "Look at how the Son of God came.",
+    "t0": 160.972,
+    "t1": 162.872,
+    "quote": false
+   },
+   {
+    "text": "\"And she brought forth her firstborn son, and wrapped him in swaddling clothes, and laid him in a manger; because there was no room for them in the inn.\"",
+    "t0": 163.055,
+    "t1": 172.633,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 16,
+  "sec": 5,
+  "screen": "NO ROOM. NO MONEY.",
+  "text": "No room. No money. A feed box for a bed. The first Christmas had no gifts under a tree, and it was still the greatest night the world has ever seen. Your Christmas is not ruined because it is small.",
+  "t0": 173.633,
+  "t1": 188.419,
+  "sents": [
+   {
+    "text": "No room.",
+    "t0": 173.633,
+    "t1": 174.412,
+    "quote": false
+   },
+   {
+    "text": "No money.",
+    "t0": 174.641,
+    "t1": 175.482,
+    "quote": false
+   },
+   {
+    "text": "A feed box for a bed.",
+    "t0": 175.85,
+    "t1": 177.459,
+    "quote": false
+   },
+   {
+    "text": "The first Christmas had no gifts under a tree, and it was still the greatest night the world has ever seen.",
+    "t0": 177.827,
+    "t1": 184.555,
+    "quote": false
+   },
+   {
+    "text": "Your Christmas is not ruined because it is small.",
+    "t0": 185.155,
+    "t1": 188.419,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 17,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "text": "Lord, You know every bill on my table. Take the shame off of me tonight. Help me give what I have with a glad heart, and not compare it to anyone else. Provide what my family needs, and teach my children that You are the gift. In Jesus' name, Amen.",
+  "t0": 189.419,
+  "t1": 208.151,
+  "sents": [
+   {
+    "text": "Lord, You know every bill on my table.",
+    "t0": 189.419,
+    "t1": 192.138,
+    "quote": false
+   },
+   {
+    "text": "Take the shame off of me tonight.",
+    "t0": 192.367,
+    "t1": 194.393,
+    "quote": false
+   },
+   {
+    "text": "Help me give what I have with a glad heart, and not compare it to anyone else.",
+    "t0": 194.716,
+    "t1": 199.848,
+    "quote": false
+   },
+   {
+    "text": "Provide what my family needs, and teach my children that You are the gift.",
+    "t0": 200.648,
+    "t1": 205.487,
+    "quote": false
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "t0": 205.692,
+    "t1": 208.151,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 18,
+  "sec": 6,
+  "screen": "3: THE FAMILY",
+  "text": "The third heavy thing is the family. The holidays bring everybody into one room, and some of those people know exactly how to hurt you. You are already dreading one conversation.",
+  "t0": 209.751,
+  "t1": 222.394,
+  "sents": [
+   {
+    "text": "The third heavy thing is the family.",
+    "t0": 209.751,
+    "t1": 212.024,
+    "quote": false
+   },
+   {
+    "text": "The holidays bring everybody into one room, and some of those people know exactly how to hurt you.",
+    "t0": 212.346,
+    "t1": 218.792,
+    "quote": false
+   },
+   {
+    "text": "You are already dreading one conversation.",
+    "t0": 219.067,
+    "t1": 222.394,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 19,
+  "sec": 6,
+  "screen": "ISAIAH 9:6",
+  "text": "\"For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.\"",
+  "t0": 223.394,
+  "t1": 239.043,
+  "sents": [
+   {
+    "text": "\"For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace.\"",
+    "t0": 223.394,
+    "t1": 239.043,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 20,
+  "sec": 6,
+  "screen": "THE PRINCE OF PEACE",
+  "text": "The Prince of Peace. The government is on His shoulder, not yours. You do not have to fix your whole family before Christmas dinner.",
+  "t0": 240.043,
+  "t1": 247.941,
+  "sents": [
+   {
+    "text": "The Prince of Peace.",
+    "t0": 240.043,
+    "t1": 240.941,
+    "quote": false
+   },
+   {
+    "text": "The government is on His shoulder, not yours.",
+    "t0": 241.124,
+    "t1": 243.988,
+    "quote": false
+   },
+   {
+    "text": "You do not have to fix your whole family before Christmas dinner.",
+    "t0": 244.356,
+    "t1": 247.941,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 21,
+  "sec": 6,
+  "screen": "PRAY WITH ME",
+  "text": "Prince of Peace, come into my family. Where there is a fight waiting to happen, calm it before it starts. Give me a soft answer and a guarded heart. Where I need to forgive, help me begin. Where I need to keep my distance, give me wisdom without bitterness. In Jesus' name, Amen.",
+  "t0": 248.941,
+  "t1": 271.32,
+  "sents": [
+   {
+    "text": "Prince of Peace, come into my family.",
+    "t0": 248.941,
+    "t1": 251.262,
+    "quote": false
+   },
+   {
+    "text": "Where there is a fight waiting to happen, calm it before it starts.",
+    "t0": 251.515,
+    "t1": 255.751,
+    "quote": false
+   },
+   {
+    "text": "Give me a soft answer and a guarded heart.",
+    "t0": 256.933,
+    "t1": 259.797,
+    "quote": false
+   },
+   {
+    "text": "Where I need to forgive, help me begin.",
+    "t0": 260.212,
+    "t1": 263.442,
+    "quote": false
+   },
+   {
+    "text": "Where I need to keep my distance, give me wisdom without bitterness.",
+    "t0": 264.242,
+    "t1": 268.444,
+    "quote": false
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "t0": 268.79,
+    "t1": 271.32,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 22,
+  "sec": 7,
+  "screen": "STILL WITH ME?",
+  "text": "Still with me? Take one slow breath. In. And out. Let your shoulders drop. Two more, and then the best part of the night.",
+  "t0": 272.92,
+  "t1": 281.963,
+  "sents": [
+   {
+    "text": "Still with me?",
+    "t0": 272.92,
+    "t1": 273.75,
+    "quote": false
+   },
+   {
+    "text": "Take one slow breath.",
+    "t0": 273.909,
+    "t1": 275.262,
+    "quote": false
+   },
+   {
+    "text": "In.",
+    "t0": 275.491,
+    "t1": 275.936,
+    "quote": false
+   },
+   {
+    "text": "And out.",
+    "t0": 275.936,
+    "t1": 276.936,
+    "quote": false
+   },
+   {
+    "text": "Let your shoulders drop.",
+    "t0": 277.305,
+    "t1": 278.61,
+    "quote": false
+   },
+   {
+    "text": "Two more, and then the best part of the night.",
+    "t0": 278.979,
+    "t1": 281.963,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 23,
+  "sec": 8,
+  "screen": "4: ALONE",
+  "text": "The fourth heavy thing is being alone. Maybe you will spend Christmas by yourself. Maybe you will be in a crowded room and still feel like nobody sees you.",
+  "t0": 283.563,
+  "t1": 294.058,
+  "sents": [
+   {
+    "text": "The fourth heavy thing is being alone.",
+    "t0": 283.563,
+    "t1": 285.912,
+    "quote": false
+   },
+   {
+    "text": "Maybe you will spend Christmas by yourself.",
+    "t0": 286.536,
+    "t1": 289.075,
+    "quote": false
+   },
+   {
+    "text": "Maybe you will be in a crowded room and still feel like nobody sees you.",
+    "t0": 289.397,
+    "t1": 294.058,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 24,
+  "sec": 8,
+  "screen": "MATTHEW 1:23",
+  "text": "\"Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us.\"",
+  "t0": 295.058,
+  "t1": 307.669,
+  "sents": [
+   {
+    "text": "\"Behold, a virgin shall be with child, and shall bring forth a son, and they shall call his name Emmanuel, which being interpreted is, God with us.\"",
+    "t0": 295.058,
+    "t1": 307.669,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 25,
+  "sec": 8,
+  "screen": "GOD WITH US",
+  "text": "God with us. That is the whole name of Christmas. Not God watching from far away. God with you, in this room, tonight.",
+  "t0": 308.669,
+  "t1": 318.501,
+  "sents": [
+   {
+    "text": "God with us.",
+    "t0": 308.669,
+    "t1": 309.604,
+    "quote": false
+   },
+   {
+    "text": "That is the whole name of Christmas.",
+    "t0": 309.81,
+    "t1": 312.115,
+    "quote": false
+   },
+   {
+    "text": "Not God watching from far away.",
+    "t0": 312.554,
+    "t1": 314.929,
+    "quote": false
+   },
+   {
+    "text": "God with you, in this room, tonight.",
+    "t0": 315.205,
+    "t1": 318.501,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 26,
+  "sec": 8,
+  "screen": "HEBREWS 13:5",
+  "text": "And He made you a promise. \"for he hath said, I will never leave thee, nor forsake thee.\"",
+  "t0": 319.501,
+  "t1": 326.077,
+  "sents": [
+   {
+    "text": "And He made you a promise.",
+    "t0": 319.501,
+    "t1": 321.218,
+    "quote": false
+   },
+   {
+    "text": "\"for he hath said, I will never leave thee, nor forsake thee.\"",
+    "t0": 321.447,
+    "t1": 326.077,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 27,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "text": "Emmanuel, be with me tonight. When the house is quiet, let me feel that You are near. When I feel invisible, remind me that You see me. Send me one person this week who needs company as much as I do. In Jesus' name, Amen.",
+  "t0": 327.077,
+  "t1": 345.811,
+  "sents": [
+   {
+    "text": "Emmanuel, be with me tonight.",
+    "t0": 327.077,
+    "t1": 329.492,
+    "quote": false
+   },
+   {
+    "text": "When the house is quiet, let me feel that You are near.",
+    "t0": 329.814,
+    "t1": 333.701,
+    "quote": false
+   },
+   {
+    "text": "When I feel invisible, remind me that You see me.",
+    "t0": 334.488,
+    "t1": 338.61,
+    "quote": false
+   },
+   {
+    "text": "Send me one person this week who needs company as much as I do.",
+    "t0": 339.41,
+    "t1": 343.052,
+    "quote": false
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "t0": 343.234,
+    "t1": 345.811,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 28,
+  "sec": 9,
+  "screen": "5: SO TIRED",
+  "text": "The fifth heavy thing is being tired. The extra hours, the shopping, the cooking, the driving, the pretending you are fine. You are running on empty, and Christmas is still days away.",
+  "t0": 347.411,
+  "t1": 359.52,
+  "sents": [
+   {
+    "text": "The fifth heavy thing is being tired.",
+    "t0": 347.411,
+    "t1": 349.585,
+    "quote": false
+   },
+   {
+    "text": "The extra hours, the shopping, the cooking, the driving, the pretending you are fine.",
+    "t0": 349.884,
+    "t1": 355.445,
+    "quote": false
+   },
+   {
+    "text": "You are running on empty, and Christmas is still days away.",
+    "t0": 355.767,
+    "t1": 359.52,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 29,
+  "sec": 9,
+  "screen": "MATTHEW 11:28",
+  "text": "\"Come unto me, all ye that labour and are heavy laden, and I will give you rest.\"",
+  "t0": 360.52,
+  "t1": 366.27,
+  "sents": [
+   {
+    "text": "\"Come unto me, all ye that labour and are heavy laden, and I will give you rest.\"",
+    "t0": 360.52,
+    "t1": 366.27,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 30,
+  "sec": 9,
+  "screen": "PRAY WITH ME",
+  "text": "Jesus, I am tired. I come to You just as I am tonight. Take the list out of my head. Give me real rest, the kind sleep alone cannot give. Tomorrow belongs to You. In Jesus' name, Amen.",
+  "t0": 367.27,
+  "t1": 382.81,
+  "sents": [
+   {
+    "text": "Jesus, I am tired.",
+    "t0": 367.27,
+    "t1": 368.888,
+    "quote": false
+   },
+   {
+    "text": "I come to You just as I am tonight.",
+    "t0": 369.234,
+    "t1": 371.47,
+    "quote": false
+   },
+   {
+    "text": "Take the list out of my head.",
+    "t0": 371.862,
+    "t1": 373.656,
+    "quote": false
+   },
+   {
+    "text": "Give me real rest, the kind sleep alone cannot give.",
+    "t0": 374.024,
+    "t1": 377.609,
+    "quote": false
+   },
+   {
+    "text": "Tomorrow belongs to You.",
+    "t0": 378.187,
+    "t1": 379.865,
+    "quote": false
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "t0": 380.141,
+    "t1": 382.81,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 31,
+  "sec": 10,
+  "screen": "THE GIFT",
+  "text": "Now here is the reason Christmas is still good, even this year. That baby in the manger grew up and went to a cross. He carried every sin, every regret, every hard thing you laid down tonight. And on the third day He rose again.",
+  "t0": 384.41,
+  "t1": 402.54,
+  "sents": [
+   {
+    "text": "Now here is the reason Christmas is still good, even this year.",
+    "t0": 384.41,
+    "t1": 389.524,
+    "quote": false
+   },
+   {
+    "text": "That baby in the manger grew up and went to a cross.",
+    "t0": 389.87,
+    "t1": 393.803,
+    "quote": false
+   },
+   {
+    "text": "He carried every sin, every regret, every hard thing you laid down tonight.",
+    "t0": 394.403,
+    "t1": 399.205,
+    "quote": false
+   },
+   {
+    "text": "And on the third day He rose again.",
+    "t0": 399.504,
+    "t1": 402.54,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 32,
+  "sec": 10,
+  "screen": "JOHN 3:16",
+  "text": "\"For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.\"",
+  "t0": 403.54,
+  "t1": 414.394,
+  "sents": [
+   {
+    "text": "\"For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life.\"",
+    "t0": 403.54,
+    "t1": 414.394,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 33,
+  "sec": 10,
+  "screen": "SAY IT TO HIM",
+  "text": "If you have never received that gift, you can receive it right now, before you sleep. Lord Jesus, I believe You died for me and that God raised You from the dead. Forgive my sins. I give You my life. Be my Savior and my Lord. In Jesus' name, Amen.",
+  "t0": 415.394,
+  "t1": 436.2,
+  "sents": [
+   {
+    "text": "If you have never received that gift, you can receive it right now, before you sleep.",
+    "t0": 415.394,
+    "t1": 421.066,
+    "quote": false
+   },
+   {
+    "text": "Lord Jesus, I believe You died for me and that God raised You from the dead.",
+    "t0": 421.341,
+    "t1": 427.438,
+    "quote": false
+   },
+   {
+    "text": "Forgive my sins.",
+    "t0": 427.76,
+    "t1": 429.553,
+    "quote": false
+   },
+   {
+    "text": "I give You my life.",
+    "t0": 430.153,
+    "t1": 431.351,
+    "quote": false
+   },
+   {
+    "text": "Be my Savior and my Lord.",
+    "t0": 431.58,
+    "t1": 433.653,
+    "quote": false
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "t0": 433.859,
+    "t1": 436.2,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 34,
+  "sec": 10,
+  "screen": "2 CORINTHIANS 9:15",
+  "text": "\"Thanks be unto God for his unspeakable gift.\"",
+  "t0": 437.2,
+  "t1": 440.701,
+  "sents": [
+   {
+    "text": "\"Thanks be unto God for his unspeakable gift.\"",
+    "t0": 437.2,
+    "t1": 440.701,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 35,
+  "sec": 11,
+  "screen": "ONE LAST PRAYER",
+  "text": "One last prayer before you sleep.",
+  "t0": 442.301,
+  "t1": 444.232,
+  "sents": [
+   {
+    "text": "One last prayer before you sleep.",
+    "t0": 442.301,
+    "t1": 444.232,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 36,
+  "sec": 11,
+  "screen": "ONE LAST PRAYER",
+  "text": "Father, I left the heavy things at the manger tonight. The empty chair, the money, the family, the lonely hours, and the tired body. I am not carrying them to bed. Thank You for sending Jesus into the night, for me. Keep watch over me while I sleep, like the shepherds watched their flock. In Jesus' name, Amen.",
+  "t0": 445.232,
+  "t1": 469.045,
+  "sents": [
+   {
+    "text": "Father, I left the heavy things at the manger tonight.",
+    "t0": 445.232,
+    "t1": 448.43,
+    "quote": false
+   },
+   {
+    "text": "The empty chair, the money, the family, the lonely hours, and the tired body.",
+    "t0": 448.659,
+    "t1": 454.662,
+    "quote": false
+   },
+   {
+    "text": "I am not carrying them to bed.",
+    "t0": 454.868,
+    "t1": 457.608,
+    "quote": false
+   },
+   {
+    "text": "Thank You for sending Jesus into the night, for me.",
+    "t0": 458.208,
+    "t1": 461.427,
+    "quote": false
+   },
+   {
+    "text": "Keep watch over me while I sleep, like the shepherds watched their flock.",
+    "t0": 461.819,
+    "t1": 466.334,
+    "quote": false
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "t0": 466.563,
+    "t1": 469.045,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 37,
+  "sec": 12,
+  "screen": "PSALM 4:8",
+  "text": "\"I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.\"",
+  "t0": 470.645,
+  "t1": 477.974,
+  "sents": [
+   {
+    "text": "\"I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.\"",
+    "t0": 470.645,
+    "t1": 477.974,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 38,
+  "sec": 12,
+  "screen": "SHARE THE LIGHT",
+  "text": "If this prayer helped you tonight, subscribe, so the next one can find you. And send it to one person you know is hurting this Christmas.",
+  "t0": 478.974,
+  "t1": 487.968,
+  "sents": [
+   {
+    "text": "If this prayer helped you tonight, subscribe, so the next one can find you.",
+    "t0": 478.974,
+    "t1": 483.981,
+    "quote": false
+   },
+   {
+    "text": "And send it to one person you know is hurting this Christmas.",
+    "t0": 483.981,
+    "t1": 487.968,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 39,
+  "sec": 12,
+  "screen": "SLEEP IN PEACE",
+  "text": "Rest now. The Saviour is born, and He is with you. Good night.",
+  "t0": 488.968,
+  "t1": 494.002,
+  "sents": [
+   {
+    "text": "Rest now.",
+    "t0": 488.968,
+    "t1": 489.632,
+    "quote": false
+   },
+   {
+    "text": "The Saviour is born, and He is with you.",
+    "t0": 489.907,
+    "t1": 492.864,
+    "quote": false
+   },
+   {
+    "text": "Good night.",
+    "t0": 493.163,
+    "t1": 494.002,
+    "quote": false
+   }
+  ]
+ }
+]

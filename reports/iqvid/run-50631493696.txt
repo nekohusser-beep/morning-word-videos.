@@ -1,0 +1,58 @@
+=== KEYWORDS: prayer to control your tongue ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer to control your tongue          | 34 low       |   51.4K |      2K |  30% |  40%
+prayer to control my tongue            | 30 low       |    8.2K |     414 |  50% |  60%
+how to pray in tongue                  | 44 medium    |  286.1K |    5.5K |  40% |   0%
+MATCHING (2): prayer to control my tongue | prayer for tongue control
+QUESTIONS (1): how to pray in tongue
+RELATED (3): prayer for tongue | prayer that makes demons flee | prayer against evil tongue
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: guard my mouth prayer ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+guard my mouth prayer                  | 33 low       |  123.7K |    5.1K |  40% |  10%
+prayer to guard my tongue              | 21 low       |    8.1K |     512 |  20% |  70%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (2): prayer to guard my tongue | prayer to keep my mouth shut
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: morning prayer for my words ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+morning prayer for my words            | 46 medium    |  994.3K |   31.4K |   0% |   0%
+morning prayer with words              | 46 medium    |    2.1M |   24.8K |   0% |   0%
+morning prayer for me                  | 49 medium    |    3.6M |   42.3K |  20% |   0%
+morning prayer with lyrics             | 48 medium    |    2.5M |   32.2K |  10% |   0%
+MATCHING (1): morning prayer with words
+QUESTIONS (0): 
+RELATED (23): morning prayer for me | morning prayer with lyrics | morning prayer first thing in the morning | a good prayer for the morning | morning prayer when you wake up | morning prayer over my family | word of god morning prayer | prayer for in the morning | prayer first thing in the morning | prayer to thank jesus | morning prayer daily effective prayer | a good prayer for today | prayer when i wake up | morning prayer for peace | morning prayer a peaceful start to your day | morning prayer for blessings | morning prayer for inner peace | morning prayer for my wife | morning prayer with verses | morning prayer for peace of mind | morning prayer for favor | morning prayer with songs | morning prayer for her
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: psalm 141:3 ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+psalm 141:3                            | 18 very low  |     789 |     140 |  70% |  70%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer before you speak ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer before you speak                | 45 medium    |  627.6K |   22.2K |  10% |   0%
+prayer before start day                | 50 medium    |    1.3M |   35.1K |  40% |  10%
+prayer before meals christian          | 27 low       |   28.1K |     779 |   0% |  30%
+why pray before eating                 | 30 low       |    7.3K |     918 |   0% |  60%
+why prayer is so important             | 41 medium    |  613.9K |    6.3K |   0% |   0%
+when prayer gets personal              | 43 medium    |  659.3K |    5.1K |  50% |  20%
+MATCHING (0): 
+QUESTIONS (4): why pray before eating | why prayer is so important | when prayer gets personal | when you forget to pray before you eat
+RELATED (31): prayer before start day | prayer before meals christian | short prayer before reading the bible | prayer before you eat catholic | prayer before reading the bible | prayer before a meal | prayer before you go to work | prayer before lunch in english | prayer before going to bed christian | prayer before you sleep short | prayer before going to church | prayer before the seminar | prayer before u eat | prayer before reading the word of god | prayer before you eat | prayer talking to god | prayer before start the day | prayer before kumain | prayer to speak life | prayer to speak the right words | prayer before start the meeting | prayer before presentation | prayer before a sermon | pray before you are prayed upon | prayer before reading | prayer before sleep latin | prayer for god to speak to me | prayer before work starts | prayer before you preach | prayer before sleeping catholic | prayer before you travel
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: said something i regret prayer ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+said something i regret prayer         | 25 low       |      63 |     117 |   0% | 100%
+pray for those who mistreat you        | 25 low       |   92.8K |    2.3K |   0% |   0%
+prayer for guilt and regret            | 29 low       |     14K |     908 |  50% |  40%
+why god is not answering your prayers  | 38 low       |    104K |    5.4K |   0% |  20%
+when you can't forgive yourself        | 39 low       |  188.6K |    2.4K |   0% |   0%
+when you regret something you did      | 45 medium    |  562.7K |   14.9K |   0% |   0%
+MATCHING (0): 
+QUESTIONS (4): why god is not answering your prayers | when you can't forgive yourself | when you regret something you did | what to do when someone refuses to forgive you
+RELATED (17): pray for those who mistreat you | prayer for guilt and regret | someone said something hurtful to me | regret of not doing something | reasons why your prayers are not answered | prayer for past mistakes | regretting something you did | don't ask for forgiveness | prayer when things are not going well | can't forgive myself for past mistakes | said too much but not enough | say your prayers for me | prayer for regret | prayers to ask for forgiveness | pray for difficult situation | said something i give up on you | say a prayer for peace
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

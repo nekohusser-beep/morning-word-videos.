@@ -1,17 +1,17 @@
 {
- "xlSudTHk5cM-202612172145.json": [
+ "kep76CtPdWI-20261220-102434.json": [
   {
-   "video_id": "xlSudTHk5cM",
+   "video_id": "kep76CtPdWI",
    "mode": "apply",
-   "time_utc": "2026-12-18T02:40:51",
+   "time_utc": "2026-12-20T15:24:51",
    "changed": [
-    "playlist PLWCACU81qBPE"
+    "thumbnail"
    ],
    "skipped": [
     "metadata already matches"
    ],
    "errors": [],
-   "live_title": "When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer"
+   "live_title": "Why God Is Separating You From People Who Keep You Stuck"
   }
  ]
 }

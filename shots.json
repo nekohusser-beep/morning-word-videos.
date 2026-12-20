@@ -1,0 +1,31 @@
+{
+ "hook_cuts": [],
+ "clips": {
+  "candle6": "https://videos.pexels.com/video-files/855019/855019-hd_1920_1080_30fps.mp4",
+  "moon5": "https://videos.pexels.com/video-files/11599944/11599944-hd_1920_1080_30fps.mp4",
+  "bible_church": "https://videos.pexels.com/video-files/5974483/5974483-hd_2048_1080_25fps.mp4",
+  "star_lake": "https://videos.pexels.com/video-files/3493603/3493603-hd_1920_1080_25fps.mp4",
+  "lboat1": "https://videos.pexels.com/video-files/11703543/11703543-hd_2048_1080_30fps.mp4",
+  "waves_crash": "https://videos.pexels.com/video-files/6193979/6193979-hd_1920_1080_30fps.mp4",
+  "storm1": "https://videos.pexels.com/video-files/5208337/5208337-hd_1280_720_25fps.mp4",
+  "moon2": "https://videos.pexels.com/video-files/5024340/5024340-hd_1920_1080_30fps.mp4",
+  "bible_read1": "https://videos.pexels.com/video-files/9589427/9589427-hd_2048_1080_25fps.mp4"
+ },
+ "lines": [
+  [
+   "lboat1@0.1",
+   "moon5@0.1",
+   "storm1@0.35",
+   "bible_church@0.3",
+   "candle6@0.3",
+   "bible_read1@0.3"
+  ],
+  [
+   "waves_crash@0.3",
+   "star_lake@0.5"
+  ],
+  [
+   "moon2@0.2"
+  ]
+ ]
+}

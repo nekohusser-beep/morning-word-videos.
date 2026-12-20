@@ -1,0 +1,110 @@
+[
+ {
+  "i": 0,
+  "sec": 13,
+  "screen": "ASLEEP IN THE STORM",
+  "text": "Now picture this. A small fishing boat on the Sea of Galilee, at night. The wind comes down off the hills. The waves are breaking over the side. The boat is filling with water. Grown men, fishermen who knew that sea, are terrified. And where is Jesus? The Bible tells us exactly where. \"And he was in the hinder part of the ship, asleep on a pillow: and they awake him, and say unto him, Master, carest thou not that we perish?\"",
+  "t0": 0.05,
+  "t1": 30.952,
+  "sents": [
+   {
+    "text": "Now picture this.",
+    "t0": 0.05,
+    "t1": 1.298,
+    "quote": false
+   },
+   {
+    "text": "A small fishing boat on the Sea of Galilee, at night.",
+    "t0": 1.678,
+    "t1": 5.024,
+    "quote": false
+   },
+   {
+    "text": "The wind comes down off the hills.",
+    "t0": 5.404,
+    "t1": 7.6,
+    "quote": false
+   },
+   {
+    "text": "The waves are breaking over the side.",
+    "t0": 7.98,
+    "t1": 10.329,
+    "quote": false
+   },
+   {
+    "text": "The boat is filling with water.",
+    "t0": 10.709,
+    "t1": 12.598,
+    "quote": false
+   },
+   {
+    "text": "Grown men, fishermen who knew that sea, are terrified.",
+    "t0": 12.978,
+    "t1": 16.511,
+    "quote": false
+   },
+   {
+    "text": "And where is Jesus?",
+    "t0": 16.891,
+    "t1": 18.281,
+    "quote": false
+   },
+   {
+    "text": "The Bible tells us exactly where.",
+    "t0": 18.661,
+    "t1": 20.965,
+    "quote": false
+   },
+   {
+    "text": "\"And he was in the hinder part of the ship, asleep on a pillow: and they awake him, and say unto him, Master, carest thou not that we perish?\"",
+    "t0": 21.345,
+    "t1": 30.952,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 13,
+  "screen": "PEACE, BE STILL",
+  "text": "And here is what He did. \"And he arose, and rebuked the wind, and said unto the sea, Peace, be still. And the wind ceased, and there was a great calm.\"",
+  "t0": 31.822,
+  "t1": 42.176,
+  "sents": [
+   {
+    "text": "And here is what He did.",
+    "t0": 31.822,
+    "t1": 33.481,
+    "quote": false
+   },
+   {
+    "text": "\"And he arose, and rebuked the wind, and said unto the sea, Peace, be still.",
+    "t0": 33.861,
+    "t1": 38.805,
+    "quote": true
+   },
+   {
+    "text": "And the wind ceased, and there was a great calm.\"",
+    "t0": 39.185,
+    "t1": 42.176,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 14,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "text": "The full night prayer before sleep is on our channel. Pray it with us tonight.",
+  "t0": 43.296,
+  "t1": 47.869,
+  "sents": [
+   {
+    "text": "The full night prayer before sleep is on our channel. Pray it with us tonight.",
+    "t0": 43.296,
+    "t1": 47.869,
+    "quote": false
+   }
+  ]
+ }
+]

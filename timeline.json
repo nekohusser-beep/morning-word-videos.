@@ -1,0 +1,132 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "THE BAIT",
+  "text": "Marcus was six the first time he was the bait.",
+  "t0": 0.0,
+  "t1": 2.664,
+  "sents": [
+   {
+    "text": "Marcus was six the first time he was the bait.",
+    "t0": 0.0,
+    "t1": 2.664,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "THE BAR STOOL",
+  "text": "His dad sat him on a bar stool with a soda and chips.",
+  "t0": 3.414,
+  "t1": 6.772,
+  "sents": [
+   {
+    "text": "His dad sat him on a bar stool with a soda and chips.",
+    "t0": 3.414,
+    "t1": 6.772,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "\"MY BOY\"",
+  "text": "This is my boy. Takes care of him myself.",
+  "t0": 7.522,
+  "t1": 10.377,
+  "sents": [
+   {
+    "text": "This is my boy.",
+    "t0": 7.522,
+    "t1": 8.388,
+    "quote": false
+   },
+   {
+    "text": "Takes care of him myself.",
+    "t0": 8.664,
+    "t1": 10.377,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "A COSTUME",
+  "text": "The daddy and me weekends were a costume. And Marcus was part of it.",
+  "t0": 11.127,
+  "t1": 15.679,
+  "sents": [
+   {
+    "text": "The daddy and me weekends were a costume.",
+    "t0": 11.127,
+    "t1": 13.637,
+    "quote": false
+   },
+   {
+    "text": "And Marcus was part of it.",
+    "t0": 13.87,
+    "t1": 15.679,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 0,
+  "screen": "MATTHEW 18:27",
+  "text": "\"Then the lord of that servant was moved with compassion, and loosed him, and forgave him the debt.\"",
+  "t0": 16.429,
+  "t1": 22.34,
+  "sents": [
+   {
+    "text": "\"Then the lord of that servant was moved with compassion, and loosed him, and forgave him the debt.\"",
+    "t0": 16.429,
+    "t1": 22.34,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 0,
+  "screen": "LOOSED",
+  "text": "When you see how much you were forgiven, your fist starts to open.",
+  "t0": 23.09,
+  "t1": 27.387,
+  "sents": [
+   {
+    "text": "When you see how much you were forgiven, your fist starts to open.",
+    "t0": 23.09,
+    "t1": 27.387,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 1,
+  "screen": "THE BOOK",
+  "text": "The Debt You're Still Collecting. The full book is linked in the description.",
+  "t0": 28.537,
+  "t1": 33.332,
+  "sents": [
+   {
+    "text": "The Debt You're Still Collecting.",
+    "t0": 28.537,
+    "t1": 30.608,
+    "quote": false
+   },
+   {
+    "text": "The full book is linked in the description.",
+    "t0": 30.71,
+    "t1": 33.332,
+    "quote": false
+   }
+  ]
+ }
+]

@@ -1,0 +1,39 @@
+{
+ "hook_cuts": [],
+ "clips": {
+  "bibr5": "https://videos.pexels.com/video-files/7430173/7430173-hd_1920_1080_30fps.mp4",
+  "cross_c": "https://videos.pexels.com/video-files/15631796/15631796-hd_1920_1080_30fps.mp4",
+  "crucifix": "https://videos.pexels.com/video-files/7312220/7312220-hd_1920_1080_25fps.mp4",
+  "drive1": "https://videos.pexels.com/video-files/15270404/15270404-hd_1920_1080_60fps.mp4",
+  "food4": "https://videos.pexels.com/video-files/6646727/6646727-hd_1920_1080_24fps.mp4",
+  "framer": "https://videos.pexels.com/video-files/20663033/20663033-hd_1920_1080_24fps.mp4",
+  "hands_up": "https://videos.pexels.com/video-files/19087710/19087710-hd_1920_1080_60fps.mp4",
+  "man_text3": "https://videos.pexels.com/video-files/4435253/4435253-hd_1920_1080_25fps.mp4",
+  "oldman_frame": "https://videos.pexels.com/video-files/8165525/8165525-hd_1920_1080_30fps.mp4"
+ },
+ "lines": [
+  [
+   "framer@0.2",
+   "man_text3@0.2"
+  ],
+  [
+   "food4@0.2"
+  ],
+  [
+   "oldman_frame@0.2"
+  ],
+  [
+   "drive1@0.2"
+  ],
+  [
+   "cross_c@0.2",
+   "crucifix@0.2"
+  ],
+  [
+   "hands_up@0.5"
+  ],
+  [
+   "bibr5@0.2"
+  ]
+ ]
+}

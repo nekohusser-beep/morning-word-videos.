@@ -1,0 +1,144 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "PEACE ON EARTH?",
+  "text": "Peace on earth. But not at your mother's house.",
+  "t0": 0.0,
+  "t1": 3.315,
+  "sents": [
+   {
+    "text": "Peace on earth.",
+    "t0": 0.0,
+    "t1": 1.171,
+    "quote": false
+   },
+   {
+    "text": "But not at your mother's house.",
+    "t0": 1.73,
+    "t1": 3.315,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "YOU KNOW WHO",
+  "text": "Tonight somebody will say the wrong thing at the wrong time. You already know who.",
+  "t0": 4.065,
+  "t1": 9.395,
+  "sents": [
+   {
+    "text": "Tonight somebody will say the wrong thing at the wrong time.",
+    "t0": 4.065,
+    "t1": 7.523,
+    "quote": false
+   },
+   {
+    "text": "You already know who.",
+    "t0": 7.755,
+    "t1": 9.395,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "LUKE 2:14",
+  "text": "\"Glory to God in the highest, and on earth peace, good will toward men.\"",
+  "t0": 10.145,
+  "t1": 15.171,
+  "sents": [
+   {
+    "text": "\"Glory to God in the highest, and on earth peace, good will toward men.\"",
+    "t0": 10.145,
+    "t1": 15.171,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "A MANGER",
+  "text": "Jesus was not born into a perfect family dinner. He was laid in a manger.",
+  "t0": 15.921,
+  "t1": 21.643,
+  "sents": [
+   {
+    "text": "Jesus was not born into a perfect family dinner.",
+    "t0": 15.921,
+    "t1": 19.24,
+    "quote": false
+   },
+   {
+    "text": "He was laid in a manger.",
+    "t0": 19.516,
+    "t1": 21.643,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 0,
+  "screen": "PEACE IN YOU",
+  "text": "The peace starts in you, not in them.",
+  "t0": 22.393,
+  "t1": 24.704,
+  "sents": [
+   {
+    "text": "The peace starts in you, not in them.",
+    "t0": 22.393,
+    "t1": 24.704,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 0,
+  "screen": "PUT IT DOWN",
+  "text": "Put the bill down for one night. You don't have to collect it at the table.",
+  "t0": 25.454,
+  "t1": 29.308,
+  "sents": [
+   {
+    "text": "Put the bill down for one night.",
+    "t0": 25.454,
+    "t1": 27.012,
+    "quote": false
+   },
+   {
+    "text": "You don't have to collect it at the table.",
+    "t0": 27.201,
+    "t1": 29.308,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 1,
+  "screen": "THE BOOK",
+  "text": "The Debt You're Still Collecting. The full book is linked in the description.",
+  "t0": 30.458,
+  "t1": 35.253,
+  "sents": [
+   {
+    "text": "The Debt You're Still Collecting.",
+    "t0": 30.458,
+    "t1": 32.528,
+    "quote": false
+   },
+   {
+    "text": "The full book is linked in the description.",
+    "t0": 32.652,
+    "t1": 35.253,
+    "quote": false
+   }
+  ]
+ }
+]

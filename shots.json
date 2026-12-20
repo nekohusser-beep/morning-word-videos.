@@ -1,0 +1,37 @@
+{
+ "hook_cuts": [],
+ "clips": {
+  "snow_night": "https://videos.pexels.com/video-files/6527468/6527468-hd_1920_1080_25fps.mp4",
+  "table_set": "https://videos.pexels.com/video-files/5740029/5740029-hd_1920_1080_25fps.mp4",
+  "gift_flat": "https://videos.pexels.com/video-files/5765774/5765774-hd_2048_1080_30fps.mp4",
+  "star1": "https://videos.pexels.com/video-files/7534808/7534808-hd_1920_1080_30fps.mp4",
+  "star_lake": "https://videos.pexels.com/video-files/3493603/3493603-hd_1920_1080_25fps.mp4",
+  "shep_flock": "https://videos.pexels.com/video-files/14350944/14350944-hd_1920_1080_50fps.mp4",
+  "moon1": "https://videos.pexels.com/video-files/854739/854739-hd_1920_1080_30fps.mp4",
+  "xtree_lit": "https://videos.pexels.com/video-files/855167/855167-hd_1920_1080_30fps.mp4"
+ },
+ "lines": [
+  [
+   "xtree_lit@0.2"
+  ],
+  [
+   "table_set@0.2"
+  ],
+  [
+   "gift_flat@0.2"
+  ],
+  [
+   "snow_night@0.4"
+  ],
+  [
+   "moon1@0.2",
+   "star1@0.2"
+  ],
+  [
+   "shep_flock@0.2"
+  ],
+  [
+   "star_lake@0.5"
+  ]
+ ]
+}

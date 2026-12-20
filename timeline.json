@@ -1,0 +1,120 @@
+[
+ {
+  "i": 0,
+  "sec": 1,
+  "screen": "CHRISTMAS HURTS?",
+  "text": "Everybody else seems happy this week.",
+  "t0": 0.0,
+  "t1": 2.131,
+  "sents": [
+   {
+    "text": "Everybody else seems happy this week.",
+    "t0": 0.0,
+    "t1": 2.131,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "THE EMPTY CHAIR",
+  "text": "But there is an empty chair at your table this year.",
+  "t0": 3.001,
+  "t1": 6.451,
+  "sents": [
+   {
+    "text": "But there is an empty chair at your table this year.",
+    "t0": 3.001,
+    "t1": 6.451,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "THE MONEY",
+  "text": "The money is not there for the gifts.",
+  "t0": 7.321,
+  "t1": 9.8,
+  "sents": [
+   {
+    "text": "The money is not there for the gifts.",
+    "t0": 7.321,
+    "t1": 9.8,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 1,
+  "screen": "THE QUIET HOUSE",
+  "text": "And when the lights go off tonight, the house gets very quiet.",
+  "t0": 10.67,
+  "t1": 15.015,
+  "sents": [
+   {
+    "text": "And when the lights go off tonight, the house gets very quiet.",
+    "t0": 10.67,
+    "t1": 15.015,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "YOU ARE NOT LEFT OUT",
+  "text": "If Christmas hurts this year, you are not left out of it. The very first Christmas news came at night, to people who were tired.",
+  "t0": 15.885,
+  "t1": 25.027,
+  "sents": [
+   {
+    "text": "If Christmas hurts this year, you are not left out of it.",
+    "t0": 15.885,
+    "t1": 19.659,
+    "quote": false
+   },
+   {
+    "text": "The very first Christmas news came at night, to people who were tired.",
+    "t0": 19.981,
+    "t1": 25.027,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "LUKE 2:8",
+  "text": "\"And there were in the same country shepherds abiding in the field, keeping watch over their flock by night.\"",
+  "t0": 25.897,
+  "t1": 32.692,
+  "sents": [
+   {
+    "text": "\"And there were in the same country shepherds abiding in the field, keeping watch over their flock by night.\"",
+    "t0": 25.897,
+    "t1": 32.692,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 2,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "text": "The full night prayer for a hard Christmas is on our channel. Pray it with us tonight.",
+  "t0": 33.812,
+  "t1": 38.911,
+  "sents": [
+   {
+    "text": "The full night prayer for a hard Christmas is on our channel. Pray it with us tonight.",
+    "t0": 33.812,
+    "t1": 38.911,
+    "quote": false
+   }
+  ]
+ }
+]

@@ -1,0 +1,160 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "EVERY INNING",
+  "text": "Marcus searched the bleachers every inning.",
+  "t0": 0.0,
+  "t1": 2.422,
+  "sents": [
+   {
+    "text": "Marcus searched the bleachers every inning.",
+    "t0": 0.0,
+    "t1": 2.422,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "\"WOULDN'T MISS IT\"",
+  "text": "His dad had promised. Wouldn't miss it.",
+  "t0": 3.172,
+  "t1": 5.683,
+  "sents": [
+   {
+    "text": "His dad had promised.",
+    "t0": 3.172,
+    "t1": 4.528,
+    "quote": false
+   },
+   {
+    "text": "Wouldn't miss it.",
+    "t0": 4.674,
+    "t1": 5.683,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "THIRD ROW",
+  "text": "Only his grandfather came. Third row. A thermos of coffee.",
+  "t0": 6.433,
+  "t1": 10.78,
+  "sents": [
+   {
+    "text": "Only his grandfather came.",
+    "t0": 6.433,
+    "t1": 7.913,
+    "quote": false
+   },
+   {
+    "text": "Third row.",
+    "t0": 8.385,
+    "t1": 9.043,
+    "quote": false
+   },
+   {
+    "text": "A thermos of coffee.",
+    "t0": 9.515,
+    "t1": 10.78,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "THE ONE WHO CAME",
+  "text": "The one who came was not the one he'd looked for.",
+  "t0": 11.53,
+  "t1": 14.46,
+  "sents": [
+   {
+    "text": "The one who came was not the one he'd looked for.",
+    "t0": 11.53,
+    "t1": 14.46,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 0,
+  "screen": "24 YEARS",
+  "text": "He told himself it didn't matter. For twenty-four years.",
+  "t0": 15.21,
+  "t1": 18.863,
+  "sents": [
+   {
+    "text": "He told himself it didn't matter.",
+    "t0": 15.21,
+    "t1": 16.763,
+    "quote": false
+   },
+   {
+    "text": "For twenty-four years.",
+    "t0": 17.039,
+    "t1": 18.863,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 0,
+  "screen": "PSALM 68:5",
+  "text": "\"A father of the fatherless, and a judge of the widows, is God in his holy habitation.\"",
+  "t0": 19.613,
+  "t1": 25.243,
+  "sents": [
+   {
+    "text": "\"A father of the fatherless, and a judge of the widows, is God in his holy habitation.\"",
+    "t0": 19.613,
+    "t1": 25.243,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 0,
+  "screen": "NEVER MISSED",
+  "text": "Your Father in heaven has never once missed you.",
+  "t0": 25.993,
+  "t1": 29.249,
+  "sents": [
+   {
+    "text": "Your Father in heaven has never once missed you.",
+    "t0": 25.993,
+    "t1": 29.249,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "sec": 1,
+  "screen": "THE BOOK",
+  "text": "The Debt You're Still Collecting. The full book is linked in the description.",
+  "t0": 30.399,
+  "t1": 35.194,
+  "sents": [
+   {
+    "text": "The Debt You're Still Collecting.",
+    "t0": 30.399,
+    "t1": 32.469,
+    "quote": false
+   },
+   {
+    "text": "The full book is linked in the description.",
+    "t0": 32.571,
+    "t1": 35.194,
+    "quote": false
+   }
+  ]
+ }
+]

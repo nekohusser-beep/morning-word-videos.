@@ -1,0 +1,138 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "FAMILY DINNER",
+  "text": "Family dinner. Somebody will say the wrong thing at the wrong time.",
+  "t0": 0.0,
+  "t1": 4.555,
+  "sents": [
+   {
+    "text": "Family dinner.",
+    "t0": 0.0,
+    "t1": 0.902,
+    "quote": false
+   },
+   {
+    "text": "Somebody will say the wrong thing at the wrong time.",
+    "t0": 1.613,
+    "t1": 4.555,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "YOU KNOW WHO",
+  "text": "You already know who.",
+  "t0": 5.305,
+  "t1": 6.583,
+  "sents": [
+   {
+    "text": "You already know who.",
+    "t0": 5.305,
+    "t1": 6.583,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "ROMANS 12:18",
+  "text": "\"If it be possible, as much as lieth in you, live peaceably with all men.\"",
+  "t0": 7.333,
+  "t1": 12.715,
+  "sents": [
+   {
+    "text": "\"If it be possible, as much as lieth in you, live peaceably with all men.\"",
+    "t0": 7.333,
+    "t1": 12.715,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "AS MUCH AS LIETH IN YOU",
+  "text": "As much as lieth in you. Not as much as lieth in them.",
+  "t0": 13.465,
+  "t1": 17.922,
+  "sents": [
+   {
+    "text": "As much as lieth in you.",
+    "t0": 13.465,
+    "t1": 15.148,
+    "quote": false
+   },
+   {
+    "text": "Not as much as lieth in them.",
+    "t0": 15.489,
+    "t1": 17.922,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 0,
+  "screen": "PEACE IN YOU",
+  "text": "The peace starts in you, not in them.",
+  "t0": 18.672,
+  "t1": 20.984,
+  "sents": [
+   {
+    "text": "The peace starts in you, not in them.",
+    "t0": 18.672,
+    "t1": 20.984,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 0,
+  "screen": "PUT IT DOWN",
+  "text": "Put the bill down for one night. You don't have to collect it at the table.",
+  "t0": 21.734,
+  "t1": 25.587,
+  "sents": [
+   {
+    "text": "Put the bill down for one night.",
+    "t0": 21.734,
+    "t1": 23.291,
+    "quote": false
+   },
+   {
+    "text": "You don't have to collect it at the table.",
+    "t0": 23.48,
+    "t1": 25.587,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 1,
+  "screen": "THE BOOK",
+  "text": "The Debt You're Still Collecting. The full book is linked in the description.",
+  "t0": 26.737,
+  "t1": 31.532,
+  "sents": [
+   {
+    "text": "The Debt You're Still Collecting.",
+    "t0": 26.737,
+    "t1": 28.808,
+    "quote": false
+   },
+   {
+    "text": "The full book is linked in the description.",
+    "t0": 28.932,
+    "t1": 31.532,
+    "quote": false
+   }
+  ]
+ }
+]

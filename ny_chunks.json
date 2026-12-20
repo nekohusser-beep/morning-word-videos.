@@ -1,75 +1,66 @@
 [
  {
-  "id": "a00_00",
+  "id": "d1_00",
   "li": 0,
-  "si": [
-   0,
-   1
-  ],
-  "text": "There's a name in your head right now. Maybe two."
- },
- {
-  "id": "a01_00",
-  "li": 1,
   "si": [
    0
   ],
-  "text": "A parent who owes you a childhood they never gave."
+  "text": "Going home for Christmas to the parent who never said sorry?"
  },
  {
-  "id": "a02_00",
-  "li": 2,
+  "id": "d1_01",
+  "li": 1,
   "si": [
    0,
-   1
+   1,
+   2
   ],
-  "text": "The hurt is real. Something was owed."
+  "text": "Same table. Same plates. Same wait for the words."
  },
  {
-  "id": "a03_00",
+  "id": "d1_02",
+  "li": 2,
+  "si": [
+   0
+  ],
+  "text": "You keep waiting for them to finally say, I was wrong."
+ },
+ {
+  "id": "d1_03",
   "li": 3,
   "si": [
    0
   ],
-  "text": "But you cannot collect this debt."
+  "text": "Maybe they never will."
  },
  {
-  "id": "a04_00",
+  "id": "d1_04",
   "li": 4,
+  "si": [
+   0
+  ],
+  "text": "When my father and my mother forsake me, then the Lord will take me up."
+ },
+ {
+  "id": "d1_05",
+  "li": 5,
   "si": [
    0,
    1
   ],
-  "text": "Jesus told of a servant forgiven ten thousand talents. Then he found a man who owed him a hundred pence."
+  "text": "You are not sitting at that table alone. The Lord already took you up."
  },
  {
-  "id": "a05_00",
-  "li": 5,
-  "si": [
-   0
-  ],
-  "text": "And he laid hands on him, and took him by the throat, saying, Pay me that thou owest."
- },
- {
-  "id": "a06_00",
+  "id": "d1_06",
   "li": 6,
   "si": [
    0
   ],
-  "text": "Standing at the door with your hand out keeps you chained, not them."
+  "text": "And forgiving them is not the same as giving them access."
  },
  {
-  "id": "a07_00",
+  "id": "d1_07",
   "li": 7,
-  "si": [
-   0,
-   1
-  ],
-  "text": "Christ released a debt you could never pay. You can release this one."
- },
- {
-  "id": "a08_00",
-  "li": 8,
   "si": [
    0,
    1
@@ -77,80 +68,208 @@
   "text": "The Debt You're Still Collecting. The full book is linked in the description."
  },
  {
-  "id": "b00_00",
+  "id": "d2_00",
   "li": 0,
   "si": [
-   0,
-   1
+   0
   ],
-  "text": "Nine years old. All A's on the report card."
+  "text": "Marcus searched the bleachers every inning."
  },
  {
-  "id": "b01_00",
+  "id": "d2_01",
   "li": 1,
   "si": [
    0,
    1
   ],
-  "text": "Her mother said, that's good. Now go wash those dishes."
+  "text": "His dad had promised. Wouldn't miss it."
  },
  {
-  "id": "b02_00",
+  "id": "d2_02",
   "li": 2,
+  "si": [
+   0,
+   1,
+   2
+  ],
+  "text": "Only his grandfather came. Third row. A thermos of coffee."
+ },
+ {
+  "id": "d2_03",
+  "li": 3,
+  "si": [
+   0
+  ],
+  "text": "The one who came was not the one he'd looked for."
+ },
+ {
+  "id": "d2_04",
+  "li": 4,
+  "si": [
+   0,
+   1
+  ],
+  "text": "He told himself it didn't matter. For twenty-four years."
+ },
+ {
+  "id": "d2_05",
+  "li": 5,
+  "si": [
+   0
+  ],
+  "text": "A father of the fatherless, and a judge of the widows, is God in his holy habitation."
+ },
+ {
+  "id": "d2_06",
+  "li": 6,
+  "si": [
+   0
+  ],
+  "text": "Your Father in heaven has never once missed you."
+ },
+ {
+  "id": "d2_07",
+  "li": 7,
+  "si": [
+   0,
+   1
+  ],
+  "text": "The Debt You're Still Collecting. The full book is linked in the description."
+ },
+ {
+  "id": "d3_00",
+  "li": 0,
+  "si": [
+   0,
+   1
+  ],
+  "text": "I forgive you, Mama. Renee said it just to end the call."
+ },
+ {
+  "id": "d3_01",
+  "li": 1,
+  "si": [
+   0,
+   1
+  ],
+  "text": "Her mother had one warm line for her. I'm proud of you for calling."
+ },
+ {
+  "id": "d3_02",
+  "li": 2,
+  "si": [
+   0
+  ],
+  "text": "Twelve minutes later, she was asking for money."
+ },
+ {
+  "id": "d3_03",
+  "li": 3,
+  "si": [
+   0,
+   1
+  ],
+  "text": "In that house nothing came free. A kind word was earned."
+ },
+ {
+  "id": "d3_04",
+  "li": 4,
+  "si": [
+   0
+  ],
+  "text": "So the words I forgive you felt hollow."
+ },
+ {
+  "id": "d3_05",
+  "li": 5,
+  "si": [
+   0
+  ],
+  "text": "But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us."
+ },
+ {
+  "id": "d3_06",
+  "li": 6,
+  "si": [
+   0,
+   1
+  ],
+  "text": "God loved you first. Before you earned a thing."
+ },
+ {
+  "id": "d3_07",
+  "li": 7,
+  "si": [
+   0,
+   1
+  ],
+  "text": "The Debt You're Still Collecting. The full book is linked in the description."
+ },
+ {
+  "id": "d4_00",
+  "li": 0,
+  "si": [
+   0
+  ],
+  "text": "You have prayed it a thousand times."
+ },
+ {
+  "id": "d4_01",
+  "li": 1,
+  "si": [
+   0
+  ],
+  "text": "And forgive us our debts, as we forgive our debtors."
+ },
+ {
+  "id": "d4_02",
+  "li": 2,
+  "si": [
+   0,
+   1
+  ],
+  "text": "Debts. Jesus used that word on purpose."
+ },
+ {
+  "id": "d4_03",
+  "li": 3,
   "si": [
    0,
    1,
    2,
    3
   ],
-  "text": "She scrubbed the pots. Then her mother smiled. Look at you. That's my good girl."
+  "text": "Somebody owes you. A father. A mother. A childhood."
  },
  {
-  "id": "b03_00",
-  "li": 3,
+  "id": "d4_04",
+  "li": 4,
   "si": [
    0,
    1
   ],
-  "text": "The report card hadn't done it. The pots had."
+  "text": "Every month that bill gathers interest. And you are the one paying it."
  },
  {
-  "id": "b04_00",
-  "li": 4,
-  "si": [
-   0
-  ],
-  "text": "If warmth in your house only came after the work, you learned that love has a price."
- },
- {
-  "id": "b05_00",
+  "id": "d4_05",
   "li": 5,
   "si": [
    0,
    1
   ],
-  "text": "God runs it the other way. Before Jesus did one miracle, the Father spoke."
+  "text": "You cannot collect this debt. But you can release it."
  },
  {
-  "id": "b06_00",
+  "id": "d4_06",
   "li": 6,
   "si": [
    0
   ],
-  "text": "And lo a voice from heaven, saying, This is my beloved Son, in whom I am well pleased."
+  "text": "Releasing it is not the same as giving them access."
  },
  {
-  "id": "b07_00",
+  "id": "d4_07",
   "li": 7,
-  "si": [
-   0,
-   1
-  ],
-  "text": "Blessing first. Then the work."
- },
- {
-  "id": "b08_00",
-  "li": 8,
   "si": [
    0,
    1
@@ -158,68 +277,351 @@
   "text": "The Debt You're Still Collecting. The full book is linked in the description."
  },
  {
-  "id": "c00_00",
+  "id": "d5_00",
   "li": 0,
   "si": [
    0,
    1
   ],
-  "text": "They never said sorry. And they probably never will."
+  "text": "Peace on earth. But not at your mother's house."
  },
  {
-  "id": "c01_00",
+  "id": "d5_01",
   "li": 1,
   "si": [
    0,
    1
   ],
-  "text": "You keep waiting for the phone call. The one where they finally say, I was wrong."
+  "text": "Tonight somebody will say the wrong thing at the wrong time. You already know who."
  },
  {
-  "id": "c02_00",
+  "id": "d5_02",
   "li": 2,
   "si": [
    0
   ],
-  "text": "What if it never comes?"
+  "text": "Glory to God in the highest, and on earth peace, good will toward men."
  },
  {
-  "id": "c03_00",
+  "id": "d5_03",
   "li": 3,
   "si": [
    0,
    1
   ],
-  "text": "Look at who Jesus forgave from the cross. Not one of them had asked."
+  "text": "Jesus was not born into a perfect family dinner. He was laid in a manger."
  },
  {
-  "id": "c04_00",
+  "id": "d5_04",
   "li": 4,
   "si": [
    0
   ],
-  "text": "Then said Jesus, Father, forgive them; for they know not what they do."
+  "text": "The peace starts in you, not in them."
  },
  {
-  "id": "c05_00",
+  "id": "d5_05",
   "li": 5,
   "si": [
    0,
    1
   ],
-  "text": "Forgiving them is not the same as giving them access. It is setting down the bill."
+  "text": "Put the bill down for one night. You don't have to collect it at the table."
  },
  {
-  "id": "c06_00",
+  "id": "d5_06",
   "li": 6,
+  "si": [
+   0,
+   1
+  ],
+  "text": "The Debt You're Still Collecting. The full book is linked in the description."
+ },
+ {
+  "id": "d6_00",
+  "li": 0,
   "si": [
    0
   ],
-  "text": "The change happens in you, even if they never change."
+  "text": "Did your mother forget you?"
  },
  {
-  "id": "c07_00",
-  "li": 7,
+  "id": "d6_01",
+  "li": 1,
+  "si": [
+   0,
+   1,
+   2
+  ],
+  "text": "No call. No card. Not even this week."
+ },
+ {
+  "id": "d6_02",
+  "li": 2,
+  "si": [
+   0
+  ],
+  "text": "Can a woman forget her sucking child, that she should not have compassion on the son of her womb? yea, they may forget, yet will I not forget thee."
+ },
+ {
+  "id": "d6_03",
+  "li": 3,
+  "si": [
+   0,
+   1
+  ],
+  "text": "God said it plainly. They may forget."
+ },
+ {
+  "id": "d6_04",
+  "li": 4,
+  "si": [
+   0
+  ],
+  "text": "Yet will I not forget thee."
+ },
+ {
+  "id": "d6_05",
+  "li": 5,
+  "si": [
+   0
+  ],
+  "text": "What they didn't give hurts more than what they did."
+ },
+ {
+  "id": "d6_06",
+  "li": 6,
+  "si": [
+   0,
+   1
+  ],
+  "text": "The Debt You're Still Collecting. The full book is linked in the description."
+ },
+ {
+  "id": "d7_00",
+  "li": 0,
+  "si": [
+   0
+  ],
+  "text": "Merry Christmas, if your father isn't calling today."
+ },
+ {
+  "id": "d7_01",
+  "li": 1,
+  "si": [
+   0
+  ],
+  "text": "Long before Bethlehem, Isaiah wrote down His names."
+ },
+ {
+  "id": "d7_02",
+  "li": 2,
+  "si": [
+   0
+  ],
+  "text": "For unto us a child is born, unto us a son is given: and the government shall be upon his shoulder: and his name shall be called Wonderful, Counsellor, The mighty God, The everlasting Father, The Prince of Peace."
+ },
+ {
+  "id": "d7_03",
+  "li": 3,
+  "si": [
+   0,
+   1,
+   2
+  ],
+  "text": "The everlasting Father. Not a weekend father. Not a promise that breaks."
+ },
+ {
+  "id": "d7_04",
+  "li": 4,
+  "si": [
+   0
+  ],
+  "text": "Today, you are His."
+ },
+ {
+  "id": "d7_05",
+  "li": 5,
+  "si": [
+   0,
+   1
+  ],
+  "text": "The Debt You're Still Collecting. The full book is linked in the description."
+ },
+ {
+  "id": "d8_00",
+  "li": 0,
+  "si": [
+   0
+  ],
+  "text": "You waited your whole life for a father to run toward you."
+ },
+ {
+  "id": "d8_01",
+  "li": 1,
+  "si": [
+   0
+  ],
+  "text": "But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him."
+ },
+ {
+  "id": "d8_02",
+  "li": 2,
+  "si": [
+   0,
+   1
+  ],
+  "text": "That is the Father Jesus told us about. He runs."
+ },
+ {
+  "id": "d8_03",
+  "li": 3,
+  "si": [
+   0,
+   1
+  ],
+  "text": "Maybe yours never ran. Maybe he never even walked over."
+ },
+ {
+  "id": "d8_04",
+  "li": 4,
+  "si": [
+   0,
+   1
+  ],
+  "text": "That is a real debt. And it cannot be collected."
+ },
+ {
+  "id": "d8_05",
+  "li": 5,
+  "si": [
+   0
+  ],
+  "text": "But the Father who runs can set you free from the waiting."
+ },
+ {
+  "id": "d8_06",
+  "li": 6,
+  "si": [
+   0,
+   1
+  ],
+  "text": "The Debt You're Still Collecting. The full book is linked in the description."
+ },
+ {
+  "id": "d9_00",
+  "li": 0,
+  "si": [
+   0
+  ],
+  "text": "Marcus was six the first time he was the bait."
+ },
+ {
+  "id": "d9_01",
+  "li": 1,
+  "si": [
+   0
+  ],
+  "text": "His dad sat him on a bar stool with a soda and chips."
+ },
+ {
+  "id": "d9_02",
+  "li": 2,
+  "si": [
+   0,
+   1
+  ],
+  "text": "This is my boy. Takes care of him myself."
+ },
+ {
+  "id": "d9_03",
+  "li": 3,
+  "si": [
+   0,
+   1
+  ],
+  "text": "The daddy and me weekends were a costume. And Marcus was part of it."
+ },
+ {
+  "id": "d9_04",
+  "li": 4,
+  "si": [
+   0
+  ],
+  "text": "Then the lord of that servant was moved with compassion, and loosed him, and forgave him the debt."
+ },
+ {
+  "id": "d9_05",
+  "li": 5,
+  "si": [
+   0
+  ],
+  "text": "When you see how much you were forgiven, your fist starts to open."
+ },
+ {
+  "id": "d9_06",
+  "li": 6,
+  "si": [
+   0,
+   1
+  ],
+  "text": "The Debt You're Still Collecting. The full book is linked in the description."
+ },
+ {
+  "id": "d10_00",
+  "li": 0,
+  "si": [
+   0,
+   1
+  ],
+  "text": "A new year is coming. Are you carrying the same bill into it?"
+ },
+ {
+  "id": "d10_01",
+  "li": 1,
+  "si": [
+   0,
+   1,
+   2
+  ],
+  "text": "Same name. Same wait. Same phone that doesn't ring."
+ },
+ {
+  "id": "d10_02",
+  "li": 2,
+  "si": [
+   0
+  ],
+  "text": "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new."
+ },
+ {
+  "id": "d10_03",
+  "li": 3,
+  "si": [
+   0,
+   1
+  ],
+  "text": "Old things are passed away. That includes the bill."
+ },
+ {
+  "id": "d10_04",
+  "li": 4,
+  "si": [
+   0
+  ],
+  "text": "You can forgive them and still keep the door locked."
+ },
+ {
+  "id": "d10_05",
+  "li": 5,
+  "si": [
+   0
+  ],
+  "text": "Start the year with your hand open, not held out."
+ },
+ {
+  "id": "d10_06",
+  "li": 6,
   "si": [
    0,
    1

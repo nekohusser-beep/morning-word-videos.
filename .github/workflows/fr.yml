@@ -1,0 +1,15 @@
+name: s1220-frames
+on: {push: {branches: [tmp-s1220-frames]}}
+permissions: {contents: write}
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true
+          mkdir -p fr
+          while read n u; do curl -fsSL -A Mozilla/5.0 -o c.mp4 "$u" || continue
+            d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 c.mp4)
+            for p in 15 35 55 75; do t=$(python3 -c "print(round($d*0.$p,2))"); ffmpeg -nostdin -v error -y -ss $t -i c.mp4 -frames:v 1 -q:v 3 fr/${n}_$p.jpg; done; done < list.txt
+          git config user.name bot; git config user.email noreply@github.com; git add fr; git commit -qm fr; git push -q origin HEAD:tmp-s1220-frames

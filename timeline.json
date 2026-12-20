@@ -1,0 +1,138 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "HE RAN",
+  "text": "You waited your whole life for a father to run toward you.",
+  "t0": 0.0,
+  "t1": 3.448,
+  "sents": [
+   {
+    "text": "You waited your whole life for a father to run toward you.",
+    "t0": 0.0,
+    "t1": 3.448,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "LUKE 15:20",
+  "text": "\"But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.\"",
+  "t0": 4.198,
+  "t1": 12.03,
+  "sents": [
+   {
+    "text": "\"But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.\"",
+    "t0": 4.198,
+    "t1": 12.03,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "THAT FATHER",
+  "text": "That is the Father Jesus told us about. He runs.",
+  "t0": 12.78,
+  "t1": 16.598,
+  "sents": [
+   {
+    "text": "That is the Father Jesus told us about.",
+    "t0": 12.78,
+    "t1": 15.043,
+    "quote": false
+   },
+   {
+    "text": "He runs.",
+    "t0": 15.319,
+    "t1": 16.598,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "YOURS DIDN'T",
+  "text": "Maybe yours never ran. Maybe he never even walked over.",
+  "t0": 17.348,
+  "t1": 21.207,
+  "sents": [
+   {
+    "text": "Maybe yours never ran.",
+    "t0": 17.348,
+    "t1": 18.753,
+    "quote": false
+   },
+   {
+    "text": "Maybe he never even walked over.",
+    "t0": 18.92,
+    "t1": 21.207,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 0,
+  "screen": "A REAL DEBT",
+  "text": "That is a real debt. And it cannot be collected.",
+  "t0": 21.957,
+  "t1": 25.465,
+  "sents": [
+   {
+    "text": "That is a real debt.",
+    "t0": 21.957,
+    "t1": 23.46,
+    "quote": false
+   },
+   {
+    "text": "And it cannot be collected.",
+    "t0": 23.584,
+    "t1": 25.465,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 0,
+  "screen": "FREE",
+  "text": "But the Father who runs can set you free from the waiting.",
+  "t0": 26.215,
+  "t1": 29.531,
+  "sents": [
+   {
+    "text": "But the Father who runs can set you free from the waiting.",
+    "t0": 26.215,
+    "t1": 29.531,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 1,
+  "screen": "THE BOOK",
+  "text": "The Debt You're Still Collecting. The full book is linked in the description.",
+  "t0": 30.681,
+  "t1": 35.476,
+  "sents": [
+   {
+    "text": "The Debt You're Still Collecting.",
+    "t0": 30.681,
+    "t1": 32.752,
+    "quote": false
+   },
+   {
+    "text": "The full book is linked in the description.",
+    "t0": 32.876,
+    "t1": 35.476,
+    "quote": false
+   }
+  ]
+ }
+]

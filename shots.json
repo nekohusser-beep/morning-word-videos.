@@ -1,0 +1,39 @@
+{
+ "hook_cuts": [],
+ "clips": {
+  "bible_church": "https://videos.pexels.com/video-files/5974483/5974483-hd_2048_1080_25fps.mp4",
+  "boy_run_dad": "https://videos.pexels.com/video-files/4297476/4297476-hd_1920_1080_25fps.mp4",
+  "dad_hold": "https://videos.pexels.com/video-files/4555433/4555433-hd_1920_1080_25fps.mp4",
+  "hallway": "https://videos.pexels.com/video-files/7578548/7578548-hd_1920_1080_30fps.mp4",
+  "storm1": "https://videos.pexels.com/video-files/5208337/5208337-hd_1280_720_25fps.mp4",
+  "sun_horizon": "https://videos.pexels.com/video-files/3391236/3391236-hd_1920_1080_30fps.mp4",
+  "walk_country": "https://videos.pexels.com/video-files/5694761/5694761-hd_1920_1080_30fps.mp4",
+  "walk_silh": "https://videos.pexels.com/video-files/4512217/4512217-hd_1920_1080_25fps.mp4",
+  "walk_sunrise": "https://videos.pexels.com/video-files/18089239/18089239-hd_2048_1080_30fps.mp4"
+ },
+ "lines": [
+  [
+   "walk_country@0.2",
+   "walk_silh@0.2"
+  ],
+  [
+   "boy_run_dad@0.5",
+   "dad_hold@0.2"
+  ],
+  [
+   "walk_sunrise@0.2"
+  ],
+  [
+   "hallway@0.2"
+  ],
+  [
+   "storm1@0.2"
+  ],
+  [
+   "sun_horizon@0.2"
+  ],
+  [
+   "bible_church@0.2"
+  ]
+ ]
+}

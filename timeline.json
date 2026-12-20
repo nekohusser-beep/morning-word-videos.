@@ -1,0 +1,188 @@
+[
+ {
+  "i": 0,
+  "sec": 1,
+  "screen": "STILL AWAKE?",
+  "text": "Still awake. The lights are off, but your mind is not.",
+  "t0": 0.0,
+  "t1": 3.976,
+  "sents": [
+   {
+    "text": "Still awake.",
+    "t0": 0.0,
+    "t1": 1.065,
+    "quote": false
+   },
+   {
+    "text": "The lights are off, but your mind is not.",
+    "t0": 1.445,
+    "t1": 3.976,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "THE BILLS",
+  "text": "The money you don't have yet.",
+  "t0": 4.846,
+  "t1": 6.63,
+  "sents": [
+   {
+    "text": "The money you don't have yet.",
+    "t0": 4.846,
+    "t1": 6.63,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "TOMORROW",
+  "text": "The conversation you have to have tomorrow.",
+  "t0": 7.5,
+  "t1": 10.235,
+  "sents": [
+   {
+    "text": "The conversation you have to have tomorrow.",
+    "t0": 7.5,
+    "t1": 10.235,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 1,
+  "screen": "THE TEST RESULTS",
+  "text": "The test results you are waiting on.",
+  "t0": 11.105,
+  "t1": 13.16,
+  "sents": [
+   {
+    "text": "The test results you are waiting on.",
+    "t0": 11.105,
+    "t1": 13.16,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "YOUR CHILD",
+  "text": "The child who will not answer the phone.",
+  "t0": 14.03,
+  "t1": 16.38,
+  "sents": [
+   {
+    "text": "The child who will not answer the phone.",
+    "t0": 14.03,
+    "t1": 16.38,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "HE CARES",
+  "text": "You were never meant to carry that to bed. God said so.",
+  "t0": 17.25,
+  "t1": 21.109,
+  "sents": [
+   {
+    "text": "You were never meant to carry that to bed.",
+    "t0": 17.25,
+    "t1": 19.605,
+    "quote": false
+   },
+   {
+    "text": "God said so.",
+    "t0": 19.985,
+    "t1": 21.109,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 1,
+  "screen": "1 PETER 5:7",
+  "text": "\"Casting all your care upon him; for he careth for you.\"",
+  "t0": 21.979,
+  "t1": 25.716,
+  "sents": [
+   {
+    "text": "\"Casting all your care upon him; for he careth for you.\"",
+    "t0": 21.979,
+    "t1": 25.716,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "sec": 3,
+  "screen": "\"CASTING\"",
+  "text": "Look at that first word. Casting. Not setting down gently. Not mentioning. Casting. Throwing it off of you, the way a fisherman throws a net out of the boat, the way you would throw off a coat that is soaked through and freezing you.",
+  "t0": 26.886,
+  "t1": 44.017,
+  "sents": [
+   {
+    "text": "Look at that first word.",
+    "t0": 26.886,
+    "t1": 28.499,
+    "quote": false
+   },
+   {
+    "text": "Casting.",
+    "t0": 28.879,
+    "t1": 29.716,
+    "quote": false
+   },
+   {
+    "text": "Not setting down gently.",
+    "t0": 30.096,
+    "t1": 31.761,
+    "quote": false
+   },
+   {
+    "text": "Not mentioning.",
+    "t0": 32.141,
+    "t1": 33.29,
+    "quote": false
+   },
+   {
+    "text": "Casting.",
+    "t0": 33.67,
+    "t1": 34.507,
+    "quote": false
+   },
+   {
+    "text": "Throwing it off of you, the way a fisherman throws a net out of the boat, the way you would throw off a coat that is soaked through and freezing you.",
+    "t0": 34.887,
+    "t1": 44.017,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 8,
+  "sec": 4,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "text": "The full night prayer before sleep is on our channel. Pray it with us tonight.",
+  "t0": 45.137,
+  "t1": 49.71,
+  "sents": [
+   {
+    "text": "The full night prayer before sleep is on our channel. Pray it with us tonight.",
+    "t0": 45.137,
+    "t1": 49.71,
+    "quote": false
+   }
+  ]
+ }
+]

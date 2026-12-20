@@ -1,0 +1,56 @@
+{
+ "hook_cuts": [
+  2,
+  6
+ ],
+ "clips": {
+  "rain_win2": "https://videos.pexels.com/video-files/6313013/6313013-hd_1920_1080_24fps.mp4",
+  "patient_anx": "https://videos.pexels.com/video-files/6010764/6010764-hd_1920_1080_25fps.mp4",
+  "moon7": "https://videos.pexels.com/video-files/3579494/3579494-hd_1920_1080_30fps.mp4",
+  "wwin1": "https://videos.pexels.com/video-files/6951946/6951946-hd_2048_1080_25fps.mp4",
+  "bed_b": "https://videos.pexels.com/video-files/6943528/6943528-hd_2048_1080_25fps.mp4",
+  "bed_c": "https://videos.pexels.com/video-files/6943543/6943543-hd_2048_1080_25fps.mp4",
+  "cash3": "https://videos.pexels.com/video-files/6700258/6700258-hd_1920_1080_25fps.mp4",
+  "net3": "https://videos.pexels.com/video-files/8822570/8822570-hd_1920_1080_30fps.mp4",
+  "bib1": "https://videos.pexels.com/video-files/7219773/7219773-hd_1920_1080_25fps.mp4",
+  "phone4": "https://videos.pexels.com/video-files/8060389/8060389-hd_2048_1080_25fps.mp4",
+  "net4": "https://videos.pexels.com/video-files/6009297/6009297-hd_1920_1080_30fps.mp4",
+  "net1": "https://videos.pexels.com/video-files/5580906/5580906-hd_1920_1080_24fps.mp4",
+  "moon2": "https://videos.pexels.com/video-files/5024340/5024340-hd_1920_1080_30fps.mp4",
+  "bed_a": "https://videos.pexels.com/video-files/6944066/6944066-hd_2048_1080_25fps.mp4"
+ },
+ "lines": [
+  [
+   "bed_c@0.3",
+   "moon7@0.1",
+   "bed_a@0.6"
+  ],
+  [
+   "cash3@0.1"
+  ],
+  [
+   "wwin1@0.05"
+  ],
+  [
+   "patient_anx@0.1"
+  ],
+  [
+   "phone4@0.3"
+  ],
+  [
+   "bed_b@0.6"
+  ],
+  [
+   "bib1@0.1"
+  ],
+  [
+   "net1@0.05",
+   "net3@0.02",
+   "net4@0.1",
+   "rain_win2@0.3"
+  ],
+  [
+   "moon2@0.2"
+  ]
+ ]
+}

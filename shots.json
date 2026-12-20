@@ -4,14 +4,14 @@
   "alone_window": "https://videos.pexels.com/video-files/6833973/6833973-hd_1920_1080_25fps.mp4",
   "bib3": "https://videos.pexels.com/video-files/10490303/10490303-hd_1920_1080_30fps.mp4",
   "candle4": "https://videos.pexels.com/video-files/855262/855262-hd_1920_1080_25fps.mp4",
+  "coffee_am": "https://videos.pexels.com/video-files/852348/852348-hd_1920_1080_30fps.mp4",
   "cpl_argue2": "https://videos.pexels.com/video-files/4110664/4110664-hd_1920_1080_25fps.mp4",
+  "dine_alone": "https://videos.pexels.com/video-files/6263197/6263197-hd_2048_1080_25fps.mp4",
   "door_lock_woman": "https://videos.pexels.com/video-files/8293019/8293019-hd_1920_1080_30fps.mp4",
   "drive3": "https://videos.pexels.com/video-files/9531464/9531464-hd_2048_1080_25fps.mp4",
-  "food1": "https://videos.pexels.com/video-files/6646618/6646618-hd_1920_1080_30fps.mp4",
   "phone5": "https://videos.pexels.com/video-files/4052923/4052923-hd_1920_1080_25fps.mp4",
   "pray_knees": "https://videos.pexels.com/video-files/7218304/7218304-hd_1920_1080_25fps.mp4",
-  "rays2": "https://videos.pexels.com/video-files/857040/857040-hd_1920_1080_25fps.mp4",
-  "table_set": "https://videos.pexels.com/video-files/5740029/5740029-hd_1920_1080_25fps.mp4"
+  "rays2": "https://videos.pexels.com/video-files/857040/857040-hd_1920_1080_25fps.mp4"
  },
  "lines": [
   [
@@ -19,8 +19,8 @@
    "drive3@0.3"
   ],
   [
-   "table_set@0.2",
-   "food1@0.2"
+   "dine_alone@0.2",
+   "coffee_am@0.2"
   ],
   [
    "phone5@0.2"

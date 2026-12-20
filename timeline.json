@@ -1,0 +1,160 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "THE CALL",
+  "text": "I forgive you, Mama. Renee said it just to end the call.",
+  "t0": 0.0,
+  "t1": 3.731,
+  "sents": [
+   {
+    "text": "I forgive you, Mama.",
+    "t0": 0.0,
+    "t1": 1.267,
+    "quote": false
+   },
+   {
+    "text": "Renee said it just to end the call.",
+    "t0": 1.717,
+    "t1": 3.731,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "ONE WARM LINE",
+  "text": "Her mother had one warm line for her. I'm proud of you for calling.",
+  "t0": 4.481,
+  "t1": 8.968,
+  "sents": [
+   {
+    "text": "Her mother had one warm line for her.",
+    "t0": 4.481,
+    "t1": 6.847,
+    "quote": false
+   },
+   {
+    "text": "I'm proud of you for calling.",
+    "t0": 6.992,
+    "t1": 8.968,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "12 MINUTES",
+  "text": "Twelve minutes later, she was asking for money.",
+  "t0": 9.718,
+  "t1": 12.546,
+  "sents": [
+   {
+    "text": "Twelve minutes later, she was asking for money.",
+    "t0": 9.718,
+    "t1": 12.546,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "A PRICE TAG",
+  "text": "In that house nothing came free. A kind word was earned.",
+  "t0": 13.296,
+  "t1": 17.246,
+  "sents": [
+   {
+    "text": "In that house nothing came free.",
+    "t0": 13.296,
+    "t1": 15.079,
+    "quote": false
+   },
+   {
+    "text": "A kind word was earned.",
+    "t0": 15.333,
+    "t1": 17.246,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 0,
+  "screen": "HOLLOW",
+  "text": "So the words I forgive you felt hollow.",
+  "t0": 17.996,
+  "t1": 20.8,
+  "sents": [
+   {
+    "text": "So the words I forgive you felt hollow.",
+    "t0": 17.996,
+    "t1": 20.8,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 0,
+  "screen": "ROMANS 5:8",
+  "text": "\"But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us.\"",
+  "t0": 21.55,
+  "t1": 27.732,
+  "sents": [
+   {
+    "text": "\"But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us.\"",
+    "t0": 21.55,
+    "t1": 27.732,
+    "quote": true
+   }
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 0,
+  "screen": "LOVED FIRST",
+  "text": "God loved you first. Before you earned a thing.",
+  "t0": 28.482,
+  "t1": 31.639,
+  "sents": [
+   {
+    "text": "God loved you first.",
+    "t0": 28.482,
+    "t1": 29.871,
+    "quote": false
+   },
+   {
+    "text": "Before you earned a thing.",
+    "t0": 30.017,
+    "t1": 31.639,
+    "quote": false
+   }
+  ]
+ },
+ {
+  "i": 7,
+  "sec": 1,
+  "screen": "THE BOOK",
+  "text": "The Debt You're Still Collecting. The full book is linked in the description.",
+  "t0": 32.789,
+  "t1": 37.584,
+  "sents": [
+   {
+    "text": "The Debt You're Still Collecting.",
+    "t0": 32.789,
+    "t1": 34.86,
+    "quote": false
+   },
+   {
+    "text": "The full book is linked in the description.",
+    "t0": 34.984,
+    "t1": 37.584,
+    "quote": false
+   }
+  ]
+ }
+]

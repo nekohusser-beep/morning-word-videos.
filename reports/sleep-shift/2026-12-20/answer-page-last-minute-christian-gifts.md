@@ -1,7 +1,7 @@
 # Last-Minute Christian Christmas Gifts You Can Still Give (No Shipping)
 
 Link name: last-minute-christian-gifts-printable
-Search description: Shipping is too late? These Christian gifts download the minute you get them: a free 7-day prayer sampler, a 31-day devotional, a 30-day prayer journal, and a book on forgiveness.
+Search description: Cutting it close on shipping? These Christian gifts download the minute you get them: a free 7-day prayer sampler, a 31-day devotional, two prayer journals, and a book on forgiveness.
 
 ---
 
@@ -41,7 +41,15 @@ Good for: a new believer, a teenager getting serious about faith, or anyone star
 
 Get it here: https://ko-fi.com/s/dec673946a
 
-## 4. For someone carrying an old hurt: The Debt You're Still Collecting
+## 4. For the woman who wants a real quiet time: Christian Prayer Journal for Women
+
+A KJV Bible study workbook with guided prayer pages for daily quiet time. It is a PDF that downloads as soon as the order goes through.
+
+Good for: your wife, your mom, your sister, or a friend from church. Print the pages, punch them, and put them in a binder with her name on the front.
+
+Get it here: https://www.etsy.com/listing/4523339049
+
+## 5. For someone carrying an old hurt: The Debt You're Still Collecting
 
 This one is not a stocking stuffer. It is a book for a person who is still waiting on an apology from a parent that never came. It is an instant download PDF, about 82 pages, 12 chapters, and its whole message is that you cannot collect this debt, but you can hand it to God.
 
@@ -50,6 +58,8 @@ Give it carefully. It is best for a close friend who has already talked to you a
 Get it here: https://www.etsy.com/listing/4590830521
 
 ## How to give a printable gift so it feels like a real gift
+
+One honest note first: these files are for personal use, so get one copy for each person you give it to, then print it for them.
 
 1. Get the file today and print it on good paper, or card stock for the cover page.
 2. Punch two holes and tie it with ribbon, or slide it into a plain folder.

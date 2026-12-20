@@ -18,7 +18,7 @@ Maybe it came out in the kitchen before anybody had coffee.
 [ON SCREEN: THE TEXT]
 Maybe it was a text you sent too fast.
 [ON SCREEN: THE MIRROR]
-Maybe it was the thing you whisper to yourself in the mirror.
+Maybe it was the thing you whispered to yourself in the mirror.
 [ON SCREEN: GOD CAN GUARD IT]
 And once a word is out, you cannot pull it back. But you can ask God to stand at the door before the next one leaves.
 [ON SCREEN: PSALM 141:3]

@@ -32,5 +32,10 @@
  ],
  "video_sha256": "e9fbc53a690443ccf1900a22af98225026454ba5675c2d48c882a40628c0b3b5",
  "neko_ok": "Neko Dec 20 2026 ~9:15 AM ET 'we can run with the first one' (Guard My Mouth); 2:50 PM ET 'Whatever you want' to Claude's picks (Guard Tue Dec 22 6 AM, Shorts one a day after, Can't Sleep a night slot)",
- "thumbnail_file": "tools/yt-push/thumbs/cant-sleep-night-prayer-thumbnail.jpg"
+ "thumbnail_file": "tools/yt-push/thumbs/cant-sleep-night-prayer-thumbnail.jpg",
+ "result": {
+  "time_utc": "2026-12-20T19:55:27",
+  "video_id": "aPvElVAuG-k",
+  "result": "uploaded; goes public 2026-12-24T01:30:00Z"
+ }
 }

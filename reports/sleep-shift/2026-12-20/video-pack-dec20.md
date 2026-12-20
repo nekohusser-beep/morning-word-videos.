@@ -4,7 +4,10 @@ Blessed Prayers > Long prayer videos + Shorts. Nothing posted, scheduled or uplo
 Voice: the 21 Martyrs narrator speaking the script directly (Chatterbox, Dec 17 method), CC0 piano bed at -31 LUFS. Every prayer closes "In Jesus' name, Amen." KJV quoted word for word, never announced.
 IQ Vid runs: 50631493696 (morning keywords), 50631496104 (night keywords), 50631498414 (proven Shorts).
 
-QA_PLACEHOLDER_LONGS
+## Built and checked
+- **Guard My Mouth** (morning): 9:50, 1920x1080, 115 shots, no clip twice (new tonight: a woman wiping tears at a mirror, couples arguing at home, a man texting, a boss leaning over a desk). Whisper large-v3-turbo heard every narrator line word for word before building (two misses are its own spelling: "8" for "eight", "sense" for "sent"). On the finished video Whisper medium matched 1,539 of 1,545 words; the 6 misses are medium mishearing over the piano ("said" for "set", "shall" for "shalt"); the stronger check heard those lines right. -14.1 LUFS, peak -2.8 dBFS. Contact sheet looked at: no black or empty shots. Thumbnail: guard-my-mouth-thumbnail.jpg (SAID IT AGAIN? GUARD YOUR MOUTH.). 1080p on draft release guard-ps1413-v1; rebuild branch tmp-gm-work.
+- **Christmas Hurts This Year?** (night): 8:16, 1920x1080, 85 shots, no clip twice (new tonight: shepherds and sheep, a nativity set, Christmas tree and fireplace, gift wrapping, a family at a Christmas table, an old man and a framed photo, a man alone by a snowy window). Voiced slower than the morning one with longer pauses, for bedtime. Whisper medium matched 1,157 of 1,164 words; the misses are spellings ("Savior", "Counselor", "Immanuel", "labor"). -14.1 LUFS, peak -3.0 dBFS. Contact sheet looked at. Thumbnail: christmas-hurts-thumbnail.jpg (CHRISTMAS HURTS? YOU'RE NOT LEFT OUT.). 1080p on draft release xmas-night-luke28-v1; rebuild branch tmp-cx-work.
+- Previews sent in the sleep-shift chat; phone copies, thumbnails and the 6 Shorts in Drive "Sleep shift Dec 20 2026": https://drive.google.com/drive/folders/16CPthaAwL2xYVqXIW_rvfRDNkg_W5QIu
 
 ---
 
@@ -118,7 +121,8 @@ Posting checklist: title, description with chapters, 15 tags, thumbnail (christm
 
 Same IQ Vid read for all: proven Shorts in these lanes use plain prayer words ("Pray This Prayer Before Bed" 3.9M, "Prayer To Stop Running Your Mouth Today and Regretting It Tomorrow" 22.7K, "My Christmas Prayer for You" 156K). Christmas searches on Shorts are flooded with carols and techno, so our Christmas Shorts lead with the hurt, not the holiday.
 
-SHORTS_QA_PLACEHOLDER
+Shorts built and checked (Whisper medium on the finished file, with the piano under it): Short 1 38.3 s, 101/101 words; Short 2 38.7 s, 103/103; Short 3 40.1 s, 97/98 (medium dropped one "in" over the music); Short 4 45.9 s, 123/123; Short 5 50.9 s, 121/121; Short 6 49.1 s, 128/128. Loudness -14.1 to -14.2 LUFS. Every contact sheet looked at: no black or empty shots. Every closing line ("The full ... prayer is on our channel") was heard word for word by Whisper large-v3-turbo before building.
+Phone copies (720p, under 7 MB) in Drive folder "Sleep shift Dec 20 2026": https://drive.google.com/drive/folders/16CPthaAwL2xYVqXIW_rvfRDNkg_W5QIu . 1080p finals on draft releases shorts1220-gma, -gmb, -cxa, -cxb, -csa, -csb (not public). Rebuild branches tmp-s1220-*.
 
 ### Short 1: from Guard My Mouth (the hook)
 Title:

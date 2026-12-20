@@ -33,5 +33,10 @@
  ],
  "video_sha256": "1043780bfc1c884b00117c3e06d5aaef291c083f40bfc71b9827fd64f6751694",
  "publish_at_utc": "2026-12-20T17:05:00Z",
- "neko_ok": "Dec 19 2026 3:53 PM ET \"It's good\" (the cut); Dec 20 2026 10:19 AM ET thumbnail A LET THEM GO, post noonish today"
+ "neko_ok": "Dec 19 2026 3:53 PM ET \"It's good\" (the cut); Dec 20 2026 10:19 AM ET thumbnail A LET THEM GO, post noonish today",
+ "result": {
+  "time_utc": "2026-12-20T15:23:23",
+  "video_id": "kep76CtPdWI",
+  "result": "uploaded; goes public 2026-12-20T17:05:00Z"
+ }
 }

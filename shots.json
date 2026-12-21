@@ -1,0 +1,49 @@
+{
+ "hook_cuts": [],
+ "clips": {
+  "wake5": "https://videos.pexels.com/video-files/7164569/7164569-hd_1920_1080_30fps.mp4",
+  "phone_cry": "https://videos.pexels.com/video-files/6670431/6670431-hd_1920_1080_30fps.mp4",
+  "nx_phonethrow": "https://videos.pexels.com/video-files/4010825/4010825-hd_1920_1080_30fps.mp4",
+  "door_openclose": "https://videos.pexels.com/video-files/2108274/2108274-hd_1920_1080_25fps.mp4",
+  "nx_sitwin1": "https://videos.pexels.com/video-files/7292658/7292658-hd_1920_1080_24fps.mp4",
+  "mirror_look": "https://videos.pexels.com/video-files/7311779/7311779-hd_2048_1080_25fps.mp4",
+  "cross_b": "https://videos.pexels.com/video-files/17116294/17116294-hd_1920_1080_30fps.mp4",
+  "sunrise_tl2": "https://videos.pexels.com/video-files/5799104/5799104-hd_1920_1080_30fps.mp4",
+  "lake_fog": "https://videos.pexels.com/video-files/6081600/6081600-hd_1920_1080_25fps.mp4",
+  "knees_side": "https://videos.pexels.com/video-files/7218304/7218304-hd_1920_1080_25fps.mp4",
+  "sun_tl3": "https://videos.pexels.com/video-files/4731823/4731823-hd_1920_1080_30fps.mp4"
+ },
+ "lines": [
+  [
+   "wake5@0.2",
+   "phone_cry@0.2"
+  ],
+  [
+   "nx_phonethrow@0.6"
+  ],
+  [
+   "door_openclose@0.2"
+  ],
+  [
+   "nx_sitwin1@0.2",
+   "mirror_look@0.2"
+  ],
+  [
+   "cross_b@0.2",
+   "sunrise_tl2@0.2"
+  ],
+  [
+   "lake_fog@0.2"
+  ],
+  [
+   "knees_side@0.2",
+   "sun_tl3@0.2"
+  ]
+ ],
+ "hook_heads": [
+  [
+   6,
+   "NOBODY CHECKED ON YOU"
+  ]
+ ]
+}

@@ -1,0 +1,13 @@
+mirror_look 1 https://videos.pexels.com/video-files/7311779/7311779-hd_2048_1080_25fps.mp4
+mirror_look 3 https://videos.pexels.com/video-files/7311779/7311779-hd_2048_1080_25fps.mp4
+mirror_look 5 https://videos.pexels.com/video-files/7311779/7311779-hd_2048_1080_25fps.mp4
+mirror_tears 2 https://videos.pexels.com/video-files/6654155/6654155-hd_1920_1080_25fps.mp4
+mirror_tears 4 https://videos.pexels.com/video-files/6654155/6654155-hd_1920_1080_25fps.mp4
+nx_phonebed3 2 https://videos.pexels.com/video-files/6943532/6943532-hd_2048_1080_25fps.mp4
+nx_phonebed3 30 https://videos.pexels.com/video-files/6943532/6943532-hd_2048_1080_25fps.mp4
+nx_phonebed2 2 https://videos.pexels.com/video-files/6943545/6943545-hd_2048_1080_25fps.mp4
+nx_phonebed2 9 https://videos.pexels.com/video-files/6943545/6943545-hd_2048_1080_25fps.mp4
+nw_lookclock 3 https://videos.pexels.com/video-files/6944077/6944077-hd_2048_1080_25fps.mp4
+nw_lookclock 40 https://videos.pexels.com/video-files/6944077/6944077-hd_2048_1080_25fps.mp4
+nw_lookclock 45 https://videos.pexels.com/video-files/6944077/6944077-hd_2048_1080_25fps.mp4
+nx_sitwin1 2 https://videos.pexels.com/video-files/7292658/7292658-hd_1920_1080_24fps.mp4

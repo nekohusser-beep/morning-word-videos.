@@ -1,0 +1,71 @@
+{
+ "hook_cuts": [],
+ "clips": {
+  "alone_window": "https://videos.pexels.com/video-files/6833973/6833973-hd_1920_1080_25fps.mp4",
+  "bibr3": "https://videos.pexels.com/video-files/5199732/5199732-hd_1920_1080_25fps.mp4",
+  "calc1": "https://videos.pexels.com/video-files/6780089/6780089-hd_1920_1080_30fps.mp4",
+  "cross_c": "https://videos.pexels.com/video-files/15631796/15631796-hd_1920_1080_30fps.mp4",
+  "door_openclose": "https://videos.pexels.com/video-files/2108274/2108274-hd_1920_1080_25fps.mp4",
+  "drive3": "https://videos.pexels.com/video-files/9531464/9531464-hd_2048_1080_25fps.mp4",
+  "elder_window": "https://videos.pexels.com/video-files/7522206/7522206-hd_1920_1080_25fps.mp4",
+  "hands_up": "https://videos.pexels.com/video-files/19087710/19087710-hd_1920_1080_60fps.mp4",
+  "mirror_look": "https://videos.pexels.com/video-files/7311779/7311779-hd_2048_1080_25fps.mp4",
+  "mirror_tears": "https://videos.pexels.com/video-files/6654155/6654155-hd_1920_1080_25fps.mp4",
+  "oldman_face": "https://videos.pexels.com/video-files/9644240/9644240-hd_1920_1080_25fps.mp4",
+  "phone1": "https://videos.pexels.com/video-files/7988262/7988262-hd_1920_1080_25fps.mp4",
+  "pray_knees": "https://videos.pexels.com/video-files/7218304/7218304-hd_1920_1080_25fps.mp4",
+  "rain_win3": "https://videos.pexels.com/video-files/4786568/4786568-hd_1920_1080_30fps.mp4",
+  "rays2": "https://videos.pexels.com/video-files/857040/857040-hd_1920_1080_25fps.mp4",
+  "sun_horizon": "https://videos.pexels.com/video-files/3391236/3391236-hd_1920_1080_30fps.mp4",
+  "table_eat": "https://videos.pexels.com/video-files/6185444/6185444-hd_2048_1080_25fps.mp4",
+  "type_phone4": "https://videos.pexels.com/video-files/4671883/4671883-hd_1920_1080_25fps.mp4",
+  "walk_country": "https://videos.pexels.com/video-files/5694761/5694761-hd_1920_1080_30fps.mp4",
+  "walk_silh": "https://videos.pexels.com/video-files/4512217/4512217-hd_1920_1080_25fps.mp4",
+  "walk_sunrise": "https://videos.pexels.com/video-files/18089239/18089239-hd_2048_1080_30fps.mp4"
+ },
+ "lines": [
+  [
+   "walk_silh@0.2",
+   "alone_window@0.3"
+  ],
+  [
+   "phone1@0.2",
+   "elder_window@0.3"
+  ],
+  [
+   "table_eat@0.3",
+   "mirror_look@0.2"
+  ],
+  [
+   "drive3@0.3",
+   "rain_win3@0.2"
+  ],
+  [
+   "type_phone4@0.2",
+   "mirror_tears@0.3"
+  ],
+  [
+   "oldman_face@0.2",
+   "sun_horizon@0.2",
+   "hands_up@0.2"
+  ],
+  [
+   "calc1@0.2"
+  ],
+  [
+   "cross_c@0.2",
+   "rays2@0.2"
+  ],
+  [
+   "door_openclose@0.2",
+   "walk_country@0.2"
+  ],
+  [
+   "walk_sunrise@0.1",
+   "pray_knees@0.2"
+  ],
+  [
+   "bibr3@0.2"
+  ]
+ ]
+}

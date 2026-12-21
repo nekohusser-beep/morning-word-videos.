@@ -1,0 +1,116 @@
+[
+ {
+  "i": 0,
+  "sec": 1,
+  "screen": "TOO TIRED TO PRAY?",
+  "sents": [
+   {
+    "text": "You are too tired to pray tonight.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 2.051
+   }
+  ],
+  "text": "You are too tired to pray tonight.",
+  "t0": 0.0,
+  "t1": 2.051
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "YOU TRIED",
+  "sents": [
+   {
+    "text": "You closed your eyes, you said, Lord, and then nothing else came.",
+    "quote": false,
+    "t0": 2.451,
+    "t1": 6.26
+   }
+  ],
+  "text": "You closed your eyes, you said, Lord, and then nothing else came.",
+  "t0": 2.451,
+  "t1": 6.26
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "THE GUILT",
+  "sents": [
+   {
+    "text": "And now you feel guilty about that, too.",
+    "quote": false,
+    "t0": 6.66,
+    "t1": 8.982
+   }
+  ],
+  "text": "And now you feel guilty about that, too.",
+  "t0": 6.66,
+  "t1": 8.982
+ },
+ {
+  "i": 3,
+  "sec": 1,
+  "screen": "YOU DON'T NEED THE WORDS",
+  "sents": [
+   {
+    "text": "Listen to me.",
+    "quote": false,
+    "t0": 9.382,
+    "t1": 10.019
+   },
+   {
+    "text": "You do not have to find the words tonight.",
+    "quote": false,
+    "t0": 10.18,
+    "t1": 12.104
+   },
+   {
+    "text": "When you run out, God has Somebody who prays for you.",
+    "quote": false,
+    "t0": 12.496,
+    "t1": 15.966
+   }
+  ],
+  "text": "Listen to me. You do not have to find the words tonight. When you run out, God has Somebody who prays for you.",
+  "t0": 9.382,
+  "t1": 15.966
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "ROMANS 8:26",
+  "sents": [
+   {
+    "text": "\"Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered.\"",
+    "quote": true,
+    "t0": 16.366,
+    "t1": 26.705
+   }
+  ],
+  "text": "\"Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered.\"",
+  "t0": 16.366,
+  "t1": 26.705
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full night prayer is on our channel.",
+    "quote": false,
+    "t0": 27.105,
+    "t1": 29.396
+   },
+   {
+    "text": "Fall asleep to it tonight.",
+    "quote": false,
+    "t0": 29.767,
+    "t1": 31.371
+   }
+  ],
+  "text": "The full night prayer is on our channel. Fall asleep to it tonight.",
+  "t0": 27.105,
+  "t1": 31.371
+ }
+]

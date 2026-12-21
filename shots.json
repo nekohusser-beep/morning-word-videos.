@@ -1,0 +1,37 @@
+{
+ "hook_cuts": [],
+ "clips": {
+  "nw_lookclock": "https://videos.pexels.com/video-files/6944077/6944077-hd_2048_1080_25fps.mp4",
+  "nx_phonebed3": "https://videos.pexels.com/video-files/6943532/6943532-hd_2048_1080_25fps.mp4",
+  "sitbed": "https://videos.pexels.com/video-files/8862327/8862327-hd_2048_1080_25fps.mp4",
+  "rlamp": "https://videos.pexels.com/video-files/10395311/10395311-hd_1280_720_30fps.mp4",
+  "moon1": "https://videos.pexels.com/video-files/854739/854739-hd_1920_1080_30fps.mp4",
+  "star1": "https://videos.pexels.com/video-files/7534808/7534808-hd_1920_1080_30fps.mp4",
+  "candle1": "https://videos.pexels.com/video-files/3138263/3138263-hd_1920_1080_30fps.mp4",
+  "moon2": "https://videos.pexels.com/video-files/5024340/5024340-hd_1920_1080_30fps.mp4",
+  "bed_sleep": "https://videos.pexels.com/video-files/5983694/5983694-hd_1920_1080_25fps.mp4"
+ },
+ "lines": [
+  [
+   "nw_lookclock@0.03"
+  ],
+  [
+   "nx_phonebed3@0.1"
+  ],
+  [
+   "sitbed@0.2"
+  ],
+  [
+   "rlamp@0.2",
+   "moon1@0.2"
+  ],
+  [
+   "star1@0.2",
+   "candle1@0.2",
+   "moon2@0.2"
+  ],
+  [
+   "bed_sleep@0.2"
+  ]
+ ]
+}

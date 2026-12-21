@@ -1,0 +1,1100 @@
+[
+ {
+  "i": 0,
+  "sec": 1,
+  "screen": "TOO TIRED TO PRAY?",
+  "sents": [
+   {
+    "text": "You are too tired to pray tonight.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 2.217
+   }
+  ],
+  "text": "You are too tired to pray tonight.",
+  "t0": 0.0,
+  "t1": 2.217
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "YOU TRIED",
+  "sents": [
+   {
+    "text": "You closed your eyes, you said, Lord, and then nothing else came.",
+    "quote": false,
+    "t0": 3.467,
+    "t1": 7.577
+   }
+  ],
+  "text": "You closed your eyes, you said, Lord, and then nothing else came.",
+  "t0": 3.467,
+  "t1": 7.577
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "THE GUILT",
+  "sents": [
+   {
+    "text": "And now you feel guilty about that, too.",
+    "quote": false,
+    "t0": 8.827,
+    "t1": 11.331
+   }
+  ],
+  "text": "And now you feel guilty about that, too.",
+  "t0": 8.827,
+  "t1": 11.331
+ },
+ {
+  "i": 3,
+  "sec": 1,
+  "screen": "YOU DON'T NEED THE WORDS",
+  "sents": [
+   {
+    "text": "Listen to me.",
+    "quote": false,
+    "t0": 12.581,
+    "t1": 13.266
+   },
+   {
+    "text": "You do not have to find the words tonight.",
+    "quote": false,
+    "t0": 13.443,
+    "t1": 15.516
+   },
+   {
+    "text": "When you run out, God has Somebody who prays for you.",
+    "quote": false,
+    "t0": 15.943,
+    "t1": 19.684
+   }
+  ],
+  "text": "Listen to me. You do not have to find the words tonight. When you run out, God has Somebody who prays for you.",
+  "t0": 12.581,
+  "t1": 19.684
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "ROMANS 8:26",
+  "sents": [
+   {
+    "text": "\"Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered.\"",
+    "quote": true,
+    "t0": 20.934,
+    "t1": 32.083
+   }
+  ],
+  "text": "\"Likewise the Spirit also helpeth our infirmities: for we know not what we should pray for as we ought: but the Spirit itself maketh intercession for us with groanings which cannot be uttered.\"",
+  "t0": 20.934,
+  "t1": 32.083
+ },
+ {
+  "i": 5,
+  "sec": 2,
+  "screen": "LAY YOUR HEAD DOWN",
+  "sents": [
+   {
+    "text": "So lay your head down.",
+    "quote": false,
+    "t0": 34.183,
+    "t1": 36.471
+   },
+   {
+    "text": "You can keep your eyes closed for this.",
+    "quote": false,
+    "t0": 36.784,
+    "t1": 39.039
+   },
+   {
+    "text": "I will do the talking, and you can agree with it in your heart.",
+    "quote": false,
+    "t0": 39.262,
+    "t1": 43.3
+   },
+   {
+    "text": "We are going to hand God five things tired people carry to bed, and every prayer will be short.",
+    "quote": false,
+    "t0": 44.0,
+    "t1": 50.933
+   }
+  ],
+  "text": "So lay your head down. You can keep your eyes closed for this. I will do the talking, and you can agree with it in your heart. We are going to hand God five things tired people carry to bed, and every prayer will be short.",
+  "t0": 34.183,
+  "t1": 50.933
+ },
+ {
+  "i": 6,
+  "sec": 2,
+  "screen": "1 KINGS 19",
+  "sents": [
+   {
+    "text": "You are in good company.",
+    "quote": false,
+    "t0": 52.183,
+    "t1": 54.081
+   },
+   {
+    "text": "Elijah was one of the greatest prophets who ever lived, and one day he sat down under a tree and told God he was finished.",
+    "quote": false,
+    "t0": 54.872,
+    "t1": 63.009
+   },
+   {
+    "text": "\"It is enough; now, O LORD, take away my life; for I am not better than my fathers.\"",
+    "quote": true,
+    "t0": 63.709,
+    "t1": 69.203
+   },
+   {
+    "text": "Then he fell asleep.",
+    "quote": false,
+    "t0": 70.403,
+    "t1": 72.004
+   }
+  ],
+  "text": "You are in good company. Elijah was one of the greatest prophets who ever lived, and one day he sat down under a tree and told God he was finished. \"It is enough; now, O LORD, take away my life; for I am not better than my fathers.\" Then he fell asleep.",
+  "t0": 52.183,
+  "t1": 72.004
+ },
+ {
+  "i": 7,
+  "sec": 2,
+  "screen": "WHAT GOD DID",
+  "sents": [
+   {
+    "text": "And God did not scold him.",
+    "quote": false,
+    "t0": 73.254,
+    "t1": 74.913
+   },
+   {
+    "text": "God sent an angel with warm bread and a drink of water, and let him sleep, and then fed him again.",
+    "quote": false,
+    "t0": 75.159,
+    "t1": 81.777
+   },
+   {
+    "text": "That is how God treats a worn-out person who loves Him.",
+    "quote": false,
+    "t0": 82.25,
+    "t1": 85.935
+   }
+  ],
+  "text": "And God did not scold him. God sent an angel with warm bread and a drink of water, and let him sleep, and then fed him again. That is how God treats a worn-out person who loves Him.",
+  "t0": 73.254,
+  "t1": 85.935
+ },
+ {
+  "i": 8,
+  "sec": 3,
+  "screen": "TYPE ONE WORD",
+  "sents": [
+   {
+    "text": "If you can still reach your phone, type one word in the comments.",
+    "quote": false,
+    "t0": 88.035,
+    "t1": 92.374
+   },
+   {
+    "text": "Tired.",
+    "quote": false,
+    "t0": 92.688,
+    "t1": 93.261
+   },
+   {
+    "text": "Then put it face down.",
+    "quote": false,
+    "t0": 93.688,
+    "t1": 95.42
+   },
+   {
+    "text": "Other people will be praying for that word tonight.",
+    "quote": false,
+    "t0": 95.938,
+    "t1": 98.821
+   }
+  ],
+  "text": "If you can still reach your phone, type one word in the comments. Tired. Then put it face down. Other people will be praying for that word tonight.",
+  "t0": 88.035,
+  "t1": 98.821
+ },
+ {
+  "i": 9,
+  "sec": 4,
+  "screen": "1: THE WORN-OUT BODY",
+  "sents": [
+   {
+    "text": "The first thing is your body.",
+    "quote": false,
+    "t0": 100.921,
+    "t1": 102.534
+   },
+   {
+    "text": "Your feet hurt.",
+    "quote": false,
+    "t0": 102.779,
+    "t1": 104.034
+   },
+   {
+    "text": "Your back hurts.",
+    "quote": false,
+    "t0": 104.279,
+    "t1": 105.375
+   },
+   {
+    "text": "You have been on the clock since before the sun came up, and some of that work nobody is ever going to thank you for.",
+    "quote": false,
+    "t0": 105.756,
+    "t1": 112.375
+   }
+  ],
+  "text": "The first thing is your body. Your feet hurt. Your back hurts. You have been on the clock since before the sun came up, and some of that work nobody is ever going to thank you for.",
+  "t0": 100.921,
+  "t1": 112.375
+ },
+ {
+  "i": 10,
+  "sec": 4,
+  "screen": "PSALM 127:2",
+  "sents": [
+   {
+    "text": "\"It is vain for you to rise up early, to sit up late, to eat the bread of sorrows: for so he giveth his beloved sleep.\"",
+    "quote": true,
+    "t0": 113.625,
+    "t1": 121.743
+   },
+   {
+    "text": "Sleep is a gift.",
+    "quote": false,
+    "t0": 122.42,
+    "t1": 123.811
+   },
+   {
+    "text": "God hands it to people He loves.",
+    "quote": false,
+    "t0": 124.306,
+    "t1": 126.828
+   }
+  ],
+  "text": "\"It is vain for you to rise up early, to sit up late, to eat the bread of sorrows: for so he giveth his beloved sleep.\" Sleep is a gift. God hands it to people He loves.",
+  "t0": 113.625,
+  "t1": 126.828
+ },
+ {
+  "i": 11,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Now, pray with me.",
+    "quote": false,
+    "t0": 128.078,
+    "t1": 129.62
+   }
+  ],
+  "text": "Now, pray with me.",
+  "t0": 128.078,
+  "t1": 129.62
+ },
+ {
+  "i": 12,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, this body is Yours, and it is tired.",
+    "quote": false,
+    "t0": 130.87,
+    "t1": 134.265
+   },
+   {
+    "text": "Ease the pain.",
+    "quote": false,
+    "t0": 134.646,
+    "t1": 135.742
+   },
+   {
+    "text": "Slow my heart down.",
+    "quote": false,
+    "t0": 136.01,
+    "t1": 137.674
+   },
+   {
+    "text": "I receive this sleep as a gift from Your hand, and I am not going to feel bad for needing it.",
+    "quote": false,
+    "t0": 137.965,
+    "t1": 143.946
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 144.124,
+    "t1": 146.779
+   }
+  ],
+  "text": "Father, this body is Yours, and it is tired. Ease the pain. Slow my heart down. I receive this sleep as a gift from Your hand, and I am not going to feel bad for needing it. In Jesus' name, Amen.",
+  "t0": 130.87,
+  "t1": 146.779
+ },
+ {
+  "i": 13,
+  "sec": 5,
+  "screen": "2: THE GUILT",
+  "sents": [
+   {
+    "text": "The second thing is guilt.",
+    "quote": false,
+    "t0": 148.879,
+    "t1": 150.461
+   },
+   {
+    "text": "You meant to pray more.",
+    "quote": false,
+    "t0": 151.047,
+    "t1": 152.87
+   },
+   {
+    "text": "You meant to read your Bible today.",
+    "quote": false,
+    "t0": 153.092,
+    "t1": 155.347
+   },
+   {
+    "text": "The day got away from you, and you think God is lying in wait to bring it up.",
+    "quote": false,
+    "t0": 155.661,
+    "t1": 160.301
+   }
+  ],
+  "text": "The second thing is guilt. You meant to pray more. You meant to read your Bible today. The day got away from you, and you think God is lying in wait to bring it up.",
+  "t0": 148.879,
+  "t1": 160.301
+ },
+ {
+  "i": 14,
+  "sec": 5,
+  "screen": "PSALM 103:13-14",
+  "sents": [
+   {
+    "text": "\"Like as a father pitieth his children, so the LORD pitieth them that fear him.",
+    "quote": true,
+    "t0": 161.551,
+    "t1": 166.653
+   },
+   {
+    "text": "For he knoweth our frame; he remembereth that we are dust.\"",
+    "quote": false,
+    "t0": 166.921,
+    "t1": 171.335
+   },
+   {
+    "text": "He made you out of dust.",
+    "quote": false,
+    "t0": 171.717,
+    "t1": 173.878
+   },
+   {
+    "text": "He knows exactly how much you can hold.",
+    "quote": false,
+    "t0": 174.578,
+    "t1": 177.554
+   }
+  ],
+  "text": "\"Like as a father pitieth his children, so the LORD pitieth them that fear him. For he knoweth our frame; he remembereth that we are dust.\" He made you out of dust. He knows exactly how much you can hold.",
+  "t0": 161.551,
+  "t1": 177.554
+ },
+ {
+  "i": 15,
+  "sec": 5,
+  "screen": "A CHILD ASLEEP",
+  "sents": [
+   {
+    "text": "Think of a father carrying a child in from the car, sound asleep on his shoulder.",
+    "quote": false,
+    "t0": 178.804,
+    "t1": 183.919
+   },
+   {
+    "text": "He is not angry that the child stopped talking.",
+    "quote": false,
+    "t0": 184.347,
+    "t1": 187.669
+   },
+   {
+    "text": "He is glad to be the one carrying.",
+    "quote": false,
+    "t0": 188.188,
+    "t1": 191.142
+   }
+  ],
+  "text": "Think of a father carrying a child in from the car, sound asleep on his shoulder. He is not angry that the child stopped talking. He is glad to be the one carrying.",
+  "t0": 178.804,
+  "t1": 191.142
+ },
+ {
+  "i": 16,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, I am sorry for the time I wasted today, and I am done beating myself up about it.",
+    "quote": false,
+    "t0": 192.392,
+    "t1": 198.033
+   },
+   {
+    "text": "Thank You that You are not keeping score tonight.",
+    "quote": false,
+    "t0": 198.256,
+    "t1": 201.078
+   },
+   {
+    "text": "Carry me.",
+    "quote": false,
+    "t0": 201.369,
+    "t1": 202.26
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 202.574,
+    "t1": 205.249
+   }
+  ],
+  "text": "Father, I am sorry for the time I wasted today, and I am done beating myself up about it. Thank You that You are not keeping score tonight. Carry me. In Jesus' name, Amen.",
+  "t0": 192.392,
+  "t1": 205.249
+ },
+ {
+  "i": 17,
+  "sec": 6,
+  "screen": "3: NO WORDS",
+  "sents": [
+   {
+    "text": "The third thing is the trouble you cannot put into words.",
+    "quote": false,
+    "t0": 207.349,
+    "t1": 210.496
+   },
+   {
+    "text": "It is too big, or it has gone on too long, and you do not even know what to ask for anymore.",
+    "quote": false,
+    "t0": 210.832,
+    "t1": 216.75
+   }
+  ],
+  "text": "The third thing is the trouble you cannot put into words. It is too big, or it has gone on too long, and you do not even know what to ask for anymore.",
+  "t0": 207.349,
+  "t1": 216.75
+ },
+ {
+  "i": 18,
+  "sec": 6,
+  "screen": "MATTHEW 6:8",
+  "sents": [
+   {
+    "text": "Jesus said, \"your Father knoweth what things ye have need of, before ye ask him.\"",
+    "quote": false,
+    "t0": 218.0,
+    "t1": 223.966
+   }
+  ],
+  "text": "Jesus said, \"your Father knoweth what things ye have need of, before ye ask him.\"",
+  "t0": 218.0,
+  "t1": 223.966
+ },
+ {
+  "i": 19,
+  "sec": 6,
+  "screen": "MATTHEW 14:30",
+  "sents": [
+   {
+    "text": "So your prayer can be small.",
+    "quote": false,
+    "t0": 225.216,
+    "t1": 227.139
+   },
+   {
+    "text": "Peter was going under the water in the dark, with the wind howling, and all he had time for was this.",
+    "quote": false,
+    "t0": 228.111,
+    "t1": 234.548
+   },
+   {
+    "text": "\"Lord, save me.\"",
+    "quote": true,
+    "t0": 234.702,
+    "t1": 236.604
+   }
+  ],
+  "text": "So your prayer can be small. Peter was going under the water in the dark, with the wind howling, and all he had time for was this. \"Lord, save me.\"",
+  "t0": 225.216,
+  "t1": 236.604
+ },
+ {
+  "i": 20,
+  "sec": 6,
+  "screen": "IMMEDIATELY",
+  "sents": [
+   {
+    "text": "And the Bible says, \"immediately Jesus stretched forth his hand, and caught him.\"",
+    "quote": false,
+    "t0": 237.854,
+    "t1": 243.486
+   },
+   {
+    "text": "Jesus did not wait for a better prayer than that one.",
+    "quote": false,
+    "t0": 244.277,
+    "t1": 247.574
+   }
+  ],
+  "text": "And the Bible says, \"immediately Jesus stretched forth his hand, and caught him.\" Jesus did not wait for a better prayer than that one.",
+  "t0": 237.854,
+  "t1": 247.574
+ },
+ {
+  "i": 21,
+  "sec": 6,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, save me.",
+    "quote": false,
+    "t0": 248.824,
+    "t1": 250.18
+   },
+   {
+    "text": "You see the thing I cannot explain.",
+    "quote": false,
+    "t0": 250.38,
+    "t1": 252.316
+   },
+   {
+    "text": "I do not know what to ask, so I am asking for You.",
+    "quote": false,
+    "t0": 252.562,
+    "t1": 256.339
+   },
+   {
+    "text": "Put Your hand under me tonight.",
+    "quote": false,
+    "t0": 256.721,
+    "t1": 258.543
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 258.88,
+    "t1": 261.378
+   }
+  ],
+  "text": "Lord, save me. You see the thing I cannot explain. I do not know what to ask, so I am asking for You. Put Your hand under me tonight. In Jesus' name, Amen.",
+  "t0": 248.824,
+  "t1": 261.378
+ },
+ {
+  "i": 22,
+  "sec": 7,
+  "screen": "LET YOUR SHOULDERS DROP",
+  "sents": [
+   {
+    "text": "Let your shoulders drop.",
+    "quote": false,
+    "t0": 263.478,
+    "t1": 264.865
+   },
+   {
+    "text": "Unclench your jaw.",
+    "quote": false,
+    "t0": 265.428,
+    "t1": 266.637
+   },
+   {
+    "text": "Two more, and then you can sleep.",
+    "quote": false,
+    "t0": 266.997,
+    "t1": 269.187
+   }
+  ],
+  "text": "Let your shoulders drop. Unclench your jaw. Two more, and then you can sleep.",
+  "t0": 263.478,
+  "t1": 269.187
+ },
+ {
+  "i": 23,
+  "sec": 8,
+  "screen": "4: THE PEOPLE",
+  "sents": [
+   {
+    "text": "The fourth thing is the people.",
+    "quote": false,
+    "t0": 271.287,
+    "t1": 272.993
+   },
+   {
+    "text": "You told somebody you would pray for them, and you forgot.",
+    "quote": false,
+    "t0": 273.42,
+    "t1": 276.697
+   },
+   {
+    "text": "There is a child you are worried about.",
+    "quote": false,
+    "t0": 277.057,
+    "t1": 279.402
+   },
+   {
+    "text": "There is a name that came to you just now.",
+    "quote": false,
+    "t0": 279.625,
+    "t1": 282.22
+   }
+  ],
+  "text": "The fourth thing is the people. You told somebody you would pray for them, and you forgot. There is a child you are worried about. There is a name that came to you just now.",
+  "t0": 271.287,
+  "t1": 282.22
+ },
+ {
+  "i": 24,
+  "sec": 8,
+  "screen": "HEBREWS 7:25",
+  "sents": [
+   {
+    "text": "Here is some good news about those names.",
+    "quote": false,
+    "t0": 283.47,
+    "t1": 285.966
+   },
+   {
+    "text": "Jesus is praying, too.",
+    "quote": false,
+    "t0": 286.28,
+    "t1": 287.876
+   },
+   {
+    "text": "The Bible says of Him, \"he ever liveth to make intercession for them.\"",
+    "quote": false,
+    "t0": 288.303,
+    "t1": 292.738
+   }
+  ],
+  "text": "Here is some good news about those names. Jesus is praying, too. The Bible says of Him, \"he ever liveth to make intercession for them.\"",
+  "t0": 283.47,
+  "t1": 292.738
+ },
+ {
+  "i": 25,
+  "sec": 8,
+  "screen": "SAY THE NAME",
+  "sents": [
+   {
+    "text": "So say the name.",
+    "quote": false,
+    "t0": 293.988,
+    "t1": 295.239
+   },
+   {
+    "text": "You can whisper it.",
+    "quote": false,
+    "t0": 295.416,
+    "t1": 296.921
+   },
+   {
+    "text": "God knows the rest of the story.",
+    "quote": false,
+    "t0": 297.144,
+    "t1": 299.223
+   }
+  ],
+  "text": "So say the name. You can whisper it. God knows the rest of the story.",
+  "t0": 293.988,
+  "t1": 299.223
+ },
+ {
+  "i": 26,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord Jesus, You heard that name.",
+    "quote": false,
+    "t0": 300.473,
+    "t1": 302.568
+   },
+   {
+    "text": "Go where I cannot go tonight.",
+    "quote": false,
+    "t0": 302.949,
+    "t1": 304.886
+   },
+   {
+    "text": "Be with the sick one.",
+    "quote": false,
+    "t0": 305.222,
+    "t1": 306.659
+   },
+   {
+    "text": "Bring the wandering one home.",
+    "quote": false,
+    "t0": 306.972,
+    "t1": 308.659
+   },
+   {
+    "text": "Watch over every person sleeping under this roof.",
+    "quote": false,
+    "t0": 309.018,
+    "t1": 312.159
+   },
+   {
+    "text": "I leave them with You.",
+    "quote": false,
+    "t0": 312.336,
+    "t1": 314.451
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 315.551,
+    "t1": 317.543
+   }
+  ],
+  "text": "Lord Jesus, You heard that name. Go where I cannot go tonight. Be with the sick one. Bring the wandering one home. Watch over every person sleeping under this roof. I leave them with You. In Jesus' name, Amen.",
+  "t0": 300.473,
+  "t1": 317.543
+ },
+ {
+  "i": 27,
+  "sec": 9,
+  "screen": "5: TOMORROW",
+  "sents": [
+   {
+    "text": "The fifth thing is tomorrow.",
+    "quote": false,
+    "t0": 319.643,
+    "t1": 321.073
+   },
+   {
+    "text": "You are lying here tired, and you are already tired about tomorrow.",
+    "quote": false,
+    "t0": 321.523,
+    "t1": 325.838
+   }
+  ],
+  "text": "The fifth thing is tomorrow. You are lying here tired, and you are already tired about tomorrow.",
+  "t0": 319.643,
+  "t1": 325.838
+ },
+ {
+  "i": 28,
+  "sec": 9,
+  "screen": "ISAIAH 40:29",
+  "sents": [
+   {
+    "text": "\"He giveth power to the faint; and to them that have no might he increaseth strength.\"",
+    "quote": true,
+    "t0": 327.088,
+    "t1": 332.15
+   },
+   {
+    "text": "He gives it to the faint.",
+    "quote": false,
+    "t0": 332.669,
+    "t1": 334.378
+   },
+   {
+    "text": "The people with no might left are exactly who that promise is for.",
+    "quote": false,
+    "t0": 334.85,
+    "t1": 339.41
+   }
+  ],
+  "text": "\"He giveth power to the faint; and to them that have no might he increaseth strength.\" He gives it to the faint. The people with no might left are exactly who that promise is for.",
+  "t0": 327.088,
+  "t1": 339.41
+ },
+ {
+  "i": 29,
+  "sec": 9,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, I cannot do tomorrow tonight.",
+    "quote": false,
+    "t0": 340.66,
+    "t1": 343.061
+   },
+   {
+    "text": "I hand it to You.",
+    "quote": false,
+    "t0": 343.215,
+    "t1": 344.424
+   },
+   {
+    "text": "Have the strength waiting for me when my feet touch the floor.",
+    "quote": false,
+    "t0": 344.692,
+    "t1": 348.015
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 348.192,
+    "t1": 350.939
+   }
+  ],
+  "text": "Father, I cannot do tomorrow tonight. I hand it to You. Have the strength waiting for me when my feet touch the floor. In Jesus' name, Amen.",
+  "t0": 340.66,
+  "t1": 350.939
+ },
+ {
+  "i": 30,
+  "sec": 10,
+  "screen": "THE SHORTEST PRAYER",
+  "sents": [
+   {
+    "text": "There is one more short prayer, and it is the one that matters most.",
+    "quote": false,
+    "t0": 353.039,
+    "t1": 357.632
+   },
+   {
+    "text": "Jesus told a story about a man who was so ashamed he would not even lift his eyes.",
+    "quote": false,
+    "t0": 358.287,
+    "t1": 363.906
+   },
+   {
+    "text": "He stood at the back and said, \"God be merciful to me a sinner.\"",
+    "quote": false,
+    "t0": 365.006,
+    "t1": 369.946
+   }
+  ],
+  "text": "There is one more short prayer, and it is the one that matters most. Jesus told a story about a man who was so ashamed he would not even lift his eyes. He stood at the back and said, \"God be merciful to me a sinner.\"",
+  "t0": 353.039,
+  "t1": 369.946
+ },
+ {
+  "i": 31,
+  "sec": 10,
+  "screen": "LUKE 18:14",
+  "sents": [
+   {
+    "text": "And Jesus said, \"this man went down to his house justified.\"",
+    "quote": false,
+    "t0": 371.196,
+    "t1": 375.004
+   },
+   {
+    "text": "One sentence, and he went home right with God.",
+    "quote": false,
+    "t0": 375.658,
+    "t1": 379.121
+   }
+  ],
+  "text": "And Jesus said, \"this man went down to his house justified.\" One sentence, and he went home right with God.",
+  "t0": 371.196,
+  "t1": 379.121
+ },
+ {
+  "i": 32,
+  "sec": 10,
+  "screen": "SAY IT TONIGHT",
+  "sents": [
+   {
+    "text": "You can go to sleep right with God.",
+    "quote": false,
+    "t0": 380.371,
+    "t1": 382.605
+   },
+   {
+    "text": "Jesus paid for it on the cross, and He rose again.",
+    "quote": false,
+    "t0": 382.987,
+    "t1": 386.491
+   },
+   {
+    "text": "If you have never asked Him, ask Him now.",
+    "quote": false,
+    "t0": 386.828,
+    "t1": 389.946
+   },
+   {
+    "text": "God be merciful to me, a sinner.",
+    "quote": false,
+    "t0": 390.169,
+    "t1": 392.798
+   },
+   {
+    "text": "Jesus, I believe You died for me and rose again.",
+    "quote": false,
+    "t0": 393.898,
+    "t1": 397.587
+   },
+   {
+    "text": "Forgive me, and be my Lord.",
+    "quote": false,
+    "t0": 397.764,
+    "t1": 399.768
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 399.968,
+    "t1": 401.899
+   }
+  ],
+  "text": "You can go to sleep right with God. Jesus paid for it on the cross, and He rose again. If you have never asked Him, ask Him now. God be merciful to me, a sinner. Jesus, I believe You died for me and rose again. Forgive me, and be my Lord. In Jesus' name, Amen.",
+  "t0": 380.371,
+  "t1": 401.899
+ },
+ {
+  "i": 33,
+  "sec": 11,
+  "screen": "ONE LAST PRAYER",
+  "sents": [
+   {
+    "text": "One last prayer, and then rest.",
+    "quote": false,
+    "t0": 403.999,
+    "t1": 406.208
+   }
+  ],
+  "text": "One last prayer, and then rest.",
+  "t0": 403.999,
+  "t1": 406.208
+ },
+ {
+  "i": 34,
+  "sec": 11,
+  "screen": "ONE LAST PRAYER",
+  "sents": [
+   {
+    "text": "Father, I came to You tonight with nothing left, and You did not turn me away.",
+    "quote": false,
+    "t0": 407.458,
+    "t1": 412.362
+   },
+   {
+    "text": "You have my body.",
+    "quote": false,
+    "t0": 412.608,
+    "t1": 413.953
+   },
+   {
+    "text": "You have my guilt.",
+    "quote": false,
+    "t0": 414.199,
+    "t1": 415.362
+   },
+   {
+    "text": "You have the trouble I could not say out loud, and the people I love, and tomorrow.",
+    "quote": false,
+    "t0": 415.653,
+    "t1": 421.199
+   },
+   {
+    "text": "Holy Spirit, keep praying for me after I fall asleep.",
+    "quote": false,
+    "t0": 422.299,
+    "t1": 425.678
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 425.923,
+    "t1": 428.591
+   }
+  ],
+  "text": "Father, I came to You tonight with nothing left, and You did not turn me away. You have my body. You have my guilt. You have the trouble I could not say out loud, and the people I love, and tomorrow. Holy Spirit, keep praying for me after I fall asleep. In Jesus' name, Amen.",
+  "t0": 407.458,
+  "t1": 428.591
+ },
+ {
+  "i": 35,
+  "sec": 11,
+  "screen": "PSALM 121:3-4",
+  "sents": [
+   {
+    "text": "\"He that keepeth thee will not slumber.",
+    "quote": true,
+    "t0": 429.841,
+    "t1": 431.91
+   },
+   {
+    "text": "Behold, he that keepeth Israel shall neither slumber nor sleep.\"",
+    "quote": false,
+    "t0": 432.064,
+    "t1": 436.264
+   }
+  ],
+  "text": "\"He that keepeth thee will not slumber. Behold, he that keepeth Israel shall neither slumber nor sleep.\"",
+  "t0": 429.841,
+  "t1": 436.264
+ },
+ {
+  "i": 36,
+  "sec": 11,
+  "screen": "HE IS AWAKE",
+  "sents": [
+   {
+    "text": "He is staying up.",
+    "quote": false,
+    "t0": 437.514,
+    "t1": 438.582
+   },
+   {
+    "text": "So you do not have to.",
+    "quote": false,
+    "t0": 438.782,
+    "t1": 440.864
+   }
+  ],
+  "text": "He is staying up. So you do not have to.",
+  "t0": 437.514,
+  "t1": 440.864
+ },
+ {
+  "i": 37,
+  "sec": 11,
+  "screen": "FOR TOMORROW NIGHT",
+  "sents": [
+   {
+    "text": "If this helped you, subscribe, and tomorrow night's prayer will be easier to find.",
+    "quote": false,
+    "t0": 442.114,
+    "t1": 447.793
+   },
+   {
+    "text": "Our Bible readings for sleep are on the channel, if you want the Word playing while you rest.",
+    "quote": false,
+    "t0": 448.175,
+    "t1": 453.689
+   }
+  ],
+  "text": "If this helped you, subscribe, and tomorrow night's prayer will be easier to find. Our Bible readings for sleep are on the channel, if you want the Word playing while you rest.",
+  "t0": 442.114,
+  "t1": 453.689
+ },
+ {
+  "i": 38,
+  "sec": 11,
+  "screen": "GOOD NIGHT",
+  "sents": [
+   {
+    "text": "Rest now, and good night.",
+    "quote": false,
+    "t0": 454.939,
+    "t1": 456.763
+   }
+  ],
+  "text": "Rest now, and good night.",
+  "t0": 454.939,
+  "t1": 456.763
+ }
+]

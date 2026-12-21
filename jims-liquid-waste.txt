@@ -1,0 +1,15 @@
+SCRIPT
+i: This is a sample call from I've Got An Agent, in Kinston. Both voices are computer made. Here's how it could sound when somebody calls Jim's Liquid Waste after hours.
+a: Thanks for calling Jim's Liquid Waste. The office is closed right now, but I can help you. What's going on?
+c: Hey, our septic tank's backing up. It's coming up in the shower.
+a: I'm sorry, that's a rough way to spend the evening. Is it still coming up right now, or has it stopped?
+c: It stopped once we quit running water.
+a: Okay. What's the address, and what's the best number to reach you?
+c: It's one hundred Sample Street, in Greenville. And this number's fine.
+a: Got it. I'm sending this over right now. I can put you down for seven thirty Monday morning, or have somebody call you tonight. Which one's better?
+c: The appointment's fine.
+a: You're down for seven thirty Monday morning. I'll text you to confirm. Thanks for calling Jim's Liquid Waste.
+i: Then the owner gets one text. Septic backup, Greenville, booked. Nobody had to stop what they were doing to grab the phone.
+
+HEARD
+ This is a sample call from I've Got an Agent in Kinston.  Both voices are computer made.  Here's how it could sound when somebody calls Jim's liquid waste after hours.  Thanks for calling Jim's liquid waste.  The office is closed right now, but I can help you.  What's going on?  Hey, our septic tank's backing up.  It's coming up in the shower.  I'm sorry.  That's a rough way to spend the evening.  Is it still coming up right now, or has it stopped?  It stopped once we quit running water.  Okay, what's the address, and what's the best number to reach you?  It's 100 Sample Street in Greenville, and this number is fine.  Got it, I'm sending this over right now.  I can put you down for 7.30 Monday morning, or have somebody call you tonight.  Which one's better?  The appointment's fine.  You're down for 7.30 Monday morning.  I'll text you to confirm.  Thanks for calling Jim's liquid waste.  Then the owner gets one text.  Septic backup, Greenville booked.  Nobody had to stop what they were doing to grab the phone.

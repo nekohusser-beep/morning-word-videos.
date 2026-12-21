@@ -1,0 +1,15 @@
+SCRIPT
+i: This is a sample call from I've Got An Agent, in Kinston. Both voices are computer made. Here's how it could sound when somebody calls Scott Heating and Air Conditioning after hours.
+a: Thanks for calling Scott Heating and Air Conditioning. The office is closed right now, but I can help you. What's going on?
+c: Hey, our heat quit. It's just blowing cold air, and it's getting chilly in here.
+a: I'm sorry to hear that. Before anything else, do you smell gas, or anything burning?
+c: No, nothing like that. It just won't warm up.
+a: Okay. What's the address, and what's the best number to reach you?
+c: It's one hundred Sample Street, in Goldsboro. And this number's fine.
+a: Got it. I'm sending this over right now. I can put you down for nine o'clock tomorrow morning, or have a technician call you tonight. Which one's better?
+c: The appointment's fine.
+a: You're down for nine o'clock tomorrow morning. I'll text you to confirm. Thanks for calling Scott Heating and Air Conditioning.
+i: Then the owner gets one text. No heat, Goldsboro, booked. Nobody had to stop what they were doing to grab the phone.
+
+HEARD
+ This is a sample call from I've Got an Agent, in Kinston.  Both voices are computer made.  Here's how it could sound when somebody calls Scott Heating  and Air Conditioning after hours.  Thanks for calling Scott Heating and Air Conditioning.  The office is closed right now, but I can help you.  What's going on?  Hey, our heat quit. It's just blowing cold air,  and it's getting chilly in here.  I'm sorry to hear that.  Before anything else, do you smell gas or anything burning?  No, nothing like that. It just won't warm up.  Okay, what's the address, and what's the best number to reach you?  It's 100 Sample Street in Goldsboro, and this number is fine.  Got it. I'm sending this over right now.  I can put you down for 9 o'clock tomorrow morning  or have a technician call you tonight.  Which one's better?  The appointment's fine.  You're down for 9 o'clock tomorrow morning.  I'll text you to confirm.  Thanks for calling Scott Heating and Air Conditioning.  Then the owner gets one text.  No heat. Goldsboro. Booked.  Nobody had to stop what they were doing to grab the phone.

@@ -1,0 +1,165 @@
+{
+ "s1": [
+  {
+   "sec": 1,
+   "screen": "YOU WOKE UP",
+   "ids": [
+    "m00_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "NO MESSAGE",
+   "ids": [
+    "m01_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "THEY LEFT",
+   "ids": [
+    "m02_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "DOES ANYONE LOVE ME?",
+   "ids": [
+    "m03_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "GOD ALREADY ANSWERED",
+   "ids": [
+    "m04_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "JEREMIAH 31:3",
+   "ids": [
+    "m38_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "FULL PRAYER ON OUR CHANNEL",
+   "ids": [
+    "x00_00"
+   ]
+  }
+ ],
+ "s2": [
+  {
+   "sec": 1,
+   "screen": "NOT ENOUGH?",
+   "ids": [
+    "m25_01"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "LUKE 12:6-7",
+   "ids": [
+    "m26_00",
+    "m26_01"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "HE COUNTED",
+   "ids": [
+    "m27_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "FULL PRAYER ON OUR CHANNEL",
+   "ids": [
+    "x00_00"
+   ]
+  }
+ ],
+ "s3": [
+  {
+   "sec": 1,
+   "screen": "TOO TIRED TO PRAY?",
+   "ids": [
+    "n00_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "YOU TRIED",
+   "ids": [
+    "n01_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "THE GUILT",
+   "ids": [
+    "n02_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "YOU DON'T NEED THE WORDS",
+   "ids": [
+    "n03_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "ROMANS 8:26",
+   "ids": [
+    "n04_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "FULL PRAYER ON OUR CHANNEL",
+   "ids": [
+    "x01_00"
+   ]
+  }
+ ],
+ "s4": [
+  {
+   "sec": 1,
+   "screen": "NO WORDS FOR IT?",
+   "ids": [
+    "x02_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "MATTHEW 14:30",
+   "ids": [
+    "n19_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "IMMEDIATELY",
+   "ids": [
+    "n20_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "PRAY THIS",
+   "ids": [
+    "n21_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "FULL PRAYER ON OUR CHANNEL",
+   "ids": [
+    "x01_00"
+   ]
+  }
+ ]
+}

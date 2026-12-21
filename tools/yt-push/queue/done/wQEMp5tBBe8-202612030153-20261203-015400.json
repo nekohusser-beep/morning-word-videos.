@@ -1,0 +1,22 @@
+{
+ "job": {
+  "video_id": "wQEMp5tBBe8",
+  "privacy": "private"
+ },
+ "results": [
+  {
+   "video_id": "wQEMp5tBBe8",
+   "mode": "apply",
+   "time_utc": "2026-12-03T01:53:57",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Night Prayer Before Sleep | Psalm 57:1 KJV",
+   "rollback": "reports/yt-push/rollback/wQEMp5tBBe8-20261203-015357.json"
+  }
+ ]
+}

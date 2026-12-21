@@ -1,0 +1,206 @@
+{
+ "geo": "US",
+ "made_utc": "2026-12-14T02:13:35",
+ "items": [
+  {
+   "query": "matt lafleur",
+   "traffic": "500+",
+   "pubDate": "Sun, 13 Dec 2026 18:00:00 -0800",
+   "news": [
+    {
+     "title": "Matt LaFleur talks about the difficulty of preparing for Josh Allen",
+     "source": "NFL.com"
+    },
+    {
+     "title": "Packers Head Coach Matt LaFleur Says Bills Josh Allen is His Favorite QB to Watch",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Matt LaFleur talks about the difficulty of preparing for Josh Allen",
+     "source": "Yahoo Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "deportivo toluca f\u00fatbol club",
+   "traffic": "200+",
+   "pubDate": "Sun, 13 Dec 2026 18:00:00 -0800",
+   "news": [
+    {
+     "title": "Toluca va por DT mundialista para 'olvidar' al Turco",
+     "source": "TUDN"
+    },
+    {
+     "title": "Mohamed pone punto final a su \u00e9poca dorada con Toluca",
+     "source": "ESPN Deportes"
+    },
+    {
+     "title": "Toluca ya tiene t\u00e9cnico para la nueva era sin Antonio Mohamed",
+     "source": "MARCA"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "houston rockets vs chicago bulls",
+   "traffic": "5000+",
+   "pubDate": "Sun, 13 Dec 2026 17:50:00 -0800",
+   "news": [
+    {
+     "title": "Rockets look to extend NBA's longest win streak with Durant on heater: Preview, Starters, Injuries, How to Watch",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Houston Rockets vs. Chicago Bulls game preview",
+     "source": "The Dream Shake"
+    },
+    {
+     "title": "Rockets vs. Bulls Prediction, Picks & Odds [12/13/2026]",
+     "source": "Dimers"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "martha stewart",
+   "traffic": "2000+",
+   "pubDate": "Sun, 13 Dec 2026 17:50:00 -0800",
+   "news": [
+    {
+     "title": "Would Martha Stewart, 85, Ever Post One of Her Infamous Thirst Traps with a Holiday Twist? She Says ... (Exclusive)",
+     "source": "People.com"
+    },
+    {
+     "title": "Would Martha Stewart, 85, Ever Post One of Her Infamous Thirst Traps with a Holiday Twist? She Says ... (Exclusive)",
+     "source": "AOL.com"
+    },
+    {
+     "title": "Martha Stewart Admits \u2018I Live a Pretty Normal Existence\u2019 Despite a \u2018Very Heavy Work Schedule\u2019 (Exclusive)",
+     "source": "People.com"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "telemundo",
+   "traffic": "500+",
+   "pubDate": "Sun, 13 Dec 2026 17:50:00 -0800",
+   "news": [
+    {
+     "title": "Hallan a una persona sin vida tras llamada m\u00e9dica en San Juan",
+     "source": "Telemundo McAllen"
+    },
+    {
+     "title": "Liga MX presenta el calendario del Clausura 2027: conoce TODAS las fechas clave",
+     "source": "Telemundo"
+    },
+    {
+     "title": "\u00a1Es oficial! As\u00ed qued\u00f3 el calendario del Clausura 2027 de la Liga MX",
+     "source": "Mediotiempo"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "waymo",
+   "traffic": "1000+",
+   "pubDate": "Sun, 13 Dec 2026 17:40:00 -0800",
+   "news": [
+    {
+     "title": "Waymo is increasingly driving around with no passengers",
+     "source": "SFGATE"
+    },
+    {
+     "title": "Urban Reads: Waymo Robotaxis Rack Up Miles With No One on Board",
+     "source": "Urban Milwaukee"
+    },
+    {
+     "title": "Nearly half of Waymo's California robotaxi miles in September were empty",
+     "source": "MLQ.ai"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "kevin zeitler",
+   "traffic": "500+",
+   "pubDate": "Sun, 13 Dec 2026 17:40:00 -0800",
+   "news": [
+    {
+     "title": "The Three Players Who Could Fix Green Bay's Late Offense",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Kevin Zeitler (back/ankle) cleared to play Sunday",
+     "source": "FantasyPros"
+    },
+    {
+     "title": "Packers' Kevin Zeitler: Full participant in Wednesday's practice",
+     "source": "CBS Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "greg rousseau",
+   "traffic": "500+",
+   "pubDate": "Sun, 13 Dec 2026 17:40:00 -0800",
+   "news": [
+    {
+     "title": "Buffalo Bills inactives at Packers | SNF Week 14",
+     "source": "Buffalo Bills"
+    },
+    {
+     "title": "Bills sack leader Greg Rousseau (knee) out for SNF vs. Packers",
+     "source": "ESPN"
+    },
+    {
+     "title": "Capaccio: Bills at Packers: Sal's keys, notes and stats",
+     "source": "Audacy"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "terrel bernard",
+   "traffic": "500+",
+   "pubDate": "Sun, 13 Dec 2026 17:40:00 -0800",
+   "news": [
+    {
+     "title": "NFL hands down fines to Bills and Patriots players after Week 13 matchup",
+     "source": "WGRZ"
+    },
+    {
+     "title": "Buffalo Bills and New England Patriots LBs fined for Week 13 play",
+     "source": "Buffalo Rumblings"
+    },
+    {
+     "title": "Patriots LB Robert Spillane Fined for Hit on Bills TE",
+     "source": "NESN"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "western illinois leathernecks men's basketball vs iowa hawkeyes men's basketball",
+   "traffic": "2000+",
+   "pubDate": "Sun, 13 Dec 2026 17:40:00 -0800",
+   "news": [
+    {
+     "title": "Three Keys And A Pick: Iowa vs. Western Illinois",
+     "source": "247Sports"
+    },
+    {
+     "title": "Iowa routs Western Illinois 76-49 to snap two-game skid",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "How to watch Iowa men's basketball vs Western Illinois on Sunday",
+     "source": "Hawk Central"
+    }
+   ],
+   "hook": false
+  }
+ ]
+}

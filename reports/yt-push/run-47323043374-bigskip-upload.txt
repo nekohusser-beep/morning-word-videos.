@@ -1,0 +1,18 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+Nothing to upload.
+=== profile bigskip ===
+profile: bigskip channel: Big Skip UCw_zfZtPSIg_LjQURb3o6MQ
+[SKIP GATE] held 23-big-14-concert.json: no gate record (tools/yt-push/gate/skip-big-14-concert.mp4.json)
+
+SUMMARY upload profile=bigskip done=0 failed=1 still queued=1
+On branch main
+Your branch is up to date with 'origin/main'.
+
+You are in a sparse checkout with 9% of tracked files present.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	reports/yt-push/run-47323043374-bigskip-upload.txt
+
+nothing added to commit but untracked files present (use "git add" to track)

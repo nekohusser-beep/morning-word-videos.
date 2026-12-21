@@ -1,0 +1,206 @@
+{
+ "geo": "US",
+ "made_utc": "2026-12-12T03:48:36",
+ "items": [
+  {
+   "query": "mike conley",
+   "traffic": "1000+",
+   "pubDate": "Fri, 11 Dec 2026 19:30:00 -0800",
+   "news": [
+    {
+     "title": "San Antonio Spurs vs Boston Celtics | December 12, 2026 | NBA Matchup",
+     "source": "theScore"
+    },
+    {
+     "title": "Celtics' Mike Conley pinpoints team's identity ahead of NBA Cup final",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Simone: The Celtics have what it takes",
+     "source": "Boston Sports Journal"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "spurs coach",
+   "traffic": "200+",
+   "pubDate": "Fri, 11 Dec 2026 19:30:00 -0800",
+   "news": [
+    {
+     "title": "Celtics, Spurs advance to NBA Cup final; Michigan finds new focus for coaching search",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "Emirates NBA Cup Championship: Celtics coach Joe Mazzulla Pregame Media Availability",
+     "source": "NBA.com"
+    },
+    {
+     "title": "Celtics' Joe Mazzulla Quotes 'Hamlet' in Trending Video Ahead of NBA Cup Final vs. Wemby, Spurs",
+     "source": "Bleacher Report"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "uc irvine basketball",
+   "traffic": "200+",
+   "pubDate": "Fri, 11 Dec 2026 19:30:00 -0800",
+   "news": [
+    {
+     "title": "UC Irvine takes on Northern Iowa, seeks 4th straight victory",
+     "source": "FOX Sports"
+    },
+    {
+     "title": "Panther men\u2019s hoops visits UC Irvine in non-conference finale",
+     "source": "UNI Athletics"
+    },
+    {
+     "title": "WATCH: UNI's Kyle Green on how Panthers will battle UC-Irvine 7-foot-9 center Oliver Rioux",
+     "source": "Waterloo-Cedar Falls Courier"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "macklin celebrini",
+   "traffic": "200+",
+   "pubDate": "Fri, 11 Dec 2026 19:30:00 -0800",
+   "news": [
+    {
+     "title": "Sharks\u2019 Macklin Celebrini angry about \u2018really dirty\u2019 L.A. Kings hit on teammate",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Sharks Locker Room: Celebrini Goes Off on Anderson for Elbowing Smith, Sherwood Doesn\u2019t Like Kings",
+     "source": "San Jose Hockey Now"
+    },
+    {
+     "title": "Benches empty, over a dozen players get involved in Sharks/Kings brawl",
+     "source": "Yahoo Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "nba cup prize money",
+   "traffic": "1000+",
+   "pubDate": "Fri, 11 Dec 2026 19:20:00 -0800",
+   "news": [
+    {
+     "title": "Spurs\u2019 De\u2019Aaron Fox gets brutally honest on NBA Cup money",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "What do players have in mind for NBA Cup prize money? A truck \u2018to tow my other trucks\u2019 - The Athletic",
+     "source": "The New York Times"
+    },
+    {
+     "title": "What do NBA players plan to do with their NBA Cup money?",
+     "source": "NBC Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "montana state vs san diego st",
+   "traffic": "500+",
+   "pubDate": "Fri, 11 Dec 2026 19:20:00 -0800",
+   "news": [
+    {
+     "title": "Scouting Report: Aztecs return to Viejas Arena to take on Montana State",
+     "source": "San Diego Union-Tribune"
+    },
+    {
+     "title": "Bobcats Set for Final Road Test of 2026 at San Diego State on Friday",
+     "source": "Montana State University Athletics"
+    },
+    {
+     "title": "San Diego State vs. Montana State basketball prediction, betting odds and point spread",
+     "source": "Yahoo Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "trooper",
+   "traffic": "200+",
+   "pubDate": "Fri, 11 Dec 2026 19:20:00 -0800",
+   "news": [
+    {
+     "title": "A trooper arrested her for a DUI. Every year since, she's delivered him a thank-you card: \"He changed my life\"",
+     "source": "CBS News"
+    },
+    {
+     "title": "State trooper and woman he arrested form unexpected friendship",
+     "source": "Yahoo"
+    },
+    {
+     "title": "SD Trooper stops impaired juvenile driver going 141 mph in 65 mph zone",
+     "source": "Dakota News Now"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "carthage football",
+   "traffic": "200+",
+   "pubDate": "Fri, 11 Dec 2026 19:20:00 -0800",
+   "news": [
+    {
+     "title": "Brock vs. Carthage: How to Watch Texas Uil State Semifinal Live",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Canadian vs. Bells: How to Watch Texas UIL State Semifinal Live",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "Carthage vs Brock Live Updates: Texas High School Football 2026",
+     "source": "Cochrane Eagle"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "tyler toffoli",
+   "traffic": "1000+",
+   "pubDate": "Fri, 11 Dec 2026 19:10:00 -0800",
+   "news": [
+    {
+     "title": "Alex Wennberg moved by thank-you message from Team Trans after Sharks Pride Scrimmage",
+     "source": "OutSports"
+    },
+    {
+     "title": "Kings at Sharks projected lineups",
+     "source": "NHL.com"
+    },
+    {
+     "title": "12/11 Preview - Will Wednesday Carryover? Lineup Notes in SJ + Players on Physicality, Scoring Streaks, Timely Penalty Kill",
+     "source": "LA Kings Insider"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "riverboat",
+   "traffic": "500+",
+   "pubDate": "Fri, 11 Dec 2026 19:10:00 -0800",
+   "news": [
+    {
+     "title": "River cruise ship is total loss, will be cut up on-site",
+     "source": "Audacy"
+    },
+    {
+     "title": "What's next for the capsized American Heritage? See when, how it will be removed",
+     "source": "wwltv.com"
+    },
+    {
+     "title": "Tanker uses 1850s law to consolidate lawsuits in federal court and cap damage claims",
+     "source": "FOX 8 Live WVUE"
+    }
+   ],
+   "hook": false
+  }
+ ]
+}

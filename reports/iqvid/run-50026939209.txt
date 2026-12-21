@@ -1,0 +1,72 @@
+=== KEYWORDS: pray in secret ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+pray in secret                         | 46 medium    |   91.2K |   22.4K |  90% |   0%
+praying in secret eric gilmour         | 18 very low  |  158.6K |     906 |  10% |   0%
+prayer in secret                       | 50 medium    |  960.3K |   17.9K |  80% |   0%
+prey secret ending                     | 35 low       |  315.4K |    3.8K |  20% |  10%
+how to pray in the secret place        | 38 low       |  107.4K |    2.2K |  10% |  20%
+why pray at midnight                   | 40 medium    |   65.7K |      2K |  40% |  20%
+why pray at night                      | 42 medium    |  116.6K |   15.4K |   0% |   0%
+MATCHING (2): how to pray in the secret place | i can pray in my secret place
+QUESTIONS (6): how to pray in the secret place | why pray at midnight | why pray at night | why pray to mary | why pray to saints | can we pray in front of mirror
+RELATED (11): praying in secret eric gilmour | prayer in secret | prey secret ending | prayer before flight islam | praying in secret by eric gilmour | prayer secret garden | prayer secret garden lyrics | prayer secret garden cover | prayer secret garden karaoke | praying in the secret place | prayer secret place
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: matthew 6 6 ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+matthew 6 6                            | 48 medium    |   53.5K |    6.4K | 100% |  20%
+mat 6                                  | 45 medium    |  106.1K |    5.5K | 100% |  20%
+matthew 6 1-6                          | 37 low       |   29.9K |    2.7K |  80% |  40%
+matthew 6 5-6                          | 40 medium    |   11.3K |    7.3K |  90% |  50%
+mateo 6 6                              | 48 medium    |  247.8K |    5.3K |  60% |  30%
+mateo 6 6 explicación                  | 29 low       |   14.5K |     315 |   0% |  40%
+mateo 6 6-7 explicacion                | 27 low       |   13.4K |     283 |   0% |  40%
+matthew 6 5-15                         | 30 low       |   12.8K |     203 |  80% |  40%
+matthew 6 and 7                        | 35 low       |    1.9K |    1.2K |  90% |  90%
+why matthew 17 21 missing              | 37 low       |   35.3K |    7.7K |  50% |  40%
+what does matthew 6 33 mean            | 32 low       |   83.2K |    8.9K |  10% |  30%
+MATCHING (22): matthew 6 1-6 | matthew 6 5-6 | matthew 6 5-15 | matthew 6 and 7 | matthew 6 7-15 | matthew 6 verse 6 | matthew 6 vs 33 | matthew 6 19-23 | matthew 6 verse 19 | what does matthew 6 33 mean | matthew 6 do not worry | matthew 6 worry | matthew 6 verse 25 | matthew 6 verse 22 | matthew 6 vs 33 sermon | matthew 6 5-13 | matthew 6 5-8 | matthew 6 5 | matthew 6 20-21 | matthew 6 1-34 | matthew 6 9-13 | matthew 6 19-20
+QUESTIONS (2): why matthew 17 21 missing | what does matthew 6 33 mean
+RELATED (4): mat 6 | mateo 6 6 | mateo 6 6 explicación | mateo 6 6-7 explicacion
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: talking to ai at night ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+talking to ai at night                 | 46 medium    |   66.2K |  771.8K |  20% |  40%
+talking to ai robot                    | 49 medium    |    1.4M |  210.3K |   0% |   0%
+talking to ai bots                     | 52 medium    |    1.2M |  369.3K |  10% |   0%
+who talking to you                     | 50 medium    |  299.9K |    6.5K |  40% |   0%
+can i talk to ai                       | 46 medium    |  868.6K |  179.9K |   0% |   0%
+MATCHING (0): 
+QUESTIONS (2): who talking to you | can i talk to ai
+RELATED (10): talking to ai robot | talking to ai bots | talking with my ai | i talked to ai | ai speaking to ai | do not talk to ai | talking to my ai self | talking to ai | talking to ai bot | x talking to the moon
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: eliza chatbot ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+eliza chatbot                          | 22 low       |   15.3K |    2.1K |  60% |  50%
+eliza chatbot demo                     |  9 very low  |   15.3K |    2.1K |  10% |  50%
+eliza chatbot history                  | 12 very low  |    5.5K |     225 |  20% |  60%
+eliza chatbot python                   |  8 very low  |     437 |      78 |  50% |  70%
+eliza primer chatbot                   |  7 very low  |    1.7K |     163 |  30% |  70%
+eliza primeiro chatbot                 |  6 very low  |     332 |     147 |  50% |  70%
+eliza ai chatbot                       | 30 low       |   23.8K |    2.1K |  30% |  40%
+MATCHING (8): eliza chatbot demo | eliza chatbot history | eliza chatbot python | eliza primer chatbot | eliza primeiro chatbot | eliza ai chatbot | eliza first chatbot | eliza the first chatbot
+QUESTIONS (0): 
+RELATED (1): eliza ai
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: ai and god ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+ai and god                             | 54 medium    |  450.4K |    124K |  80% |   0%
+ai and godot                           | 42 medium    |     28K |   10.2K |  80% |  20%
+ai and god walk into a bar             | 29 low       |     842 |     17K |  10% |  60%
+cursor ai and godot                    | 28 low       |   11.4K |     755 |  40% |  40%
+claude ai and godot                    | 40 medium    |   47.4K |   25.8K |  40% |  10%
+ai god video                           | 52 medium    |  551.2K |  267.3K |  20% |   0%
+ai god story                           | 50 medium    |  483.9K |  273.4K |   0% |   0%
+ai godfather                           | 57 medium    |  209.8K |  188.5K | 100% |   0%
+ai god songs                           | 46 medium    |    393K |   58.9K |  10% |  10%
+how to make a game with ai and godot   | 35 low       |   80.7K |    9.6K |   0% |  10%
+what does ai say about god             | 41 medium    |     83K |   98.7K |   0% |  20%
+why am i god                           | 41 medium    |  118.1K |    3.7K |  30% |   0%
+MATCHING (172): ai and god walk into a bar | ai god video | ai god story | ai god songs | ai god songs tamil | ai man and god | ai emma and god | ai god teri seva karenge | ai god video kaise banaye | what does ai say about god | what does god say about ai | will ai become god | ai is god real | is ai replacing god | what did ai say about god | can ai replace god | can ai become god | ai does god exist | ai god animation video | ai god animation video kaise banaye | ai god app | ai god animation | ai milly god alone | ai about god | ai animated god stories | ai anime god of wealth | ai god bhajan | ai god battle | ai god baby | ai god bhagwan | ai baby god video | ai bible god | ai to god be the glory | ai baby god reels | ai god cartoon video | ai god channel | ai god comedy video | ai god comedy | ai god creator | ai god creation
+QUESTIONS (25): how to make a game with ai and godot | what does ai say about god | why am i god | is ai really a threat | what does god say about ai | what is god to a nonbeliever | what is god song | what is god of war | what is god's grace | what is god of war laufey | what is god of war ragnarok valhalla | what is god frequency | what is god's love | what is god osho | what is god's glory | who am i god song | who am i god | who am i god i'm just grateful for you lyrics | who am i god i'm grateful for you | when ai gets it wrong | is ai replacing god | is ai in the bible | what did ai say about god | can ai replace god | can ai become god
+RELATED (14): ai and godot | cursor ai and godot | claude ai and godot | ai godfather | i am god | funny ai dog | godfather ai movie | godfather ai drama | ai khani gaon | ai godlove | godmother of ai | god of war a remake | god in tamil | ai eternal life
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

@@ -1,0 +1,36 @@
+{
+ "job": {
+  "video_id": "tf-DKYMXh4I",
+  "tags": [
+   "psalm 61:2",
+   "psalm 61 2",
+   "psalm 61:2 kjv",
+   "lead me to the rock that is higher than i",
+   "when my heart is overwhelmed",
+   "prayer when overwhelmed",
+   "night prayer before sleep",
+   "night prayer before sleep christian",
+   "prayer before sleep at night",
+   "bible verses for sleep",
+   "bedtime prayer",
+   "night prayer",
+   "kjv bible verses",
+   "kjv",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "tf-DKYMXh4I",
+   "mode": "apply",
+   "time_utc": "2026-12-01T02:48:56",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer Today | Psalm 61:2 KJV",
+   "rollback": "reports/yt-push/rollback/tf-DKYMXh4I-20261201-024856.json"
+  }
+ ]
+}

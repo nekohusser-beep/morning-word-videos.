@@ -1,0 +1,35 @@
+{
+ "job": {
+  "video_id": "gA72Pay8Ye0",
+  "tags": [
+   "prayer for when you can't sleep",
+   "can't sleep prayer",
+   "prayer before bed",
+   "2 am prayer",
+   "night prayer before sleep",
+   "bedtime prayer",
+   "psalm 121:4",
+   "psalm 121 4",
+   "psalm 4:8",
+   "i will both lay me down in peace and sleep",
+   "kjv bible verses",
+   "kjv",
+   "bible verse of the day",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "gA72Pay8Ye0",
+   "mode": "apply",
+   "time_utc": "2026-12-15T02:47:28",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Can't Sleep at 2 AM? Pray This Before Bed",
+   "rollback": "reports/yt-push/rollback/gA72Pay8Ye0-20261215-024728.json"
+  }
+ ]
+}

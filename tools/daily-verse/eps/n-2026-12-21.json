@@ -1,0 +1,40 @@
+{
+ "style": "winners",
+ "ref": "Psalms 121:7",
+ "kjv": "The LORD shall preserve thee from all evil: he shall preserve thy soul.",
+ "title": "Worried About Your Family? Night Prayer | Psalm 121:7 KJV",
+ "date": "2026-12-21",
+ "brand": "REST IN THE WORD",
+ "label": "For when you can't stop worrying",
+ "speed": 0.9,
+ "audio_bible": "https://www.youtube.com/watch?v=JJQjAr3xG0g",
+ "audio_range": "105–124",
+ "lines": [
+  {
+   "k": "hook",
+   "say": "Worried about your family tonight?",
+   "big": "Worried about your family tonight?"
+  },
+  {
+   "k": "verse",
+   "say": "The Lord shall preserve thee from all evil: he shall preserve thy soul.",
+   "big": "The LORD shall preserve thee from all evil: he shall preserve thy soul."
+  },
+  {
+   "k": "ref",
+   "say": "Psalm one twenty one, verse seven.",
+   "big": "Psalm 121:7"
+  },
+  {
+   "k": "prayer",
+   "say": "Lord, watch over everybody I love tonight. The ones in this house, and the ones I can't get to. Keep evil off our doorstep, keep our bodies safe, and keep our souls close to you. I can go to sleep now, because you don't. In Jesus' name, amen.",
+   "big": "Lord, watch over everybody I love tonight. The ones in this house, and the ones I can't get to. Keep evil off our doorstep, keep our bodies safe, and keep our souls close to you. I can go to sleep now, because you don't. In Jesus' name, amen."
+  },
+  {
+   "k": "cta",
+   "say": "Rest well tonight. Type amen, and send this to someone who can't sleep.",
+   "big": "Rest well tonight.",
+   "small": "Type amen, and send this to someone who can't sleep"
+  }
+ ]
+}

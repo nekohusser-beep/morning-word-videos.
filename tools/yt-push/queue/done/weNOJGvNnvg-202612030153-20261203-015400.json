@@ -1,0 +1,22 @@
+{
+ "job": {
+  "video_id": "weNOJGvNnvg",
+  "privacy": "private"
+ },
+ "results": [
+  {
+   "video_id": "weNOJGvNnvg",
+   "mode": "apply",
+   "time_utc": "2026-12-03T01:53:59",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Making Plans Today? Pray This First | Psalm 37:5 KJV",
+   "rollback": "reports/yt-push/rollback/weNOJGvNnvg-20261203-015359.json"
+  }
+ ]
+}

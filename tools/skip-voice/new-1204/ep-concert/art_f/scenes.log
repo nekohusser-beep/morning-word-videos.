@@ -1,0 +1,21 @@
+Loaded as API: https://black-forest-labs-flux-1-kontext-dev.hf.space
+Client.predict() Usage Info
+---------------------------
+Named API endpoints: 2
+
+ - predict(input_image, prompt, seed, randomize_seed, guidance_scale, steps, api_name="/infer") -> (result, seed)
+    Parameters:
+     - [Image] input_image: dict(path: str | None (Path to a local file), url: str | None (Publicly available url or base64 encoded image), size: int | None (Size of image in bytes), orig_name: str | None (Original filename), mime_type: str | None (mime type of image), is_stream: bool (Can always be set to False), meta: dict(str, Any)) (required)  (For input, either path or url must be provided. For output, path is always provided.) 
+     - [Textbox] prompt: str (required)  
+     - [Slider] seed: float (not required, defaults to:   0)  
+     - [Checkbox] randomize_seed: bool (not required, defaults to:   True)  
+     - [Slider] guidance_scale: float (not required, defaults to:   2.5)  
+     - [Slider] steps: float (not required, defaults to:   28)  
+    Returns:
+     - [Image] result: dict(path: str | None (Path to a local file), url: str | None (Publicly available url or base64 encoded image), size: int | None (Size of image in bytes), orig_name: str | None (Original filename), mime_type: str | None (mime type of image), is_stream: bool (Can always be set to False), meta: dict(str, Any)) 
+     - [Slider] seed: float (numeric value between 0 and 2147483647) 
+
+ - predict(image, api_name="/lambda") -> upload_the_image_for_editing
+    Parameters:
+     - [Image] image: dict
+f_crowd 11 black-forest-labs/FLUX.1-Kontext-Dev /tmp/gradio/20f845c729de720c3d86623ad44efc2b06ce95cee1ff565bd93e652d3e476d8b/image.webp

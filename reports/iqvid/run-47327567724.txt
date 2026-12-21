@@ -1,0 +1,85 @@
+=== LONG-VIDEO OUTLIERS: weapons in the bible (searched: weapons in the bible) ===
+pool 20 long videos, 12 scored against their channel's median, 6 at 3x or more
+outlier (+ = under 28 days old, still climbing) | views | views/day | age d | min | subs | channel median | title [channel] link
+1156.5x  |   57.8M |      - |     0 |   5 |   339K |    50K | No Weapon [Fred Hammond] https://youtu.be/GyxijE3Hvzo
+  16.5x  |    4.2K |      1 |  3835 |  26 |    460 |    254 | Weapons In The Bible [Hungry For The Word] https://youtu.be/3_qPjjTZUgg
+   5.8x  |   63.6K |     12 |  5296 |   8 |   319K |    11K | Nuclear Weapons in the Bible - Chuck Missler [Koinonia House] https://youtu.be/MfOm9xvEIvg
+   4.7x  |  242.9K |    839 |   289 |  64 |      - |    52K | 7 Weapons of Self Destruction God Wants You To Overcome [Pastor Rick] https://youtu.be/nW7CKYbd1gk
+   3.9x  |  128.4K |    234 |   547 |  19 |      - |    33K | Faith and Firearms: What the Bible Says | The Kirk Cameron Show Ep 63 [Kirk Cameron] https://youtu.be/f0Gu7QB4kSM
+   3.6x  |  240.9K |    439 |   547 |  31 |      - |    67K | Weapons of our Warfare  |  2 Corinthians 10  |  Gary Hamrick [Cornerstone Chapel - Leesbur] https://youtu.be/m4gR45fgX0o
+   1.9x  |   45.1K |     82 |   547 |  13 |    67K |    24K | Should Christians Carry Guns? | What the Bible Really Says About Self Defense [Concrete Cowboy] https://youtu.be/8uGcL6jw1Ts
+   1.3x+ |    1.7M | 313.6K |     5 |  20 |      - |   1.3M | I Tested the Deadliest Weapons in the Bible [Ear to Hear] https://youtu.be/ggZAi3nqi9k
+   1.0x  |   24.6K |     77 |   319 | 604 |      - |    24K | No Weapon Formed Against You Will Prosper (Here’s the Bible Proof) | Play This Over & Over [Lion Of Judah Prayers] https://youtu.be/5J4o423zMlI
+   0.9x  |    1.2M |   8.9K |   136 |  21 |      - |   1.3M | I Tested the Most Deadly Weapon in the Bible [Ear to Hear] https://youtu.be/wLGOKHA-fx4
+   0.5x  |   98.3K |    307 |   319 |   6 |   3.5M |   205K | Why Every Preacher Should Carry A Gun [Colion Noir] https://youtu.be/wgOJODx3Vzc
+   0.4x  |   10.4K |      6 |  1643 |   8 |      - |  27.5K | Top 10 Weapons In The Bible [God Family and Guns] https://youtu.be/kSPWuo_qAZk
+SMALL-CHANNEL WINS (under 50K subs, 3x+): 1
+WINNER TITLE WORDS: weapons(4), bible(3), weapon(1), nuclear(1), missler(1), chuck(1), overcome(1), god(1), wants(1), destruction(1), self(1), what(1), faith(1), kirk(1), firearms(1), says(1), show(1), cameron(1), gary(1), hamrick(1)
+=== LONG-VIDEO OUTLIERS: strangest weapons bible (searched: strangest weapons bible; strangest weapons in history; strangest weapons) ===
+pool 45 long videos, 39 scored against their channel's median, 18 at 3x or more
+outlier (+ = under 28 days old, still climbing) | views | views/day | age d | min | subs | channel median | title [channel] link
+ 100.3x  |   42.8K |     78 |   547 |   5 |      - |    427 | The WEIRDEST Weapons in History explained [Chill Christian] https://youtu.be/yk7N7NC2IuE
+  15.8x  |  363.3K |   3.4K |   106 |  12 |      - |    23K | Weirdest Weapons Ever Made Explained [Odd Machines] https://youtu.be/ye3MS_IQLNc
+  14.1x  |    6.2K |      1 |  3104 | 130 |      - |    437 | The Most Extreme - Weird Weapons [Pure Hardstyle Beats GER] https://youtu.be/cUtXAppH1PY
+  12.0x  |    730K |   2.3K |   319 |  20 |  50.8K |    61K | Every CURSED Thing from the Bible Explained [Christian Nerd] https://youtu.be/5_fdQOi4W80
+  11.9x  |    4.1M |   2.5K |  1643 |  42 |   5.1M |   346K | Ridiculously Overpowered Weapons in History [Simple History] https://youtu.be/LU6OtC6WxUc
+  10.6x  |    8.2M |     5K |  1643 |  22 |  13.5M | 773.5K | Weirdest But Most Amazing Military Weapons Ever Created [BE AMAZED] https://youtu.be/vFjsEbYOciQ
+  10.0x  |    5.6M |  28.1K |   197 |  26 |      - |   558K | The Deadliest Weapon of the Ancient World [NORTH 02] https://youtu.be/6sLozwbSlEs
+   9.5x  |    3.3M |     2K |  1643 |  40 |   5.1M |   346K | Weird Military Weapons in History [Simple History] https://youtu.be/noY0Ru0nJno
+   9.1x  |  864.1K |    278 |  3104 |  13 |      - |    95K | The Weirdest Combination Weapons in History [Skallagrim] https://youtu.be/WMG9_VS2hNw
+   8.0x  |  244.9K |   1.8K |   136 |  12 |      - |  30.5K | The Weirdest Weapons From Every Era Explained [ExplainTory] https://youtu.be/tr9rGZ9GcDE
+   6.1x  |    5.4M |   4.3K |  1278 |  26 |      - |   894K | The Weirdest Weapons of the Ukraine Conflict [Garand Thumb] https://youtu.be/VIrXvwJZE7w
+   4.8x  |    1.5M |  14.1K |   106 |  36 |   281K | 309.5K | The Man in the Bible No One Can Explain [Nils Glenn] https://youtu.be/DGHD9sApZ34
+   4.6x  |  997.6K |   1.8K |   547 |  23 |   3.2M |   216K | ZB47: A Truly Weird Czech SMG [Forgotten Weapons] https://youtu.be/TYVSe6s8kGE
+   4.2x  |    1.1M |   1.2K |   913 |  11 |   1.3M |   254K | Weird Guns From History | Tales From the Bottle [Qxir] https://youtu.be/z1-kzRQCYow
+   3.6x  |  240.9K |    439 |   547 |  31 |      - |    67K | Weapons of our Warfare  |  2 Corinthians 10  |  Gary Hamrick [Cornerstone Chapel - Leesbur] https://youtu.be/m4gR45fgX0o
+   3.4x  |    5.1M |     4K |  1278 |  28 |   6.1M |   1.5M | Sacred Object or Ancient Weapon? Where is the Ark of the Covenant and what technology did  [The Why Files] https://youtu.be/56OmlPWDRjs
+   3.4x  |  318.8K |    349 |   913 |  26 |      - |    95K | Weird Weapons of History with @tods_workshop and @scholagladiatoria [Skallagrim] https://youtu.be/FAMSMRAlz0U
+   3.3x  |    1.1M |    10K |   106 | 194 |     1M |   329K | 68 Discoveries That Confirm the Bible 📜 | The Ultimate Documentary [The Power of the Word] https://youtu.be/w-UiXbjt9iU
+   2.8x  |    7.9K |    103 |    76 |  47 |  20.3K |   2.8K | EX WITCH REVEALS 6 Biblical Weapons Christians Can Use in Spiritual Warfare [Ex Witches Whispers] https://youtu.be/iGpmybHxqUE
+   2.2x  |      1M |    619 |  1643 |  19 |      - |   454K | Insane Ancient Super Weapons You Never Knew Actually Existed [The Infographics Show] https://youtu.be/PSHPgsobHJY
+   2.1x  |  409.2K |    746 |   547 |  24 |   2.5M |   195K | 7 Weird Weapons (and how to use them!) with Historia Normannis Hereford [blumineck] https://youtu.be/bOwn9pbVJPs
+   1.9x  |  864.9K |    364 |  2374 |  10 |      - |   454K | Weirdest Weapons In The World [The Infographics Show] https://youtu.be/ZwxsVMJylFA
+   1.8x  |    8.1M |  14.8K |   547 |  19 |   5.2M |   4.4M | I Tested 1000 Years of Weapons [Tyler Blanchard] https://youtu.be/hWhgoxv8bf0
+   1.8x  |    1.8M |     2K |   913 |  10 |   1.3M |     1M | Weird Weapons of War [Mitsi Studio] https://youtu.be/Y2UeukWnKuU
+   1.7x  |    2.4M |   1.9K |  1278 |  10 |      - |   1.4M | The WEIRD Guns Being Used in Ukraine Right Now #4 [Brandon Herrera] https://youtu.be/m2MHUvKkOnU
+SMALL-CHANNEL WINS (under 50K subs, 3x+): 0
+WINNER TITLE WORDS: weapons(11), weirdest(6), history(6), weird(5), explained(4), bible(3), ever(2), most(2), every(2), military(2), weapon(2), ancient(2), made(1), extreme(1), cursed(1), thing(1), ridiculously(1), overpowered(1), amazing(1), but(1)
+=== LONG-VIDEO OUTLIERS: bible battles (searched: bible battles; bible battles card game; biblical battles; biblical battles old testament) ===
+pool 58 long videos, 36 scored against their channel's median, 19 at 3x or more
+outlier (+ = under 28 days old, still climbing) | views | views/day | age d | min | subs | channel median | title [channel] link
+ 706.6x  |    8.5M |     2K |  4200 |   3 |      - |    12K | The Bible - David and Goliath [foxbetv] https://youtu.be/olpEyn5ZVbI
+ 579.5x  |   60.3K |     22 |  2739 |  90 |    524 |    104 | History Channel Bible Battles [Friederich Von Seydilitz] https://youtu.be/XAyffEVFYis
+  72.4x  |  636.8K |   8.4K |    76 |  19 |      - |   8.8K | THE BATTLE OF JERICHO — When the Walls Fell | FULL BIBLICAL MOVIE [BIBLE BATTLE ARENA ] https://youtu.be/aWT_KdsN1ig
+  54.5x  |    5.8M |   2.4K |  2374 | 476 |      - | 106.5K | Psalm 27, psalm 91, psalm 18, psalm 46, psalm 37, psalm 35 (Best psalms for Spiritual warf [Enjoying the WORD] https://youtu.be/x8BB3pAcZ5g
+  33.4x  |    5.1K |      3 |  1278 |  15 |      - |    152 | The 10 Most Important Physical Battles in the Bible | The Biblical Wars [Kolimprint Art] https://youtu.be/nO4Z4Auv5X4
+  20.3x  |  222.9K |    406 |   547 |  67 |  82.9K |    11K | The Miracle of King Jehoshaphat - How Did He Win a War Without Fighting? | Bible Stories [Echoes of The Bible] https://youtu.be/blTb10ER9TA
+  19.1x  |    420K |   9.2K |    45 |  21 |  57.4K |    22K | The Greatest Battle... Removed from the BIBLE | Animated Story of Judas Maccabeus [EyeBible] https://youtu.be/faSnVrKQb7Y
+  13.5x  |  181.6K |    331 |   547 |  80 |   692K |  13.5K | Finding VICTORY In The Battle For Your Mind And Destiny [Deep Bible Stories] https://youtu.be/cbGJpDb8i44
+   9.6x  |  394.7K |    720 |   547 |  20 |      - |    41K | The Christian Mind: How to Win the Battle for Your Thoughts | Brad Klassen and Jonny Ardav [Dial In Ministries] https://youtu.be/yp4f0Ggu_Gs
+   8.8x  |   92.9K |     56 |  1643 |   5 |   256K |  10.5K | Was the Afterlife The Same For Everyone in the Old Testament? [Dr. Michael S. Heiser] https://youtu.be/mJwZE0DDseM
+   7.5x  |    2.1M |   1.3K |  1643 |  18 |   4.2M |   280K | Megiddo 1457 BC  - Oldest Battle in History - Bronze Age DOCUMENTARY [Kings and Generals] https://youtu.be/bf-SUOCqbrI
+   6.4x  |   56.1K |    737 |    76 |  22 |      - |   8.8K | GIDEON & THE 300 — THE IMPOSSIBLE BATTLE | The Complete Movie [BIBLE BATTLE ARENA ] https://youtu.be/s7lY3fWDQ7w
+   5.2x  |   62.1K |     26 |  2374 |  14 |   992K |    12K | The First Biblical War [The Battle of Siddim] (Biblical Stories Explained) [The Legends of History] https://youtu.be/XDJTBeKDAiE
+   5.2x  |    1.9K |      3 |   547 |  10 |      - |    364 | Every Spiritual War in the Old Testament Explained: Hidden Battles Between Angels, Nations [Solving God] https://youtu.be/J0qpG_2CqGk
+   3.9x  |   36.7K |     66 |   547 |  35 |   147K |   9.4K | Every Bloody War in the Bible Explained (From Abraham to Samson) [God Built] https://youtu.be/ha60zdBBCy0
+   3.9x  |    2.2K |      0 |  5296 |  11 |      - |    570 | Bible Wars Review [MarcoOmnigamer] https://youtu.be/277zFMqoe-s
+   3.8x  |   20.3K |     22 |   913 |   5 |      - |   5.4K | How do we make sense of God's judgment in the Old Testament? What about genocide & violenc [Premier Unbelievable?] https://youtu.be/RMk9YxUovJ0
+   3.7x  |  108.1K |   1.4K |    76 | 117 |   100K |  29.5K | Every Battle in the Bible — From Abraham to Armageddon (What Really Happened) [Paths of the Bible] https://youtu.be/Q5LgEon0_TI
+   3.3x  |   20.4K |      3 |  6026 |   8 |   364K |   6.2K | Bible Battles Trading Card Game Review - with Tom Vasel [The Dice Tower] https://youtu.be/bG7NfHHGoKc
+   1.8x  |   17.4K |     87 |   197 |  31 |   147K |   9.4K | Every Spiritual Battle in the Bible and What It Reveals [God Built] https://youtu.be/i-lG8EznQ2c
+   1.5x  |  608.4K |    666 |   913 |  16 |   202K |   413K | The Weirdest Failed Trading Card Games [KamSandwich] https://youtu.be/YdTGDKGuQsw
+   1.4x  |  328.2K |    163 |  2008 |  48 |      - |   237K | Understanding Violence in the Old Testament [Bishop Robert Barron] https://youtu.be/odKNfjPr6hQ
+   1.3x  |  113.3K |     47 |  2374 |   8 |   906K |    89K | The Problem of Violence in The Old Testament? /W Trent Horn [Matt Fradd] https://youtu.be/FPyjIMn5-yg
+   1.2x+ |    7.9K |   1.8K |     4 |  18 |  14.6K |   6.6K | God Understands the Battles Inside Your Mind | Bible Unlocked [Bible Unlocked] https://youtu.be/wsGyB2ZgCio
+   1.2x  |     19K |     14 |  1278 |   6 |  52.8K |    16K | Q&A Clip: How Christ Addresses the Violence in the Old Testament | Jonathan Pageau [Jonathan Pageau - Clips] https://youtu.be/Cxmv2WAmqrY
+SMALL-CHANNEL WINS (under 50K subs, 3x+): 1
+WINNER TITLE WORDS: bible(9), battle(8), battles(4), war(4), biblical(3), how(3), testament(3), old(3), explained(3), every(3), history(2), movie(2), spiritual(2), wars(2), stories(2), win(2), mind(2), abraham(2), review(2), what(2)
+MOVING NOW (real views/hour since our last look):
+ 13066.1 views/hour (average) | I Tested the Deadliest Weapons in the Bible https://youtu.be/ggZAi3nqi9k
+ 13066.1 views/hour (average) | I Tested the Deadliest Weapons in the Bible https://youtu.be/ggZAi3nqi9k
+  9661.5 views/hour (average) | 5 Weird Guns Hidden in Ordinary Objects https://youtu.be/GbrAQbnDMMc
+  2633.9 views/hour (average) | Warhammer 40k’s Most Bizarre Xenos Weapons | Warhammer 40k Lore https://youtu.be/2Bkafk460Kg
+  2388.8 views/hour (average) | Fortnite's STRANGEST Items... https://youtu.be/v9U4JW3UH28
+    73.0 views/hour (average) | God Understands the Battles Inside Your Mind | Bible Unlocked https://youtu.be/wsGyB2ZgCio
+     7.8 views/hour (average) | The Strangest Weapons In History: From Urumi To Kusarigama https://youtu.be/GHADZE9Sfl4

@@ -1,0 +1,12 @@
+Voice match (resemblyzer cosine vs tools/skip-voice/lock/ref_<who>.wav). Bars: Skip 0.85, Dre 0.78, narrator 0.75 (new ref = verse voice6).
+L0  dre   0.782 PASS  Skip! Mike J, live, Friday night. I got us tickets.
+L1  skip  0.856 PASS  For real? How much?
+L2  dre   0.800 PASS  Forty dollars a ticket. Friends and family price.
+L3  skip  0.865 PASS  Dre. You still owe me forty.
+L4  dre   0.845 PASS  Right. So we're even. And now you owe me forty.
+L5  skip  0.897 PASS  That's not how math works.
+L6  skip  0.878 PASS  Dre. The ticket says free.
+L7  dre   0.796 PASS  That's the convenience fee. I'm the convenience.
+L8  (no voice: song "Wait... I need this cash / I just nod my head and get back on the grind", stage shot)
+L9  skip  0.853 PASS  Okay. Worth it.
+L10 narr  0.940 PASS  Will Skip ever get his forty back? Or will Dre find a way to owe him eighty?

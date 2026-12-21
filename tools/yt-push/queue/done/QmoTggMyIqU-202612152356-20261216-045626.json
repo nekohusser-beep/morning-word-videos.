@@ -1,0 +1,22 @@
+{
+ "job": {
+  "video_id": "QmoTggMyIqU",
+  "privacy": "private"
+ },
+ "results": [
+  {
+   "video_id": "QmoTggMyIqU",
+   "mode": "apply",
+   "time_utc": "2026-12-16T04:56:24",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "That's My Hoodie | Christian Hoodies, Faith Apparel and Christian Clothing",
+   "rollback": "reports/yt-push/rollback/QmoTggMyIqU-20261216-045624.json"
+  }
+ ]
+}

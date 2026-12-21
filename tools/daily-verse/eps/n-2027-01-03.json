@@ -1,0 +1,40 @@
+{
+ "style": "winners",
+ "ref": "John 14:27",
+ "kjv": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid.",
+ "title": "Can't Find Peace? Sunday Night Prayer | John 14:27 KJV",
+ "date": "2027-01-03",
+ "brand": "REST IN THE WORD",
+ "label": "For when peace is hard to find",
+ "speed": 0.9,
+ "audio_bible": "https://www.youtube.com/watch?v=BFwsZGyPw70",
+ "audio_range": "1–31",
+ "lines": [
+  {
+   "k": "hook",
+   "say": "Can't find any peace tonight?",
+   "big": "Can't find any peace tonight?"
+  },
+  {
+   "k": "verse",
+   "say": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid.",
+   "big": "Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid."
+  },
+  {
+   "k": "ref",
+   "say": "John fourteen, verse twenty seven.",
+   "big": "John 14:27"
+  },
+  {
+   "k": "prayer",
+   "say": "Jesus, you left your peace with us. I've looked for it in my phone, in food, in staying busy. None of that worked, so I'm asking you for yours. Calm my heart tonight. Let me rest, and wake up ready for a new week. In Jesus' name, amen.",
+   "big": "Jesus, you left your peace with us. I've looked for it in my phone, in food, in staying busy. None of that worked, so I'm asking you for yours. Calm my heart tonight. Let me rest, and wake up ready for a new week. In Jesus' name, amen."
+  },
+  {
+   "k": "cta",
+   "say": "Rest well tonight. Type amen, and send this to someone who can't sleep.",
+   "big": "Rest well tonight.",
+   "small": "Type amen, and send this to someone who can't sleep"
+  }
+ ]
+}

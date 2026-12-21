@@ -1,0 +1,7 @@
+frames 454 at 30 fps = 15.133 s; darkest frame mean 69.4 (no black frame); cuts at frames [96, 196, 346]
+caption on, shot 1 (frames 0-95): [(0, 91)]
+caption on, shot 2 (frames 96-195): [(99, 190)]
+caption on, shot 3 (frames 196-345): [(200, 339)]
+QR decodes (zxing, every frame): [(96, 195), (346, 453)]; second reader (OpenCV) on end card frame 400: True
+AUDIO, tee shot 6.6-11.5 s: largest sample-to-sample jump 0.153 (the raw Grok clip had 0.604 on the T of 'Tees'; consonant bursts at 0.35-0.41, 0.62-0.83, 1.78-1.80 and 2.10-2.15 s of the clip are low-passed at 6 kHz and turned down). Whole file sample peak -3.7 dBFS.
+Tee shot: the 2.5 in code at the hem is about 85 px wide in the 1080x1920 frame, too small to decode from the video; the end card code is the one to scan.

@@ -1,0 +1,199 @@
+<title>Cafe Hosanna preview</title>
+<meta name="claude:search" content="A one-page website preview for a faith-based neighborhood cafe serving Japanese salt bread, first-harvest matcha and espresso. Visitors see the menu, hours, address with call and directions buttons, a Christmas event, and the owners' story. Matcha green bands, warm bread tones and an illustrated latte and roll on a stone counter, like a small cafe's homepage.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@600;800&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion, hushed and warm: a small faith cafe's real homepage
+   IDEA a Japanese bakery's shop card: stone counter, matcha, salt bread, one quiet verse
+   PICTURE illustrated matcha latte with leaf art beside a shio pan roll on a stone counter
+   COLOUR white ground, deep matcha #3f5f1f leading, bread gold #c98a3d, stone grey #d9d4cb
+   TYPE Shippori Mincho display + Zen Kaku Gothic New text
+   LAYOUT laptop: nav, title left over picture right in a green band; phone: title, picture, buttons, hours */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#12160e);--ink:light-dark(#1d2216,#eef0e6);--soft:light-dark(#5a6150,#b7bda9);--green:light-dark(#3f5f1f,#7fa24a);--deep:light-dark(#2c4414,#1d2a10);--gold:light-dark(#b97a2f,#e0a85a);--stone:light-dark(#efece6,#1c2116);--line:light-dark(#dcd7cc,#2f3628)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Zen Kaku Gothic New",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Shippori Mincho",Georgia,serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+a{color:inherit}
+.band{padding-block:clamp(28px,4vw,64px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.preview{background:var(--gold);color:#1d1406;font-size:13px;text-align:center;padding:6px 16px}
+nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding-block:14px}
+nav .logo{font-family:"Shippori Mincho",serif;font-weight:800;font-size:22px;text-decoration:none}
+nav .links{display:flex;flex-wrap:wrap;gap:18px;font-size:15px}
+nav .links a{text-decoration:none}
+nav .links a:hover{color:var(--green)}
+.hero{background:var(--deep);color:#f3f5ea}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(20px,4vw,56px);align-items:center}
+.hero h1{font-size:clamp(34px,5vw,54px);font-weight:800}
+.hero p{font-size:17px;max-width:34em;color:#d6dcc6}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.btn{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid #f3f5ea}
+.btn.main{background:var(--gold);border-color:var(--gold);color:#1d1406}
+.btn:hover{filter:brightness(1.08)}
+.fig{position:relative;min-height:340px;border-radius:18px;overflow:hidden}
+.fig>svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:18px;background:var(--stone)}
+.facts div{border-left:3px solid var(--green);padding-left:14px}
+.facts b{display:block;font-size:15px}
+.facts span{color:var(--soft);font-size:15px}
+.sec h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:6px}
+.sec .lead{color:var(--soft);margin:0 0 24px;max-width:40em}
+.menu{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.menu h3{font-size:22px;color:var(--green);border-bottom:1px solid var(--line);padding-bottom:8px;margin-bottom:6px}
+.item{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px dashed var(--line)}
+.item small{display:block;color:var(--soft);font-size:14px}
+.item .p{white-space:nowrap;font-weight:700}
+.event{background:var(--green);color:#f6f8ee}
+.event .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:28px;align-items:center}
+.event h2{font-size:clamp(28px,3.4vw,40px)}
+.dates{font-family:"Shippori Mincho",serif;font-size:clamp(40px,6vw,64px);font-weight:800;white-space:nowrap}
+.story .wrap{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:36px}
+.verse{border-left:3px solid var(--gold);padding:4px 0 4px 18px;font-family:"Shippori Mincho",serif;font-size:20px;line-height:1.5}
+.verse cite{display:block;font-family:"Zen Kaku Gothic New",sans-serif;font-style:normal;font-size:14px;color:var(--soft);margin-top:8px}
+.visit{background:var(--stone)}
+.visit .wrap{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.visit h3{font-size:20px;margin-bottom:6px}
+.hours div{display:flex;justify-content:space-between;gap:10px;border-bottom:1px dashed var(--line);padding:4px 0}
+footer{background:var(--deep);color:#d6dcc6;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+@media(max-width:860px){.hero .wrap,.event .wrap,.story .wrap{grid-template-columns:minmax(0,1fr)}.menu,.visit .wrap{grid-template-columns:minmax(0,1fr)}.fig{min-height:260px}}
+@media(prefers-reduced-motion:no-preference){.steam{animation:rise 4s ease-in-out infinite}.steam.b{animation-delay:1.3s}}
+@keyframes rise{0%{opacity:0;transform:translateY(8px)}40%{opacity:.7}100%{opacity:0;transform:translateY(-22px)}}
+</style>
+
+<div class="preview">Free preview made for Cafe Hosanna by Famous 'Round Here. Prices, hours, phone number and the Wish Tree wording are samples until you send yours.</div>
+
+<header class="band" style="padding-block:0">
+  <nav class="wrap">
+    <a class="logo" href="#top">Cafe Hosanna</a>
+    <div class="links"><a href="#menu">Menu</a><a href="#christmas">Christmas</a><a href="#story">Our story</a><a href="#visit">Visit</a></div>
+  </nav>
+</header>
+
+<section class="hero band" id="top">
+  <div class="wrap">
+    <div>
+      <h1>Fresh salt bread, first-harvest matcha, and a seat at the table.</h1>
+      <p>A neighborhood cafe in Carnes Crossroads, built for good coffee and good conversation about Jesus. Come as you are and stay a while.</p>
+      <div class="btns">
+        <a class="btn main" href="#menu">See the menu</a>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=106+Gosling+Way+Suite+C+Summerville+SC+29486">Get directions</a>
+        <a class="btn" href="tel:+18435550142">Call (843) 555-0142</a>
+      </div>
+    </div>
+    <div class="fig" aria-label="Illustration of a matcha latte and a salt bread roll on a stone counter">
+      <svg viewBox="0 0 600 420" preserveAspectRatio="xMidYMax slice">
+        <defs>
+          <linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9e2d2"/><stop offset="1" stop-color="#d8cdb6"/></linearGradient>
+          <linearGradient id="counter" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfb8ab"/><stop offset="1" stop-color="#8f897d"/></linearGradient>
+          <linearGradient id="matcha" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9cbf5a"/><stop offset="1" stop-color="#6f9333"/></linearGradient>
+          <linearGradient id="crust" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e2a85c"/><stop offset="1" stop-color="#a8652a"/></linearGradient>
+        </defs>
+        <rect width="600" height="420" fill="url(#wall)"/>
+        <g opacity=".5"><rect x="400" y="40" width="120" height="150" rx="60" fill="#f7f2e6"/><rect x="456" y="62" width="8" height="106" fill="#d8cdb6"/><rect x="420" y="98" width="80" height="8" fill="#d8cdb6"/></g>
+        <g fill="#cfc4ad" opacity=".55"><rect x="40" y="60" width="70" height="36" rx="6"/><rect x="118" y="60" width="70" height="36" rx="6"/><rect x="78" y="102" width="70" height="36" rx="6"/></g>
+        <rect y="300" width="600" height="120" fill="url(#counter)"/>
+        <rect y="300" width="600" height="6" fill="#d9d3c7"/>
+        <ellipse cx="225" cy="352" rx="120" ry="16" fill="#000" opacity=".16"/>
+        <ellipse cx="430" cy="350" rx="108" ry="14" fill="#000" opacity=".16"/>
+        <ellipse cx="225" cy="340" rx="112" ry="20" fill="#f4f1ea"/><ellipse cx="225" cy="337" rx="96" ry="14" fill="#e6e1d6"/>
+        <path d="M150 200 h150 l-14 128 q-2 14 -16 14 h-90 q-14 0 -16 -14 z" fill="#f7f5ef"/>
+        <path d="M150 200 h150 l-3 28 h-144 z" fill="#ebe7dd"/>
+        <path d="M300 230 q48 4 40 46 q-6 28 -46 30" fill="none" stroke="#f7f5ef" stroke-width="16" stroke-linecap="round"/>
+        <ellipse cx="225" cy="200" rx="75" ry="16" fill="url(#matcha)"/>
+        <path d="M225 190 q-26 4 -32 12 q16 2 32 -2 q16 4 32 2 q-6 -8 -32 -12z M225 186 v22" fill="#f4f1e2" stroke="#f4f1e2" stroke-width="2"/>
+        <path class="steam" d="M205 172 q-10 -18 4 -34 q12 -14 0 -30" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".6"/>
+        <path class="steam b" d="M246 172 q-10 -18 4 -34 q12 -14 0 -30" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".6"/>
+        <path d="M335 344 q-6 -70 95 -72 q101 2 95 72 z" fill="url(#crust)"/>
+        <path d="M345 340 q40 -50 85 -60" fill="none" stroke="#f0c98d" stroke-width="5" stroke-linecap="round" opacity=".8"/>
+        <path d="M380 340 q30 -46 70 -56 M420 342 q24 -40 60 -48" fill="none" stroke="#8d5220" stroke-width="3" opacity=".45"/>
+        <g fill="#fbf7ee"><circle cx="400" cy="296" r="2.6"/><circle cx="430" cy="288" r="2.2"/><circle cx="455" cy="300" r="2.6"/><circle cx="418" cy="310" r="2"/><circle cx="470" cy="315" r="2.2"/><circle cx="440" cy="318" r="2"/></g>
+      </svg>
+    </div>
+  </div>
+</section>
+
+<section class="facts band">
+  <div><b>106 Gosling Way, Suite C</b><span>Summerville, SC 29486 (Carnes Crossroads)</span></div>
+  <div><b>Open today 7 AM to 3 PM</b><span>Sample hours, see the full week below</span></div>
+  <div><b>(843) 555-0142</b><span>Sample number for the call button</span></div>
+  <div><b>Order ahead</b><span>Order button links to your online ordering</span></div>
+</section>
+
+<section class="sec band" id="menu">
+  <div class="wrap">
+    <h2>The menu</h2>
+    <p class="lead">Baked fresh in the morning. When the salt bread is gone, it's gone.</p>
+    <div class="menu">
+      <div>
+        <h3>From the oven</h3>
+        <div class="item"><span>Shio Pan<small>Japanese salt butter roll, crisp bottom, soft middle</small></span><span class="p">$3.75</span></div>
+        <div class="item"><span>Matcha Shio Pan<small>Salt bread with a sweet matcha center</small></span><span class="p">$4.25</span></div>
+        <div class="item"><span>Melon Pan<small>Sweet bun with a cookie crust</small></span><span class="p">$4.00</span></div>
+        <div class="item"><span>Ham and Cheese Bun<small>Savory, baked soft</small></span><span class="p">$5.25</span></div>
+      </div>
+      <div>
+        <h3>Matcha</h3>
+        <div class="item"><span>Matcha Latte<small>First-harvest matcha, whisked to order</small></span><span class="p">$5.75</span></div>
+        <div class="item"><span>Strawberry Matcha<small>Strawberry milk under a matcha float</small></span><span class="p">$6.50</span></div>
+        <div class="item"><span>Honey Oat Matcha<small>Oat milk and local honey</small></span><span class="p">$6.25</span></div>
+        <div class="item"><span>Straight Matcha<small>Just matcha and water, the way it's made in Japan</small></span><span class="p">$4.75</span></div>
+      </div>
+      <div>
+        <h3>Coffee and espresso</h3>
+        <div class="item"><span>Drip Coffee<small>Free refill while you stay</small></span><span class="p">$3.00</span></div>
+        <div class="item"><span>Latte<small>Hot or iced</small></span><span class="p">$5.00</span></div>
+        <div class="item"><span>Cappuccino</span><span class="p">$4.75</span></div>
+        <div class="item"><span>Americano</span><span class="p">$3.75</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="event band" id="christmas">
+  <div class="wrap">
+    <div>
+      <h2>The Christmas Wish Tree</h2>
+      <p>Hang a wish for someone in need, or take one and make it come true. Stop by the tree any time we're open, and grab a warm drink while you're here.</p>
+    </div>
+    <div class="dates">Dec 2 to 21</div>
+  </div>
+</section>
+
+<section class="story sec band" id="story">
+  <div class="wrap">
+    <div>
+      <h2>Our story</h2>
+      <p>We're Terry and AJ Hung. We grew up in a Buddhist home, spent years not believing in much of anything, and then Jesus found us. We were baptized, and we felt Him call us back to the cafe business with a new reason to be in it.</p>
+      <p>Cafe Hosanna is that reason. It's a place to sit down, eat something good, and talk about what matters. Whether you've walked with Christ your whole life or you're just curious, you'll be welcomed like family.</p>
+    </div>
+    <blockquote class="verse">Hosanna to the Son of David: Blessed is he that cometh in the name of the Lord; Hosanna in the highest.<cite>Matthew 21:9</cite></blockquote>
+  </div>
+</section>
+
+<section class="visit band" id="visit">
+  <div class="wrap">
+    <div>
+      <h3>Find us</h3>
+      <p>106 Gosling Way, Suite C<br>Summerville, SC 29486</p>
+      <p><a href="https://www.google.com/maps/search/?api=1&query=106+Gosling+Way+Suite+C+Summerville+SC+29486">Open in Google Maps</a></p>
+    </div>
+    <div class="hours">
+      <h3>Hours</h3>
+      <div><span>Monday to Friday</span><span>7 AM to 3 PM</span></div>
+      <div><span>Saturday</span><span>8 AM to 3 PM</span></div>
+      <div><span>Sunday</span><span>Closed</span></div>
+    </div>
+    <div>
+      <h3>Say hello</h3>
+      <p>Call (843) 555-0142<br>Instagram @cafehosanna219</p>
+      <p>Hosting a small group or Bible study? Ask about our tables.</p>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap"><span>Cafe Hosanna, Summerville SC</span><span>Preview by Famous 'Round Here</span></div>
+</footer>

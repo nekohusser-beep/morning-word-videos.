@@ -1,0 +1,36 @@
+{
+ "job": {
+  "video_id": "ZWqFZQNzqWs",
+  "tags": [
+   "psalm 34:4",
+   "psalm 34 4",
+   "psalm 34:4 kjv",
+   "i sought the lord and he heard me",
+   "delivered me from all my fears",
+   "prayer for fear at night",
+   "night prayer before sleep",
+   "night prayer before sleep christian",
+   "prayer before sleep at night",
+   "bible verses for sleep",
+   "bedtime prayer",
+   "night prayer",
+   "kjv bible verses",
+   "kjv",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "ZWqFZQNzqWs",
+   "mode": "apply",
+   "time_utc": "2026-12-01T02:48:38",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer Today | Psalm 34:4 KJV",
+   "rollback": "reports/yt-push/rollback/ZWqFZQNzqWs-20261201-024838.json"
+  }
+ ]
+}

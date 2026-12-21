@@ -1,0 +1,108 @@
+[
+ {
+  "i": 0,
+  "sec": 1,
+  "screen": "NOT ENOUGH?",
+  "sents": [
+   {
+    "text": "You look at yourself and you see too old, or too heavy, or too tired, or not enough.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 5.513
+   },
+   {
+    "text": "You would never talk to a child the way you talk to that face.",
+    "quote": false,
+    "t0": 5.884,
+    "t1": 9.408
+   }
+  ],
+  "text": "You look at yourself and you see too old, or too heavy, or too tired, or not enough. You would never talk to a child the way you talk to that face.",
+  "t0": 0.0,
+  "t1": 9.408
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "LUKE 12:6-7",
+  "sents": [
+   {
+    "text": "Listen to what Jesus said about you.",
+    "quote": false,
+    "t0": 9.808,
+    "t1": 11.377
+   },
+   {
+    "text": "\"Are not five sparrows sold for two farthings, and not one of them is forgotten before God?",
+    "quote": true,
+    "t0": 11.706,
+    "t1": 17.251
+   },
+   {
+    "text": "But even the very hairs of your head are all numbered.",
+    "quote": false,
+    "t0": 17.538,
+    "t1": 21.026
+   },
+   {
+    "text": "Fear not therefore: ye are of more value than many sparrows.\"",
+    "quote": false,
+    "t0": 21.376,
+    "t1": 26.28
+   }
+  ],
+  "text": "Listen to what Jesus said about you. \"Are not five sparrows sold for two farthings, and not one of them is forgotten before God? But even the very hairs of your head are all numbered. Fear not therefore: ye are of more value than many sparrows.\"",
+  "t0": 9.808,
+  "t1": 26.28
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "HE COUNTED",
+  "sents": [
+   {
+    "text": "Sparrows were the cheapest thing in the market.",
+    "quote": false,
+    "t0": 26.68,
+    "t1": 29.608
+   },
+   {
+    "text": "God keeps track of every single one.",
+    "quote": false,
+    "t0": 30.421,
+    "t1": 33.166
+   },
+   {
+    "text": "And He has counted the hairs on your head, including the ones in the sink this morning.",
+    "quote": false,
+    "t0": 33.242,
+    "t1": 38.044
+   }
+  ],
+  "text": "Sparrows were the cheapest thing in the market. God keeps track of every single one. And He has counted the hairs on your head, including the ones in the sink this morning.",
+  "t0": 26.68,
+  "t1": 38.044
+ },
+ {
+  "i": 3,
+  "sec": 1,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full prayer for the morning you feel unloved is on our channel.",
+    "quote": false,
+    "t0": 38.444,
+    "t1": 42.246
+   },
+   {
+    "text": "Pray it with us.",
+    "quote": false,
+    "t0": 42.617,
+    "t1": 43.919
+   }
+  ],
+  "text": "The full prayer for the morning you feel unloved is on our channel. Pray it with us.",
+  "t0": 38.444,
+  "t1": 43.919
+ }
+]

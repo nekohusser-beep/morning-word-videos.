@@ -1,0 +1,178 @@
+[
+ {
+  "i": 0,
+  "sec": 1,
+  "screen": "YOU QUIT LAST JANUARY",
+  "sents": [
+   {
+    "text": "Last January you promised God you would pray every morning, and you quit.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 4.281
+   }
+  ],
+  "text": "Last January you promised God you would pray every morning, and you quit.",
+  "t0": 0.0,
+  "t1": 4.281
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "YOU MISSED ONE DAY",
+  "sents": [
+   {
+    "text": "You missed one day.",
+    "quote": false,
+    "t0": 4.731,
+    "t1": 5.726
+   },
+   {
+    "text": "Then you felt bad.",
+    "quote": false,
+    "t0": 6.118,
+    "t1": 7.158
+   },
+   {
+    "text": "Then you stopped.",
+    "quote": false,
+    "t0": 7.381,
+    "t1": 8.491
+   }
+  ],
+  "text": "You missed one day. Then you felt bad. Then you stopped.",
+  "t0": 4.731,
+  "t1": 8.491
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "HE ISN'T DONE WITH YOU",
+  "sents": [
+   {
+    "text": "God is not standing there holding that against you.",
+    "quote": false,
+    "t0": 8.941,
+    "t1": 11.964
+   }
+  ],
+  "text": "God is not standing there holding that against you.",
+  "t0": 8.941,
+  "t1": 11.964
+ },
+ {
+  "i": 3,
+  "sec": 1,
+  "screen": "LAMENTATIONS 3:22-23",
+  "sents": [
+   {
+    "text": "\"It is of the LORD's mercies that we are not consumed, because his compassions fail not.",
+    "quote": true,
+    "t0": 12.414,
+    "t1": 17.43
+   },
+   {
+    "text": "They are new every morning: great is thy faithfulness.\"",
+    "quote": false,
+    "t0": 17.675,
+    "t1": 21.261
+   }
+  ],
+  "text": "\"It is of the LORD's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.\"",
+  "t0": 12.414,
+  "t1": 21.261
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "NEW EVERY MORNING",
+  "sents": [
+   {
+    "text": "New every morning.",
+    "quote": false,
+    "t0": 21.711,
+    "t1": 23.324
+   },
+   {
+    "text": "That covers the morning after the one you missed.",
+    "quote": false,
+    "t0": 23.547,
+    "t1": 26.337
+   }
+  ],
+  "text": "New every morning. That covers the morning after the one you missed.",
+  "t0": 21.711,
+  "t1": 26.337
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "31 DAYS, ONE PAGE A DAY",
+  "sents": [
+   {
+    "text": "Morning Word is thirty-one days, one page a day.",
+    "quote": false,
+    "t0": 26.787,
+    "t1": 29.677
+   },
+   {
+    "text": "A verse, a short reflection, a written prayer, and room to write back.",
+    "quote": false,
+    "t0": 29.964,
+    "t1": 35.046
+   },
+   {
+    "text": "Start on any morning you want.",
+    "quote": false,
+    "t0": 35.269,
+    "t1": 37.433
+   }
+  ],
+  "text": "Morning Word is thirty-one days, one page a day. A verse, a short reflection, a written prayer, and room to write back. Start on any morning you want.",
+  "t0": 26.787,
+  "t1": 37.433
+ },
+ {
+  "i": 6,
+  "sec": 1,
+  "screen": "PRAY THIS",
+  "sents": [
+   {
+    "text": "Lord, I am starting again.",
+    "quote": false,
+    "t0": 37.883,
+    "t1": 39.51
+   },
+   {
+    "text": "Meet me tomorrow morning.",
+    "quote": false,
+    "t0": 39.713,
+    "t1": 41.194
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 41.292,
+    "t1": 43.204
+   }
+  ],
+  "text": "Lord, I am starting again. Meet me tomorrow morning. In Jesus' name, Amen.",
+  "t0": 37.883,
+  "t1": 43.204
+ },
+ {
+  "i": 7,
+  "sec": 1,
+  "screen": "COMMENT MORNING",
+  "sents": [
+   {
+    "text": "Comment, morning, and we will send you the link.",
+    "quote": false,
+    "t0": 43.654,
+    "t1": 46.563
+   }
+  ],
+  "text": "Comment, morning, and we will send you the link.",
+  "t0": 43.654,
+  "t1": 46.563
+ }
+]

@@ -1,3 +1,0 @@
-listed 12 {'videos': 0, 'shorts': 12, 'streams': 0}
-0 done 0 full
-TOTAL 12 full metadata 0

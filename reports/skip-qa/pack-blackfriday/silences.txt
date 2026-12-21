@@ -1,1 +1,0 @@
-No stretch quieter than -40 dB for 0.25 s or more (room tone runs under the whole cut).

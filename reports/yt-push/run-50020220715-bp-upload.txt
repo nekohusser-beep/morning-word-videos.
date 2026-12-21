@@ -1,6 +1,0 @@
-=== profile bp ===
-profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
-2026-12-17-Midday-Psalm-136-2026-12-17.json -> snPuF9vyHcE uploaded; goes public 2026-12-17T17:00:00Z 
-2026-12-20-Rest-In-The-Word-2026-12-19.json -> tKifQEsOQTQ uploaded; goes public 2026-12-20T00:30:00Z 
-
-SUMMARY upload profile=bp done=2 failed=0 still queued=0

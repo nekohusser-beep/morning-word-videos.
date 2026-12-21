@@ -1,0 +1,128 @@
+[
+ {
+  "i": 0,
+  "sec": 1,
+  "screen": "YOU HAVE 10 MINUTES",
+  "sents": [
+   {
+    "text": "You have about ten minutes before everybody in this house needs something from you.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 4.85
+   }
+  ],
+  "text": "You have about ten minutes before everybody in this house needs something from you.",
+  "t0": 0.0,
+  "t1": 4.85
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "THE PHONE WANTS THEM",
+  "sents": [
+   {
+    "text": "The phone wants those ten minutes.",
+    "quote": false,
+    "t0": 5.3,
+    "t1": 7.067
+   },
+   {
+    "text": "Give them to God.",
+    "quote": false,
+    "t0": 7.354,
+    "t1": 8.862
+   }
+  ],
+  "text": "The phone wants those ten minutes. Give them to God.",
+  "t0": 5.3,
+  "t1": 8.862
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "PSALM 5:3",
+  "sents": [
+   {
+    "text": "\"My voice shalt thou hear in the morning, O LORD; in the morning will I direct my prayer unto thee, and will look up.\"",
+    "quote": true,
+    "t0": 9.312,
+    "t1": 16.994
+   }
+  ],
+  "text": "\"My voice shalt thou hear in the morning, O LORD; in the morning will I direct my prayer unto thee, and will look up.\"",
+  "t0": 9.312,
+  "t1": 16.994
+ },
+ {
+  "i": 3,
+  "sec": 1,
+  "screen": "1 VERSE, 1 QUESTION, 1 PAGE",
+  "sents": [
+   {
+    "text": "You only need one verse, one honest question, and one page to answer Him on.",
+    "quote": false,
+    "t0": 17.444,
+    "t1": 22.259
+   }
+  ],
+  "text": "You only need one verse, one honest question, and one page to answer Him on.",
+  "t0": 17.444,
+  "t1": 22.259
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "PRAY THIS",
+  "sents": [
+   {
+    "text": "Lord, before the noise starts, I am here.",
+    "quote": false,
+    "t0": 22.709,
+    "t1": 25.884
+   },
+   {
+    "text": "Hear my voice this morning.",
+    "quote": false,
+    "t0": 26.086,
+    "t1": 27.589
+   },
+   {
+    "text": "Direct my day.",
+    "quote": false,
+    "t0": 27.939,
+    "t1": 29.021
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 29.244,
+    "t1": 31.436
+   }
+  ],
+  "text": "Lord, before the noise starts, I am here. Hear my voice this morning. Direct my day. In Jesus' name, Amen.",
+  "t0": 22.709,
+  "t1": 31.436
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "COMMENT PRAY",
+  "sents": [
+   {
+    "text": "Want seven mornings like this for free?",
+    "quote": false,
+    "t0": 31.886,
+    "t1": 33.792
+   },
+   {
+    "text": "Comment, pray, and we will send you the seven day prayer sampler.",
+    "quote": false,
+    "t0": 34.563,
+    "t1": 39.214
+   }
+  ],
+  "text": "Want seven mornings like this for free? Comment, pray, and we will send you the seven day prayer sampler.",
+  "t0": 31.886,
+  "t1": 39.214
+ }
+]

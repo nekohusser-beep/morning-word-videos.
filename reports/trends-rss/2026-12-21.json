@@ -1,0 +1,198 @@
+{
+ "geo": "US",
+ "made_utc": "2026-12-21T12:56:07",
+ "items": [
+  {
+   "query": "senate confirms trump nominees",
+   "traffic": "200+",
+   "pubDate": "Mon, 21 Dec 2026 04:40:00 -0800",
+   "news": [
+    {
+     "title": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+     "source": "AP News"
+    },
+    {
+     "title": "Senate burns the midnight oil in last gasp of 119th Congress",
+     "source": "NPR"
+    },
+    {
+     "title": "Senate punts defense bill, passes college sports measure as it wraps up work",
+     "source": "The Washington Post"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "nws",
+   "traffic": "500+",
+   "pubDate": "Mon, 21 Dec 2026 04:40:00 -0800",
+   "news": [
+    {
+     "title": "Sunday windstorm results in downed trees and power lines and widespread outages",
+     "source": "Times-Standard"
+    },
+    {
+     "title": "High wind causes flight delays and cancellations at RNO | Meteorology | 2news.com",
+     "source": "KTVN"
+    },
+    {
+     "title": "National Weather Service forecasts damaging winds for the weekend",
+     "source": "KOLO | 8 News Now"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "steam free games december 21",
+   "traffic": "200+",
+   "pubDate": "Mon, 21 Dec 2026 04:30:00 -0800",
+   "news": [
+    {
+     "title": "Steam Adds 10 More New Free Games, Yours Forever (December 18)",
+     "source": "ScreenRant"
+    },
+    {
+     "title": "Free Steam Games in December 2026 Bring Christmas Cheer, Pixel Art, & Combat",
+     "source": "Comic Book Resources"
+    },
+    {
+     "title": "Steam users can grab these 8 games for free right now",
+     "source": "PC Guide"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "norovirus",
+   "traffic": "200+",
+   "pubDate": "Mon, 21 Dec 2026 04:30:00 -0800",
+   "news": [
+    {
+     "title": "Norovirus is here for the holidays. Here\u2019s how to avoid it \u2014 and what to do if you get sick",
+     "source": "CNN"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "national weather service",
+   "traffic": "500+",
+   "pubDate": "Mon, 21 Dec 2026 04:20:00 -0800",
+   "news": [
+    {
+     "title": "Virginia ice forecasts may look less severe, but danger remains",
+     "source": "The News Leader | Staunton, VA"
+    },
+    {
+     "title": "What we know for Tuesday Night - Wednesday's Winter System",
+     "source": "KGAN"
+    },
+    {
+     "title": "Iowa weather: Warm to start the week, winter storm possible Wednesday",
+     "source": "KCCI"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "luongo",
+   "traffic": "100+",
+   "pubDate": "Mon, 21 Dec 2026 04:20:00 -0800",
+   "news": [
+    {
+     "title": "Palermo, i Carabinieri del Radiomobile portano doni ai piccoli dell\u2019Oncoematologia Pediatrica e regalano un monitor al reparto",
+     "source": "- Amica News"
+    },
+    {
+     "title": "TORINO, CIRI\u00c8 E CHIVASSO. TORNA L\u2019INIZIATIVA DI BABBO NATALE CON I CARABINIERI NEI REPARTI PEDIATRICI",
+     "source": "CentoTorri"
+    },
+    {
+     "title": "Locri, i Carabinieri in visita ai piccoli pazienti del reparto di pediatria: un gesto di vicinanza e solidariet\u00e0",
+     "source": "Costa Viola News"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "wcax",
+   "traffic": "100+",
+   "pubDate": "Mon, 21 Dec 2026 04:20:00 -0800",
+   "news": [
+    {
+     "title": "Landmark cheese knocked off its block",
+     "source": "WCAX"
+    },
+    {
+     "title": "Large cheese, maple syrup displays damaged outside Vermont farm",
+     "source": "NBC Boston"
+    },
+    {
+     "title": "Photos: Damage to maple syrup, cheese displays at Dakin Farms",
+     "source": "WPTZ"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "sony playstation",
+   "traffic": "1000+",
+   "pubDate": "Mon, 21 Dec 2026 04:10:00 -0800",
+   "news": [
+    {
+     "title": "PlayStation celebrates physical games in deleted post despite ending PS5 disc sales",
+     "source": "Notebookcheck"
+    },
+    {
+     "title": "Physical Disc Sales Are Surging All Over\u2026 Except For Gaming",
+     "source": "Kotaku"
+    },
+    {
+     "title": "PlayStation Briefly Forgets It\u2019s Killing Physical Games With Awkward Tweet",
+     "source": "TheGamer"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "winter storm",
+   "traffic": "200000+",
+   "pubDate": "Mon, 21 Dec 2026 04:10:00 -0800",
+   "news": [
+    {
+     "title": "Christmas week storm to impact travel across 35+ states, triggering snow, severe storms and flooding",
+     "source": "FOX Weather"
+    },
+    {
+     "title": "Millions face Christmas travel chaos as powerful snow storms, hail and tornadoes sweep the U.S.",
+     "source": "NBC News"
+    },
+    {
+     "title": "Colder air to expand for much of US Christmas Eve to Christmas Day",
+     "source": "AccuWeather"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "mrvl stock",
+   "traffic": "100+",
+   "pubDate": "Mon, 21 Dec 2026 04:10:00 -0800",
+   "news": [
+    {
+     "title": "The Biggest AI Opportunity of 2027 Might Not Be Where You Think",
+     "source": "Yahoo Finance"
+    },
+    {
+     "title": "Down 39% in the Past 6 Months, Bank of America Says It\u2019s Time to Buy the Dip in Marvell Stock",
+     "source": "Barchart.com"
+    },
+    {
+     "title": "Is Marvell Stock Stronger Than It Looks?",
+     "source": "Trefis"
+    }
+   ],
+   "hook": false
+  }
+ ]
+}

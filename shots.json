@@ -7,8 +7,8 @@
   "rlamp": "https://videos.pexels.com/video-files/10395311/10395311-hd_1280_720_30fps.mp4",
   "moon1": "https://videos.pexels.com/video-files/854739/854739-hd_1920_1080_30fps.mp4",
   "star1": "https://videos.pexels.com/video-files/7534808/7534808-hd_1920_1080_30fps.mp4",
-  "candle1": "https://videos.pexels.com/video-files/3138263/3138263-hd_1920_1080_30fps.mp4",
-  "moon2": "https://videos.pexels.com/video-files/5024340/5024340-hd_1920_1080_30fps.mp4",
+  "nw_treenight": "https://videos.pexels.com/video-files/854576/854576-hd_1920_1080_30fps.mp4",
+  "star_lake": "https://videos.pexels.com/video-files/3493603/3493603-hd_1920_1080_25fps.mp4",
   "bed_sleep": "https://videos.pexels.com/video-files/5983694/5983694-hd_1920_1080_25fps.mp4"
  },
  "lines": [
@@ -27,8 +27,8 @@
   ],
   [
    "star1@0.2",
-   "candle1@0.2",
-   "moon2@0.2"
+   "nw_treenight@0.2",
+   "star_lake@0.3"
   ],
   [
    "bed_sleep@0.2"

@@ -1,0 +1,130 @@
+[
+ {
+  "i": 0,
+  "sec": 1,
+  "screen": "NO WORDS FOR IT?",
+  "sents": [
+   {
+    "text": "Some trouble is too big to put into words.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 2.472
+   }
+  ],
+  "text": "Some trouble is too big to put into words.",
+  "t0": 0.0,
+  "t1": 2.472
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "MATTHEW 14:30",
+  "sents": [
+   {
+    "text": "So your prayer can be small.",
+    "quote": false,
+    "t0": 2.872,
+    "t1": 4.657
+   },
+   {
+    "text": "Peter was going under the water in the dark, with the wind howling, and all he had time for was this.",
+    "quote": false,
+    "t0": 5.554,
+    "t1": 11.52
+   },
+   {
+    "text": "\"Lord, save me.\"",
+    "quote": true,
+    "t0": 11.659,
+    "t1": 13.419
+   }
+  ],
+  "text": "So your prayer can be small. Peter was going under the water in the dark, with the wind howling, and all he had time for was this. \"Lord, save me.\"",
+  "t0": 2.872,
+  "t1": 13.419
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "IMMEDIATELY",
+  "sents": [
+   {
+    "text": "And the Bible says, \"immediately Jesus stretched forth his hand, and caught him.\"",
+    "quote": false,
+    "t0": 13.819,
+    "t1": 19.041
+   },
+   {
+    "text": "Jesus did not wait for a better prayer than that one.",
+    "quote": false,
+    "t0": 19.769,
+    "t1": 22.82
+   }
+  ],
+  "text": "And the Bible says, \"immediately Jesus stretched forth his hand, and caught him.\" Jesus did not wait for a better prayer than that one.",
+  "t0": 13.819,
+  "t1": 22.82
+ },
+ {
+  "i": 3,
+  "sec": 1,
+  "screen": "PRAY THIS",
+  "sents": [
+   {
+    "text": "Lord, save me.",
+    "quote": false,
+    "t0": 23.22,
+    "t1": 24.479
+   },
+   {
+    "text": "You see the thing I cannot explain.",
+    "quote": false,
+    "t0": 24.661,
+    "t1": 26.458
+   },
+   {
+    "text": "I do not know what to ask, so I am asking for You.",
+    "quote": false,
+    "t0": 26.682,
+    "t1": 30.184
+   },
+   {
+    "text": "Put Your hand under me tonight.",
+    "quote": false,
+    "t0": 30.534,
+    "t1": 32.227
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 32.534,
+    "t1": 34.849
+   }
+  ],
+  "text": "Lord, save me. You see the thing I cannot explain. I do not know what to ask, so I am asking for You. Put Your hand under me tonight. In Jesus' name, Amen.",
+  "t0": 23.22,
+  "t1": 34.849
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full night prayer is on our channel.",
+    "quote": false,
+    "t0": 35.249,
+    "t1": 37.54
+   },
+   {
+    "text": "Fall asleep to it tonight.",
+    "quote": false,
+    "t0": 37.911,
+    "t1": 39.515
+   }
+  ],
+  "text": "The full night prayer is on our channel. Fall asleep to it tonight.",
+  "t0": 35.249,
+  "t1": 39.515
+ }
+]

@@ -1,0 +1,12 @@
+name: s1222-frames
+on: {push: {branches: [tmp-s1222-frames]}}
+permissions: {contents: write}
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1; mkdir o
+          while read -r n t u <&3; do [ -f $n.mp4 ] || curl -fsSL -A Mozilla/5.0 -o $n.mp4 "$u"; ffmpeg -nostdin -v error -y -ss $t -i $n.mp4 -frames:v 1 -vf scale=1920:-2 -q:v 2 o/${n}_$t.jpg || true; done 3< l.txt
+          cd o; git init -q; git checkout -q -b tmp-s1222-framesout; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm f; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1222-framesout

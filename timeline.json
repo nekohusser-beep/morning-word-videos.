@@ -1,0 +1,1190 @@
+[
+ {
+  "i": 0,
+  "sec": 1,
+  "screen": "AFRAID TONIGHT?",
+  "sents": [
+   {
+    "text": "The lights are off, the house is quiet, and that is exactly when the fear gets loud.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 5.515
+   }
+  ],
+  "text": "The lights are off, the house is quiet, and that is exactly when the fear gets loud.",
+  "t0": 0.0,
+  "t1": 5.515
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "YOUR MIND WON'T STOP",
+  "sents": [
+   {
+    "text": "Your body is in the bed, but your mind is running through every bad thing that could happen tomorrow.",
+    "quote": false,
+    "t0": 6.265,
+    "t1": 12.327
+   }
+  ],
+  "text": "Your body is in the bed, but your mind is running through every bad thing that could happen tomorrow.",
+  "t0": 6.265,
+  "t1": 12.327
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "YOU ARE NOT ALONE IN THIS ROOM",
+  "sents": [
+   {
+    "text": "You are not alone in this room.",
+    "quote": false,
+    "t0": 13.077,
+    "t1": 14.879
+   },
+   {
+    "text": "And you do not have to stay awake guarding your life all night.",
+    "quote": false,
+    "t0": 15.069,
+    "t1": 18.738
+   }
+  ],
+  "text": "You are not alone in this room. And you do not have to stay awake guarding your life all night.",
+  "t0": 13.077,
+  "t1": 18.738
+ },
+ {
+  "i": 3,
+  "sec": 1,
+  "screen": "PSALM 4:8",
+  "sents": [
+   {
+    "text": "\"I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.\"",
+    "quote": true,
+    "t0": 19.488,
+    "t1": 26.342
+   }
+  ],
+  "text": "\"I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.\"",
+  "t0": 19.488,
+  "t1": 26.342
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "ONLY HIM",
+  "sents": [
+   {
+    "text": "Only makest me dwell in safety.",
+    "quote": false,
+    "t0": 27.092,
+    "t1": 29.088
+   },
+   {
+    "text": "Not the locks.",
+    "quote": false,
+    "t0": 29.408,
+    "t1": 30.327
+   },
+   {
+    "text": "Not the plan.",
+    "quote": false,
+    "t0": 30.668,
+    "t1": 31.545
+   },
+   {
+    "text": "Him.",
+    "quote": false,
+    "t0": 31.886,
+    "t1": 32.426
+   }
+  ],
+  "text": "Only makest me dwell in safety. Not the locks. Not the plan. Him.",
+  "t0": 27.092,
+  "t1": 32.426
+ },
+ {
+  "i": 5,
+  "sec": 2,
+  "screen": "5 FEARS AT NIGHT",
+  "sents": [
+   {
+    "text": "Tonight we are going to name five fears that come out at night.",
+    "quote": false,
+    "t0": 33.576,
+    "t1": 36.909
+   },
+   {
+    "text": "We will put what God said next to each one, and pray over it.",
+    "quote": false,
+    "t0": 37.185,
+    "t1": 41.344
+   },
+   {
+    "text": "Stay to the end, and we will finish with a prayer you can fall asleep to.",
+    "quote": false,
+    "t0": 41.62,
+    "t1": 45.711
+   }
+  ],
+  "text": "Tonight we are going to name five fears that come out at night. We will put what God said next to each one, and pray over it. Stay to the end, and we will finish with a prayer you can fall asleep to.",
+  "t0": 33.576,
+  "t1": 45.711
+ },
+ {
+  "i": 6,
+  "sec": 2,
+  "screen": "DAVID WROTE IT RUNNING",
+  "sents": [
+   {
+    "text": "David wrote the Psalm right before this one while he was running from his own son, who was trying to take his kingdom.",
+    "quote": false,
+    "t0": 46.461,
+    "t1": 52.481
+   },
+   {
+    "text": "People were hunting him.",
+    "quote": false,
+    "t0": 53.257,
+    "t1": 54.726
+   },
+   {
+    "text": "And he still wrote, \"I laid me down and slept; I awaked; for the LORD sustained me.\"",
+    "quote": false,
+    "t0": 55.176,
+    "t1": 60.339
+   }
+  ],
+  "text": "David wrote the Psalm right before this one while he was running from his own son, who was trying to take his kingdom. People were hunting him. And he still wrote, \"I laid me down and slept; I awaked; for the LORD sustained me.\"",
+  "t0": 46.461,
+  "t1": 60.339
+ },
+ {
+  "i": 7,
+  "sec": 3,
+  "screen": "TYPE ONE WORD",
+  "sents": [
+   {
+    "text": "Before we pray, type one word in the comments.",
+    "quote": false,
+    "t0": 61.489,
+    "t1": 65.156
+   },
+   {
+    "text": "Safe.",
+    "quote": false,
+    "t0": 65.606,
+    "t1": 66.178
+   },
+   {
+    "text": "Even if you do not feel it yet.",
+    "quote": false,
+    "t0": 66.584,
+    "t1": 68.504
+   },
+   {
+    "text": "Somebody awake right now needs to read it.",
+    "quote": false,
+    "t0": 69.193,
+    "t1": 71.49
+   }
+  ],
+  "text": "Before we pray, type one word in the comments. Safe. Even if you do not feel it yet. Somebody awake right now needs to read it.",
+  "t0": 61.489,
+  "t1": 71.49
+ },
+ {
+  "i": 8,
+  "sec": 4,
+  "screen": "1: TOMORROW",
+  "sents": [
+   {
+    "text": "The first fear is tomorrow.",
+    "quote": false,
+    "t0": 72.64,
+    "t1": 74.412
+   },
+   {
+    "text": "The meeting.",
+    "quote": false,
+    "t0": 74.884,
+    "t1": 75.717
+   },
+   {
+    "text": "The phone call.",
+    "quote": false,
+    "t0": 76.058,
+    "t1": 77.065
+   },
+   {
+    "text": "The test results.",
+    "quote": false,
+    "t0": 77.428,
+    "t1": 78.369
+   },
+   {
+    "text": "You are living tomorrow tonight, and it has not even come yet.",
+    "quote": false,
+    "t0": 78.689,
+    "t1": 82.356
+   }
+  ],
+  "text": "The first fear is tomorrow. The meeting. The phone call. The test results. You are living tomorrow tonight, and it has not even come yet.",
+  "t0": 72.64,
+  "t1": 82.356
+ },
+ {
+  "i": 9,
+  "sec": 4,
+  "screen": "MATTHEW 6:34",
+  "sents": [
+   {
+    "text": "Jesus said, \"Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself.",
+    "quote": false,
+    "t0": 83.106,
+    "t1": 89.494
+   },
+   {
+    "text": "Sufficient unto the day is the evil thereof.\"",
+    "quote": false,
+    "t0": 90.031,
+    "t1": 93.008
+   }
+  ],
+  "text": "Jesus said, \"Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof.\"",
+  "t0": 83.106,
+  "t1": 93.008
+ },
+ {
+  "i": 10,
+  "sec": 4,
+  "screen": "ONE DAY AT A TIME",
+  "sents": [
+   {
+    "text": "He gives grace one day at a time.",
+    "quote": false,
+    "t0": 93.758,
+    "t1": 95.801
+   },
+   {
+    "text": "You do not have tomorrow's grace yet because you do not need it yet.",
+    "quote": false,
+    "t0": 96.12,
+    "t1": 99.866
+   },
+   {
+    "text": "It will be there when you wake up.",
+    "quote": false,
+    "t0": 100.055,
+    "t1": 102.074
+   }
+  ],
+  "text": "He gives grace one day at a time. You do not have tomorrow's grace yet because you do not need it yet. It will be there when you wake up.",
+  "t0": 93.758,
+  "t1": 102.074
+ },
+ {
+  "i": 11,
+  "sec": 4,
+  "screen": "PSALM 112:7",
+  "sents": [
+   {
+    "text": "And if you are afraid of what the phone will say in the morning, hold on to this.",
+    "quote": false,
+    "t0": 102.824,
+    "t1": 106.889
+   },
+   {
+    "text": "\"He shall not be afraid of evil tidings: his heart is fixed, trusting in the LORD.\"",
+    "quote": true,
+    "t0": 107.122,
+    "t1": 112.816
+   }
+  ],
+  "text": "And if you are afraid of what the phone will say in the morning, hold on to this. \"He shall not be afraid of evil tidings: his heart is fixed, trusting in the LORD.\"",
+  "t0": 102.824,
+  "t1": 112.816
+ },
+ {
+  "i": 12,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Now, pray with me.",
+    "quote": false,
+    "t0": 113.566,
+    "t1": 115.036
+   }
+  ],
+  "text": "Now, pray with me.",
+  "t0": 113.566,
+  "t1": 115.036
+ },
+ {
+  "i": 13,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, I keep living tomorrow before it gets here.",
+    "quote": false,
+    "t0": 115.786,
+    "t1": 118.904
+   },
+   {
+    "text": "I give You every part of it tonight.",
+    "quote": false,
+    "t0": 119.05,
+    "t1": 120.991
+   },
+   {
+    "text": "The calls, the people, the news I am afraid of.",
+    "quote": false,
+    "t0": 121.267,
+    "t1": 124.904
+   },
+   {
+    "text": "You are already there.",
+    "quote": false,
+    "t0": 125.093,
+    "t1": 126.888
+   },
+   {
+    "text": "Let me leave tomorrow with You and rest in today.",
+    "quote": false,
+    "t0": 127.488,
+    "t1": 130.104
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 130.38,
+    "t1": 132.916
+   }
+  ],
+  "text": "Father, I keep living tomorrow before it gets here. I give You every part of it tonight. The calls, the people, the news I am afraid of. You are already there. Let me leave tomorrow with You and rest in today. In Jesus' name, Amen.",
+  "t0": 115.786,
+  "t1": 132.916
+ },
+ {
+  "i": 14,
+  "sec": 5,
+  "screen": "2: THE PEOPLE YOU LOVE",
+  "sents": [
+   {
+    "text": "The second fear is for the people you love.",
+    "quote": false,
+    "t0": 134.066,
+    "t1": 136.498
+   },
+   {
+    "text": "The child who is not home yet.",
+    "quote": false,
+    "t0": 136.709,
+    "t1": 138.628
+   },
+   {
+    "text": "The parent who is getting older.",
+    "quote": false,
+    "t0": 138.839,
+    "t1": 140.346
+   },
+   {
+    "text": "The one who stopped answering your texts.",
+    "quote": false,
+    "t0": 140.644,
+    "t1": 142.725
+   }
+  ],
+  "text": "The second fear is for the people you love. The child who is not home yet. The parent who is getting older. The one who stopped answering your texts.",
+  "t0": 134.066,
+  "t1": 142.725
+ },
+ {
+  "i": 15,
+  "sec": 5,
+  "screen": "PSALM 121:4",
+  "sents": [
+   {
+    "text": "\"Behold, he that keepeth Israel shall neither slumber nor sleep.\"",
+    "quote": true,
+    "t0": 143.475,
+    "t1": 147.739
+   }
+  ],
+  "text": "\"Behold, he that keepeth Israel shall neither slumber nor sleep.\"",
+  "t0": 143.475,
+  "t1": 147.739
+ },
+ {
+  "i": 16,
+  "sec": 5,
+  "screen": "HE STAYS UP",
+  "sents": [
+   {
+    "text": "You can close your eyes because He never closes His.",
+    "quote": false,
+    "t0": 148.489,
+    "t1": 151.884
+   },
+   {
+    "text": "He is watching over them tonight, in places you cannot reach.",
+    "quote": false,
+    "t0": 152.312,
+    "t1": 156.05
+   }
+  ],
+  "text": "You can close your eyes because He never closes His. He is watching over them tonight, in places you cannot reach.",
+  "t0": 148.489,
+  "t1": 156.05
+ },
+ {
+  "i": 17,
+  "sec": 5,
+  "screen": "YOU CANNOT GUARD THEM ALL NIGHT",
+  "sents": [
+   {
+    "text": "You were never strong enough to keep them safe by staying awake.",
+    "quote": false,
+    "t0": 156.8,
+    "t1": 159.829
+   },
+   {
+    "text": "Worry has never protected anybody.",
+    "quote": false,
+    "t0": 160.018,
+    "t1": 162.242
+   },
+   {
+    "text": "Prayer puts them in the hands of the One who can.",
+    "quote": false,
+    "t0": 162.475,
+    "t1": 165.733
+   }
+  ],
+  "text": "You were never strong enough to keep them safe by staying awake. Worry has never protected anybody. Prayer puts them in the hands of the One who can.",
+  "t0": 156.8,
+  "t1": 165.733
+ },
+ {
+  "i": 18,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, I lift up the ones I love by name.",
+    "quote": false,
+    "t0": 166.483,
+    "t1": 169.277
+   },
+   {
+    "text": "Keep them tonight.",
+    "quote": false,
+    "t0": 169.488,
+    "t1": 170.69
+   },
+   {
+    "text": "Watch over them where I cannot.",
+    "quote": false,
+    "t0": 170.923,
+    "t1": 172.603
+   },
+   {
+    "text": "Bring them home, body and soul.",
+    "quote": false,
+    "t0": 172.966,
+    "t1": 175.06
+   },
+   {
+    "text": "And help me trust You with them, because they were Yours before they were mine.",
+    "quote": false,
+    "t0": 175.27,
+    "t1": 180.728
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 181.328,
+    "t1": 183.231
+   }
+  ],
+  "text": "Lord, I lift up the ones I love by name. Keep them tonight. Watch over them where I cannot. Bring them home, body and soul. And help me trust You with them, because they were Yours before they were mine. In Jesus' name, Amen.",
+  "t0": 166.483,
+  "t1": 183.231
+ },
+ {
+  "i": 19,
+  "sec": 6,
+  "screen": "3: THE MONEY",
+  "sents": [
+   {
+    "text": "The third fear is the money.",
+    "quote": false,
+    "t0": 184.381,
+    "t1": 186.143
+   },
+   {
+    "text": "The bill on the counter.",
+    "quote": false,
+    "t0": 186.441,
+    "t1": 187.904
+   },
+   {
+    "text": "The rent.",
+    "quote": false,
+    "t0": 188.246,
+    "t1": 189.165
+   },
+   {
+    "text": "The number in the account that does not cover the month.",
+    "quote": false,
+    "t0": 189.55,
+    "t1": 192.711
+   }
+  ],
+  "text": "The third fear is the money. The bill on the counter. The rent. The number in the account that does not cover the month.",
+  "t0": 184.381,
+  "t1": 192.711
+ },
+ {
+  "i": 20,
+  "sec": 6,
+  "screen": "PHILIPPIANS 4:6-7",
+  "sents": [
+   {
+    "text": "\"Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God.",
+    "quote": true,
+    "t0": 193.461,
+    "t1": 201.571
+   },
+   {
+    "text": "And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.\"",
+    "quote": false,
+    "t0": 202.021,
+    "t1": 208.974
+   }
+  ],
+  "text": "\"Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God. And the peace of God, which passeth all understanding, shall keep your hearts and minds through Christ Jesus.\"",
+  "t0": 193.461,
+  "t1": 208.974
+ },
+ {
+  "i": 21,
+  "sec": 6,
+  "screen": "KEEP",
+  "sents": [
+   {
+    "text": "That word keep means guard.",
+    "quote": false,
+    "t0": 209.724,
+    "t1": 211.64
+   },
+   {
+    "text": "Like a soldier standing at the door of your heart all night.",
+    "quote": false,
+    "t0": 211.873,
+    "t1": 215.304
+   }
+  ],
+  "text": "That word keep means guard. Like a soldier standing at the door of your heart all night.",
+  "t0": 209.724,
+  "t1": 215.304
+ },
+ {
+  "i": 22,
+  "sec": 6,
+  "screen": "1 PETER 5:7",
+  "sents": [
+   {
+    "text": "\"Casting all your care upon him; for he careth for you.\"",
+    "quote": true,
+    "t0": 216.054,
+    "t1": 220.026
+   },
+   {
+    "text": "Put the bill in His hands before you put your head on the pillow.",
+    "quote": false,
+    "t0": 220.671,
+    "t1": 224.349
+   }
+  ],
+  "text": "\"Casting all your care upon him; for he careth for you.\" Put the bill in His hands before you put your head on the pillow.",
+  "t0": 216.054,
+  "t1": 224.349
+ },
+ {
+  "i": 23,
+  "sec": 6,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, You know exactly what I owe and what I have.",
+    "quote": false,
+    "t0": 225.099,
+    "t1": 228.379
+   },
+   {
+    "text": "I am asking You for what I need.",
+    "quote": false,
+    "t0": 228.59,
+    "t1": 231.053
+   },
+   {
+    "text": "Thank You for every time You came through before.",
+    "quote": false,
+    "t0": 231.286,
+    "t1": 233.97
+   },
+   {
+    "text": "Guard my heart and my mind tonight, and show me what to do in the morning.",
+    "quote": false,
+    "t0": 234.57,
+    "t1": 238.631
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 238.929,
+    "t1": 241.448
+   }
+  ],
+  "text": "Father, You know exactly what I owe and what I have. I am asking You for what I need. Thank You for every time You came through before. Guard my heart and my mind tonight, and show me what to do in the morning. In Jesus' name, Amen.",
+  "t0": 225.099,
+  "t1": 241.448
+ },
+ {
+  "i": 24,
+  "sec": 7,
+  "screen": "HALFWAY",
+  "sents": [
+   {
+    "text": "If your eyes are getting heavy, let them.",
+    "quote": false,
+    "t0": 242.598,
+    "t1": 245.009
+   },
+   {
+    "text": "You do not have to watch the screen.",
+    "quote": false,
+    "t0": 245.437,
+    "t1": 247.813
+   },
+   {
+    "text": "Just listen.",
+    "quote": false,
+    "t0": 248.003,
+    "t1": 248.748
+   },
+   {
+    "text": "Two more fears, and then we rest.",
+    "quote": false,
+    "t0": 249.111,
+    "t1": 251.983
+   }
+  ],
+  "text": "If your eyes are getting heavy, let them. You do not have to watch the screen. Just listen. Two more fears, and then we rest.",
+  "t0": 242.598,
+  "t1": 251.983
+ },
+ {
+  "i": 25,
+  "sec": 8,
+  "screen": "4: YOUR BODY",
+  "sents": [
+   {
+    "text": "The fourth fear is your body.",
+    "quote": false,
+    "t0": 253.133,
+    "t1": 255.031
+   },
+   {
+    "text": "The pain you have not told anybody about.",
+    "quote": false,
+    "t0": 255.307,
+    "t1": 258.031
+   },
+   {
+    "text": "The appointment coming up.",
+    "quote": false,
+    "t0": 258.329,
+    "t1": 259.814
+   },
+   {
+    "text": "Every sound your heart makes in the dark.",
+    "quote": false,
+    "t0": 259.959,
+    "t1": 262.375
+   }
+  ],
+  "text": "The fourth fear is your body. The pain you have not told anybody about. The appointment coming up. Every sound your heart makes in the dark.",
+  "t0": 253.133,
+  "t1": 262.375
+ },
+ {
+  "i": 26,
+  "sec": 8,
+  "screen": "ISAIAH 41:10",
+  "sents": [
+   {
+    "text": "\"Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness.\"",
+    "quote": true,
+    "t0": 263.125,
+    "t1": 274.872
+   }
+  ],
+  "text": "\"Fear thou not; for I am with thee: be not dismayed; for I am thy God: I will strengthen thee; yea, I will help thee; yea, I will uphold thee with the right hand of my righteousness.\"",
+  "t0": 263.125,
+  "t1": 274.872
+ },
+ {
+  "i": 27,
+  "sec": 8,
+  "screen": "HIS RIGHT HAND",
+  "sents": [
+   {
+    "text": "Three times in one verse He says I will.",
+    "quote": false,
+    "t0": 275.622,
+    "t1": 278.428
+   },
+   {
+    "text": "Strengthen.",
+    "quote": false,
+    "t0": 278.428,
+    "t1": 279.449
+   },
+   {
+    "text": "Help.",
+    "quote": false,
+    "t0": 279.878,
+    "t1": 280.493
+   },
+   {
+    "text": "Uphold.",
+    "quote": false,
+    "t0": 280.856,
+    "t1": 281.825
+   }
+  ],
+  "text": "Three times in one verse He says I will. Strengthen. Help. Uphold.",
+  "t0": 275.622,
+  "t1": 281.825
+ },
+ {
+  "i": 28,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, I am afraid of what is happening in my body.",
+    "quote": false,
+    "t0": 282.575,
+    "t1": 285.693
+   },
+   {
+    "text": "I put it in Your hands tonight.",
+    "quote": false,
+    "t0": 285.903,
+    "t1": 287.671
+   },
+   {
+    "text": "Heal what needs healing.",
+    "quote": false,
+    "t0": 288.23,
+    "t1": 290.127
+   },
+   {
+    "text": "Give the doctors wisdom.",
+    "quote": false,
+    "t0": 290.556,
+    "t1": 291.91
+   },
+   {
+    "text": "And whatever the news is, hold me up with Your right hand.",
+    "quote": false,
+    "t0": 292.317,
+    "t1": 296.097
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 296.697,
+    "t1": 298.6
+   }
+  ],
+  "text": "Lord, I am afraid of what is happening in my body. I put it in Your hands tonight. Heal what needs healing. Give the doctors wisdom. And whatever the news is, hold me up with Your right hand. In Jesus' name, Amen.",
+  "t0": 282.575,
+  "t1": 298.6
+ },
+ {
+  "i": 29,
+  "sec": 9,
+  "screen": "5: THE DARK ITSELF",
+  "sents": [
+   {
+    "text": "The fifth fear has no name.",
+    "quote": false,
+    "t0": 299.75,
+    "t1": 301.383
+   },
+   {
+    "text": "It is the dark itself.",
+    "quote": false,
+    "t0": 301.616,
+    "t1": 303.47
+   },
+   {
+    "text": "The heavy feeling that something is wrong.",
+    "quote": false,
+    "t0": 303.855,
+    "t1": 305.948
+   },
+   {
+    "text": "The thoughts about dying, and what comes after.",
+    "quote": false,
+    "t0": 306.224,
+    "t1": 309.296
+   }
+  ],
+  "text": "The fifth fear has no name. It is the dark itself. The heavy feeling that something is wrong. The thoughts about dying, and what comes after.",
+  "t0": 299.75,
+  "t1": 309.296
+ },
+ {
+  "i": 30,
+  "sec": 9,
+  "screen": "PSALM 139:11-12",
+  "sents": [
+   {
+    "text": "\"If I say, Surely the darkness shall cover me; even the night shall be light about me.",
+    "quote": true,
+    "t0": 310.046,
+    "t1": 316.342
+   },
+   {
+    "text": "Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.\"",
+    "quote": false,
+    "t0": 316.792,
+    "t1": 325.798
+   }
+  ],
+  "text": "\"If I say, Surely the darkness shall cover me; even the night shall be light about me. Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.\"",
+  "t0": 310.046,
+  "t1": 325.798
+ },
+ {
+  "i": 31,
+  "sec": 9,
+  "screen": "THE DARK IS LIGHT TO HIM",
+  "sents": [
+   {
+    "text": "Your room is dark to you.",
+    "quote": false,
+    "t0": 326.548,
+    "t1": 328.052
+   },
+   {
+    "text": "It is not dark to Him.",
+    "quote": false,
+    "t0": 328.22,
+    "t1": 329.813
+   },
+   {
+    "text": "He sees you right now as clear as noon.",
+    "quote": false,
+    "t0": 330.068,
+    "t1": 332.828
+   }
+  ],
+  "text": "Your room is dark to you. It is not dark to Him. He sees you right now as clear as noon.",
+  "t0": 326.548,
+  "t1": 332.828
+ },
+ {
+  "i": 32,
+  "sec": 9,
+  "screen": "HEBREWS 2:15",
+  "sents": [
+   {
+    "text": "The Bible says Jesus came to \"deliver them who through fear of death were all their lifetime subject to bondage.\"",
+    "quote": false,
+    "t0": 333.578,
+    "t1": 340.268
+   },
+   {
+    "text": "You do not have to live under that fear one more night.",
+    "quote": false,
+    "t0": 340.849,
+    "t1": 343.857
+   }
+  ],
+  "text": "The Bible says Jesus came to \"deliver them who through fear of death were all their lifetime subject to bondage.\" You do not have to live under that fear one more night.",
+  "t0": 333.578,
+  "t1": 343.857
+ },
+ {
+  "i": 33,
+  "sec": 9,
+  "screen": "JOHN 14:27",
+  "sents": [
+   {
+    "text": "\"Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you.",
+    "quote": true,
+    "t0": 344.607,
+    "t1": 351.508
+   },
+   {
+    "text": "Let not your heart be troubled, neither let it be afraid.\"",
+    "quote": false,
+    "t0": 351.741,
+    "t1": 355.107
+   }
+  ],
+  "text": "\"Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid.\"",
+  "t0": 344.607,
+  "t1": 355.107
+ },
+ {
+  "i": 34,
+  "sec": 9,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Jesus, the dark feels heavy tonight.",
+    "quote": false,
+    "t0": 355.857,
+    "t1": 358.065
+   },
+   {
+    "text": "Push it back.",
+    "quote": false,
+    "t0": 358.362,
+    "t1": 359.478
+   },
+   {
+    "text": "Fill this room with Your peace.",
+    "quote": false,
+    "t0": 359.971,
+    "t1": 362.325
+   },
+   {
+    "text": "I am not giving my mind to fear tonight.",
+    "quote": false,
+    "t0": 362.493,
+    "t1": 364.825
+   },
+   {
+    "text": "I am giving it to You.",
+    "quote": false,
+    "t0": 364.825,
+    "t1": 366.63
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 366.841,
+    "t1": 369.186
+   }
+  ],
+  "text": "Jesus, the dark feels heavy tonight. Push it back. Fill this room with Your peace. I am not giving my mind to fear tonight. I am giving it to You. In Jesus' name, Amen.",
+  "t0": 355.857,
+  "t1": 369.186
+ },
+ {
+  "i": 35,
+  "sec": 10,
+  "screen": "HIS WORST NIGHT",
+  "sents": [
+   {
+    "text": "Now think about Jesus in the garden the night before the cross.",
+    "quote": false,
+    "t0": 370.336,
+    "t1": 373.508
+   },
+   {
+    "text": "He said, \"My soul is exceeding sorrowful, even unto death.\"",
+    "quote": false,
+    "t0": 373.697,
+    "t1": 378.303
+   },
+   {
+    "text": "He fell on His face and prayed, \"nevertheless not as I will, but as thou wilt.\"",
+    "quote": false,
+    "t0": 378.753,
+    "t1": 384.485
+   }
+  ],
+  "text": "Now think about Jesus in the garden the night before the cross. He said, \"My soul is exceeding sorrowful, even unto death.\" He fell on His face and prayed, \"nevertheless not as I will, but as thou wilt.\"",
+  "t0": 370.336,
+  "t1": 384.485
+ },
+ {
+  "i": 36,
+  "sec": 10,
+  "screen": "HE FACED IT FOR YOU",
+  "sents": [
+   {
+    "text": "He walked into the darkest night there ever was, so that yours would not end in fear.",
+    "quote": false,
+    "t0": 385.235,
+    "t1": 390.289
+   },
+   {
+    "text": "He died for your sin, and He rose again.",
+    "quote": false,
+    "t0": 390.63,
+    "t1": 393.767
+   },
+   {
+    "text": "Death could not keep Him, so it cannot keep anyone who belongs to Him.",
+    "quote": false,
+    "t0": 394.478,
+    "t1": 399.121
+   }
+  ],
+  "text": "He walked into the darkest night there ever was, so that yours would not end in fear. He died for your sin, and He rose again. Death could not keep Him, so it cannot keep anyone who belongs to Him.",
+  "t0": 385.235,
+  "t1": 399.121
+ },
+ {
+  "i": 37,
+  "sec": 10,
+  "screen": "ROMANS 10:9",
+  "sents": [
+   {
+    "text": "If you have never given your life to Him, do it right here in the dark.",
+    "quote": false,
+    "t0": 399.871,
+    "t1": 404.426
+   },
+   {
+    "text": "\"That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.\"",
+    "quote": true,
+    "t0": 404.876,
+    "t1": 414.584
+   }
+  ],
+  "text": "If you have never given your life to Him, do it right here in the dark. \"That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.\"",
+  "t0": 399.871,
+  "t1": 414.584
+ },
+ {
+  "i": 38,
+  "sec": 10,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Jesus, I believe You died for me and rose again.",
+    "quote": false,
+    "t0": 415.334,
+    "t1": 418.413
+   },
+   {
+    "text": "I confess You as my Lord.",
+    "quote": false,
+    "t0": 418.581,
+    "t1": 420.5
+   },
+   {
+    "text": "I am Yours.",
+    "quote": false,
+    "t0": 420.69,
+    "t1": 421.696
+   },
+   {
+    "text": "Keep me tonight.",
+    "quote": false,
+    "t0": 421.929,
+    "t1": 422.74
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 422.972,
+    "t1": 425.138
+   }
+  ],
+  "text": "Jesus, I believe You died for me and rose again. I confess You as my Lord. I am Yours. Keep me tonight. In Jesus' name, Amen.",
+  "t0": 415.334,
+  "t1": 425.138
+ },
+ {
+  "i": 39,
+  "sec": 11,
+  "screen": "LAY IT DOWN",
+  "sents": [
+   {
+    "text": "Now breathe slow.",
+    "quote": false,
+    "t0": 426.288,
+    "t1": 427.178
+   },
+   {
+    "text": "Let your shoulders drop.",
+    "quote": false,
+    "t0": 427.411,
+    "t1": 428.982
+   },
+   {
+    "text": "Say it with me, quietly.",
+    "quote": false,
+    "t0": 429.324,
+    "t1": 431.091
+   },
+   {
+    "text": "\"I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.\"",
+    "quote": true,
+    "t0": 431.476,
+    "t1": 437.833
+   }
+  ],
+  "text": "Now breathe slow. Let your shoulders drop. Say it with me, quietly. \"I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.\"",
+  "t0": 426.288,
+  "t1": 437.833
+ },
+ {
+  "i": 40,
+  "sec": 11,
+  "screen": "PROVERBS 3:24",
+  "sents": [
+   {
+    "text": "\"When thou liest down, thou shalt not be afraid: yea, thou shalt lie down, and thy sleep shall be sweet.\"",
+    "quote": true,
+    "t0": 438.583,
+    "t1": 445.823
+   }
+  ],
+  "text": "\"When thou liest down, thou shalt not be afraid: yea, thou shalt lie down, and thy sleep shall be sweet.\"",
+  "t0": 438.583,
+  "t1": 445.823
+ },
+ {
+  "i": 41,
+  "sec": 11,
+  "screen": "GOODNIGHT",
+  "sents": [
+   {
+    "text": "Close your eyes.",
+    "quote": false,
+    "t0": 446.573,
+    "t1": 447.486
+   },
+   {
+    "text": "He is awake, so you can sleep.",
+    "quote": false,
+    "t0": 447.61,
+    "t1": 449.508
+   },
+   {
+    "text": "Goodnight.",
+    "quote": false,
+    "t0": 450.045,
+    "t1": 450.547
+   }
+  ],
+  "text": "Close your eyes. He is awake, so you can sleep. Goodnight.",
+  "t0": 446.573,
+  "t1": 450.547
+ }
+]

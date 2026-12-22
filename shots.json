@@ -11,9 +11,9 @@
   "moon3": "https://videos.pexels.com/video-files/15432968/15432968-uhd_3840_2160_30fps.mp4",
   "candle3": "https://videos.pexels.com/video-files/5767251/5767251-uhd_3840_2160_30fps.mp4",
   "nx_phonebed3": "https://videos.pexels.com/video-files/6943532/6943532-uhd_4096_2160_25fps.mp4",
-  "cdl4": "https://videos.pexels.com/video-files/5555358/5555358-uhd_3840_2160_24fps.mp4",
+  "moon_tree2": "https://videos.pexels.com/video-files/11533576/11533576-uhd_3840_2160_30fps.mp4",
   "moon8": "https://videos.pexels.com/video-files/11374206/11374206-uhd_2560_1440_60fps.mp4",
-  "cdl2": "https://videos.pexels.com/video-files/6981421/6981421-uhd_4096_2160_30fps.mp4"
+  "star1": "https://videos.pexels.com/video-files/7534808/7534808-uhd_3840_2160_30fps.mp4"
  },
  "lines": [
   [
@@ -35,11 +35,11 @@
   ],
   [
    "nx_phonebed3@0.1",
-   "cdl4@0.2"
+   "moon_tree2@0.2"
   ],
   [
    "moon8@0.2",
-   "cdl2@0.2"
+   "star1@0.2"
   ]
  ]
 }

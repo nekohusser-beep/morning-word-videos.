@@ -1,0 +1,49 @@
+=== KEYWORDS: night prayer for fear ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+night prayer for fear                  | 42 medium    |  121.8K |    4.4K |  20% |  10%
+night prayer for stress                | 42 medium    |  429.9K |    9.7K |  10% |   0%
+night prayer for today                 | 45 medium    |   47.6K |   12.7K |  20% |  10%
+night prayer for anxiety               | 45 medium    |  127.7K |    5.3K |  40% |  10%
+night prayer for deliverance           | 42 medium    |  179.9K |    3.9K |  70% |   0%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (28): night prayer for stress | night prayer for today | night prayer for anxiety | night prayer for deliverance | prayer for scared at night | healing prayer all night | prayer for night terrors | night prayer for the sick | night prayer for christian | prayer for sleep at night | prayer for good sleep at night | prayer for the night sleep | prayer for the night protection | night prayer for the family | prayer for today night | night prayer daily effective prayer | prayers for fear and protection | night prayer for blessing | night time prayers for healing | night prayers for healing | night prayer for peaceful sleep | night prayer for sleeping | nighttime prayer for anxiety | night prayer for miracle | night prayer by olukoya | night prayer robert clancy | night prayer for breakthrough | night prayer of protection
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer for fear and anxiety at night ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer for fear and anxiety at night   | 37 low       |  244.6K |    3.2K |   0% |   0%
+prayer for fear and anxiety            | 43 medium    |  129.3K |    3.2K |  60% |  10%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (2): prayer for fear and anxiety | prayers for fear and anxiety
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: psalm 4:8 prayer ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+psalm 4:8 prayer                       | 27 low       |     708 |     153 |  60% |  80%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: night prayer for protection and peace ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+night prayer for protection and peace  | 45 medium    |  391.3K |   10.5K |  60% |   0%
+night prayer for peace and protection  | 44 medium    |  273.5K |   17.3K |  40% |   0%
+night prayer for protection and healin | 40 medium    |  231.5K |   10.3K |  10% |   0%
+prayers for protection and peace       | 44 medium    |  894.2K |   25.3K |  20% |   0%
+night prayer for protection            | 48 medium    |  183.7K |     16K |  80% |   0%
+MATCHING (1): night prayer for peace and protection
+QUESTIONS (0): 
+RELATED (10): night prayer for protection and healing | prayers for protection and peace | night prayer for protection | night prayer for protection against evil | psalms prayer for protection from evil | night prayer of protection | prayer for protection while i sleep | prayer for god's protection against evil | night prayer for protection against evil spirits | night prayers for protection while sleeping
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: bedtime prayer for fear ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+bedtime prayer for fear                | 43 medium    |  696.1K |   12.8K |   0% |   0%
+night prayer for fear                  | 43 medium    |  338.1K |    8.2K |  20% |  10%
+bedtime prayers for healing            | 41 medium    |  216.5K |   16.2K |   0% |  10%
+bedtime prayer for anxiety             | 42 medium    |  265.6K |    7.4K |   0% |  10%
+bedtime prayer for peaceful sleep      | 45 medium    |  329.5K |   32.9K |  20% |  10%
+bedtime prayers for adults             | 42 medium    |  683.1K |   22.7K |   0% |  20%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (28): night prayer for fear | bedtime prayers for healing | bedtime prayer for anxiety | bedtime prayer for peaceful sleep | bedtime prayers for adults | prayer for scared at night | prayer for sleeping well | prayers for sleep and anxiety | night prayer for stress | prayer for good sleep and god's protection | prayers for fear and protection | prayer for fear and protection | prayer for fear and worry | prayer for those who cannot sleep | prayer for good sleep at night | nighttime prayers for my family protection | night prayer daily effective prayer | prayer for can't sleep | prayer for good sleep | bedtime prayer for peace | bedtime prayer for healing | bedtime prayer for family protection | nighttime prayers for healing | bedtime prayer for family | prayer for good night sleep | bedtime prayer daily effective prayer | bedtime prayer for sleep | night time prayers for healing
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

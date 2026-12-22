@@ -1,0 +1,142 @@
+[
+ {
+  "i": 0,
+  "sec": 1,
+  "screen": "SCARED FOR THEM?",
+  "sents": [
+   {
+    "text": "The second fear is for the people you love.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 2.432
+   },
+   {
+    "text": "The child who is not home yet.",
+    "quote": false,
+    "t0": 2.643,
+    "t1": 4.562
+   },
+   {
+    "text": "The parent who is getting older.",
+    "quote": false,
+    "t0": 4.773,
+    "t1": 6.28
+   },
+   {
+    "text": "The one who stopped answering your texts.",
+    "quote": false,
+    "t0": 6.578,
+    "t1": 8.659
+   }
+  ],
+  "text": "The second fear is for the people you love. The child who is not home yet. The parent who is getting older. The one who stopped answering your texts.",
+  "t0": 0.0,
+  "t1": 8.659
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "PSALM 121:4",
+  "sents": [
+   {
+    "text": "\"Behold, he that keepeth Israel shall neither slumber nor sleep.\"",
+    "quote": true,
+    "t0": 9.159,
+    "t1": 13.423
+   }
+  ],
+  "text": "\"Behold, he that keepeth Israel shall neither slumber nor sleep.\"",
+  "t0": 9.159,
+  "t1": 13.423
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "HE STAYS UP",
+  "sents": [
+   {
+    "text": "You can close your eyes because He never closes His.",
+    "quote": false,
+    "t0": 13.923,
+    "t1": 17.318
+   },
+   {
+    "text": "He is watching over them tonight, in places you cannot reach.",
+    "quote": false,
+    "t0": 17.746,
+    "t1": 21.484
+   }
+  ],
+  "text": "You can close your eyes because He never closes His. He is watching over them tonight, in places you cannot reach.",
+  "t0": 13.923,
+  "t1": 21.484
+ },
+ {
+  "i": 3,
+  "sec": 1,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, I lift up the ones I love by name.",
+    "quote": false,
+    "t0": 21.984,
+    "t1": 24.778
+   },
+   {
+    "text": "Keep them tonight.",
+    "quote": false,
+    "t0": 24.989,
+    "t1": 26.191
+   },
+   {
+    "text": "Watch over them where I cannot.",
+    "quote": false,
+    "t0": 26.424,
+    "t1": 28.104
+   },
+   {
+    "text": "Bring them home, body and soul.",
+    "quote": false,
+    "t0": 28.467,
+    "t1": 30.561
+   },
+   {
+    "text": "And help me trust You with them, because they were Yours before they were mine.",
+    "quote": false,
+    "t0": 30.772,
+    "t1": 36.23
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 36.73,
+    "t1": 38.632
+   }
+  ],
+  "text": "Lord, I lift up the ones I love by name. Keep them tonight. Watch over them where I cannot. Bring them home, body and soul. And help me trust You with them, because they were Yours before they were mine. In Jesus' name, Amen.",
+  "t0": 21.984,
+  "t1": 38.632
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full night prayer is on our channel.",
+    "quote": false,
+    "t0": 39.132,
+    "t1": 41.722
+   },
+   {
+    "text": "Pray it with us tonight.",
+    "quote": false,
+    "t0": 42.542,
+    "t1": 44.236
+   }
+  ],
+  "text": "The full night prayer is on our channel. Pray it with us tonight.",
+  "t0": 39.132,
+  "t1": 44.236
+ }
+]

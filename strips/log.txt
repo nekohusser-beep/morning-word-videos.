@@ -1,0 +1,12 @@
+pot6|4683403|7.680000|1920x1080|https://videos.pexels.com/video-files/4683403/4683403-hd_1920_1080_25fps.mp4
+boat_lake|11703543|59.626233|2048x1080|https://videos.pexels.com/video-files/11703543/11703543-hd_2048_1080_30fps.mp4
+mist_lake|2711140|29.845000|1920x1080|https://videos.pexels.com/video-files/2711140/2711140-hd_1920_1080_24fps.mp4
+boat_buoy|5667415|MISSING
+mist_lake2|34689939|MISSING
+praym_a|5206032|22.655000|1920x1080|https://videos.pexels.com/video-files/5206032/5206032-hd_1920_1080_25fps.mp4
+praym_b|8720440|12.640000|1920x1080|https://videos.pexels.com/video-files/8720440/8720440-hd_1920_1080_25fps.mp4
+praym_c|5206136|MISSING
+praym_d|5206102|25.600000|1920x1080|https://videos.pexels.com/video-files/5206102/5206102-hd_1920_1080_25fps.mp4
+praym_e|8179973|MISSING
+kneel_up|5988897|7.520000|1920x1080|https://videos.pexels.com/video-files/5988897/5988897-hd_1920_1080_25fps.mp4
+praym_f|8484390|MISSING

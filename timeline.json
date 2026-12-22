@@ -5,33 +5,27 @@
   "screen": "SCARED FOR THEM?",
   "sents": [
    {
-    "text": "The second fear is for the people you love.",
-    "quote": false,
-    "t0": 0.0,
-    "t1": 2.432
-   },
-   {
     "text": "The child who is not home yet.",
     "quote": false,
-    "t0": 2.643,
-    "t1": 4.562
+    "t0": 0.0,
+    "t1": 1.521
    },
    {
     "text": "The parent who is getting older.",
     "quote": false,
-    "t0": 4.773,
-    "t1": 6.28
+    "t0": 1.732,
+    "t1": 3.238
    },
    {
     "text": "The one who stopped answering your texts.",
     "quote": false,
-    "t0": 6.578,
-    "t1": 8.659
+    "t0": 3.536,
+    "t1": 5.628
    }
   ],
-  "text": "The second fear is for the people you love. The child who is not home yet. The parent who is getting older. The one who stopped answering your texts.",
+  "text": "The child who is not home yet. The parent who is getting older. The one who stopped answering your texts.",
   "t0": 0.0,
-  "t1": 8.659
+  "t1": 5.628
  },
  {
   "i": 1,
@@ -41,13 +35,13 @@
    {
     "text": "\"Behold, he that keepeth Israel shall neither slumber nor sleep.\"",
     "quote": true,
-    "t0": 9.159,
-    "t1": 13.423
+    "t0": 6.128,
+    "t1": 10.392
    }
   ],
   "text": "\"Behold, he that keepeth Israel shall neither slumber nor sleep.\"",
-  "t0": 9.159,
-  "t1": 13.423
+  "t0": 6.128,
+  "t1": 10.392
  },
  {
   "i": 2,
@@ -57,19 +51,19 @@
    {
     "text": "You can close your eyes because He never closes His.",
     "quote": false,
-    "t0": 13.923,
-    "t1": 17.318
+    "t0": 10.892,
+    "t1": 14.287
    },
    {
     "text": "He is watching over them tonight, in places you cannot reach.",
     "quote": false,
-    "t0": 17.746,
-    "t1": 21.484
+    "t0": 14.715,
+    "t1": 18.453
    }
   ],
   "text": "You can close your eyes because He never closes His. He is watching over them tonight, in places you cannot reach.",
-  "t0": 13.923,
-  "t1": 21.484
+  "t0": 10.892,
+  "t1": 18.453
  },
  {
   "i": 3,
@@ -79,43 +73,43 @@
    {
     "text": "Lord, I lift up the ones I love by name.",
     "quote": false,
-    "t0": 21.984,
-    "t1": 24.778
+    "t0": 18.953,
+    "t1": 21.748
    },
    {
     "text": "Keep them tonight.",
     "quote": false,
-    "t0": 24.989,
-    "t1": 26.191
+    "t0": 21.958,
+    "t1": 23.161
    },
    {
     "text": "Watch over them where I cannot.",
     "quote": false,
-    "t0": 26.424,
-    "t1": 28.104
+    "t0": 23.393,
+    "t1": 25.074
    },
    {
     "text": "Bring them home, body and soul.",
     "quote": false,
-    "t0": 28.467,
-    "t1": 30.561
+    "t0": 25.437,
+    "t1": 27.53
    },
    {
     "text": "And help me trust You with them, because they were Yours before they were mine.",
     "quote": false,
-    "t0": 30.772,
-    "t1": 36.23
+    "t0": 27.741,
+    "t1": 33.199
    },
    {
     "text": "In Jesus' name, Amen.",
     "quote": false,
-    "t0": 36.73,
-    "t1": 38.632
+    "t0": 33.699,
+    "t1": 35.602
    }
   ],
   "text": "Lord, I lift up the ones I love by name. Keep them tonight. Watch over them where I cannot. Bring them home, body and soul. And help me trust You with them, because they were Yours before they were mine. In Jesus' name, Amen.",
-  "t0": 21.984,
-  "t1": 38.632
+  "t0": 18.953,
+  "t1": 35.602
  },
  {
   "i": 4,
@@ -125,18 +119,18 @@
    {
     "text": "The full night prayer is on our channel.",
     "quote": false,
-    "t0": 39.132,
-    "t1": 41.722
+    "t0": 36.102,
+    "t1": 38.691
    },
    {
     "text": "Pray it with us tonight.",
     "quote": false,
-    "t0": 42.542,
-    "t1": 44.236
+    "t0": 39.511,
+    "t1": 41.205
    }
   ],
   "text": "The full night prayer is on our channel. Pray it with us tonight.",
-  "t0": 39.132,
-  "t1": 44.236
+  "t0": 36.102,
+  "t1": 41.205
  }
 ]

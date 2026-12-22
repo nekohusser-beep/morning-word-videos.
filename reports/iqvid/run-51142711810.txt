@@ -1,0 +1,27 @@
+=== KEYWORDS: how much is ten thousand talents ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+how much is ten thousand talents       | 22 low       |      46 |       2 |  10% | 100%
+how much is 10000                      | 32 low       |    3.6K |     132 |  10% |  70%
+how much is 100 billion                | 47 medium    |  843.5K |  150.9K |   0% |   0%
+how much is trillion                   | 44 medium    |  899.4K |   70.8K |  20% |  30%
+MATCHING (0): 
+QUESTIONS (10): how much is 10000 | how much is 100 billion | how much is trillion | how much is 10000 dollars | how much is 1000 yen | how much is 10 meter | how much is 10 karat gold worth | how much is 10k gold worth | how much is 10 oz | how much is 100 yen
+RELATED (3): 10 carat diamond price | 14k means how much money | ten thousand how many zeros
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: matthew 18 forgiveness ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+matthew 18 forgiveness                 | 31 low       |   20.5K |    1.2K |  40% |  30%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (5): matthew 18 verse 18 | matthew 18 21 35 | matthew 18 nkjv audio | forgiveness by matthew west | matthew 18 calvary chapel
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: forgive someone who is not sorry ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+forgive someone who is not sorry       | 34 low       |    3.6K |    2.2K |  10% |  70%
+how to forgive someone who isn't sorry | 35 low       |   53.2K |    7.2K |  30% |  40%
+how to forgive someone when they are n | 38 low       |  137.1K |    7.1K |  10% |  50%
+how forgive someone hurt you           | 41 medium    |  296.4K |    6.7K |  20% |   0%
+MATCHING (0): 
+QUESTIONS (5): how to forgive someone who isn't sorry | how to forgive someone when they are not sorry | how forgive someone hurt you | how to forgive someone who abused you | how to forgive when they aren't sorry
+RELATED (5): forgive yourself for being toxic | forgiveness is a decision | forgive others not because they deserve forgiveness | forgive someone who wronged you | forgiveness doesn't mean reconciliation
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

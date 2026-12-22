@@ -3,30 +3,30 @@
  "clips": {
   "bedm1": "https://videos.pexels.com/video-files/6944066/6944066-hd_2048_1080_25fps.mp4",
   "bedm2": "https://videos.pexels.com/video-files/6943528/6943528-hd_2048_1080_25fps.mp4",
+  "bedm3": "https://videos.pexels.com/video-files/6944082/6944082-hd_2048_1080_25fps.mp4",
   "bedm4": "https://videos.pexels.com/video-files/6943543/6943543-hd_2048_1080_25fps.mp4",
+  "candle1": "https://videos.pexels.com/video-files/3138263/3138263-hd_1920_1080_30fps.mp4",
   "candle3": "https://videos.pexels.com/video-files/5767251/5767251-hd_1920_1080_30fps.mp4",
   "candle5": "https://videos.pexels.com/video-files/5675905/5675905-hd_1920_1080_30fps.mp4",
-  "darkroom": "https://videos.pexels.com/video-files/18755430/18755430-hd_1920_1080_60fps.mp4",
   "door_lock_woman": "https://videos.pexels.com/video-files/8293019/8293019-hd_1920_1080_30fps.mp4",
   "man_time": "https://videos.pexels.com/video-files/6944077/6944077-hd_2048_1080_25fps.mp4",
   "moon1": "https://videos.pexels.com/video-files/854739/854739-hd_1920_1080_30fps.mp4",
   "moon3": "https://videos.pexels.com/video-files/15432968/15432968-hd_1920_1080_30fps.mp4",
-  "nw_window_night": "https://videos.pexels.com/video-files/4029316/4029316-hd_1920_1080_30fps.mp4",
   "nx_lockdoor": "https://videos.pexels.com/video-files/4066287/4066287-hd_1920_1080_30fps.mp4",
   "rlamp": "https://videos.pexels.com/video-files/10395311/10395311-hd_1280_720_30fps.mp4"
  },
  "lines": [
   [
    "man_time@0.03",
-   "darkroom@0.2"
+   "bedm3@0.3"
   ],
   [
    "bedm1@0.2",
    "bedm2@0.2"
   ],
   [
-   "nw_window_night@0.6",
-   "rlamp@0.2"
+   "rlamp@0.2",
+   "candle1@0.2"
   ],
   [
    "bedm4@0.2",

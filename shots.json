@@ -29,7 +29,6 @@
   "net_boat2": "https://videos.pexels.com/video-files/5580906/5580906-hd_1920_1080_24fps.mp4",
   "mist_lake": "https://videos.pexels.com/video-files/2711140/2711140-hd_1920_1080_24fps.mp4",
   "sea_sun2": "https://videos.pexels.com/video-files/6749367/6749367-hd_1920_1080_24fps.mp4",
-  "boat_lake": "https://videos.pexels.com/video-files/11703543/11703543-hd_2048_1080_30fps.mp4",
   "net3": "https://videos.pexels.com/video-files/8822570/8822570-hd_1920_1080_30fps.mp4",
   "cave_out1": "https://videos.pexels.com/video-files/3015505/3015505-hd_1920_1080_24fps.mp4",
   "walk_desert": "https://videos.pexels.com/video-files/4513831/4513831-hd_1920_1080_30fps.mp4",
@@ -158,7 +157,6 @@
    "sea_sun2@0.2"
   ],
   [
-   "boat_lake@0.2",
    "net3@0.2"
   ],
   [

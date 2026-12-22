@@ -193,7 +193,7 @@ for k, s in enumerate(shots):
     if speed != 1.0: vf = f"setpts=PTS/{speed}," + vf
     out = f"{D}/seg/{k:03d}.mp4"
     sh(["ffmpeg", "-nostdin", "-v", "error", "-y", "-ss", f"{start:.3f}", "-i", f"{D}/clips/{s['name']}.mp4", "-an", "-vf", vf,
-        "-frames:v", str(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", "-r", str(FPS), out])
+        "-frames:v", str(n), "-c:v", "libx264", "-preset", "veryfast", "-crf", "12", "-r", str(FPS), out])
     got = int(subprocess.check_output(["ffprobe", "-v", "error", "-count_frames", "-select_streams", "v:0", "-show_entries", "stream=nb_read_frames", "-of", "csv=p=0", out], text=True))
     if got < n:  # clip ran out: hold the last frame
         sh(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", out, "-vf", f"tpad=stop_mode=clone:stop={n-got}", "-c:v", "libx264", "-preset", "veryfast", "-crf", "16", out + ".fix.mp4"])
@@ -227,6 +227,6 @@ if os.path.exists(BED):  # optional music bed under the voice (bed.mp3 in WORKDI
     I, TP = meas(MIX); print(f"with bed ({bl} LUFS): I {I} TP {TP}", flush=True); AUD = MIX
 sh(["ffmpeg", "-nostdin", "-v", "error", "-y", "-i", f"{D}/bg.mp4", "-i", AUD,
     "-filter_complex", f"[0:v]ass={D}/text.ass:fontsdir={os.path.dirname(os.path.abspath(__file__))}/fonts,format=yuv420p[v]",
-    "-map", "[v]", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "6M", "-bufsize", "12M", "-profile:v", "high", "-pix_fmt", "yuv420p",
+    "-map", "[v]", "-map", "1:a", "-c:v", "libx264", "-preset", "slow", "-crf", os.environ.get("FINAL_CRF", "17"), "-maxrate", os.environ.get("FINAL_MAXRATE", "16M"), "-bufsize", "32M", "-tune", "film", "-profile:v", "high", "-pix_fmt", "yuv420p",
     "-c:a", "aac", "-b:a", "256k", "-ar", "48000", "-t", f"{TOTAL:.3f}", "-movflags", "+faststart", f"{D}/final.mp4"])
 print("done", len(shots), "shots")

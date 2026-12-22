@@ -1,7 +1,6 @@
 {
  "hook_cuts": [],
  "clips": {
-  "boat_lake": "https://videos.pexels.com/video-files/11703543/11703543-hd_2048_1080_30fps.mp4",
   "cave_out1": "https://videos.pexels.com/video-files/3015505/3015505-hd_1920_1080_24fps.mp4",
   "hands_up": "https://videos.pexels.com/video-files/19087710/19087710-hd_1920_1080_60fps.mp4",
   "kneel_bed": "https://videos.pexels.com/video-files/5206139/5206139-hd_1920_1080_25fps.mp4",
@@ -17,7 +16,8 @@
   "sea_sun2": "https://videos.pexels.com/video-files/6749367/6749367-hd_1920_1080_24fps.mp4",
   "sunrise_tl3": "https://videos.pexels.com/video-files/5847298/5847298-hd_1920_1080_30fps.mp4",
   "sunrise_tl4": "https://videos.pexels.com/video-files/5966258/5966258-hd_1920_1080_30fps.mp4",
-  "walk_sunrise": "https://videos.pexels.com/video-files/18089239/18089239-hd_2048_1080_30fps.mp4"
+  "walk_sunrise": "https://videos.pexels.com/video-files/18089239/18089239-hd_2048_1080_30fps.mp4",
+  "sea2": "https://videos.pexels.com/video-files/1879456/1879456-hd_1280_720_30fps.mp4"
  },
  "lines": [
   [
@@ -30,7 +30,7 @@
    "net_boat2@0.1",
    "mist_lake@0.2",
    "sea_sun2@0.2",
-   "boat_lake@0.2",
+   "sea2@0.2",
    "net3@0.2",
    "cave_out1@0.2"
   ],

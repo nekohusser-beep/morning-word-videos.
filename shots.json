@@ -9,7 +9,7 @@
   "moon5": "https://videos.pexels.com/video-files/11599944/11599944-uhd_3840_2160_30fps.mp4",
   "pray_group": "https://videos.pexels.com/video-files/6861292/6861292-uhd_3840_2160_25fps.mp4",
   "cdl1": "https://videos.pexels.com/video-files/10312216/10312216-uhd_3840_2160_30fps.mp4",
-  "nw_dadcarry1": "https://videos.pexels.com/video-files/4978271/4978271-uhd_3840_2160_25fps.mp4",
+  "hug_boy_dad": "https://videos.pexels.com/video-files/4297476/4297476-uhd_3840_2160_25fps.mp4",
   "dad_embrace": "https://videos.pexels.com/video-files/4297545/4297545-uhd_3840_2160_25fps.mp4",
   "star_mtn": "https://videos.pexels.com/video-files/13423306/13423306-uhd_3840_2160_24fps.mp4",
   "moon7": "https://videos.pexels.com/video-files/3579494/3579494-uhd_3840_2160_30fps.mp4",
@@ -31,7 +31,7 @@
   [
    "pray_group@0.2",
    "cdl1@0.2",
-   "nw_dadcarry1@0.2",
+   "hug_boy_dad@0.3",
    "dad_embrace@0.2",
    "star_mtn@0.2"
   ],

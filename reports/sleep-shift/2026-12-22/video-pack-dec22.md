@@ -5,10 +5,26 @@ Voice: 21 Martyrs narrator speaking the script directly (Chatterbox clone, run 5
 
 **Gate before upload:** IQ Vid is DONE on all 6 (keywords 51062930420 morning, 51062934270 night; proven Shorts 51062937644). GLASSER is NOT done: this run has no Glasser, so it is handed to Lumi with the keywords. Nothing goes up until Glasser has run and Neko says yes.
 
-## Built and checked
+## Rebuilt and checked after Neko's notes (Dec 22, afternoon)
 
-| Video | Length | Shots | Words heard back (Whisper medium) | Draft release (1080p) |
-|---|---|---|---|---|
+Neko: the voice sounded robotic and the picture was pixelated. Causes found: the phone copies sent at 9 AM were squeezed to 7 MB (70 kbps picture, 28 kbps sound), 16 b-roll clips were only 720p, every Short was cut from 1080p clips (a thin slice blown up), the final encode ran about 4 Mbps, and the voice was slowed with atempo. All fixed under the new SOP (tools/long-broll/QC-SOP.md):
+- Voice slowed with rubberband (formant kept) at 0.95 instead of atempo at 0.92, with longer pauses between sentences. The Philippians 1:6 verse is not stretched at all.
+- Longs: every clip 1080p or better. Shorts: every clip 4K. Final encode crf 17, slow preset: 8.5 to 10 Mbps.
+- Every master was looked at full size, frame by frame, and heard by two checkers (Whisper medium in the build, Whisper large-v3-turbo on the finished file). Between them every line was heard right.
+
+| Video | Length | Picture | Draft release (1080p) |
+|---|---|---|---|
+| God Is Not Done With You (morning) | 8:09 | 1080p, 9+ Mbps | notdone-php16-v3 |
+| Afraid Tonight? (night) | 7:28 | 1080p, 8.5 Mbps | afraid-ps48-v2 |
+| Short 1a Ready to quit? | 37.4 s | 1080x1920 from 4K, 8.3 Mbps | shorts1222-nda-v3 |
+| Short 1b Fell again? | 50.7 s | 1080x1920 from 4K, 9.5 Mbps | shorts1222-ndb-v6 |
+| Short 2a Afraid tonight? | 37.3 s | 1080x1920 from 4K, 10.3 Mbps | shorts1222-ata-v4 |
+| Short 2b Scared for them? | 41.3 s | 1080x1920 from 4K, 9.5 Mbps | shorts1222-atb-v4 |
+
+All older releases from today (v1, v2 and the first Short versions) are replaced by these. Both longs are under 8 minutes, so neither can carry a mid-roll ad.
+Scripts: morning-script-not-done-with-you.md, night-script-afraid-tonight.md. Thumbnails: not-done-with-you-thumbnail.jpg, afraid-tonight-thumbnail.jpg.
+
+---|---|---|---|---|
 | God Is Not Done With You (morning) | 8:16 | 105, none twice | 1,302 of 1,306 | notdone-php16-v1 |
 | Afraid Tonight? (night) | 7:33 | 90, none twice | 1,186 of 1,191 | afraid-ps48-v1 |
 | Short 1a Ready to quit? | 38.5 s | 14 | 101 of 101 | shorts1222-nda |
@@ -39,14 +55,14 @@ Feel like giving up this morning? Same fight, same weakness, same unanswered pra
 Type one word in the comments: Unfinished.
 
 0:00 Ready to quit?
-0:35 5 places you feel unfinished
-1:17 1. You fell again
-2:33 2. The prayer that isn't answered
-3:36 3. You feel behind
-4:46 4. You feel broken
-5:52 5. You are tired
-7:01 It is finished
-7:54 Get up
+0:34 5 places you feel unfinished
+1:16 1. You fell again
+2:31 2. The prayer that isn't answered
+3:33 3. You feel behind
+4:42 4. You feel broken
+5:47 5. You are tired
+6:55 It is finished
+7:47 Get up
 
 Scripture: King James Version. Narration: AI-generated voice.
 #morningprayer #godisnotdonewithyou #philippians16
@@ -81,13 +97,13 @@ Type one word in the comments: Safe.
 
 0:00 Afraid tonight?
 0:33 5 fears at night
-1:12 1. Tomorrow
-2:14 2. The people you love
-3:04 3. The money
-4:13 4. Your body
-4:59 5. The dark itself
-6:10 Jesus' worst night
-7:06 Lay it down
+1:11 1. Tomorrow
+2:12 2. The people you love
+3:02 3. The money
+4:10 4. Your body
+4:56 5. The dark itself
+6:06 Jesus' worst night
+7:01 Lay it down
 
 Scripture: King James Version. Narration: AI-generated voice.
 #nightprayer #bedtimeprayer #psalm48

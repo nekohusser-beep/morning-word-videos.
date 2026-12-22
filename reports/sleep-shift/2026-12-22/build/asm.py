@@ -17,8 +17,10 @@ def pick(j):
         print('LOW',j['id'],[c[:2] for c in C],[(' '.join(R[a:b]),'>',' '.join(H[c:d])) for o,a,b,c,d in difflib.SequenceMatcher(None,R,H,autojunk=False).get_opcodes() if o!='equal'])
     return C[0]
 sr=24000
-def slow(a):
-    r=subprocess.run(['ffmpeg','-nostdin','-v','error','-f','f32le','-ar','24000','-ac','1','-i','-','-af',f'atempo={Z}','-f','f32le','-'],input=a.tobytes(),capture_output=True,check=True).stdout
+ZO=json.load(open(S+'/zover.json')) if os.path.exists(S+'/zover.json') else {}
+def slow(a,z=None):
+    z=z or Z
+    r=subprocess.run(['ffmpeg','-nostdin','-v','error','-f','f32le','-ar','24000','-ac','1','-i','-','-af',f'rubberband=tempo={z}:transients=mixed:formant=preserved:pitchq=quality:window=standard','-f','f32le','-'],input=a.tobytes(),capture_output=True,check=True).stdout
     return np.frombuffer(r,np.float32).copy()
 # lines: list of dict(sec,screen,chunks=[ids],text sentences from source)
 if len(sys.argv)>7: LN=json.load(open(sys.argv[7]))[tag]
@@ -37,14 +39,14 @@ for li,l in enumerate(LN):
         if ci: pad(gp if 'PRAY' in l['screen'] or 'SAY IT' in l['screen'] else gs)
         _,tk,m=pick(j);a,q=sf.read(f"{D}/{cid}_t{tk}.wav",dtype='float32');W=m['words']
         e1=min(len(a),int((W[-1]['t1']+.35)*sr));i0=np.where(np.abs(a[:e1])>.006)[0];s0=max(0,i0[0]-480);e=min(e1,i0[-1]+1900)
-        a=slow(a[s0:e]);off=s0/sr;r=np.sqrt(np.mean(a[np.abs(a)>.01]**2));a*=.09/r;f=int(.012*sr);a[:f]*=np.linspace(0,1,f);a[-5*f:]*=np.linspace(1,0,5*f)
+        zz=ZO.get(cid,Z);a=slow(a[s0:e],zz);off=s0/sr;r=np.sqrt(np.mean(a[np.abs(a)>.01]**2));a*=.09/r;f=int(.012*sr);a[:f]*=np.linspace(0,1,f);a[-5*f:]*=np.linspace(1,0,5*f)
         ss=[{'text':src[k]['text'],'quote':src[k]['quote']} for k in j['si']]
         RW=[(w,x) for x,s in enumerate(ss) for w in N(s['text'])];HW=[(N(w['w'])[0],w) for w in W if N(w['w'])];own={}
         for x,y,n in difflib.SequenceMatcher(None,[w for w,_ in RW],[w for w,_ in HW],autojunk=False).get_matching_blocks():
             for z in range(n): own.setdefault(RW[x+z][1],[]).append(HW[y+z][1])
         pe=t
         for x,s in enumerate(ss):
-            w=own.get(x) or [W[-1]];s['t0']=round(max(pe,t+(w[0]['t0']-off)/Z) if x else t,3);s['t1']=round(min(t+len(a)/sr,t+(w[-1]['t1']-off)/Z+.05),3);pe=s['t1']
+            w=own.get(x) or [W[-1]];s['t0']=round(max(pe,t+(w[0]['t0']-off)/zz) if x else t,3);s['t1']=round(min(t+len(a)/sr,t+(w[-1]['t1']-off)/zz+.05),3);pe=s['t1']
         ss[-1]['t1']=round(t+len(a)/sr,3);L['sents']+=ss;out.append(a);t+=len(a)/sr
     L['text']=' '.join(s['text'] for s in L['sents']);L['t0']=L['sents'][0]['t0'];L['t1']=L['sents'][-1]['t1'];NT.append(L)
 pad(2.5 if len(sys.argv)<=7 and tag in 'mn' else 1.0);v=np.concatenate(out);v*=min(1,.95/np.abs(v).max())

@@ -1,0 +1,16 @@
+name: s1222-uhd-check
+on: {push: {branches: [tmp-s1222-uhd]}}
+permissions: {contents: write}
+jobs:
+  u:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir o
+          while read -r n id <&3; do best=""
+            for res in uhd_3840_2160 uhd_4096_2160 uhd_2560_1440 hd_2560_1440 uhd_3840_2026 uhd_4096_2048 hd_1920_1080 hd_2048_1080 hd_1920_1012 hd_1920_1018 hd_1920_1088 hd_1280_720 hd_1366_720; do
+              for fps in 25 30 24 50 60 29 23; do u="https://videos.pexels.com/video-files/$id/$id-${res}_${fps}fps.mp4"
+                c=$(curl -s -o /dev/null -w '%{http_code}' -I -A Mozilla/5.0 "$u"); if [ "$c" = 200 ]; then best=$u; break 2; fi; done; done
+            echo "$n|$id|$best" >> o/r.txt; done 3< l.txt
+          cd o; git init -q; git checkout -q -b tmp-s1222-uhdout; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm u; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1222-uhdout

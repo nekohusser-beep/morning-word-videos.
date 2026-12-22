@@ -1,7 +1,7 @@
 {
  "hook_cuts": [],
  "clips": {
-  "phone1": "https://videos.pexels.com/video-files/7988262/7988262-uhd_3840_2160_25fps.mp4",
+  "nw_rubface": "https://videos.pexels.com/video-files/6654092/6654092-uhd_3840_2160_25fps.mp4",
   "mirror_tears": "https://videos.pexels.com/video-files/6654155/6654155-uhd_3840_2160_25fps.mp4",
   "man_text3": "https://videos.pexels.com/video-files/4435253/4435253-uhd_3840_2160_25fps.mp4",
   "kneel_bed": "https://videos.pexels.com/video-files/5206139/5206139-uhd_3840_2160_25fps.mp4",
@@ -21,7 +21,7 @@
  },
  "lines": [
   [
-   "phone1@0.2",
+   "nw_rubface@0.3",
    "mirror_tears@0.2",
    "man_text3@0.2",
    "kneel_bed@0.2"

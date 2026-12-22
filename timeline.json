@@ -8,12 +8,12 @@
     "text": "You woke up this morning already thinking about quitting.",
     "quote": false,
     "t0": 0.0,
-    "t1": 2.951
+    "t1": 2.866
    }
   ],
   "text": "You woke up this morning already thinking about quitting.",
   "t0": 0.0,
-  "t1": 2.951
+  "t1": 2.866
  },
  {
   "i": 1,
@@ -23,25 +23,25 @@
    {
     "text": "Same fight as yesterday.",
     "quote": false,
-    "t0": 3.701,
-    "t1": 4.92
+    "t0": 3.766,
+    "t1": 4.948
    },
    {
     "text": "Same weakness.",
     "quote": false,
-    "t0": 5.174,
-    "t1": 6.05
+    "t0": 5.193,
+    "t1": 6.043
    },
    {
     "text": "Same unanswered prayer.",
     "quote": false,
-    "t0": 6.348,
-    "t1": 8.001
+    "t0": 6.33,
+    "t1": 7.935
    }
   ],
   "text": "Same fight as yesterday. Same weakness. Same unanswered prayer.",
-  "t0": 3.701,
-  "t1": 8.001
+  "t0": 3.766,
+  "t1": 7.935
  },
  {
   "i": 2,
@@ -51,13 +51,13 @@
    {
     "text": "And a quiet voice keeps asking if God gave up on you a long time ago.",
     "quote": false,
-    "t0": 8.751,
-    "t1": 13.494
+    "t0": 8.835,
+    "t1": 13.443
    }
   ],
   "text": "And a quiet voice keeps asking if God gave up on you a long time ago.",
-  "t0": 8.751,
-  "t1": 13.494
+  "t0": 8.835,
+  "t1": 13.443
  },
  {
   "i": 3,
@@ -67,19 +67,19 @@
    {
     "text": "He did not.",
     "quote": false,
-    "t0": 14.244,
-    "t1": 14.961
+    "t0": 14.343,
+    "t1": 15.039
    },
    {
     "text": "And before you get out of that bed, you need to hear what He promised about you.",
     "quote": false,
-    "t0": 15.128,
-    "t1": 20.24
+    "t0": 15.199,
+    "t1": 20.166
    }
   ],
   "text": "He did not. And before you get out of that bed, you need to hear what He promised about you.",
-  "t0": 14.244,
-  "t1": 20.24
+  "t0": 14.343,
+  "t1": 20.166
  },
  {
   "i": 4,
@@ -89,13 +89,13 @@
    {
     "text": "\"Being confident of this very thing, that he which hath begun a good work in you will perform it until the day of Jesus Christ.\"",
     "quote": true,
-    "t0": 20.99,
-    "t1": 29.347
+    "t0": 21.066,
+    "t1": 29.178
    }
   ],
   "text": "\"Being confident of this very thing, that he which hath begun a good work in you will perform it until the day of Jesus Christ.\"",
-  "t0": 20.99,
-  "t1": 29.347
+  "t0": 21.066,
+  "t1": 29.178
  },
  {
   "i": 5,
@@ -105,31 +105,31 @@
    {
     "text": "He began it.",
     "quote": false,
-    "t0": 30.097,
-    "t1": 30.917
+    "t0": 30.078,
+    "t1": 30.874
    },
    {
     "text": "He will finish it.",
     "quote": false,
-    "t0": 31.041,
-    "t1": 32.265
+    "t0": 30.992,
+    "t1": 32.179
    },
    {
     "text": "Not you.",
     "quote": false,
-    "t0": 32.411,
-    "t1": 33.048
+    "t0": 32.319,
+    "t1": 32.937
    },
    {
     "text": "Him.",
     "quote": false,
-    "t0": 33.259,
-    "t1": 34.118
+    "t0": 33.14,
+    "t1": 33.973
    }
   ],
   "text": "He began it. He will finish it. Not you. Him.",
-  "t0": 30.097,
-  "t1": 34.118
+  "t0": 30.078,
+  "t1": 33.973
  },
  {
   "i": 6,
@@ -139,25 +139,25 @@
    {
     "text": "This morning we are going to name five places a person feels unfinished.",
     "quote": false,
-    "t0": 35.268,
-    "t1": 39.592
+    "t0": 35.273,
+    "t1": 39.462
    },
    {
     "text": "We will put what God said next to each one, and pray over it.",
     "quote": false,
-    "t0": 40.086,
-    "t1": 44.486
+    "t0": 39.938,
+    "t1": 44.212
    },
    {
     "text": "Stay to the end, because we finish at the cross, and that is where the word finished comes from.",
     "quote": false,
-    "t0": 44.936,
-    "t1": 50.847
+    "t0": 44.762,
+    "t1": 50.499
    }
   ],
   "text": "This morning we are going to name five places a person feels unfinished. We will put what God said next to each one, and pray over it. Stay to the end, because we finish at the cross, and that is where the word finished comes from.",
-  "t0": 35.268,
-  "t1": 50.847
+  "t0": 35.273,
+  "t1": 50.499
  },
  {
   "i": 7,
@@ -167,31 +167,31 @@
    {
     "text": "And look at where Paul wrote that promise.",
     "quote": false,
-    "t0": 51.597,
-    "t1": 53.84
+    "t0": 51.399,
+    "t1": 53.572
    },
    {
     "text": "He was in chains.",
     "quote": false,
-    "t0": 54.333,
-    "t1": 55.883
+    "t0": 54.048,
+    "t1": 55.551
    },
    {
     "text": "He did not know if he would live or die.",
     "quote": false,
-    "t0": 56.181,
-    "t1": 58.47
+    "t0": 55.838,
+    "t1": 58.056
    },
    {
     "text": "He wrote about God finishing the work while his own life looked stopped.",
     "quote": false,
-    "t0": 58.768,
-    "t1": 63.168
+    "t0": 58.343,
+    "t1": 62.606
    }
   ],
   "text": "And look at where Paul wrote that promise. He was in chains. He did not know if he would live or die. He wrote about God finishing the work while his own life looked stopped.",
-  "t0": 51.597,
-  "t1": 63.168
+  "t0": 51.399,
+  "t1": 62.606
  },
  {
   "i": 8,
@@ -201,31 +201,31 @@
    {
     "text": "Before we pray, type one word in the comments.",
     "quote": false,
-    "t0": 64.318,
-    "t1": 67.264
+    "t0": 63.906,
+    "t1": 66.76
    },
    {
     "text": "Unfinished.",
     "quote": false,
-    "t0": 67.844,
-    "t1": 68.481
+    "t0": 67.321,
+    "t1": 67.939
    },
    {
     "text": "That is not a sad word.",
     "quote": false,
-    "t0": 69.04,
-    "t1": 70.677
+    "t0": 68.479,
+    "t1": 70.066
    },
    {
     "text": "It means God is still working on you, and somebody reading the comments this morning needs to see that.",
     "quote": false,
-    "t0": 70.91,
-    "t1": 76.651
+    "t0": 70.289,
+    "t1": 75.862
    }
   ],
   "text": "Before we pray, type one word in the comments. Unfinished. That is not a sad word. It means God is still working on you, and somebody reading the comments this morning needs to see that.",
-  "t0": 64.318,
-  "t1": 76.651
+  "t0": 63.906,
+  "t1": 75.862
  },
  {
   "i": 9,
@@ -235,31 +235,31 @@
    {
     "text": "The first place is that you fell again.",
     "quote": false,
-    "t0": 77.801,
-    "t1": 79.43
+    "t0": 77.162,
+    "t1": 78.741
    },
    {
     "text": "You promised God it was over.",
     "quote": false,
-    "t0": 79.597,
-    "t1": 81.256
+    "t0": 78.901,
+    "t1": 80.509
    },
    {
     "text": "You meant it.",
     "quote": false,
-    "t0": 81.445,
-    "t1": 82.538
+    "t0": 80.691,
+    "t1": 81.751
    },
    {
     "text": "And then you did it again, and now you feel like a liar every time you pray.",
     "quote": false,
-    "t0": 82.597,
-    "t1": 86.908
+    "t0": 81.807,
+    "t1": 85.995
    }
   ],
   "text": "The first place is that you fell again. You promised God it was over. You meant it. And then you did it again, and now you feel like a liar every time you pray.",
-  "t0": 77.801,
-  "t1": 86.908
+  "t0": 77.162,
+  "t1": 85.995
  },
  {
   "i": 10,
@@ -269,19 +269,19 @@
    {
     "text": "Peter knew that feeling.",
     "quote": false,
-    "t0": 87.658,
-    "t1": 88.945
+    "t0": 86.895,
+    "t1": 88.153
    },
    {
     "text": "The night before the cross, Jesus looked at him and said, \"Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren.\"",
     "quote": false,
-    "t0": 89.395,
-    "t1": 106.923
+    "t0": 88.703,
+    "t1": 105.689
    }
   ],
   "text": "Peter knew that feeling. The night before the cross, Jesus looked at him and said, \"Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren.\"",
-  "t0": 87.658,
-  "t1": 106.923
+  "t0": 86.895,
+  "t1": 105.689
  },
  {
   "i": 11,
@@ -291,31 +291,31 @@
    {
     "text": "Jesus knew Peter would deny Him three times.",
     "quote": false,
-    "t0": 107.673,
-    "t1": 110.477
+    "t0": 106.589,
+    "t1": 109.307
    },
    {
     "text": "He prayed for him anyway.",
     "quote": false,
-    "t0": 110.732,
-    "t1": 112.26
+    "t0": 109.552,
+    "t1": 111.033
    },
    {
     "text": "And He did not say if you come back.",
     "quote": false,
-    "t0": 112.449,
-    "t1": 115.543
+    "t0": 111.215,
+    "t1": 114.212
    },
    {
     "text": "He said when.",
     "quote": false,
-    "t0": 115.71,
-    "t1": 117.298
+    "t0": 114.373,
+    "t1": 115.925
    }
   ],
   "text": "Jesus knew Peter would deny Him three times. He prayed for him anyway. And He did not say if you come back. He said when.",
-  "t0": 107.673,
-  "t1": 117.298
+  "t0": 106.589,
+  "t1": 115.925
  },
  {
   "i": 12,
@@ -325,31 +325,31 @@
    {
     "text": "After the resurrection, the angel told the women to go tell the disciples, and Peter.",
     "quote": false,
-    "t0": 118.048,
-    "t1": 123.007
+    "t0": 116.825,
+    "t1": 121.629
    },
    {
     "text": "Peter by name.",
     "quote": false,
-    "t0": 123.088,
-    "t1": 124.659
+    "t0": 121.706,
+    "t1": 123.229
    },
    {
     "text": "Then Jesus asked him three times, \"lovest thou me?\"",
     "quote": false,
-    "t0": 125.001,
-    "t1": 128.159
+    "t0": 123.558,
+    "t1": 126.619
    },
    {
     "text": "Once for every time he had denied Him.",
     "quote": false,
-    "t0": 128.414,
-    "t1": 130.747
+    "t0": 126.863,
+    "t1": 129.137
    }
   ],
   "text": "After the resurrection, the angel told the women to go tell the disciples, and Peter. Peter by name. Then Jesus asked him three times, \"lovest thou me?\" Once for every time he had denied Him.",
-  "t0": 118.048,
-  "t1": 130.747
+  "t0": 116.825,
+  "t1": 129.137
  },
  {
   "i": 13,
@@ -359,13 +359,13 @@
    {
     "text": "Now, pray with me.",
     "quote": false,
-    "t0": 131.497,
-    "t1": 132.967
+    "t0": 130.037,
+    "t1": 131.474
    }
   ],
   "text": "Now, pray with me.",
-  "t0": 131.497,
-  "t1": 132.967
+  "t0": 130.037,
+  "t1": 131.474
  },
  {
   "i": 14,
@@ -375,43 +375,43 @@
    {
     "text": "Lord, You know I fell again.",
     "quote": false,
-    "t0": 133.717,
-    "t1": 135.776
+    "t0": 132.374,
+    "t1": 134.37
    },
    {
     "text": "I am not going to hide it or make excuses.",
     "quote": false,
-    "t0": 135.987,
-    "t1": 138.776
+    "t0": 134.573,
+    "t1": 137.275
    },
    {
     "text": "Forgive me.",
     "quote": false,
-    "t0": 139.313,
-    "t1": 140.254
+    "t0": 137.794,
+    "t1": 138.707
    },
    {
     "text": "Thank You for praying for me before I even fell.",
     "quote": false,
-    "t0": 140.487,
-    "t1": 143.653
+    "t0": 138.931,
+    "t1": 142.014
    },
    {
     "text": "Lift me back up this morning, and use what I learned on the floor to strengthen somebody else.",
     "quote": false,
-    "t0": 144.253,
-    "t1": 149.97
+    "t0": 142.714,
+    "t1": 148.253
    },
    {
     "text": "In Jesus' name, Amen.",
     "quote": false,
-    "t0": 150.203,
-    "t1": 152.529
+    "t0": 148.476,
+    "t1": 150.739
    }
   ],
   "text": "Lord, You know I fell again. I am not going to hide it or make excuses. Forgive me. Thank You for praying for me before I even fell. Lift me back up this morning, and use what I learned on the floor to strengthen somebody else. In Jesus' name, Amen.",
-  "t0": 133.717,
-  "t1": 152.529
+  "t0": 132.374,
+  "t1": 150.739
  },
  {
   "i": 15,
@@ -421,43 +421,43 @@
    {
     "text": "The second place is the prayer that still is not answered.",
     "quote": false,
-    "t0": 153.679,
-    "t1": 157.424
+    "t0": 152.039,
+    "t1": 155.668
    },
    {
     "text": "You have prayed it for months.",
     "quote": false,
-    "t0": 157.701,
-    "t1": 159.381
+    "t0": 155.934,
+    "t1": 157.563
    },
    {
     "text": "Maybe years.",
     "quote": false,
-    "t0": 159.614,
-    "t1": 160.49
+    "t0": 157.787,
+    "t1": 158.637
    },
    {
     "text": "The same name.",
     "quote": false,
-    "t0": 160.788,
-    "t1": 161.664
+    "t0": 158.923,
+    "t1": 159.773
    },
    {
     "text": "The same diagnosis.",
     "quote": false,
-    "t0": 162.048,
-    "t1": 162.946
+    "t0": 160.144,
+    "t1": 161.016
    },
    {
     "text": "The same empty bank account.",
     "quote": false,
-    "t0": 163.244,
-    "t1": 164.892
+    "t0": 161.302,
+    "t1": 162.905
    }
   ],
   "text": "The second place is the prayer that still is not answered. You have prayed it for months. Maybe years. The same name. The same diagnosis. The same empty bank account.",
-  "t0": 153.679,
-  "t1": 164.892
+  "t0": 152.039,
+  "t1": 162.905
  },
  {
   "i": 16,
@@ -467,19 +467,19 @@
    {
     "text": "God wrote this for the tired ones.",
     "quote": false,
-    "t0": 165.642,
-    "t1": 167.472
+    "t0": 163.805,
+    "t1": 165.579
    },
    {
     "text": "\"And let us not be weary in well doing: for in due season we shall reap, if we faint not.\"",
     "quote": true,
-    "t0": 167.727,
-    "t1": 173.952
+    "t0": 165.824,
+    "t1": 171.87
    }
   ],
   "text": "God wrote this for the tired ones. \"And let us not be weary in well doing: for in due season we shall reap, if we faint not.\"",
-  "t0": 165.642,
-  "t1": 173.952
+  "t0": 163.805,
+  "t1": 171.87
  },
  {
   "i": 17,
@@ -489,37 +489,37 @@
    {
     "text": "Due season.",
     "quote": false,
-    "t0": 174.702,
-    "t1": 175.873
+    "t0": 172.77,
+    "t1": 173.906
    },
    {
     "text": "Not your season.",
     "quote": false,
-    "t0": 176.236,
-    "t1": 177.416
+    "t0": 174.256,
+    "t1": 175.4
    },
    {
     "text": "His.",
     "quote": false,
-    "t0": 177.627,
-    "t1": 178.134
+    "t0": 175.603,
+    "t1": 176.095
    },
    {
     "text": "A farmer does not dig up the seed every morning to check on it.",
     "quote": false,
-    "t0": 178.345,
-    "t1": 181.764
+    "t0": 176.298,
+    "t1": 179.611
    },
    {
     "text": "He trusts what is happening under the dirt.",
     "quote": false,
-    "t0": 181.888,
-    "t1": 184.143
+    "t0": 179.729,
+    "t1": 181.928
    }
   ],
   "text": "Due season. Not your season. His. A farmer does not dig up the seed every morning to check on it. He trusts what is happening under the dirt.",
-  "t0": 174.702,
-  "t1": 184.143
+  "t0": 172.77,
+  "t1": 181.928
  },
  {
   "i": 18,
@@ -529,25 +529,25 @@
    {
     "text": "Hannah prayed for a child year after year, and her rival provoked her for it.",
     "quote": false,
-    "t0": 184.893,
-    "t1": 189.693
+    "t0": 182.828,
+    "t1": 187.479
    },
    {
     "text": "She kept going to the house of the Lord.",
     "quote": false,
-    "t0": 189.861,
-    "t1": 191.932
+    "t0": 187.639,
+    "t1": 189.647
    },
    {
     "text": "And the answer, when it came, was Samuel.",
     "quote": false,
-    "t0": 192.1,
-    "t1": 195.535
+    "t0": 189.808,
+    "t1": 193.149
    }
   ],
   "text": "Hannah prayed for a child year after year, and her rival provoked her for it. She kept going to the house of the Lord. And the answer, when it came, was Samuel.",
-  "t0": 184.893,
-  "t1": 195.535
+  "t0": 182.828,
+  "t1": 193.149
  },
  {
   "i": 19,
@@ -557,37 +557,37 @@
    {
     "text": "Father, You know the prayer I keep bringing You.",
     "quote": false,
-    "t0": 196.285,
-    "t1": 199.726
+    "t0": 194.049,
+    "t1": 197.382
    },
    {
     "text": "I am tired of waiting, and I am telling You the truth about that.",
     "quote": false,
-    "t0": 199.915,
-    "t1": 203.9
+    "t0": 197.564,
+    "t1": 201.425
    },
    {
     "text": "Keep me from fainting before the harvest.",
     "quote": false,
-    "t0": 204.154,
-    "t1": 206.747
+    "t0": 201.669,
+    "t1": 204.184
    },
    {
     "text": "Work under the dirt where I cannot see it, and give me the strength to keep sowing today.",
     "quote": false,
-    "t0": 207.347,
-    "t1": 212.048
+    "t0": 204.884,
+    "t1": 209.438
    },
    {
     "text": "In Jesus' name, Amen.",
     "quote": false,
-    "t0": 212.324,
-    "t1": 214.906
+    "t0": 209.704,
+    "t1": 212.22
    }
   ],
   "text": "Father, You know the prayer I keep bringing You. I am tired of waiting, and I am telling You the truth about that. Keep me from fainting before the harvest. Work under the dirt where I cannot see it, and give me the strength to keep sowing today. In Jesus' name, Amen.",
-  "t0": 196.285,
-  "t1": 214.906
+  "t0": 194.049,
+  "t1": 212.22
  },
  {
   "i": 20,
@@ -597,25 +597,25 @@
    {
     "text": "The third place is the feeling that you are behind.",
     "quote": false,
-    "t0": 216.056,
-    "t1": 218.835
+    "t0": 213.52,
+    "t1": 216.213
    },
    {
     "text": "Everybody your age has the house, the marriage, the career, the ministry.",
     "quote": false,
-    "t0": 219.415,
-    "t1": 224.422
+    "t0": 216.773,
+    "t1": 221.623
    },
    {
     "text": "And you are still trying to get your life started.",
     "quote": false,
-    "t0": 224.676,
-    "t1": 227.243
+    "t0": 221.868,
+    "t1": 224.357
    }
   ],
   "text": "The third place is the feeling that you are behind. Everybody your age has the house, the marriage, the career, the ministry. And you are still trying to get your life started.",
-  "t0": 216.056,
-  "t1": 227.243
+  "t0": 213.52,
+  "t1": 224.357
  },
  {
   "i": 21,
@@ -625,13 +625,13 @@
    {
     "text": "Paul said, \"Brethren, I count not myself to have apprehended: but this one thing I do, forgetting those things which are behind, and reaching forth unto those things which are before, I press toward the mark for the prize of the high calling of God in Christ Jesus.\"",
     "quote": false,
-    "t0": 227.993,
-    "t1": 246.991
+    "t0": 225.257,
+    "t1": 243.656
    }
   ],
   "text": "Paul said, \"Brethren, I count not myself to have apprehended: but this one thing I do, forgetting those things which are behind, and reaching forth unto those things which are before, I press toward the mark for the prize of the high calling of God in Christ Jesus.\"",
-  "t0": 227.993,
-  "t1": 246.991
+  "t0": 225.257,
+  "t1": 243.656
  },
  {
   "i": 22,
@@ -641,25 +641,25 @@
    {
     "text": "You cannot run forward while you stare at the years you lost.",
     "quote": false,
-    "t0": 247.741,
-    "t1": 251.282
+    "t0": 244.556,
+    "t1": 247.988
    },
    {
     "text": "God is not grading you against anybody else.",
     "quote": false,
-    "t0": 251.602,
-    "t1": 254.412
+    "t0": 248.296,
+    "t1": 251.019
    },
    {
     "text": "He is calling you forward from right where you are.",
     "quote": false,
-    "t0": 254.515,
-    "t1": 257.335
+    "t0": 251.117,
+    "t1": 253.861
    }
   ],
   "text": "You cannot run forward while you stare at the years you lost. God is not grading you against anybody else. He is calling you forward from right where you are.",
-  "t0": 247.741,
-  "t1": 257.335
+  "t0": 244.556,
+  "t1": 253.861
  },
  {
   "i": 23,
@@ -669,37 +669,37 @@
    {
     "text": "Lord, I am done measuring my life against other people.",
     "quote": false,
-    "t0": 258.085,
-    "t1": 261.828
+    "t0": 254.761,
+    "t1": 258.388
    },
    {
     "text": "Take the regret I have about the lost years.",
     "quote": false,
-    "t0": 262.104,
-    "t1": 264.98
+    "t0": 258.653,
+    "t1": 261.44
    },
    {
     "text": "Help me forget what is behind me and reach for what You put in front of me.",
     "quote": false,
-    "t0": 265.278,
-    "t1": 269.708
+    "t0": 261.727,
+    "t1": 266.025
    },
    {
     "text": "Show me one step I can take today.",
     "quote": false,
-    "t0": 270.308,
-    "t1": 272.298
+    "t0": 266.725,
+    "t1": 268.654
    },
    {
     "text": "In Jesus' name, Amen.",
     "quote": false,
-    "t0": 272.509,
-    "t1": 274.772
+    "t0": 268.856,
+    "t1": 271.056
    }
   ],
   "text": "Lord, I am done measuring my life against other people. Take the regret I have about the lost years. Help me forget what is behind me and reach for what You put in front of me. Show me one step I can take today. In Jesus' name, Amen.",
-  "t0": 258.085,
-  "t1": 274.772
+  "t0": 254.761,
+  "t1": 271.056
  },
  {
   "i": 24,
@@ -709,25 +709,25 @@
    {
     "text": "If you are still here, you are not as done as you thought.",
     "quote": false,
-    "t0": 275.522,
-    "t1": 278.976
+    "t0": 271.956,
+    "t1": 275.303
    },
    {
     "text": "Type the word Unfinished if you have not yet.",
     "quote": false,
-    "t0": 279.252,
-    "t1": 282.432
+    "t0": 275.569,
+    "t1": 278.65
    },
    {
     "text": "Two more places, and then the cross.",
     "quote": false,
-    "t0": 282.665,
-    "t1": 285.39
+    "t0": 278.874,
+    "t1": 281.525
    }
   ],
   "text": "If you are still here, you are not as done as you thought. Type the word Unfinished if you have not yet. Two more places, and then the cross.",
-  "t0": 275.522,
-  "t1": 285.39
+  "t0": 271.956,
+  "t1": 281.525
  },
  {
   "i": 25,
@@ -737,25 +737,25 @@
    {
     "text": "The fourth place is the feeling that you are too broken to fix.",
     "quote": false,
-    "t0": 286.54,
-    "t1": 290.093
+    "t0": 282.825,
+    "t1": 286.267
    },
    {
     "text": "Too much happened to you.",
     "quote": false,
-    "t0": 290.304,
-    "t1": 291.723
+    "t0": 286.47,
+    "t1": 287.846
    },
    {
     "text": "Too much damage was done.",
     "quote": false,
-    "t0": 291.956,
-    "t1": 294.038
+    "t0": 288.07,
+    "t1": 290.095
    }
   ],
   "text": "The fourth place is the feeling that you are too broken to fix. Too much happened to you. Too much damage was done.",
-  "t0": 286.54,
-  "t1": 294.038
+  "t0": 282.825,
+  "t1": 290.095
  },
  {
   "i": 26,
@@ -765,19 +765,19 @@
    {
     "text": "God sent Jeremiah down to the potter's house to watch a man at work.",
     "quote": false,
-    "t0": 294.788,
-    "t1": 299.286
+    "t0": 290.995,
+    "t1": 295.368
    },
    {
     "text": "\"And the vessel that he made of clay was marred in the hand of the potter: so he made it again another vessel, as seemed good to the potter to make it.\"",
     "quote": true,
-    "t0": 299.736,
-    "t1": 309.433
+    "t0": 295.918,
+    "t1": 305.311
    }
   ],
   "text": "God sent Jeremiah down to the potter's house to watch a man at work. \"And the vessel that he made of clay was marred in the hand of the potter: so he made it again another vessel, as seemed good to the potter to make it.\"",
-  "t0": 294.788,
-  "t1": 309.433
+  "t0": 290.995,
+  "t1": 305.311
  },
  {
   "i": 27,
@@ -787,31 +787,31 @@
    {
     "text": "Look at what the potter did with the marred clay.",
     "quote": false,
-    "t0": 310.183,
-    "t1": 312.655
+    "t0": 306.211,
+    "t1": 308.607
    },
    {
     "text": "He did not throw it out.",
     "quote": false,
-    "t0": 312.931,
-    "t1": 314.481
+    "t0": 308.872,
+    "t1": 310.375
    },
    {
     "text": "He kept it in his hands and made it again.",
     "quote": false,
-    "t0": 314.627,
-    "t1": 317.133
+    "t0": 310.514,
+    "t1": 312.943
    },
    {
     "text": "You are still in His hands.",
     "quote": false,
-    "t0": 317.453,
-    "t1": 319.588
+    "t0": 313.251,
+    "t1": 315.33
    }
   ],
   "text": "Look at what the potter did with the marred clay. He did not throw it out. He kept it in his hands and made it again. You are still in His hands.",
-  "t0": 310.183,
-  "t1": 319.588
+  "t0": 306.211,
+  "t1": 315.33
  },
  {
   "i": 28,
@@ -821,25 +821,25 @@
    {
     "text": "\"For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.\"",
     "quote": true,
-    "t0": 320.338,
-    "t1": 328.21
+    "t0": 316.23,
+    "t1": 323.855
    },
    {
     "text": "Workmanship.",
     "quote": false,
-    "t0": 328.791,
-    "t1": 329.742
+    "t0": 324.415,
+    "t1": 325.352
    },
    {
     "text": "You are something He is making, not something He is done with.",
     "quote": false,
-    "t0": 330.192,
-    "t1": 334.361
+    "t0": 325.902,
+    "t1": 329.949
    }
   ],
   "text": "\"For we are his workmanship, created in Christ Jesus unto good works, which God hath before ordained that we should walk in them.\" Workmanship. You are something He is making, not something He is done with.",
-  "t0": 320.338,
-  "t1": 334.361
+  "t0": 316.23,
+  "t1": 329.949
  },
  {
   "i": 29,
@@ -849,37 +849,37 @@
    {
     "text": "Father, You see every crack in me.",
     "quote": false,
-    "t0": 335.111,
-    "t1": 337.521
+    "t0": 330.849,
+    "t1": 333.186
    },
    {
     "text": "I cannot fix myself, and I am tired of trying.",
     "quote": false,
-    "t0": 337.71,
-    "t1": 341.325
+    "t0": 333.367,
+    "t1": 336.87
    },
    {
     "text": "I put myself back in Your hands this morning.",
     "quote": false,
-    "t0": 341.667,
-    "t1": 344.912
+    "t0": 337.199,
+    "t1": 340.343
    },
    {
     "text": "Make me again into whatever seems good to You.",
     "quote": false,
-    "t0": 344.912,
-    "t1": 348.195
+    "t0": 340.343,
+    "t1": 343.522
    },
    {
     "text": "In Jesus' name, Amen.",
     "quote": false,
-    "t0": 348.449,
-    "t1": 350.91
+    "t0": 343.767,
+    "t1": 346.157
    }
   ],
   "text": "Father, You see every crack in me. I cannot fix myself, and I am tired of trying. I put myself back in Your hands this morning. Make me again into whatever seems good to You. In Jesus' name, Amen.",
-  "t0": 335.111,
-  "t1": 350.91
+  "t0": 330.849,
+  "t1": 346.157
  },
  {
   "i": 30,
@@ -889,31 +889,31 @@
    {
     "text": "The fifth place is that you are just tired.",
     "quote": false,
-    "t0": 352.06,
-    "t1": 354.439
+    "t0": 347.457,
+    "t1": 349.763
    },
    {
     "text": "Not lazy.",
     "quote": false,
-    "t0": 354.737,
-    "t1": 355.787
+    "t0": 350.049,
+    "t1": 351.068
    },
    {
     "text": "Tired.",
     "quote": false,
-    "t0": 356.433,
-    "t1": 357.135
+    "t0": 351.692,
+    "t1": 352.373
    },
    {
     "text": "You have been strong for everybody, and nobody has been strong for you.",
     "quote": false,
-    "t0": 357.476,
-    "t1": 361.608
+    "t0": 352.702,
+    "t1": 356.714
    }
   ],
   "text": "The fifth place is that you are just tired. Not lazy. Tired. You have been strong for everybody, and nobody has been strong for you.",
-  "t0": 352.06,
-  "t1": 361.608
+  "t0": 347.457,
+  "t1": 356.714
  },
  {
   "i": 31,
@@ -923,13 +923,13 @@
    {
     "text": "\"But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.\"",
     "quote": true,
-    "t0": 362.358,
-    "t1": 373.913
+    "t0": 357.614,
+    "t1": 368.819
    }
   ],
   "text": "\"But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.\"",
-  "t0": 362.358,
-  "t1": 373.913
+  "t0": 357.614,
+  "t1": 368.819
  },
  {
   "i": 32,
@@ -939,25 +939,25 @@
    {
     "text": "And this morning came with new mercy already in it.",
     "quote": false,
-    "t0": 374.663,
-    "t1": 377.685
+    "t0": 369.719,
+    "t1": 372.648
    },
    {
     "text": "\"It is of the LORD's mercies that we are not consumed, because his compassions fail not.",
     "quote": true,
-    "t0": 377.853,
-    "t1": 383.294
+    "t0": 372.808,
+    "t1": 378.079
    },
    {
     "text": "They are new every morning: great is thy faithfulness.\"",
     "quote": false,
-    "t0": 383.505,
-    "t1": 387.66
+    "t0": 378.282,
+    "t1": 382.314
    }
   ],
   "text": "And this morning came with new mercy already in it. \"It is of the LORD's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.\"",
-  "t0": 374.663,
-  "t1": 387.66
+  "t0": 369.719,
+  "t1": 382.314
  },
  {
   "i": 33,
@@ -967,31 +967,31 @@
    {
     "text": "When Elijah was so tired he asked God to take his life, God did not lecture him.",
     "quote": false,
-    "t0": 388.41,
-    "t1": 393.836
+    "t0": 383.214,
+    "t1": 388.47
    },
    {
     "text": "He let him sleep, and He sent food, and He let him sleep again.",
     "quote": false,
-    "t0": 394.112,
-    "t1": 398.293
+    "t0": 388.735,
+    "t1": 392.785
    },
    {
     "text": "Then He spoke to him.",
     "quote": false,
-    "t0": 398.808,
-    "t1": 400.293
+    "t0": 393.283,
+    "t1": 394.722
    },
    {
     "text": "Rest is not quitting.",
     "quote": false,
-    "t0": 400.612,
-    "t1": 402.507
+    "t0": 395.03,
+    "t1": 396.878
    }
   ],
   "text": "When Elijah was so tired he asked God to take his life, God did not lecture him. He let him sleep, and He sent food, and He let him sleep again. Then He spoke to him. Rest is not quitting.",
-  "t0": 388.41,
-  "t1": 402.507
+  "t0": 383.214,
+  "t1": 396.878
  },
  {
   "i": 34,
@@ -1001,43 +1001,43 @@
    {
     "text": "Lord, I am tired.",
     "quote": false,
-    "t0": 403.257,
-    "t1": 404.793
+    "t0": 397.778,
+    "t1": 399.268
    },
    {
     "text": "I have nothing left to give today unless You give it to me first.",
     "quote": false,
-    "t0": 405.048,
-    "t1": 409.38
+    "t0": 399.513,
+    "t1": 403.71
    },
    {
     "text": "Renew my strength this morning.",
     "quote": false,
-    "t0": 409.765,
-    "t1": 411.62
+    "t0": 404.081,
+    "t1": 405.878
    },
    {
     "text": "Thank You that Your mercy did not run out last night.",
     "quote": false,
-    "t0": 412.243,
-    "t1": 415.38
+    "t0": 406.481,
+    "t1": 409.521
    },
    {
     "text": "Carry me through this day.",
     "quote": false,
-    "t0": 415.656,
-    "t1": 417.65
+    "t0": 409.786,
+    "t1": 411.726
    },
    {
     "text": "In Jesus' name, Amen.",
     "quote": false,
-    "t0": 418.25,
-    "t1": 420.152
+    "t0": 412.426,
+    "t1": 414.281
    }
   ],
   "text": "Lord, I am tired. I have nothing left to give today unless You give it to me first. Renew my strength this morning. Thank You that Your mercy did not run out last night. Carry me through this day. In Jesus' name, Amen.",
-  "t0": 403.257,
-  "t1": 420.152
+  "t0": 397.778,
+  "t1": 414.281
  },
  {
   "i": 35,
@@ -1047,19 +1047,19 @@
    {
     "text": "Now look at the cross.",
     "quote": false,
-    "t0": 421.302,
-    "t1": 422.715
+    "t0": 415.581,
+    "t1": 416.951
    },
    {
     "text": "Jesus hung there for you, and right before He died, He said, \"It is finished.\"",
     "quote": false,
-    "t0": 422.948,
-    "t1": 428.225
+    "t0": 417.175,
+    "t1": 422.289
    }
   ],
   "text": "Now look at the cross. Jesus hung there for you, and right before He died, He said, \"It is finished.\"",
-  "t0": 421.302,
-  "t1": 428.225
+  "t0": 415.581,
+  "t1": 422.289
  },
  {
   "i": 36,
@@ -1069,37 +1069,37 @@
    {
     "text": "He did not say I tried.",
     "quote": false,
-    "t0": 428.975,
-    "t1": 430.472
+    "t0": 423.189,
+    "t1": 424.64
    },
    {
     "text": "He did not say almost.",
     "quote": false,
-    "t0": 430.748,
-    "t1": 432.45
+    "t0": 424.905,
+    "t1": 426.555
    },
    {
     "text": "He said finished.",
     "quote": false,
-    "t0": 432.9,
-    "t1": 434.189
+    "t0": 426.99,
+    "t1": 428.24
    },
    {
     "text": "Every sin that makes you want to quit was paid for right there.",
     "quote": false,
-    "t0": 434.726,
-    "t1": 438.413
+    "t0": 428.758,
+    "t1": 432.34
    },
    {
     "text": "The work God started in you rests on that work, and that work is already done.",
     "quote": false,
-    "t0": 438.863,
-    "t1": 443.722
+    "t0": 432.89,
+    "t1": 437.612
    }
   ],
   "text": "He did not say I tried. He did not say almost. He said finished. Every sin that makes you want to quit was paid for right there. The work God started in you rests on that work, and that work is already done.",
-  "t0": 428.975,
-  "t1": 443.722
+  "t0": 423.189,
+  "t1": 437.612
  },
  {
   "i": 37,
@@ -1109,19 +1109,19 @@
    {
     "text": "If you have never given your life to Him, you can do it right now.",
     "quote": false,
-    "t0": 444.472,
-    "t1": 448.821
+    "t0": 438.512,
+    "t1": 442.73
    },
    {
     "text": "\"That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.\"",
     "quote": true,
-    "t0": 449.271,
-    "t1": 458.978
+    "t0": 443.28,
+    "t1": 452.691
    }
   ],
   "text": "If you have never given your life to Him, you can do it right now. \"That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.\"",
-  "t0": 444.472,
-  "t1": 458.978
+  "t0": 438.512,
+  "t1": 452.691
  },
  {
   "i": 38,
@@ -1131,31 +1131,31 @@
    {
     "text": "Jesus, I believe You died for me and God raised You from the dead.",
     "quote": false,
-    "t0": 459.728,
-    "t1": 464.808
+    "t0": 453.591,
+    "t1": 458.512
    },
    {
     "text": "I confess You as my Lord.",
     "quote": false,
-    "t0": 465.062,
-    "t1": 467.025
+    "t0": 458.757,
+    "t1": 460.66
    },
    {
     "text": "Begin Your good work in me today, and do not let me quit.",
     "quote": false,
-    "t0": 467.388,
-    "t1": 471.069
+    "t0": 461.01,
+    "t1": 464.575
    },
    {
     "text": "In Jesus' name, Amen.",
     "quote": false,
-    "t0": 471.236,
-    "t1": 473.386
+    "t0": 464.736,
+    "t1": 466.831
    }
   ],
   "text": "Jesus, I believe You died for me and God raised You from the dead. I confess You as my Lord. Begin Your good work in me today, and do not let me quit. In Jesus' name, Amen.",
-  "t0": 459.728,
-  "t1": 473.386
+  "t0": 453.591,
+  "t1": 466.831
  },
  {
   "i": 39,
@@ -1165,31 +1165,31 @@
    {
     "text": "You are not finished.",
     "quote": false,
-    "t0": 474.536,
-    "t1": 475.69
+    "t0": 468.131,
+    "t1": 469.25
    },
    {
     "text": "You are unfinished.",
     "quote": false,
-    "t0": 475.966,
-    "t1": 477.168
+    "t0": 469.516,
+    "t1": 470.682
    },
    {
     "text": "There is a difference.",
     "quote": false,
-    "t0": 477.597,
-    "t1": 478.842
+    "t0": 471.095,
+    "t1": 472.303
    },
    {
     "text": "Get up, wash your face, and go into this day knowing the One who started you is still working.",
     "quote": false,
-    "t0": 479.423,
-    "t1": 485.926
+    "t0": 472.863,
+    "t1": 479.178
    }
   ],
   "text": "You are not finished. You are unfinished. There is a difference. Get up, wash your face, and go into this day knowing the One who started you is still working.",
-  "t0": 474.536,
-  "t1": 485.926
+  "t0": 468.131,
+  "t1": 479.178
  },
  {
   "i": 40,
@@ -1199,24 +1199,24 @@
    {
     "text": "Send this to one person who has been talking about giving up.",
     "quote": false,
-    "t0": 486.676,
-    "t1": 490.173
+    "t0": 480.078,
+    "t1": 483.465
    },
    {
     "text": "And come back tonight.",
     "quote": false,
-    "t0": 490.173,
-    "t1": 491.586
+    "t0": 483.465,
+    "t1": 484.834
    },
    {
     "text": "We pray at night too.",
     "quote": false,
-    "t0": 491.688,
-    "t1": 493.615
+    "t0": 484.931,
+    "t1": 486.81
    }
   ],
   "text": "Send this to one person who has been talking about giving up. And come back tonight. We pray at night too.",
-  "t0": 486.676,
-  "t1": 493.615
+  "t0": 480.078,
+  "t1": 486.81
  }
 ]

@@ -9,7 +9,7 @@
   "net3": "https://videos.pexels.com/video-files/8822570/8822570-uhd_3840_2160_30fps.mp4",
   "walk_desert": "https://videos.pexels.com/video-files/4513831/4513831-uhd_3840_2160_30fps.mp4",
   "run4": "https://videos.pexels.com/video-files/7877144/7877144-uhd_4096_2160_25fps.mp4",
-  "walk_fog": "https://videos.pexels.com/video-files/11792115/11792115-uhd_3840_2160_25fps.mp4",
+  "riv3": "https://videos.pexels.com/video-files/16110091/16110091-uhd_3840_2160_60fps.mp4",
   "riv1": "https://videos.pexels.com/video-files/9339071/9339071-uhd_3840_2160_24fps.mp4",
   "praym_d": "https://videos.pexels.com/video-files/5206102/5206102-uhd_3840_2160_25fps.mp4",
   "praym2": "https://videos.pexels.com/video-files/7110221/7110221-uhd_3840_2160_24fps.mp4",
@@ -31,7 +31,7 @@
    "net3@0.2",
    "walk_desert@0.2",
    "run4@0.2",
-   "walk_fog@0.2",
+   "riv3@0.2",
    "riv1@0.2"
   ],
   [

@@ -1,0 +1,167 @@
+{
+ "s1": [
+  {
+   "sec": 1,
+   "screen": "READY TO QUIT?",
+   "ids": [
+    "m00_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "SAME FIGHT",
+   "ids": [
+    "m01_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "DID GOD GIVE UP ON YOU?",
+   "ids": [
+    "m02_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "HE DID NOT",
+   "ids": [
+    "m03_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "PHILIPPIANS 1:6",
+   "ids": [
+    "m04_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "HE WILL FINISH IT",
+   "ids": [
+    "m05_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "FULL PRAYER ON OUR CHANNEL",
+   "ids": [
+    "x00_00"
+   ]
+  }
+ ],
+ "s2": [
+  {
+   "sec": 1,
+   "screen": "FELL AGAIN?",
+   "ids": [
+    "m09_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "SIMON, SIMON",
+   "ids": [
+    "m10_00",
+    "m10_01"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "PRAY WITH ME",
+   "ids": [
+    "m14_00",
+    "m14_01"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "FULL PRAYER ON OUR CHANNEL",
+   "ids": [
+    "x00_00"
+   ]
+  }
+ ],
+ "s3": [
+  {
+   "sec": 1,
+   "screen": "AFRAID TONIGHT?",
+   "ids": [
+    "n00_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "YOUR MIND WON'T STOP",
+   "ids": [
+    "n01_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "YOU ARE NOT ALONE",
+   "ids": [
+    "n02_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "PSALM 4:8",
+   "ids": [
+    "n03_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "ONLY HIM",
+   "ids": [
+    "n04_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "FULL PRAYER ON OUR CHANNEL",
+   "ids": [
+    "x01_00"
+   ]
+  }
+ ],
+ "s4": [
+  {
+   "sec": 1,
+   "screen": "SCARED FOR THEM?",
+   "ids": [
+    "n14_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "PSALM 121:4",
+   "ids": [
+    "n15_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "HE STAYS UP",
+   "ids": [
+    "n16_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "PRAY WITH ME",
+   "ids": [
+    "n18_00",
+    "n18_01"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "FULL PRAYER ON OUR CHANNEL",
+   "ids": [
+    "x01_00"
+   ]
+  }
+ ]
+}

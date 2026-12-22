@@ -1,0 +1,23 @@
+{
+ "_what": "D17 series chain (Neko Nov 11 2026: 5 AM morning prayer -> 8:30 PM night prayer -> Bible reading). The nightly Studio finish uses this for the Related video on LONG prayer videos: a morning long points to its night long, a night long points to its sleep reading. Built Dec 22 2026 from yt-push longs run 51062871644 (every long on Blessed Prayers) and overnight/sleep-seo-v4.json (every sleep reading). Pairing rule: the night long points to the reading that holds the verse it leans on most; the morning long points to the night long closest in theme. Drafts get their id filled in when they are uploaded.",
+ "night_to_reading": [
+  {"night": "aPvElVAuG-k", "night_title": "Can't Sleep? Night Prayer for Anxiety Before Sleep | 1 Peter 5:7", "status": "scheduled Dec 23 8:30 PM ET", "reading": "aAxY3KZCjv4", "reading_title": "Fall Asleep to Mark 1-9", "why": "its storm scene is Mark 4:38-39, and 1 Peter has no reading of its own yet"},
+  {"night": "NApjSJ7GnlY", "night_title": "Do Not Fall Asleep Anxious. Night Prayer for Anxiety", "status": "public", "reading": "f_YplqCJP6E", "reading_title": "Fall Asleep to Matthew 1-17 (ocean waves)", "why": "it prays Matthew 6:26-27"},
+  {"night": "9GP_x0myPE8", "night_title": "Can't Turn Your Mind Off? Night Prayer Before Bed", "status": "public", "reading": "ZuoI12usfyc", "reading_title": "Fall Asleep to Proverbs 1-17", "why": "it closes on Proverbs 3:24"},
+  {"night": "948D4KxrgMY", "night_title": "What Is Heaven Really Like? Night Prayer Before Going To Bed (Revelation 21)", "status": "public", "reading": "jQ4GbwdLRfg", "reading_title": "Fall Asleep to Revelation (ocean waves)", "why": "the whole video is Revelation 21"},
+  {"night": "DRAFT tootired-rom826-v1", "night_title": "Too Tired to Pray? (Romans 8:26)", "status": "built Dec 21, not uploaded", "reading": "dfHu6xaYxDw", "reading_title": "Fall Asleep to Romans", "why": "Romans 8:26"},
+  {"night": "DRAFT afraid-ps48-v1", "night_title": "Afraid Tonight? (Psalm 4:8)", "status": "built Dec 22, not uploaded", "reading": "BFwsZGyPw70", "reading_title": "Fall Asleep to Psalms 1-31", "why": "Psalm 4:8 and Psalm 3:5 are in it"}
+ ],
+ "morning_to_night": [
+  {"morning": "IJsbiP8Kv1s", "morning_title": "Said Something You Regret? Guard Your Mouth | Psalm 141:3", "night": "9GP_x0myPE8", "why": "both deal with what the day left in your mouth and mind; the night one prays 1 John 1:9 and Ephesians 4:26"},
+  {"morning": "xlSudTHk5cM", "morning_title": "When Life Doesn't Go as Planned | Jeremiah 29:11", "night": "aPvElVAuG-k", "why": "plans falling apart, then the worry about tomorrow at night (live after Dec 23 8:30 PM; until then NApjSJ7GnlY)"},
+  {"morning": "n1TMXpHQ7Eg", "morning_title": "Scared of 2027? | Deuteronomy 31:8", "night": "DRAFT afraid-ps48-v1", "why": "fear of what is coming, morning and night (until it is up: NApjSJ7GnlY)"},
+  {"morning": "TIjXxGeUl0I", "morning_title": "No Way Out? God Will Make a Way | Isaiah 43:19", "night": "NApjSJ7GnlY", "why": "the same weight carried into the night"},
+  {"morning": "ZeuTbHVg0Tw", "morning_title": "Dreading Today? Psalm 91 Prayer", "night": "DRAFT afraid-ps48-v1", "why": "Psalm 91 protection by day, then the terror by night (until it is up: NApjSJ7GnlY)"},
+  {"morning": "Ljd1BwiVgGI", "morning_title": "Why Do I Keep Falling Back Into Sin? Morning Prayer", "night": "9GP_x0myPE8", "why": "the night one prays 1 John 1:9"},
+  {"morning": "W_SDNjJNupk", "morning_title": "Morning Prayer About Money | When Bills Keep You Up at Night", "night": "NApjSJ7GnlY", "why": "Philippians 4:6-7 at night, for the bill worry"},
+  {"morning": "DRAFT thankyou-ps1004-v1", "morning_title": "Hard to Say Thank You This Morning? | Psalm 100:4", "night": "DRAFT tootired-rom826-v1", "why": "weary heart, morning and night"},
+  {"morning": "DRAFT unloved-rom838-v1", "morning_title": "Feel Unloved? | Romans 8:38", "night": "DRAFT tootired-rom826-v1", "why": "both stand on Romans 8, built as a pair Dec 21"},
+  {"morning": "DRAFT notdone-php16-v1", "morning_title": "Feel Like Giving Up? God Is Not Done With You | Philippians 1:6", "night": "DRAFT afraid-ps48-v1", "why": "built as a pair Dec 22"}
+ ]
+}

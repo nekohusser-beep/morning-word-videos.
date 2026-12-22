@@ -8,12 +8,12 @@
     "text": "You woke up this morning already thinking about quitting.",
     "quote": false,
     "t0": 0.0,
-    "t1": 2.951
+    "t1": 2.866
    }
   ],
   "text": "You woke up this morning already thinking about quitting.",
   "t0": 0.0,
-  "t1": 2.951
+  "t1": 2.866
  },
  {
   "i": 1,
@@ -23,25 +23,25 @@
    {
     "text": "Same fight as yesterday.",
     "quote": false,
-    "t0": 3.451,
-    "t1": 4.67
+    "t0": 3.416,
+    "t1": 4.598
    },
    {
     "text": "Same weakness.",
     "quote": false,
-    "t0": 4.924,
-    "t1": 5.8
+    "t0": 4.843,
+    "t1": 5.693
    },
    {
     "text": "Same unanswered prayer.",
     "quote": false,
-    "t0": 6.098,
-    "t1": 7.751
+    "t0": 5.98,
+    "t1": 7.585
    }
   ],
   "text": "Same fight as yesterday. Same weakness. Same unanswered prayer.",
-  "t0": 3.451,
-  "t1": 7.751
+  "t0": 3.416,
+  "t1": 7.585
  },
  {
   "i": 2,
@@ -51,13 +51,13 @@
    {
     "text": "And a quiet voice keeps asking if God gave up on you a long time ago.",
     "quote": false,
-    "t0": 8.251,
-    "t1": 12.994
+    "t0": 8.135,
+    "t1": 12.743
    }
   ],
   "text": "And a quiet voice keeps asking if God gave up on you a long time ago.",
-  "t0": 8.251,
-  "t1": 12.994
+  "t0": 8.135,
+  "t1": 12.743
  },
  {
   "i": 3,
@@ -67,19 +67,19 @@
    {
     "text": "He did not.",
     "quote": false,
-    "t0": 13.494,
-    "t1": 14.211
+    "t0": 13.293,
+    "t1": 13.989
    },
    {
     "text": "And before you get out of that bed, you need to hear what He promised about you.",
     "quote": false,
-    "t0": 14.378,
-    "t1": 19.49
+    "t0": 14.149,
+    "t1": 19.116
    }
   ],
   "text": "He did not. And before you get out of that bed, you need to hear what He promised about you.",
-  "t0": 13.494,
-  "t1": 19.49
+  "t0": 13.293,
+  "t1": 19.116
  },
  {
   "i": 4,
@@ -89,13 +89,13 @@
    {
     "text": "\"Being confident of this very thing, that he which hath begun a good work in you will perform it until the day of Jesus Christ.\"",
     "quote": true,
-    "t0": 19.99,
-    "t1": 28.347
+    "t0": 19.666,
+    "t1": 27.778
    }
   ],
   "text": "\"Being confident of this very thing, that he which hath begun a good work in you will perform it until the day of Jesus Christ.\"",
-  "t0": 19.99,
-  "t1": 28.347
+  "t0": 19.666,
+  "t1": 27.778
  },
  {
   "i": 5,
@@ -105,31 +105,31 @@
    {
     "text": "He began it.",
     "quote": false,
-    "t0": 28.847,
-    "t1": 29.667
+    "t0": 28.328,
+    "t1": 29.124
    },
    {
     "text": "He will finish it.",
     "quote": false,
-    "t0": 29.791,
-    "t1": 31.015
+    "t0": 29.242,
+    "t1": 30.429
    },
    {
     "text": "Not you.",
     "quote": false,
-    "t0": 31.161,
-    "t1": 31.798
+    "t0": 30.569,
+    "t1": 31.187
    },
    {
     "text": "Him.",
     "quote": false,
-    "t0": 32.009,
-    "t1": 32.868
+    "t0": 31.39,
+    "t1": 32.223
    }
   ],
   "text": "He began it. He will finish it. Not you. Him.",
-  "t0": 28.847,
-  "t1": 32.868
+  "t0": 28.328,
+  "t1": 32.223
  },
  {
   "i": 6,
@@ -139,18 +139,18 @@
    {
     "text": "The full morning prayer is on our channel.",
     "quote": false,
-    "t0": 33.368,
-    "t1": 35.758
+    "t0": 32.773,
+    "t1": 35.089
    },
    {
     "text": "Pray it with us.",
     "quote": false,
-    "t0": 36.1,
-    "t1": 37.498
+    "t0": 35.418,
+    "t1": 36.786
    }
   ],
   "text": "The full morning prayer is on our channel. Pray it with us.",
-  "t0": 33.368,
-  "t1": 37.498
+  "t0": 32.773,
+  "t1": 36.786
  }
 ]

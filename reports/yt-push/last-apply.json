@@ -1,16 +1,16 @@
 {
- "BVJbMdeyQCQ-202612202145.json": [
+ "ChNh6ohPdrU-202612212200.json": [
   {
-   "video_id": "BVJbMdeyQCQ",
+   "video_id": "ChNh6ohPdrU",
    "mode": "apply",
-   "time_utc": "2026-12-21T02:42:55",
+   "time_utc": "2026-12-22T02:50:08",
    "changed": [
-    "categoryId"
+    "tags"
    ],
    "skipped": [],
    "errors": [],
-   "live_title": "Is God Evil? Darkness Is the Absence of Light",
-   "rollback": "reports/yt-push/rollback/BVJbMdeyQCQ-20261221-024255.json"
+   "live_title": "Stop Drifting From God Tonight | Judges 2:10",
+   "rollback": "reports/yt-push/rollback/ChNh6ohPdrU-20261222-025008.json"
   }
  ]
 }

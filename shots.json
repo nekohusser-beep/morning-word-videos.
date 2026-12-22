@@ -1,0 +1,49 @@
+{
+ "hook_cuts": [],
+ "clips": {
+  "boat_lake": "https://videos.pexels.com/video-files/11703543/11703543-hd_2048_1080_30fps.mp4",
+  "cave_out1": "https://videos.pexels.com/video-files/3015505/3015505-hd_1920_1080_24fps.mp4",
+  "hands_up": "https://videos.pexels.com/video-files/19087710/19087710-hd_1920_1080_60fps.mp4",
+  "kneel_bed": "https://videos.pexels.com/video-files/5206139/5206139-hd_1920_1080_25fps.mp4",
+  "kneel_pray2": "https://videos.pexels.com/video-files/8720438/8720438-hd_1920_1080_25fps.mp4",
+  "man_text3": "https://videos.pexels.com/video-files/4435253/4435253-hd_1920_1080_25fps.mp4",
+  "mirror_tears": "https://videos.pexels.com/video-files/6654155/6654155-hd_1920_1080_25fps.mp4",
+  "mist_lake": "https://videos.pexels.com/video-files/2711140/2711140-hd_1920_1080_24fps.mp4",
+  "net3": "https://videos.pexels.com/video-files/8822570/8822570-hd_1920_1080_30fps.mp4",
+  "net_boat2": "https://videos.pexels.com/video-files/5580906/5580906-hd_1920_1080_24fps.mp4",
+  "nx_phonethrow": "https://videos.pexels.com/video-files/4010825/4010825-hd_1920_1080_30fps.mp4",
+  "praym2": "https://videos.pexels.com/video-files/7110221/7110221-hd_1920_1080_24fps.mp4",
+  "praym_d": "https://videos.pexels.com/video-files/5206102/5206102-hd_1920_1080_25fps.mp4",
+  "sea_sun2": "https://videos.pexels.com/video-files/6749367/6749367-hd_1920_1080_24fps.mp4",
+  "sunrise_tl3": "https://videos.pexels.com/video-files/5847298/5847298-hd_1920_1080_30fps.mp4",
+  "sunrise_tl4": "https://videos.pexels.com/video-files/5966258/5966258-hd_1920_1080_30fps.mp4",
+  "walk_sunrise": "https://videos.pexels.com/video-files/18089239/18089239-hd_2048_1080_30fps.mp4"
+ },
+ "lines": [
+  [
+   "nx_phonethrow@0.6",
+   "mirror_tears@0.2",
+   "man_text3@0.2",
+   "kneel_bed@0.2"
+  ],
+  [
+   "net_boat2@0.1",
+   "mist_lake@0.2",
+   "sea_sun2@0.2",
+   "boat_lake@0.2",
+   "net3@0.2",
+   "cave_out1@0.2"
+  ],
+  [
+   "praym_d@0.2",
+   "praym2@0.2",
+   "hands_up@0.2",
+   "kneel_pray2@0.2",
+   "sunrise_tl3@0.2"
+  ],
+  [
+   "walk_sunrise@0.2",
+   "sunrise_tl4@0.2"
+  ]
+ ]
+}

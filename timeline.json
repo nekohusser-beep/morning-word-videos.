@@ -1,0 +1,126 @@
+[
+ {
+  "i": 0,
+  "sec": 1,
+  "screen": "FELL AGAIN?",
+  "sents": [
+   {
+    "text": "The first place is that you fell again.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 1.629
+   },
+   {
+    "text": "You promised God it was over.",
+    "quote": false,
+    "t0": 1.796,
+    "t1": 3.455
+   },
+   {
+    "text": "You meant it.",
+    "quote": false,
+    "t0": 3.644,
+    "t1": 4.737
+   },
+   {
+    "text": "And then you did it again, and now you feel like a liar every time you pray.",
+    "quote": false,
+    "t0": 4.796,
+    "t1": 9.107
+   }
+  ],
+  "text": "The first place is that you fell again. You promised God it was over. You meant it. And then you did it again, and now you feel like a liar every time you pray.",
+  "t0": 0.0,
+  "t1": 9.107
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "SIMON, SIMON",
+  "sents": [
+   {
+    "text": "Peter knew that feeling.",
+    "quote": false,
+    "t0": 9.607,
+    "t1": 10.894
+   },
+   {
+    "text": "The night before the cross, Jesus looked at him and said, \"Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren.\"",
+    "quote": false,
+    "t0": 11.294,
+    "t1": 28.822
+   }
+  ],
+  "text": "Peter knew that feeling. The night before the cross, Jesus looked at him and said, \"Simon, Simon, behold, Satan hath desired to have you, that he may sift you as wheat: But I have prayed for thee, that thy faith fail not: and when thou art converted, strengthen thy brethren.\"",
+  "t0": 9.607,
+  "t1": 28.822
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, You know I fell again.",
+    "quote": false,
+    "t0": 29.322,
+    "t1": 31.381
+   },
+   {
+    "text": "I am not going to hide it or make excuses.",
+    "quote": false,
+    "t0": 31.591,
+    "t1": 34.381
+   },
+   {
+    "text": "Forgive me.",
+    "quote": false,
+    "t0": 34.918,
+    "t1": 35.859
+   },
+   {
+    "text": "Thank You for praying for me before I even fell.",
+    "quote": false,
+    "t0": 36.091,
+    "t1": 39.257
+   },
+   {
+    "text": "Lift me back up this morning, and use what I learned on the floor to strengthen somebody else.",
+    "quote": false,
+    "t0": 39.757,
+    "t1": 45.474
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 45.707,
+    "t1": 48.033
+   }
+  ],
+  "text": "Lord, You know I fell again. I am not going to hide it or make excuses. Forgive me. Thank You for praying for me before I even fell. Lift me back up this morning, and use what I learned on the floor to strengthen somebody else. In Jesus' name, Amen.",
+  "t0": 29.322,
+  "t1": 48.033
+ },
+ {
+  "i": 3,
+  "sec": 1,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full morning prayer is on our channel.",
+    "quote": false,
+    "t0": 48.533,
+    "t1": 50.924
+   },
+   {
+    "text": "Pray it with us.",
+    "quote": false,
+    "t0": 51.265,
+    "t1": 52.664
+   }
+  ],
+  "text": "The full morning prayer is on our channel. Pray it with us.",
+  "t0": 48.533,
+  "t1": 52.664
+ }
+]

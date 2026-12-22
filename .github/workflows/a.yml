@@ -4,12 +4,12 @@ permissions: {contents: write}
 jobs:
   a:
     runs-on: ubuntu-latest
-    strategy: {fail-fast: false, matrix: {r: [notdone-php16-v2, afraid-ps48-v2, shorts1222-nda-v3, shorts1222-ndb-v6, shorts1222-ata-v4, shorts1222-atb-v4]}}
+    strategy: {fail-fast: false, matrix: {r: [notdone-php16-v2, afraid-ps48-v2, shorts1222-nda-v3, shorts1222-ndb-v6, shorts1222-ata-v4, shorts1222-atb-v4, notdone-php16-v3]}}
     env: {GH_TOKEN: "${{ github.token }}"}
     steps:
       - uses: actions/checkout@v4
       - run: |
-          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1; pip install -q faster-whisper
+          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1; pip install -q faster-whisper soundfile
           RID=$(gh api "repos/${{ github.repository }}/releases?per_page=60" --jq '.[]|select(.tag_name=="${{ matrix.r }}" or .name=="${{ matrix.r }}")|.id' | head -1)
           AID=$(gh api "repos/${{ github.repository }}/releases/$RID/assets" --jq '.[]|select(.name|endswith("1080p.mp4"))|.id')
           gh api -H "Accept: application/octet-stream" "repos/${{ github.repository }}/releases/assets/$AID" > v.mp4
@@ -17,7 +17,7 @@ jobs:
           mkdir o; python3 -c "
           from faster_whisper import WhisperModel
           m=WhisperModel('large-v3-turbo',compute_type='int8')
-          s,_=m.transcribe('a.wav',language='en',beam_size=5)
+          import soundfile as sf; a,_=sf.read('a.wav',dtype='float32'); s,_=m.transcribe(a,language='en',beam_size=5)
           open('o/${{ matrix.r }}.txt','w').write(' '.join(x.text.strip() for x in s))"
       - uses: actions/upload-artifact@v4
         with: {name: "${{ matrix.r }}", path: o/}

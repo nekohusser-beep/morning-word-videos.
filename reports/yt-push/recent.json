@@ -1,6 +1,30 @@
 {
- "made_utc": "2026-12-21T19:25:15.371742Z",
+ "made_utc": "2026-12-22T02:40:22.340067Z",
  "videos": [
+  {
+   "id": "VgfXgYUphEU",
+   "title": "Worried About Your Family? Night Prayer | Psalm 121:7 KJV",
+   "published_utc": "2026-12-22T00:30:00Z",
+   "publish_at_utc": null,
+   "privacy": "public",
+   "kind": "short",
+   "seconds": 36,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 16
+  },
+  {
+   "id": "ChNh6ohPdrU",
+   "title": "Stop Drifting From God Tonight | Judges 2:10",
+   "published_utc": "2026-12-22T00:13:30Z",
+   "publish_at_utc": null,
+   "privacy": "public",
+   "kind": "short",
+   "seconds": 33,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 0
+  },
   {
    "id": "xlSudTHk5cM",
    "title": "When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer",
@@ -206,18 +230,6 @@
    "tag_count": 16
   },
   {
-   "id": "VgfXgYUphEU",
-   "title": "Worried About Your Family? Night Prayer | Psalm 121:7 KJV",
-   "published_utc": "2026-12-19T18:30:33Z",
-   "publish_at_utc": "2026-12-22T00:30:00Z",
-   "privacy": "private",
-   "kind": "short",
-   "seconds": 36,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 16
-  },
-  {
    "id": "HfcOaNmNEyI",
    "title": "Carrying Too Much Today? Midday Prayer | 1 Peter 5:7 KJV",
    "published_utc": "2026-12-19T17:00:25Z",
@@ -240,30 +252,6 @@
    "categoryId": "22",
    "language": "en",
    "tag_count": 16
-  },
-  {
-   "id": "T_eEAYGeG08",
-   "title": "Mind Racing? Night Prayer Before Sleep | Psalm 46:10 KJV",
-   "published_utc": "2026-12-19T00:30:09Z",
-   "publish_at_utc": null,
-   "privacy": "public",
-   "kind": "short",
-   "seconds": 35,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 16
-  },
-  {
-   "id": "nZMdxy1xNQ8",
-   "title": "She Asked Him to Leave So She Could Talk to AI | Matthew 6:6",
-   "published_utc": "2026-12-18T22:00:09Z",
-   "publish_at_utc": null,
-   "privacy": "public",
-   "kind": "short",
-   "seconds": 63,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 17
   },
   {
    "id": "n1TMXpHQ7Eg",

@@ -90,12 +90,12 @@
     "text": "\"Being confident of this very thing, that he which hath begun a good work in you will perform it until the day of Jesus Christ.\"",
     "quote": true,
     "t0": 19.666,
-    "t1": 27.778
+    "t1": 27.372
    }
   ],
   "text": "\"Being confident of this very thing, that he which hath begun a good work in you will perform it until the day of Jesus Christ.\"",
   "t0": 19.666,
-  "t1": 27.778
+  "t1": 27.372
  },
  {
   "i": 5,
@@ -105,31 +105,31 @@
    {
     "text": "He began it.",
     "quote": false,
-    "t0": 28.328,
-    "t1": 29.124
+    "t0": 27.922,
+    "t1": 28.718
    },
    {
     "text": "He will finish it.",
     "quote": false,
-    "t0": 29.242,
-    "t1": 30.429
+    "t0": 28.837,
+    "t1": 30.024
    },
    {
     "text": "Not you.",
     "quote": false,
-    "t0": 30.569,
-    "t1": 31.187
+    "t0": 30.163,
+    "t1": 30.781
    },
    {
     "text": "Him.",
     "quote": false,
-    "t0": 31.39,
-    "t1": 32.223
+    "t0": 30.984,
+    "t1": 31.817
    }
   ],
   "text": "He began it. He will finish it. Not you. Him.",
-  "t0": 28.328,
-  "t1": 32.223
+  "t0": 27.922,
+  "t1": 31.817
  },
  {
   "i": 6,
@@ -139,18 +139,18 @@
    {
     "text": "The full morning prayer is on our channel.",
     "quote": false,
-    "t0": 32.773,
-    "t1": 35.089
+    "t0": 32.367,
+    "t1": 34.684
    },
    {
     "text": "Pray it with us.",
     "quote": false,
-    "t0": 35.418,
-    "t1": 36.786
+    "t0": 35.013,
+    "t1": 36.38
    }
   ],
   "text": "The full morning prayer is on our channel. Pray it with us.",
-  "t0": 32.773,
-  "t1": 36.786
+  "t0": 32.367,
+  "t1": 36.38
  }
 ]

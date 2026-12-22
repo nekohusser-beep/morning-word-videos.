@@ -11,9 +11,9 @@
   "pray_bible": "https://videos.pexels.com/video-files/9589518/9589518-uhd_4096_2160_25fps.mp4",
   "pot1": "https://videos.pexels.com/video-files/12690282/12690282-uhd_3840_2160_24fps.mp4",
   "rays3": "https://videos.pexels.com/video-files/18499673/18499673-uhd_3840_2160_25fps.mp4",
-  "nw_hand2": "https://videos.pexels.com/video-files/8928261/8928261-uhd_3840_2160_25fps.mp4",
+  "run2": "https://videos.pexels.com/video-files/14458142/14458142-uhd_3840_2160_24fps.mp4",
   "praym2": "https://videos.pexels.com/video-files/7110221/7110221-uhd_3840_2160_24fps.mp4",
-  "walk_back1": "https://videos.pexels.com/video-files/14009143/14009143-uhd_3840_2160_60fps.mp4",
+  "sun_mtn": "https://videos.pexels.com/video-files/3119307/3119307-uhd_3840_2160_30fps.mp4",
   "praym_d": "https://videos.pexels.com/video-files/5206102/5206102-uhd_3840_2160_25fps.mp4"
  },
  "lines": [
@@ -38,11 +38,11 @@
    "rays3@0.2"
   ],
   [
-   "nw_hand2@0.4",
+   "run2@0.2",
    "praym2@0.2"
   ],
   [
-   "walk_back1@0.2",
+   "sun_mtn@0.2",
    "praym_d@0.2"
   ]
  ]

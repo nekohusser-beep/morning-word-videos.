@@ -4,7 +4,7 @@ Nothing posted, scheduled or uploaded. Cost $0. No Christmas or holiday content.
 Voice: 21 Martyrs narrator speaking the script directly (Chatterbox clone, run 51251510784 + 51251680815), rubberband 0.95 (the main verse in each long not stretched), CC0 piano bed at -31 LUFS. Every prayer closes "In Jesus' name, Amen." All 33 quotes matched word for word against the KJV text before voicing.
 Built to tools/long-broll/QC-SOP.md: longs use only 1080p+ clips, Shorts use only 4K clips, final encode crf 17. Every clip's probe strip was looked at before the build; 21 were dropped (2 with Christmas decorations, 1 Muslim prayer mat, dark, blurry or fading-to-black clips).
 
-**Gate before upload:** IQ Vid is DONE on all 6 (keywords 51251532812 morning, 51251535285 night; proven Shorts 51251537678). GLASSER is NOT done: this run has no Glasser, so it goes to Lumi with the keywords. Nothing goes up until Glasser has run and Neko says yes.
+**Gate before upload:** IQ Vid is DONE on all 6 (keywords 51251532812 morning, 51251535285 night; proven Shorts 51251537678). GLASSER is DONE too (Lumi, Dec 23 12:52 AM ET, $0.017 under the $0.05 cap Neko set, task lum427): "prayer to admit when you are wrong" and "night prayer after a bad day" have no Google data; "prayer for humility" 2,400-2,900/mo, "proverbs 28:13" 6,600/mo, "his mercies are new every morning" 9,900/mo, "ephesians 4:26" 6,600/mo, "lamentations 3:22-23" 33,100/mo, "dont go to bed angry" 320/mo. So the morning title now leads with "Prayer for Humility" (was "Prayer to Admit When You Are Wrong"); every other title stays, and the tags already carry each keyword Lumi named. Nothing goes up until Neko says yes.
 
 Scripts: morning-script-admit-wrong.md, night-script-messed-up-today.md. Thumbnails: too-proud-thumbnail.jpg (TOO PROUD TO SAY SORRY?), messed-up-thumbnail.jpg (MESSED UP TODAY?).
 
@@ -30,7 +30,7 @@ IQ Vid (run 51251532812): "prayer to admit when you are wrong" low 25, 53.8K vie
 
 Title:
 ```
-Too Proud to Say Sorry? Prayer to Admit When You Are Wrong | Morning Prayer | Proverbs 28:13
+Too Proud to Say Sorry? Morning Prayer for Humility | Proverbs 28:13
 ```
 Description:
 ```
@@ -115,7 +115,7 @@ IQ Vid proven Shorts (run 51251537678): Shorts titled "admit you were wrong" sit
 Know You Were Wrong? Pray This Before You Say Sorry | Proverbs 28:13
 ```
 ```
-You knew you were wrong the second the words left your mouth. Covering it keeps you stuck. Confessing it opens the door to mercy. The full morning prayer is on our channel: "Too Proud to Say Sorry? Prayer to Admit When You Are Wrong | Morning Prayer | Proverbs 28:13".
+You knew you were wrong the second the words left your mouth. Covering it keeps you stuck. Confessing it opens the door to mercy. The full morning prayer is on our channel: "Too Proud to Say Sorry? Morning Prayer for Humility | Proverbs 28:13".
 
 "He that covereth his sins shall not prosper: but whoso confesseth and forsaketh them shall have mercy." Proverbs 28:13
 #shorts #prayer #proverbs2813
@@ -128,7 +128,7 @@ prayer to admit when you are wrong, too proud to say sorry, proverbs 28:13, pray
 Scared God Won't Take You Back? Watch What the Father Did | Luke 15:20
 ```
 ```
-Scared God will not take you back after what you did? The son came home with a speech ready. The father ran. The full morning prayer is on our channel: "Too Proud to Say Sorry? Prayer to Admit When You Are Wrong | Morning Prayer | Proverbs 28:13".
+Scared God will not take you back after what you did? The son came home with a speech ready. The father ran. The full morning prayer is on our channel: "Too Proud to Say Sorry? Morning Prayer for Humility | Proverbs 28:13".
 
 "But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him." Luke 15:20
 #shorts #prodigalson #prayer

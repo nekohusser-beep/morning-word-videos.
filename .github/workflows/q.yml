@@ -1,0 +1,12 @@
+name: s1223-etsy-state
+on: {push: {branches: [tmp-s1223-etsyq]}}
+permissions: {contents: write}
+jobs:
+  q:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q requests cryptography && python3 q.py
+        env: {VAULT_KEY: "${{ secrets.VAULT_KEY }}"}
+      - run: |
+          cd o; git init -q; git checkout -q -b tmp-s1223-etsyqout; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm r; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1223-etsyqout

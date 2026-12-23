@@ -1,0 +1,162 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "ALONE TONIGHT?",
+  "sents": [
+   {
+    "text": "The house is quiet tonight.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 1.119
+   },
+   {
+    "text": "Too quiet.",
+    "quote": false,
+    "t0": 1.385,
+    "t1": 2.561
+   }
+  ],
+  "text": "The house is quiet tonight. Too quiet.",
+  "t0": 0.0,
+  "t1": 2.561
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "NOBODY TO TALK TO",
+  "sents": [
+   {
+    "text": "No one to talk to.",
+    "quote": false,
+    "t0": 3.161,
+    "t1": 4.158
+   },
+   {
+    "text": "No one asking how your day went.",
+    "quote": false,
+    "t0": 4.277,
+    "t1": 6.646
+   }
+  ],
+  "text": "No one to talk to. No one asking how your day went.",
+  "t0": 3.161,
+  "t1": 6.646
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "THE SILENCE IS LOUD",
+  "sents": [
+   {
+    "text": "And the silence gets loud when you lie down.",
+    "quote": false,
+    "t0": 7.246,
+    "t1": 9.773
+   }
+  ],
+  "text": "And the silence gets loud when you lie down.",
+  "t0": 7.246,
+  "t1": 9.773
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "HEBREWS 13:5",
+  "sents": [
+   {
+    "text": "But God said something about this room tonight.",
+    "quote": false,
+    "t0": 10.373,
+    "t1": 12.436
+   },
+   {
+    "text": "\"I will never leave thee, nor forsake thee.\"",
+    "quote": true,
+    "t0": 12.706,
+    "t1": 15.455
+   }
+  ],
+  "text": "But God said something about this room tonight. \"I will never leave thee, nor forsake thee.\"",
+  "t0": 10.373,
+  "t1": 15.455
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "NEVER",
+  "sents": [
+   {
+    "text": "Never.",
+    "quote": false,
+    "t0": 16.055,
+    "t1": 16.435
+   },
+   {
+    "text": "Not tonight, and not one night of your life.",
+    "quote": false,
+    "t0": 16.806,
+    "t1": 19.616
+   }
+  ],
+  "text": "Never. Not tonight, and not one night of your life.",
+  "t0": 16.055,
+  "t1": 19.616
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, it is dark in here, but not to You.",
+    "quote": false,
+    "t0": 20.216,
+    "t1": 23.251
+   },
+   {
+    "text": "Quiet my thoughts.",
+    "quote": false,
+    "t0": 23.833,
+    "t1": 25.062
+   },
+   {
+    "text": "Sit with me in this room tonight, and let me feel that You are near.",
+    "quote": false,
+    "t0": 25.307,
+    "t1": 29.125
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 29.433,
+    "t1": 31.864
+   }
+  ],
+  "text": "Lord, it is dark in here, but not to You. Quiet my thoughts. Sit with me in this room tonight, and let me feel that You are near. In Jesus' name, Amen.",
+  "t0": 20.216,
+  "t1": 31.864
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full night prayer for when the house gets quiet is on our channel.",
+    "quote": false,
+    "t0": 32.465,
+    "t1": 36.073
+   },
+   {
+    "text": "Pray it with us tonight.",
+    "quote": false,
+    "t0": 36.465,
+    "t1": 37.75
+   }
+  ],
+  "text": "The full night prayer for when the house gets quiet is on our channel. Pray it with us tonight.",
+  "t0": 32.465,
+  "t1": 37.75
+ }
+]

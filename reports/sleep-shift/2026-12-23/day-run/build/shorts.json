@@ -1,0 +1,194 @@
+{
+ "s1": [
+  {
+   "sec": 0,
+   "screen": "NO WORDS THIS MORNING?",
+   "ids": [
+    "m00_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "YOUR MIND WENT BLANK",
+   "ids": [
+    "m01_00"
+   ]
+  },
+  {
+   "sec": 2,
+   "screen": "YOU DON'T NEED A SPEECH",
+   "ids": [
+    "m02_00"
+   ]
+  },
+  {
+   "sec": 3,
+   "screen": "PHILIPPIANS 2:9-10",
+   "ids": [
+    "m03_00",
+    "m03_01"
+   ]
+  },
+  {
+   "sec": 4,
+   "screen": "SAY HIS NAME",
+   "ids": [
+    "m04_00"
+   ]
+  },
+  {
+   "sec": 5,
+   "screen": "PRAY WITH ME",
+   "ids": [
+    "m29_00"
+   ]
+  },
+  {
+   "sec": 6,
+   "screen": "FULL PRAYER ON OUR CHANNEL",
+   "ids": [
+    "x01_00"
+   ]
+  }
+ ],
+ "s2": [
+  {
+   "sec": 0,
+   "screen": "TOO SCARED TO PRAY?",
+   "ids": [
+    "x00_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "LORD, SAVE ME",
+   "ids": [
+    "m10_00",
+    "m10_01"
+   ]
+  },
+  {
+   "sec": 2,
+   "screen": "THREE WORDS",
+   "ids": [
+    "m11_00"
+   ]
+  },
+  {
+   "sec": 3,
+   "screen": "MATTHEW 14:31",
+   "ids": [
+    "m12_00"
+   ]
+  },
+  {
+   "sec": 4,
+   "screen": "PRAY WITH ME",
+   "ids": [
+    "m14_00"
+   ]
+  },
+  {
+   "sec": 5,
+   "screen": "FULL PRAYER ON OUR CHANNEL",
+   "ids": [
+    "x01_00"
+   ]
+  }
+ ],
+ "s3": [
+  {
+   "sec": 0,
+   "screen": "ALONE TONIGHT?",
+   "ids": [
+    "n00_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "NOBODY TO TALK TO",
+   "ids": [
+    "n01_00"
+   ]
+  },
+  {
+   "sec": 2,
+   "screen": "THE SILENCE IS LOUD",
+   "ids": [
+    "n02_00"
+   ]
+  },
+  {
+   "sec": 3,
+   "screen": "HEBREWS 13:5",
+   "ids": [
+    "n03_00"
+   ]
+  },
+  {
+   "sec": 4,
+   "screen": "NEVER",
+   "ids": [
+    "n04_00"
+   ]
+  },
+  {
+   "sec": 5,
+   "screen": "PRAY WITH ME",
+   "ids": [
+    "n27_00"
+   ]
+  },
+  {
+   "sec": 6,
+   "screen": "FULL PRAYER ON OUR CHANNEL",
+   "ids": [
+    "x03_00"
+   ]
+  }
+ ],
+ "s4": [
+  {
+   "sec": 0,
+   "screen": "FEEL LIKE EVERYBODY LEFT?",
+   "ids": [
+    "x02_00"
+   ]
+  },
+  {
+   "sec": 1,
+   "screen": "PSALM 27:10",
+   "ids": [
+    "n19_00"
+   ]
+  },
+  {
+   "sec": 2,
+   "screen": "HE TAKES YOU UP",
+   "ids": [
+    "n20_00"
+   ]
+  },
+  {
+   "sec": 3,
+   "screen": "JOHN 14:18",
+   "ids": [
+    "n21_00"
+   ]
+  },
+  {
+   "sec": 4,
+   "screen": "PRAY WITH ME",
+   "ids": [
+    "n22_00"
+   ]
+  },
+  {
+   "sec": 5,
+   "screen": "FULL PRAYER ON OUR CHANNEL",
+   "ids": [
+    "x03_00"
+   ]
+  }
+ ]
+}

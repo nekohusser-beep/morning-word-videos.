@@ -4,32 +4,21 @@ permissions: {contents: write}
 jobs:
   t:
     runs-on: ubuntu-latest
-    timeout-minutes: 40
-    env:
-      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
-      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
-      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
-      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+    timeout-minutes: 60
+    env: {GH_TOKEN: "${{ github.token }}"}
     steps:
       - uses: actions/checkout@v4
-        with: {ref: main, sparse-checkout: "tools/yt-push"}
-      - uses: actions/checkout@v4
-        with: {path: me}
       - uses: actions/setup-python@v5
         with: {python-version: "3.11"}
-      - run: pip install -q cryptography yt-dlp
-      - name: subs
-        continue-on-error: true
-        run: |
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true; pip install -q faster-whisper
+      - run: |
           mkdir -p out
-          yt-dlp --skip-download --write-auto-subs --write-subs --sub-langs "en.*,en" --sub-format json3 -o "out/%(id)s.%(ext)s" "https://www.youtube.com/watch?v=sySDddc8YMw" 2>&1 | tail -20 | tee out/ytdlp.log
-          ls -la out
-      - name: owner read
-        continue-on-error: true
-        run: python3 me/read.py
+          gh release download long-videos-2026-11-10 -R ${{ github.repository }} -p Heaven-Without-God-Would-You-Still-Go.mp4
+          ffprobe -v error -show_entries format=duration -of csv=p=0 Heaven-Without-God-Would-You-Still-Go.mp4 | tee out/duration.txt
+          ffmpeg -nostdin -v error -i Heaven-Without-God-Would-You-Still-Go.mp4 -ac 1 -ar 16000 a.wav
+          python3 asr.py
       - name: push
         if: always()
         run: |
-          cd out; ls -la
-          git init -q; git checkout -q -b tmp-s1223d-hw1out; git add .; git -c user.name=bot -c user.email=noreply@github.com commit -qm out
+          cd out; git init -q; git checkout -q -b tmp-s1223d-hw1out; git add .; git -c user.name=bot -c user.email=noreply@github.com commit -qm out
           git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1223d-hw1out

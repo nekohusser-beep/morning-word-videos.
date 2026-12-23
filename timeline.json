@@ -1,0 +1,156 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "YOU KNOW YOU WERE WRONG",
+  "sents": [
+   {
+    "text": "You know you were wrong.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 1.354
+   },
+   {
+    "text": "You knew it the second the words left your mouth.",
+    "quote": false,
+    "t0": 1.641,
+    "t1": 4.403
+   }
+  ],
+  "text": "You know you were wrong. You knew it the second the words left your mouth.",
+  "t0": 0.0,
+  "t1": 4.403
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "BUT YOU WON'T SAY IT",
+  "sents": [
+   {
+    "text": "But you still have not said it.",
+    "quote": false,
+    "t0": 5.103,
+    "t1": 6.825
+   },
+   {
+    "text": "Not to them, and not to God.",
+    "quote": false,
+    "t0": 7.027,
+    "t1": 9.426
+   }
+  ],
+  "text": "But you still have not said it. Not to them, and not to God.",
+  "t0": 5.103,
+  "t1": 9.426
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "IT IS GETTING HEAVY",
+  "sents": [
+   {
+    "text": "And the longer you hold it, the heavier it gets.",
+    "quote": false,
+    "t0": 10.126,
+    "t1": 13.295
+   }
+  ],
+  "text": "And the longer you hold it, the heavier it gets.",
+  "t0": 10.126,
+  "t1": 13.295
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "PROVERBS 28:13",
+  "sents": [
+   {
+    "text": "\"He that covereth his sins shall not prosper: but whoso confesseth and forsaketh them shall have mercy.\"",
+    "quote": true,
+    "t0": 13.995,
+    "t1": 19.877
+   }
+  ],
+  "text": "\"He that covereth his sins shall not prosper: but whoso confesseth and forsaketh them shall have mercy.\"",
+  "t0": 13.995,
+  "t1": 19.877
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "MERCY",
+  "sents": [
+   {
+    "text": "Covering it keeps you stuck.",
+    "quote": false,
+    "t0": 20.577,
+    "t1": 22.298
+   },
+   {
+    "text": "Confessing it opens the door to mercy.",
+    "quote": false,
+    "t0": 22.985,
+    "t1": 25.252
+   }
+  ],
+  "text": "Covering it keeps you stuck. Confessing it opens the door to mercy.",
+  "t0": 20.577,
+  "t1": 25.252
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, I wanted to win more than I wanted peace.",
+    "quote": false,
+    "t0": 25.952,
+    "t1": 29.362
+   },
+   {
+    "text": "Break my pride.",
+    "quote": false,
+    "t0": 29.544,
+    "t1": 30.646
+   },
+   {
+    "text": "Teach me to listen before I answer, and to say three hard words: you were right.",
+    "quote": false,
+    "t0": 30.807,
+    "t1": 36.036
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 36.259,
+    "t1": 38.565
+   }
+  ],
+  "text": "Father, I wanted to win more than I wanted peace. Break my pride. Teach me to listen before I answer, and to say three hard words: you were right. In Jesus' name, Amen.",
+  "t0": 25.952,
+  "t1": 38.565
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full morning prayer is on our channel.",
+    "quote": false,
+    "t0": 39.265,
+    "t1": 41.581
+   },
+   {
+    "text": "Pray it with us.",
+    "quote": false,
+    "t0": 41.91,
+    "t1": 43.277
+   }
+  ],
+  "text": "The full morning prayer is on our channel. Pray it with us.",
+  "t0": 39.265,
+  "t1": 43.277
+ }
+]

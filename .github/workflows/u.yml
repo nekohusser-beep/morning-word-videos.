@@ -9,4 +9,4 @@ jobs:
       - run: |
           mkdir o
           xargs -P 24 -L 1 ./chk.sh < l.txt > o/r.txt
-          cd o; git init -q; git checkout -q -b tmp-s1223d-uhdout; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm u; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1222-uhdout
+          cd o; git init -q; git checkout -q -b tmp-s1223d-uhdout; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm u; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1223d-uhdout

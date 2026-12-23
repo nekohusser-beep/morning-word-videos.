@@ -1,0 +1,51 @@
+=== KEYWORDS: night prayer when you feel alone ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+night prayer when you feel alone       | 43 medium    |  707.1K |   12.5K |   0% |  10%
+prayer when you feel alone             | 40 medium    |   79.4K |    3.4K |  20% |  20%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (4): prayer when you feel alone | prayer for when you feel alone | night time prayers for healing | night prayer for depression
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer for loneliness ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer for loneliness                  | 35 low       |   10.1K |     497 |  70% |  50%
+prayer for loneliness and depression   | 31 low       |   62.2K |    1.6K |  20% |  20%
+prayer for loneliness and companionshi | 15 very low  |      3K |     431 |   0% |  80%
+prayer for loneliness and rejection    | 28 low       |   48.7K |     379 |  20% |  20%
+catholic prayer for loneliness         | 25 low       |    5.4K |    2.2K |   0% |  60%
+prayer for sadness and loneliness      | 27 low       |   10.1K |     666 |  20% |  50%
+prayer for grief and loneliness        | 29 low       |   23.6K |     325 |  20% |  30%
+prayer for being alone                 | 35 low       |   55.7K |    1.5K |   0% |  30%
+prayer to overcome loneliness          | 30 low       |    5.1K |     889 |  40% |  70%
+prayer for lonely heart                | 38 low       |   89.9K |      2K |  10% |  20%
+how to pray when you feel hopeless     | 35 low       |   52.7K |    2.6K |   0% |  10%
+MATCHING (10): prayer for loneliness and depression | prayer for loneliness and companionship | prayer for loneliness and rejection | catholic prayer for loneliness | prayer for sadness and loneliness | prayer for grief and loneliness | prayer to overcome loneliness | prayer loneliness | a prayer for loneliness | prayer for depression and loneliness
+QUESTIONS (1): how to pray when you feel hopeless
+RELATED (9): prayer for being alone | prayer for lonely heart | prayer for those who live alone | prayer when sad and lonely | prayer for the depressed and lonely | prayer for feeling lonely | prayer for the lonely and depressed | prayer for the lonely | prayer for the lonely the departed
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: alone tonight prayer ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+alone tonight prayer                   | 43 medium    |    4.7K |    6.2K |  60% |  60%
+all night healing prayers              | 41 medium    |  354.8K |   12.9K |  10% |   0%
+alone with god prayer                  | 51 medium    |  957.3K |   34.9K |  90% |   0%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (36): all night healing prayers | alone with god prayer | help me sleep prayer | healing prayer all night | prayer when you wake up at night | prayers to sleep through the night | prayers to go to sleep at night | night time prayers catholic | whole night prayer | prayer for sleep at night catholic | prayer in the night before sleeping | night prayer for tonight | a prayer to sleep at night | sleep in peace prayer | night prayer for the sick | daily prayer for night | prayer to go back to sleep | can't sleep prayer | prayer to go to sleep at night | a catholic night prayer | prayer to sleep at night | before bed prayer christian | before going to sleep prayer | before bed prayer catholic | all night prayer fernando perez | prayers for the night | all night prayers for healing | all night prayer today | all night healing prayer | music for night prayer | prayer for the night sleep | all night prayers | alone late at night | alone in the night | all night long prayer | all night prayer while sleeping
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: hebrews 13:5 ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+hebrews 13:5                           | 27 low       |    4.5K |     122 |  90% |  80%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: bedtime prayer when lonely ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+bedtime prayer when lonely             | 37 low       |   88.5K |   15.5K |   0% |  30%
+bedtime prayers for healing            | 42 medium    |  581.8K |   27.1K |   0% |   0%
+prayer for being alone                 | 33 low       |   29.1K |    1.5K |   0% |  40%
+prayers for feeling alone              | 33 low       |   47.7K |    1.7K |   0% |  30%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (23): bedtime prayers for healing | prayer for being alone | prayers for feeling alone | prayer when sad and lonely | prayer when feeling lonely | prayer for grief and loneliness | prayer when you feel alone | prayer when you feel unloved | a bedtime prayer for peaceful sleep | bedtime prayer for family | bedtime prayers to help you sleep in god's presence | night time prayers for healing | bedtime prayers for depression and anxiety | prayer for depression and loneliness | prayer for a good night's sleep | bedtime prayers listen while you sleep | bedtime prayers for adults | prayer to overcome loneliness | bedtime prayer for peace | bedtime prayer for peaceful sleep | bedtime prayer for family protection | prayers for bedtime for family | prayer for good sleep and god's protection
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

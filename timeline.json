@@ -1,0 +1,168 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "NO WORDS THIS MORNING?",
+  "sents": [
+   {
+    "text": "You sat down to pray this morning, and nothing came.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 3.216
+   }
+  ],
+  "text": "You sat down to pray this morning, and nothing came.",
+  "t0": 0.0,
+  "t1": 3.216
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "YOUR MIND WENT BLANK",
+  "sents": [
+   {
+    "text": "You opened your mouth, and your mind went blank.",
+    "quote": false,
+    "t0": 3.816,
+    "t1": 6.661
+   }
+  ],
+  "text": "You opened your mouth, and your mind went blank.",
+  "t0": 3.816,
+  "t1": 6.661
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "YOU DON'T NEED A SPEECH",
+  "sents": [
+   {
+    "text": "Here is the good news.",
+    "quote": false,
+    "t0": 7.261,
+    "t1": 8.575
+   },
+   {
+    "text": "You do not need a speech.",
+    "quote": false,
+    "t0": 8.778,
+    "t1": 10.217
+   },
+   {
+    "text": "You need a name.",
+    "quote": false,
+    "t0": 10.42,
+    "t1": 11.557
+   }
+  ],
+  "text": "Here is the good news. You do not need a speech. You need a name.",
+  "t0": 7.261,
+  "t1": 11.557
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "PHILIPPIANS 2:9-10",
+  "sents": [
+   {
+    "text": "\"Wherefore God also hath highly exalted him, and given him a name which is above every name:",
+    "quote": true,
+    "t0": 12.157,
+    "t1": 17.866
+   },
+   {
+    "text": "That at the name of Jesus every knee should bow, of things in heaven, and things in earth, and things under the earth.\"",
+    "quote": true,
+    "t0": 18.266,
+    "t1": 25.142
+   }
+  ],
+  "text": "\"Wherefore God also hath highly exalted him, and given him a name which is above every name: That at the name of Jesus every knee should bow, of things in heaven, and things in earth, and things under the earth.\"",
+  "t0": 12.157,
+  "t1": 25.142
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "SAY HIS NAME",
+  "sents": [
+   {
+    "text": "When you do not know what to say, say His name.",
+    "quote": false,
+    "t0": 25.742,
+    "t1": 28.559
+   },
+   {
+    "text": "Jesus.",
+    "quote": false,
+    "t0": 29.035,
+    "t1": 29.677
+   }
+  ],
+  "text": "When you do not know what to say, say His name. Jesus.",
+  "t0": 25.742,
+  "t1": 29.677
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Jesus, I need You today.",
+    "quote": false,
+    "t0": 30.277,
+    "t1": 32.24
+   },
+   {
+    "text": "Have mercy on me.",
+    "quote": false,
+    "t0": 32.611,
+    "t1": 33.755
+   },
+   {
+    "text": "Here is what I need, Lord, and You already know it.",
+    "quote": false,
+    "t0": 34.042,
+    "t1": 37.292
+   },
+   {
+    "text": "Help me before this day is over.",
+    "quote": false,
+    "t0": 38.695,
+    "t1": 40.871
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 41.2,
+    "t1": 43.758
+   }
+  ],
+  "text": "Jesus, I need You today. Have mercy on me. Here is what I need, Lord, and You already know it. Help me before this day is over. In Jesus' name, Amen.",
+  "t0": 30.277,
+  "t1": 43.758
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full morning prayer, Don't Know What to Pray, is on our channel.",
+    "quote": false,
+    "t0": 44.358,
+    "t1": 48.173
+   },
+   {
+    "text": "Pray it with us.",
+    "quote": false,
+    "t0": 48.629,
+    "t1": 49.938
+   }
+  ],
+  "text": "The full morning prayer, Don't Know What to Pray, is on our channel. Pray it with us.",
+  "t0": 44.358,
+  "t1": 49.938
+ }
+]

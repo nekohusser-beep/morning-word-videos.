@@ -1,0 +1,1090 @@
+[
+ {
+  "i": 0,
+  "sec": 1,
+  "screen": "YOU KNOW YOU WERE WRONG",
+  "sents": [
+   {
+    "text": "You know you were wrong.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 1.354
+   },
+   {
+    "text": "You knew it the second the words left your mouth.",
+    "quote": false,
+    "t0": 1.641,
+    "t1": 4.403
+   }
+  ],
+  "text": "You know you were wrong. You knew it the second the words left your mouth.",
+  "t0": 0.0,
+  "t1": 4.403
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "BUT YOU WON'T SAY IT",
+  "sents": [
+   {
+    "text": "But you still have not said it.",
+    "quote": false,
+    "t0": 5.303,
+    "t1": 7.025
+   },
+   {
+    "text": "Not to them, and not to God.",
+    "quote": false,
+    "t0": 7.227,
+    "t1": 9.626
+   }
+  ],
+  "text": "But you still have not said it. Not to them, and not to God.",
+  "t0": 5.303,
+  "t1": 9.626
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "IT IS GETTING HEAVY",
+  "sents": [
+   {
+    "text": "And the longer you hold it, the heavier it gets.",
+    "quote": false,
+    "t0": 10.526,
+    "t1": 13.695
+   }
+  ],
+  "text": "And the longer you hold it, the heavier it gets.",
+  "t0": 10.526,
+  "t1": 13.695
+ },
+ {
+  "i": 3,
+  "sec": 1,
+  "screen": "PROVERBS 28:13",
+  "sents": [
+   {
+    "text": "\"He that covereth his sins shall not prosper: but whoso confesseth and forsaketh them shall have mercy.\"",
+    "quote": true,
+    "t0": 14.595,
+    "t1": 20.477
+   }
+  ],
+  "text": "\"He that covereth his sins shall not prosper: but whoso confesseth and forsaketh them shall have mercy.\"",
+  "t0": 14.595,
+  "t1": 20.477
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "MERCY",
+  "sents": [
+   {
+    "text": "Covering it keeps you stuck.",
+    "quote": false,
+    "t0": 21.377,
+    "t1": 23.098
+   },
+   {
+    "text": "Confessing it opens the door to mercy.",
+    "quote": false,
+    "t0": 23.785,
+    "t1": 26.052
+   }
+  ],
+  "text": "Covering it keeps you stuck. Confessing it opens the door to mercy.",
+  "t0": 21.377,
+  "t1": 26.052
+ },
+ {
+  "i": 5,
+  "sec": 2,
+  "screen": "5 PLACES PRIDE HIDES",
+  "sents": [
+   {
+    "text": "This morning we are going to look at five places pride hides.",
+    "quote": false,
+    "t0": 27.652,
+    "t1": 31.401
+   },
+   {
+    "text": "We will put what God said next to each one, and pray over it.",
+    "quote": false,
+    "t0": 31.583,
+    "t1": 35.696
+   },
+   {
+    "text": "Stay to the end, because the last one is the one that sets you free.",
+    "quote": false,
+    "t0": 35.983,
+    "t1": 39.796
+   }
+  ],
+  "text": "This morning we are going to look at five places pride hides. We will put what God said next to each one, and pray over it. Stay to the end, because the last one is the one that sets you free.",
+  "t0": 27.652,
+  "t1": 39.796
+ },
+ {
+  "i": 6,
+  "sec": 2,
+  "screen": "THOU ART THE MAN",
+  "sents": [
+   {
+    "text": "King David hid his sin for months.",
+    "quote": false,
+    "t0": 40.696,
+    "t1": 42.625
+   },
+   {
+    "text": "Then the prophet Nathan stood in front of him and said four words.",
+    "quote": false,
+    "t0": 43.164,
+    "t1": 47.32
+   },
+   {
+    "text": "\"Thou art the man.\"",
+    "quote": true,
+    "t0": 47.943,
+    "t1": 49.635
+   },
+   {
+    "text": "And David did not argue.",
+    "quote": false,
+    "t0": 50.07,
+    "t1": 51.825
+   },
+   {
+    "text": "He said, \"I have sinned against the LORD.\"",
+    "quote": false,
+    "t0": 52.07,
+    "t1": 54.834
+   },
+   {
+    "text": "And Nathan answered, \"The LORD also hath put away thy sin.\"",
+    "quote": false,
+    "t0": 55.384,
+    "t1": 59.304
+   }
+  ],
+  "text": "King David hid his sin for months. Then the prophet Nathan stood in front of him and said four words. \"Thou art the man.\" And David did not argue. He said, \"I have sinned against the LORD.\" And Nathan answered, \"The LORD also hath put away thy sin.\"",
+  "t0": 40.696,
+  "t1": 59.304
+ },
+ {
+  "i": 7,
+  "sec": 3,
+  "screen": "TYPE ONE WORD",
+  "sents": [
+   {
+    "text": "Before we pray, type one word in the comments.",
+    "quote": false,
+    "t0": 60.904,
+    "t1": 63.805
+   },
+   {
+    "text": "Humble.",
+    "quote": false,
+    "t0": 64.197,
+    "t1": 64.773
+   },
+   {
+    "text": "Somebody reading this is about to make a call they have been putting off.",
+    "quote": false,
+    "t0": 65.334,
+    "t1": 69.058
+   }
+  ],
+  "text": "Before we pray, type one word in the comments. Humble. Somebody reading this is about to make a call they have been putting off.",
+  "t0": 60.904,
+  "t1": 69.058
+ },
+ {
+  "i": 8,
+  "sec": 4,
+  "screen": "1: AT HOME",
+  "sents": [
+   {
+    "text": "The first place is at home.",
+    "quote": false,
+    "t0": 70.658,
+    "t1": 72.204
+   },
+   {
+    "text": "The sharp answer to your wife.",
+    "quote": false,
+    "t0": 72.554,
+    "t1": 74.667
+   },
+   {
+    "text": "The way you talked to your husband.",
+    "quote": false,
+    "t0": 74.975,
+    "t1": 76.983
+   },
+   {
+    "text": "The door you slammed on your kids.",
+    "quote": false,
+    "t0": 77.27,
+    "t1": 79.409
+   },
+   {
+    "text": "You walked out this morning like nothing happened, but everybody in that house felt it.",
+    "quote": false,
+    "t0": 79.959,
+    "t1": 84.467
+   }
+  ],
+  "text": "The first place is at home. The sharp answer to your wife. The way you talked to your husband. The door you slammed on your kids. You walked out this morning like nothing happened, but everybody in that house felt it.",
+  "t0": 70.658,
+  "t1": 84.467
+ },
+ {
+  "i": 9,
+  "sec": 4,
+  "screen": "MATTHEW 5:23-24",
+  "sents": [
+   {
+    "text": "Jesus said, \"Therefore if thou bring thy gift to the altar, and there rememberest that thy brother hath ought against thee; Leave there thy gift before the altar, and go thy way; first be reconciled to thy brother, and then come and offer thy gift.\"",
+    "quote": false,
+    "t0": 85.367,
+    "t1": 100.838
+   }
+  ],
+  "text": "Jesus said, \"Therefore if thou bring thy gift to the altar, and there rememberest that thy brother hath ought against thee; Leave there thy gift before the altar, and go thy way; first be reconciled to thy brother, and then come and offer thy gift.\"",
+  "t0": 85.367,
+  "t1": 100.838
+ },
+ {
+  "i": 10,
+  "sec": 4,
+  "screen": "GO FIRST",
+  "sents": [
+   {
+    "text": "He did not say wait until they come to you.",
+    "quote": false,
+    "t0": 101.738,
+    "t1": 104.517
+   },
+   {
+    "text": "He said go.",
+    "quote": false,
+    "t0": 104.699,
+    "t1": 106.436
+   }
+  ],
+  "text": "He did not say wait until they come to you. He said go.",
+  "t0": 101.738,
+  "t1": 106.436
+ },
+ {
+  "i": 11,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Now, pray with me.",
+    "quote": false,
+    "t0": 107.336,
+    "t1": 108.773
+   }
+  ],
+  "text": "Now, pray with me.",
+  "t0": 107.336,
+  "t1": 108.773
+ },
+ {
+  "i": 12,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, You heard what I said in my house.",
+    "quote": false,
+    "t0": 109.673,
+    "t1": 112.788
+   },
+   {
+    "text": "I was wrong, and I know it.",
+    "quote": false,
+    "t0": 112.949,
+    "t1": 115.146
+   },
+   {
+    "text": "Soften my heart before I see them again today.",
+    "quote": false,
+    "t0": 115.728,
+    "t1": 118.409
+   },
+   {
+    "text": "Give me the words, and give me the courage to say I am sorry first.",
+    "quote": false,
+    "t0": 118.738,
+    "t1": 123.32
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 124.07,
+    "t1": 125.924
+   }
+  ],
+  "text": "Father, You heard what I said in my house. I was wrong, and I know it. Soften my heart before I see them again today. Give me the words, and give me the courage to say I am sorry first. In Jesus' name, Amen.",
+  "t0": 109.673,
+  "t1": 125.924
+ },
+ {
+  "i": 13,
+  "sec": 5,
+  "screen": "2: THE THING YOU HIDE",
+  "sents": [
+   {
+    "text": "The second place is the thing you hide.",
+    "quote": false,
+    "t0": 127.524,
+    "t1": 129.587
+   },
+   {
+    "text": "Nobody knows about it.",
+    "quote": false,
+    "t0": 129.832,
+    "t1": 131.208
+   },
+   {
+    "text": "You have gotten good at keeping it covered.",
+    "quote": false,
+    "t0": 131.369,
+    "t1": 133.356
+   },
+   {
+    "text": "But it is eating you from the inside.",
+    "quote": false,
+    "t0": 133.642,
+    "t1": 136.453
+   }
+  ],
+  "text": "The second place is the thing you hide. Nobody knows about it. You have gotten good at keeping it covered. But it is eating you from the inside.",
+  "t0": 127.524,
+  "t1": 136.453
+ },
+ {
+  "i": 14,
+  "sec": 5,
+  "screen": "PSALM 32:3",
+  "sents": [
+   {
+    "text": "David said it like this.",
+    "quote": false,
+    "t0": 137.353,
+    "t1": 138.397
+   },
+   {
+    "text": "\"When I kept silence, my bones waxed old through my roaring all the day long.\"",
+    "quote": true,
+    "t0": 138.642,
+    "t1": 143.729
+   }
+  ],
+  "text": "David said it like this. \"When I kept silence, my bones waxed old through my roaring all the day long.\"",
+  "t0": 137.353,
+  "t1": 143.729
+ },
+ {
+  "i": 15,
+  "sec": 5,
+  "screen": "SILENCE IS HEAVY",
+  "sents": [
+   {
+    "text": "Hiding it did not make it smaller.",
+    "quote": false,
+    "t0": 144.629,
+    "t1": 146.875
+   },
+   {
+    "text": "It made him sick.",
+    "quote": false,
+    "t0": 147.204,
+    "t1": 148.949
+   }
+  ],
+  "text": "Hiding it did not make it smaller. It made him sick.",
+  "t0": 144.629,
+  "t1": 148.949
+ },
+ {
+  "i": 16,
+  "sec": 5,
+  "screen": "PSALM 32:5",
+  "sents": [
+   {
+    "text": "Then he wrote, \"I acknowledged my sin unto thee, and mine iniquity have I not hid.",
+    "quote": false,
+    "t0": 149.849,
+    "t1": 154.708
+   },
+   {
+    "text": "I said, I will confess my transgressions unto the LORD; and thou forgavest the iniquity of my sin.\"",
+    "quote": false,
+    "t0": 154.974,
+    "t1": 161.256
+   }
+  ],
+  "text": "Then he wrote, \"I acknowledged my sin unto thee, and mine iniquity have I not hid. I said, I will confess my transgressions unto the LORD; and thou forgavest the iniquity of my sin.\"",
+  "t0": 149.849,
+  "t1": 161.256
+ },
+ {
+  "i": 17,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, You already see what I keep covered.",
+    "quote": false,
+    "t0": 162.156,
+    "t1": 164.89
+   },
+   {
+    "text": "I am done hiding it from You.",
+    "quote": false,
+    "t0": 165.072,
+    "t1": 166.995
+   },
+   {
+    "text": "I bring it into the light this morning.",
+    "quote": false,
+    "t0": 167.219,
+    "t1": 169.206
+   },
+   {
+    "text": "Forgive me, clean me, and help me walk away from it for good.",
+    "quote": false,
+    "t0": 169.409,
+    "t1": 173.08
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 173.388,
+    "t1": 175.988
+   }
+  ],
+  "text": "Lord, You already see what I keep covered. I am done hiding it from You. I bring it into the light this morning. Forgive me, clean me, and help me walk away from it for good. In Jesus' name, Amen.",
+  "t0": 162.156,
+  "t1": 175.988
+ },
+ {
+  "i": 18,
+  "sec": 6,
+  "screen": "3: THE ARGUMENT",
+  "sents": [
+   {
+    "text": "The third place is the argument you know you lost.",
+    "quote": false,
+    "t0": 177.588,
+    "t1": 180.485
+   },
+   {
+    "text": "Somewhere in the middle of it you realized they were right.",
+    "quote": false,
+    "t0": 181.004,
+    "t1": 184.085
+   },
+   {
+    "text": "But you kept going, because being right felt better than being humble.",
+    "quote": false,
+    "t0": 184.33,
+    "t1": 188.772
+   }
+  ],
+  "text": "The third place is the argument you know you lost. Somewhere in the middle of it you realized they were right. But you kept going, because being right felt better than being humble.",
+  "t0": 177.588,
+  "t1": 188.772
+ },
+ {
+  "i": 19,
+  "sec": 6,
+  "screen": "PROVERBS 16:18",
+  "sents": [
+   {
+    "text": "\"Pride goeth before destruction, and an haughty spirit before a fall.\"",
+    "quote": true,
+    "t0": 189.672,
+    "t1": 193.997
+   }
+  ],
+  "text": "\"Pride goeth before destruction, and an haughty spirit before a fall.\"",
+  "t0": 189.672,
+  "t1": 193.997
+ },
+ {
+  "i": 20,
+  "sec": 6,
+  "screen": "JAMES 4:6",
+  "sents": [
+   {
+    "text": "\"But he giveth more grace.",
+    "quote": true,
+    "t0": 194.897,
+    "t1": 196.075
+   },
+   {
+    "text": "Wherefore he saith, God resisteth the proud, but giveth grace unto the humble.\"",
+    "quote": false,
+    "t0": 196.509,
+    "t1": 201.458
+   }
+  ],
+  "text": "\"But he giveth more grace. Wherefore he saith, God resisteth the proud, but giveth grace unto the humble.\"",
+  "t0": 194.897,
+  "t1": 201.458
+ },
+ {
+  "i": 21,
+  "sec": 6,
+  "screen": "GRACE FOR THE HUMBLE",
+  "sents": [
+   {
+    "text": "Pride pushes God away.",
+    "quote": false,
+    "t0": 202.358,
+    "t1": 203.753
+   },
+   {
+    "text": "Humility pulls His grace in.",
+    "quote": false,
+    "t0": 204.019,
+    "t1": 205.922
+   },
+   {
+    "text": "You cannot hold on to both.",
+    "quote": false,
+    "t0": 206.145,
+    "t1": 208.372
+   }
+  ],
+  "text": "Pride pushes God away. Humility pulls His grace in. You cannot hold on to both.",
+  "t0": 202.358,
+  "t1": 208.372
+ },
+ {
+  "i": 22,
+  "sec": 6,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, I wanted to win more than I wanted peace.",
+    "quote": false,
+    "t0": 209.272,
+    "t1": 212.682
+   },
+   {
+    "text": "Break my pride.",
+    "quote": false,
+    "t0": 212.864,
+    "t1": 213.966
+   },
+   {
+    "text": "Teach me to listen before I answer, and to say three hard words: you were right.",
+    "quote": false,
+    "t0": 214.127,
+    "t1": 219.356
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 219.579,
+    "t1": 221.885
+   }
+  ],
+  "text": "Father, I wanted to win more than I wanted peace. Break my pride. Teach me to listen before I answer, and to say three hard words: you were right. In Jesus' name, Amen.",
+  "t0": 209.272,
+  "t1": 221.885
+ },
+ {
+  "i": 23,
+  "sec": 7,
+  "screen": "HALFWAY",
+  "sents": [
+   {
+    "text": "If this is hitting close, stay right here.",
+    "quote": false,
+    "t0": 223.485,
+    "t1": 226.047
+   },
+   {
+    "text": "Two more, and the last one changes everything.",
+    "quote": false,
+    "t0": 226.186,
+    "t1": 229.228
+   }
+  ],
+  "text": "If this is hitting close, stay right here. Two more, and the last one changes everything.",
+  "t0": 223.485,
+  "t1": 229.228
+ },
+ {
+  "i": 24,
+  "sec": 8,
+  "screen": "4: THE DAMAGE",
+  "sents": [
+   {
+    "text": "The fourth place is the damage you did that you cannot undo.",
+    "quote": false,
+    "t0": 230.828,
+    "t1": 233.954
+   },
+   {
+    "text": "The money you took.",
+    "quote": false,
+    "t0": 234.304,
+    "t1": 235.743
+   },
+   {
+    "text": "The trust you broke.",
+    "quote": false,
+    "t0": 236.135,
+    "t1": 237.364
+   },
+   {
+    "text": "The friend who does not call anymore.",
+    "quote": false,
+    "t0": 237.82,
+    "t1": 240.062
+   }
+  ],
+  "text": "The fourth place is the damage you did that you cannot undo. The money you took. The trust you broke. The friend who does not call anymore.",
+  "t0": 230.828,
+  "t1": 240.062
+ },
+ {
+  "i": 25,
+  "sec": 8,
+  "screen": "ZACCHAEUS",
+  "sents": [
+   {
+    "text": "Zacchaeus was a tax collector who cheated people for years.",
+    "quote": false,
+    "t0": 240.962,
+    "t1": 244.606
+   },
+   {
+    "text": "When Jesus came to his house, he stood up and said, \"Behold, Lord, the half of my goods I give to the poor; and if I have taken any thing from any man by false accusation, I restore him fourfold.\"",
+    "quote": false,
+    "t0": 245.156,
+    "t1": 257.851
+   }
+  ],
+  "text": "Zacchaeus was a tax collector who cheated people for years. When Jesus came to his house, he stood up and said, \"Behold, Lord, the half of my goods I give to the poor; and if I have taken any thing from any man by false accusation, I restore him fourfold.\"",
+  "t0": 240.962,
+  "t1": 257.851
+ },
+ {
+  "i": 26,
+  "sec": 8,
+  "screen": "LUKE 19:10",
+  "sents": [
+   {
+    "text": "And Jesus said, \"For the Son of man is come to seek and to save that which was lost.\"",
+    "quote": false,
+    "t0": 258.751,
+    "t1": 264.366
+   }
+  ],
+  "text": "And Jesus said, \"For the Son of man is come to seek and to save that which was lost.\"",
+  "t0": 258.751,
+  "t1": 264.366
+ },
+ {
+  "i": 27,
+  "sec": 8,
+  "screen": "MAKE IT RIGHT",
+  "sents": [
+   {
+    "text": "Being forgiven does not mean you skip making it right.",
+    "quote": false,
+    "t0": 265.266,
+    "t1": 268.149
+   },
+   {
+    "text": "It means you finally can.",
+    "quote": false,
+    "t0": 268.415,
+    "t1": 270.506
+   }
+  ],
+  "text": "Being forgiven does not mean you skip making it right. It means you finally can.",
+  "t0": 265.266,
+  "t1": 270.506
+ },
+ {
+  "i": 28,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, show me who I hurt and what I owe them.",
+    "quote": false,
+    "t0": 271.406,
+    "t1": 274.541
+   },
+   {
+    "text": "Where I can make it right, give me the strength to do it today.",
+    "quote": false,
+    "t0": 274.765,
+    "t1": 278.268
+   },
+   {
+    "text": "Where I cannot, I leave it in Your hands.",
+    "quote": false,
+    "t0": 278.576,
+    "t1": 281.363
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 281.607,
+    "t1": 283.639
+   }
+  ],
+  "text": "Lord, show me who I hurt and what I owe them. Where I can make it right, give me the strength to do it today. Where I cannot, I leave it in Your hands. In Jesus' name, Amen.",
+  "t0": 271.406,
+  "t1": 283.639
+ },
+ {
+  "i": 29,
+  "sec": 9,
+  "screen": "5: GOD HIMSELF",
+  "sents": [
+   {
+    "text": "The fifth place is the hardest.",
+    "quote": false,
+    "t0": 285.239,
+    "t1": 286.671
+   },
+   {
+    "text": "Admitting it to God.",
+    "quote": false,
+    "t0": 286.916,
+    "t1": 288.208
+   },
+   {
+    "text": "Not making excuses.",
+    "quote": false,
+    "t0": 288.474,
+    "t1": 289.829
+   },
+   {
+    "text": "Not blaming anybody.",
+    "quote": false,
+    "t0": 290.221,
+    "t1": 291.324
+   },
+   {
+    "text": "Just telling Him the truth.",
+    "quote": false,
+    "t0": 291.653,
+    "t1": 293.06
+   }
+  ],
+  "text": "The fifth place is the hardest. Admitting it to God. Not making excuses. Not blaming anybody. Just telling Him the truth.",
+  "t0": 285.239,
+  "t1": 293.06
+ },
+ {
+  "i": 30,
+  "sec": 9,
+  "screen": "THE SON CAME HOME",
+  "sents": [
+   {
+    "text": "Jesus told about a son who wasted everything his father gave him.",
+    "quote": false,
+    "t0": 293.96,
+    "t1": 297.516
+   },
+   {
+    "text": "He came home with a speech ready.",
+    "quote": false,
+    "t0": 297.803,
+    "t1": 299.811
+   },
+   {
+    "text": "\"Father, I have sinned against heaven, and before thee.\"",
+    "quote": true,
+    "t0": 300.14,
+    "t1": 303.65
+   },
+   {
+    "text": "But the Bible says, \"when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.\"",
+    "quote": false,
+    "t0": 304.2,
+    "t1": 313.053
+   }
+  ],
+  "text": "Jesus told about a son who wasted everything his father gave him. He came home with a speech ready. \"Father, I have sinned against heaven, and before thee.\" But the Bible says, \"when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.\"",
+  "t0": 293.96,
+  "t1": 313.053
+ },
+ {
+  "i": 31,
+  "sec": 9,
+  "screen": "HE RAN",
+  "sents": [
+   {
+    "text": "The father did not wait for the speech to finish.",
+    "quote": false,
+    "t0": 313.953,
+    "t1": 316.152
+   },
+   {
+    "text": "He ran.",
+    "quote": false,
+    "t0": 316.396,
+    "t1": 317.399
+   }
+  ],
+  "text": "The father did not wait for the speech to finish. He ran.",
+  "t0": 313.953,
+  "t1": 317.399
+ },
+ {
+  "i": 32,
+  "sec": 9,
+  "screen": "1 JOHN 1:9",
+  "sents": [
+   {
+    "text": "\"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.\"",
+    "quote": true,
+    "t0": 318.299,
+    "t1": 325.884
+   }
+  ],
+  "text": "\"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.\"",
+  "t0": 318.299,
+  "t1": 325.884
+ },
+ {
+  "i": 33,
+  "sec": 9,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, I have no excuse.",
+    "quote": false,
+    "t0": 326.784,
+    "t1": 328.404
+   },
+   {
+    "text": "I was wrong.",
+    "quote": false,
+    "t0": 328.417,
+    "t1": 329.499
+   },
+   {
+    "text": "I am coming home this morning.",
+    "quote": false,
+    "t0": 329.68,
+    "t1": 331.372
+   },
+   {
+    "text": "Thank You for running to meet me.",
+    "quote": false,
+    "t0": 331.638,
+    "t1": 333.499
+   },
+   {
+    "text": "Clean me and make me new.",
+    "quote": false,
+    "t0": 333.933,
+    "t1": 335.541
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 335.786,
+    "t1": 337.852
+   }
+  ],
+  "text": "Father, I have no excuse. I was wrong. I am coming home this morning. Thank You for running to meet me. Clean me and make me new. In Jesus' name, Amen.",
+  "t0": 326.784,
+  "t1": 337.852
+ },
+ {
+  "i": 34,
+  "sec": 10,
+  "screen": "HE TOOK THE BLAME",
+  "sents": [
+   {
+    "text": "Now look at the cross.",
+    "quote": false,
+    "t0": 339.452,
+    "t1": 340.88
+   },
+   {
+    "text": "Jesus never did one wrong thing, and He took the blame for every wrong thing we would not admit.",
+    "quote": false,
+    "t0": 341.167,
+    "t1": 346.918
+   }
+  ],
+  "text": "Now look at the cross. Jesus never did one wrong thing, and He took the blame for every wrong thing we would not admit.",
+  "t0": 339.452,
+  "t1": 346.918
+ },
+ {
+  "i": 35,
+  "sec": 10,
+  "screen": "ISAIAH 53:5",
+  "sents": [
+   {
+    "text": "\"But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed.\"",
+    "quote": true,
+    "t0": 347.818,
+    "t1": 357.425
+   }
+  ],
+  "text": "\"But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed.\"",
+  "t0": 347.818,
+  "t1": 357.425
+ },
+ {
+  "i": 36,
+  "sec": 10,
+  "screen": "HE ROSE",
+  "sents": [
+   {
+    "text": "He died for your sin, and He rose again on the third day.",
+    "quote": false,
+    "t0": 358.325,
+    "t1": 361.662
+   },
+   {
+    "text": "That is why you can admit it and still walk out free.",
+    "quote": false,
+    "t0": 362.054,
+    "t1": 365.584
+   }
+  ],
+  "text": "He died for your sin, and He rose again on the third day. That is why you can admit it and still walk out free.",
+  "t0": 358.325,
+  "t1": 365.584
+ },
+ {
+  "i": 37,
+  "sec": 10,
+  "screen": "ROMANS 10:9",
+  "sents": [
+   {
+    "text": "If you have never given your life to Him, do it this morning.",
+    "quote": false,
+    "t0": 366.484,
+    "t1": 370.39
+   },
+   {
+    "text": "\"That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.\"",
+    "quote": true,
+    "t0": 370.94,
+    "t1": 380.352
+   }
+  ],
+  "text": "If you have never given your life to Him, do it this morning. \"That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.\"",
+  "t0": 366.484,
+  "t1": 380.352
+ },
+ {
+  "i": 38,
+  "sec": 10,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Jesus, I believe You died for me and rose again.",
+    "quote": false,
+    "t0": 381.252,
+    "t1": 384.389
+   },
+   {
+    "text": "I confess You as my Lord.",
+    "quote": false,
+    "t0": 384.634,
+    "t1": 386.495
+   },
+   {
+    "text": "I am Yours.",
+    "quote": false,
+    "t0": 386.697,
+    "t1": 387.674
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 387.981,
+    "t1": 390.539
+   }
+  ],
+  "text": "Jesus, I believe You died for me and rose again. I confess You as my Lord. I am Yours. In Jesus' name, Amen.",
+  "t0": 381.252,
+  "t1": 390.539
+ },
+ {
+  "i": 39,
+  "sec": 11,
+  "screen": "SAY IT TODAY",
+  "sents": [
+   {
+    "text": "Now go make the call.",
+    "quote": false,
+    "t0": 392.139,
+    "t1": 393.417
+   },
+   {
+    "text": "Send the text.",
+    "quote": false,
+    "t0": 393.619,
+    "t1": 394.701
+   },
+   {
+    "text": "Say the words you have been holding.",
+    "quote": false,
+    "t0": 394.988,
+    "t1": 396.68
+   },
+   {
+    "text": "\"Whoso confesseth and forsaketh them shall have mercy.\"",
+    "quote": true,
+    "t0": 396.988,
+    "t1": 400.111
+   },
+   {
+    "text": "Mercy is waiting on the other side of I was wrong.",
+    "quote": false,
+    "t0": 400.651,
+    "t1": 404.421
+   }
+  ],
+  "text": "Now go make the call. Send the text. Say the words you have been holding. \"Whoso confesseth and forsaketh them shall have mercy.\" Mercy is waiting on the other side of I was wrong.",
+  "t0": 392.139,
+  "t1": 404.421
+ },
+ {
+  "i": 40,
+  "sec": 11,
+  "screen": "HAVE A BLESSED DAY",
+  "sents": [
+   {
+    "text": "Go in peace.",
+    "quote": false,
+    "t0": 405.321,
+    "t1": 406.135
+   },
+   {
+    "text": "God is with you today.",
+    "quote": false,
+    "t0": 406.422,
+    "t1": 408.066
+   }
+  ],
+  "text": "Go in peace. God is with you today.",
+  "t0": 405.321,
+  "t1": 408.066
+ }
+]

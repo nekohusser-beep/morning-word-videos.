@@ -1,0 +1,37 @@
+{
+ "hook_cuts": [],
+ "clips": {
+  "man_text_bed": "https://videos.pexels.com/video-files/7343023/7343023-uhd_4096_2160_25fps.mp4",
+  "sitbed": "https://videos.pexels.com/video-files/8862327/8862327-uhd_4096_2160_25fps.mp4",
+  "bed_e": "https://videos.pexels.com/video-files/6943612/6943612-uhd_4096_2160_25fps.mp4",
+  "nx_phonebed2": "https://videos.pexels.com/video-files/6943545/6943545-uhd_4096_2160_25fps.mp4",
+  "type_phone3": "https://videos.pexels.com/video-files/9902439/9902439-uhd_4096_2160_25fps.mp4",
+  "nx_phoneoff": "https://videos.pexels.com/video-files/7988270/7988270-uhd_3840_2160_25fps.mp4",
+  "cdl4": "https://videos.pexels.com/video-files/5555358/5555358-uhd_3840_2160_24fps.mp4",
+  "kneel_bed": "https://videos.pexels.com/video-files/5206139/5206139-uhd_3840_2160_25fps.mp4",
+  "moon5": "https://videos.pexels.com/video-files/11599944/11599944-uhd_3840_2160_30fps.mp4",
+  "nx_wsleep2": "https://videos.pexels.com/video-files/6639660/6639660-uhd_4096_2160_25fps.mp4"
+ },
+ "lines": [
+  [
+   "man_text_bed"
+  ],
+  [
+   "sitbed",
+   "bed_e"
+  ],
+  [
+   "nx_phonebed2",
+   "type_phone3",
+   "nx_phoneoff"
+  ],
+  [
+   "cdl4",
+   "kneel_bed",
+   "moon5"
+  ],
+  [
+   "nx_wsleep2"
+  ]
+ ]
+}

@@ -1,0 +1,71 @@
+=== KEYWORDS: don't know what to pray ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+don't know what to pray                | 41 medium    |   15.9K |    8.9K |  50% |  20%
+i don't know what to pray anymore      | 31 low       |    1.4K |     126 |  10% |  70%
+don't know what to read in the bible   | 40 medium    |  311.6K |   33.5K |   0% |   0%
+don't know what to read                | 44 medium    |  133.1K |   21.3K |   0% |  10%
+lord i don't know what to pray anymore | 30 low       |    1.6K |    7.3K |   0% |  60%
+when you don't know what to pray       | 40 medium    |   13.3K |    1.5K |  60% |  40%
+lord i don't know what to pray         | 37 low       |   23.8K |  156.3K |   0% |  30%
+lord i don't know what to pray anymore |  7 very low  |   23.4K |   10.6K |   0% |  40%
+hope zora i don't know what to pray    | 15 very low  |   23.4K |   10.7K |   0% |  40%
+prayer when you don't know what to pra | 38 low       |   48.6K |    7.4K |  10% |  20%
+how to pray when you don't know what t | 42 medium    |   69.7K |    2.8K |  30% |  30%
+how to pray when you don't know what t | 41 medium    |    9.8K |    1.4K |  50% |  50%
+MATCHING (16): i don't know what to pray anymore | lord i don't know what to pray anymore | when you don't know what to pray | lord i don't know what to pray | lord i don't know what to pray anymore hope zora | hope zora i don't know what to pray | prayer when you don't know what to pray | how to pray when you don't know what to pray | how to pray when you don't know what to say | what to do when you don't know what to pray | what to pray when you don't know what to say | when i don't know what to pray | when you don't know what to pray pray in the spirit | i don't know what to pray | lord i don't know what to pray anymore karaoke | what to pray for when you don't know what to pray for
+QUESTIONS (9): when you don't know what to pray | how to pray when you don't know what to pray | how to pray when you don't know what to say | what to do when you don't know what to pray | what to pray when you don't know what to say | what prayer can do | when i don't know what to pray | when you don't know what to pray pray in the spirit | what to pray for when you don't know what to pray for
+RELATED (8): don't know what to read in the bible | don't know what to read | don't know how to pray | i don't know how to pray | i don't know how to pray islam | i don't know what to read | we don't know how to pray max lucado | i don't know how to pray x ambassadors
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: call on the name of jesus ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+call on the name of jesus              | 53 medium    |  591.4K |  338.9K |  50% |  10%
+call of the name of jesus              | 45 medium    |   85.1K |     700 | 100% |  10%
+call of the name of jesus elevation wo | 50 medium    |    3.8M |    195K |   0% |   0%
+call on the name of jesus sunvera scot | 34 low       |    1.2M |  242.1K |  10% |   0%
+call of the name of jesus cody carnes  | 37 low       |  338.5K |   73.1K |   0% |  10%
+call of the name of jesus red worship  | 45 medium    |  334.4K |   25.7K |   0% |  10%
+call of the name of jesus canton spiri | 20 low       |     13K |     388 |  10% |  50%
+call of the name of jesus and watch go | 44 medium    |  249.1K |   21.3K |  30% |  10%
+call of the name of jesus this morning | 50 medium    |  171.8K |  127.8K |  30% |   0%
+calling on the name of jesus i pray    | 50 medium    |    7.4M |  376.9K |   0% |   0%
+when i call on the name of jesus       | 54 medium    |   21.3M |    468K |   0% |   0%
+when you call on the name of jesus     | 46 medium    |  513.1K |  141.4K |  10% |  10%
+when i call the name of jesus by dunsi | 41 medium    |  817.7K |   84.9K |   0% |   0%
+MATCHING (69): call of the name of jesus | call of the name of jesus elevation worship | call on the name of jesus sunvera scott | call of the name of jesus cody carnes | call of the name of jesus red worship | call of the name of jesus canton spirituals | call of the name of jesus and watch god work today | call of the name of jesus this morning | call on the name of jesus this morning | just call on the name of jesus | just call on the name of jesus lyrics | we call on the name of jesus lyrics | when i call on the name of jesus | when you call on the name of jesus | when i call the name of jesus by dunsin oyekan | when i call the name of jesus dunsin | something happens when i call on the name of jesus | i knew enough to call on the name of jesus | call in the name of jesus | i will call on the name of jesus | call of the name jesus | call the name of jesus amante lacey | call the name of jesus anointed worship | call upon the name of jesus and be saved | i call the name of jesus alvin slaughter | call the name of jesus you are not alone | call on the name of jesus by sunvera scott | call the name of jesus by judith babirye | call the name of jesus kim burrell | call the name of jesus | i love to call on the name of jesus canton spirituals | call the name of jesus maranda curtis | call the name of jesus maranda curtis instrumental | call on jesus name | call the name of jesus darwin hobbs | call the name of jesus drum cover | call the name of jesus praise dance | call the name of jesus/everything | call the name of jesus x everything | everytime i call on the name of jesus something happens lyrics
+QUESTIONS (4): when i call on the name of jesus | when you call on the name of jesus | when i call the name of jesus by dunsin oyekan | when i call the name of jesus dunsin
+RELATED (8): calling on the name of jesus i pray | calling on the name of jesus anointed brown sisters | we are calling on the name of jesus | i am calling on the name of jesus | i love calling on the name of jesus | calling on the mighty name of jesus | we're calling on the name of jesus | calling the name of jesus song
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: morning prayer in the name of jesus ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+morning prayer in the name of jesus    | 47 medium    |   71.8K |   29.9K |  40% |  30%
+healing in the name of jesus morning p | 43 medium    |  453.6K |   19.7K |  10% |   0%
+prayers in the name of jesus           | 40 medium    |   74.5K |      8K |  30% |  10%
+why do we pray in the name of jesus    | 36 low       |    6.9K |     220 |  40% |  60%
+MATCHING (2): healing in the name of jesus morning prayer | morning prayer in jesus name
+QUESTIONS (1): why do we pray in the name of jesus
+RELATED (5): prayers in the name of jesus | powerful prayer in the name of jesus | prayer in the name of jesus christ | morning prayer of jesus christ | morning prayer in jesus
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: philippians 2:9-10 ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+philippians 2:9-10                     | 14 very low  |    1.5K |      26 |  30% |  90%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: powerful name of jesus prayer ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+powerful name of jesus prayer          | 47 medium    |    5.5M |  183.1K |  10% |  10%
+in the mighty name of jesus in prayer  | 47 medium    |    1.6M |  245.8K |   0% |   0%
+mighty name of jesus i pray lyrics     | 45 medium    |    969K |  181.7K |   0% |  20%
+powerful prayer in the name of jesus   | 47 medium    |    3.7M |   27.4K |  30% |   0%
+powerful name of jesus                 | 52 medium    |   34.4M |  434.6K |   0% |   0%
+most powerful jesus prayer             | 46 medium    |      3M |   42.2K |  10% |   0%
+name of jesus prayer                   | 45 medium    |    1.2M |   10.8K |  10% |   0%
+mighty name of jesus i pray            | 46 medium    |    1.5M |    182K |   0% |  10%
+what is jesus prayer                   | 41 medium    |  244.3K |    3.8K |  20% |   0%
+why pray in jesus name                 | 34 low       |     21K |     420 |  10% |  30%
+what a powerful name of jesus          | 53 medium    |   34.4M |  436.8K |  10% |   0%
+MATCHING (1): powerful prayer in the name of jesus
+QUESTIONS (5): what is jesus prayer | why pray in jesus name | what a powerful name of jesus | what powerful name it is the name of jesus | what a powerful name it is the name of jesus christ my king
+RELATED (23): in the mighty name of jesus in prayer | mighty name of jesus i pray lyrics | powerful name of jesus | most powerful jesus prayer | name of jesus prayer | mighty name of jesus i pray | pray in the name of jesus | powerful prayers in jesus name | powerful name of jesus song | powerful name of jesus lyrics | in the mighty name of jesus i pray karaoke | in the mighty name of jesus i pray live | in the mighty name of jesus i pray lyrics karaoke | in the mighty name of jesus i pray 1 hour | in the mighty name of jesus i pray hope darst lyrics | in the mighty name of jesus i pray in spanish | in the mighty name of jesus i pray piano tutorial | in the mighty name of jesus i pray mix | in the mighty name of jesus l pray | powerful jesus prayer malayalam | praying with the names of god | powerful name of god | in the mighty name of jesus we pray
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

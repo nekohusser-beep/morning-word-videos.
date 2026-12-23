@@ -1,0 +1,7 @@
+[
+ {"cmd": "patch", "listing_id": 4556174597, "fields": {"state": "active"}},
+ {"cmd": "patch", "listing_id": 4557038899, "fields": {"state": "active"}},
+ {"cmd": "patch", "listing_id": 4555871971, "fields": {"state": "active"}},
+ {"cmd": "patch", "listing_id": 4485247232, "fields": {"state": "active"}},
+ {"cmd": "patch", "listing_id": 4555708315, "fields": {"state": "active"}}
+]

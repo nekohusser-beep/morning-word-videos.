@@ -1,0 +1,67 @@
+=== KEYWORDS: prayer to admit when you are wrong ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer to admit when you are wrong     | 25 low       |      39 |   53.8K |  50% |  90%
+prayer for the person who hurt you     | 36 low       |  136.9K |    1.9K |   0% |  20%
+prayer when angry with a person        | 36 low       |   82.2K |    2.4K |   0% |  10%
+why prayer not answered                | 38 low       |  131.6K |    5.7K |   0% |   0%
+why aren't my prayers being answered   | 32 low       |  107.1K |    4.7K |  10% |  10%
+why don't my prayers get answered      | 43 medium    |  370.3K |   10.9K |  10% |  10%
+MATCHING (0): 
+QUESTIONS (7): why prayer not answered | why aren't my prayers being answered | why don't my prayers get answered | when someone wrongs you | when family members turn against you | why are my prayers not getting answered | what to do when someone refuses to forgive you
+RELATED (18): prayer for the person who hurt you | prayer when angry with a person | reasons why god doesn't answer prayers | prayer for someone who has hurt you | pray for those who hurt you and despitefully use you | pray for those who mistreat you | prayer for someone in trouble | prayer for past mistakes | prayer for right decision | prayer to get out of a difficult situation | prayer when you are angry | prayer for bad person | prayer for a difficult situation | prayer when you are confused | prayer for confusion in a relationship | prayer for my mistakes | prayers for those who hurt you | prayer when you are in trouble
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: morning prayer for humility ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+morning prayer for humility            | 38 low       |   97.7K |    2.3K |  30% |   0%
+morning prayer for faith               | 45 medium    |  141.1K |   60.5K |  40% |  10%
+morning prayer for hope                | 40 medium    |   89.4K |    5.6K |  40% |  10%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (21): morning prayer for faith | morning prayer for hope | a prayer for humility | importance of morning prayer | prayer for humility and gratitude | prayer of humility song | prayer for those who are suffering | morning prayer for forgiveness | morning prayer for grief | prayer for humility song | prayer for humility | prayer of humility catholic | catholic prayer for humility | morning prayer of forgiveness | morning prayer for sadness | morning prayer of thankfulness | morning prayer for gratitude | prayer for humility and patience | prayer for humility choir | morning prayer for help | morning prayer for grandchildren
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: hard to admit you were wrong ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+hard to admit you were wrong           | 35 low       |    1.3K |     126 |  80% |  70%
+why it's so hard to admit you're wrong | 31 low       |    1.3K |     146 |  30% |  70%
+haven't you had enough                 | 47 medium    |  821.8K |   34.8K |  30% |  20%
+how to admit you're wrong              | 34 low       |   25.7K |    1.5K |  10% |  20%
+when you're sure you've had enough     | 42 medium    |  746.4K |   50.5K |   0% |   0%
+MATCHING (1): why it's so hard to admit you're wrong
+QUESTIONS (3): why it's so hard to admit you're wrong | how to admit you're wrong | when you're sure you've had enough
+RELATED (11): haven't you had enough | admit you were wrong | should've burned this place down when i had the chance | haven't i had enough | we all know you did it and yet you still gaslight me up | just admit you were wrong | have you had enough | hard to handle vocals only | hard to handle acapella | have you had enough wine | hard to handle future
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: proverbs 28:13 ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+proverbs 28:13                         | 21 low       |     987 |     157 | 100% |  90%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer for a humble heart ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer for a humble heart              | 34 low       |   15.6K |    2.9K |  40% |  50%
+prayer for humble heart                | 36 low       |    2.2K |    1.8K |  70% |  70%
+MATCHING (1): prayer for humble heart
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: how to say sorry prayer ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+how to say sorry prayer                | 41 medium    |  324.8K |    5.2K |   0% |  10%
+how to say sorry to god a good prayer  | 36 low       |   58.9K |    2.1K |   0% |  20%
+how to say sorry to god                | 42 medium    |  425.8K |    7.5K |   0% |   0%
+how to say sorry sincerely             | 31 low       |  100.8K |      2K |   0% |  20%
+MATCHING (1): how to say sorry to god a good prayer
+QUESTIONS (3): how to say sorry to god a good prayer | how to say sorry to god | how to say sorry sincerely
+RELATED (8): i am sorry please forgive me thank you | i am sorry prayer | prayer to say sorry for sins | i'm sorry prayer | prayer to say sorry to god | sorry prayer | sorry prayer to god | dear money i am sorry please forgive me
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: morning prayer for forgiveness ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+morning prayer for forgiveness         | 40 medium    |  108.8K |    2.5K |  50% |  10%
+morning prayer for forgiveness of sins | 38 low       |  209.6K |    4.6K |  10% |   0%
+morning prayer for forgiveness and str | 37 low       |  165.3K |    3.8K |   0% |  20%
+morning prayer asking for forgiveness  | 37 low       |    301K |    5.9K |   0% |  20%
+MATCHING (5): morning prayer for forgiveness of sins | morning prayer for forgiveness and strength | morning prayer asking for forgiveness | a powerful morning prayer for miraculous opportunities mercy & forgiveness | morning prayer of forgiveness
+QUESTIONS (0): 
+RELATED (8): daily prayer for forgiveness | god prayer for forgiveness | prayers asking god for forgiveness | morning prayer for repentance | prayer for forgiveness and healing | prayer for for forgiveness | prayer for forgiveness and help | prayer to forgive sins
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

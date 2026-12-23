@@ -1,0 +1,37 @@
+{
+"hook_cuts": [],
+"clips": {
+"n_win_beside": "https://videos.pexels.com/video-files/4360567/4360567-uhd_3840_2160_24fps.mp4",
+"d22_hug_mother": "https://videos.pexels.com/video-files/6296661/6296661-uhd_3840_2160_25fps.mp4",
+"n_elder_frame_cry": "https://videos.pexels.com/video-files/8861607/8861607-uhd_4096_2160_25fps.mp4",
+"n_rain_slide": "https://videos.pexels.com/video-files/3130376/3130376-uhd_3840_2160_24fps.mp4",
+"d22_elder_window": "https://videos.pexels.com/video-files/7522206/7522206-uhd_3840_2160_25fps.mp4",
+"n_window_silh": "https://videos.pexels.com/video-files/8860242/8860242-uhd_4096_2160_25fps.mp4",
+"n_win_sad": "https://videos.pexels.com/video-files/6654157/6654157-uhd_3840_2160_25fps.mp4",
+"d22_nw_dadcarry1": "https://videos.pexels.com/video-files/4978271/4978271-uhd_3840_2160_25fps.mp4",
+"m_father_hold": "https://videos.pexels.com/video-files/4555433/4555433-uhd_3840_2160_25fps.mp4"
+},
+"lines": [
+[
+"n_win_sad"
+],
+[
+"d22_nw_dadcarry1"
+],
+[
+"m_father_hold"
+],
+[
+"n_window_silh"
+],
+[
+"n_rain_slide",
+"d22_elder_window",
+"n_elder_frame_cry"
+],
+[
+"d22_hug_mother",
+"n_win_beside"
+]
+]
+}

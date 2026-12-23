@@ -1,0 +1,128 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "FEEL LIKE EVERYBODY LEFT?",
+  "sents": [
+   {
+    "text": "Feel like everybody left you?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 1.819
+   }
+  ],
+  "text": "Feel like everybody left you?",
+  "t0": 0.0,
+  "t1": 1.819
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "PSALM 27:10",
+  "sents": [
+   {
+    "text": "\"When my father and my mother forsake me, then the LORD will take me up.\"",
+    "quote": true,
+    "t0": 2.419,
+    "t1": 6.745
+   }
+  ],
+  "text": "\"When my father and my mother forsake me, then the LORD will take me up.\"",
+  "t0": 2.419,
+  "t1": 6.745
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "HE TAKES YOU UP",
+  "sents": [
+   {
+    "text": "When people let you go, God picks you up.",
+    "quote": false,
+    "t0": 7.345,
+    "t1": 10.139
+   }
+  ],
+  "text": "When people let you go, God picks you up.",
+  "t0": 7.345,
+  "t1": 10.139
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "JOHN 14:18",
+  "sents": [
+   {
+    "text": "Jesus said, \"I will not leave you comfortless: I will come to you.\"",
+    "quote": false,
+    "t0": 10.739,
+    "t1": 15.259
+   }
+  ],
+  "text": "Jesus said, \"I will not leave you comfortless: I will come to you.\"",
+  "t0": 10.739,
+  "t1": 15.259
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, You know who walked away from me.",
+    "quote": false,
+    "t0": 15.859,
+    "t1": 18.4
+   },
+   {
+    "text": "I give You that pain tonight.",
+    "quote": false,
+    "t0": 18.624,
+    "t1": 20.421
+   },
+   {
+    "text": "Take me up, and hold me.",
+    "quote": false,
+    "t0": 20.877,
+    "t1": 22.674
+   },
+   {
+    "text": "Help me forgive them, and help me rest.",
+    "quote": false,
+    "t0": 22.919,
+    "t1": 25.243
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 25.466,
+    "t1": 27.94
+   }
+  ],
+  "text": "Lord, You know who walked away from me. I give You that pain tonight. Take me up, and hold me. Help me forgive them, and help me rest. In Jesus' name, Amen.",
+  "t0": 15.859,
+  "t1": 27.94
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full night prayer for when the house gets quiet is on our channel.",
+    "quote": false,
+    "t0": 28.54,
+    "t1": 32.149
+   },
+   {
+    "text": "Pray it with us tonight.",
+    "quote": false,
+    "t0": 32.541,
+    "t1": 33.826
+   }
+  ],
+  "text": "The full night prayer for when the house gets quiet is on our channel. Pray it with us tonight.",
+  "t0": 28.54,
+  "t1": 33.826
+ }
+]

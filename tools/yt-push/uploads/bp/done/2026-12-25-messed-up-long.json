@@ -38,5 +38,10 @@
  "thumbnail_file": "tools/yt-push/thumbs/messed-up-thumbnail.jpg",
  "playlist_names": [
   "Bible Verses for Sleep | KJV Scripture to Fall Asleep To"
- ]
+ ],
+ "result": {
+  "time_utc": "2026-12-23T19:47:50",
+  "video_id": "b35s21lIikg",
+  "result": "uploaded; goes public 2026-12-25T01:30:00Z"
+ }
 }

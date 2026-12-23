@@ -1,0 +1,152 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "MESSED UP TODAY?",
+  "sents": [
+   {
+    "text": "Today did not go the way you wanted.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 1.936
+   },
+   {
+    "text": "And now you are lying here replaying every part of it.",
+    "quote": false,
+    "t0": 2.139,
+    "t1": 5.455
+   }
+  ],
+  "text": "Today did not go the way you wanted. And now you are lying here replaying every part of it.",
+  "t0": 0.0,
+  "t1": 5.455
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "IT KEEPS REPLAYING",
+  "sents": [
+   {
+    "text": "What you said.",
+    "quote": false,
+    "t0": 6.155,
+    "t1": 6.796
+   },
+   {
+    "text": "What you did again.",
+    "quote": false,
+    "t0": 7.062,
+    "t1": 8.143
+   },
+   {
+    "text": "What you should have done and did not.",
+    "quote": false,
+    "t0": 8.556,
+    "t1": 10.991
+   }
+  ],
+  "text": "What you said. What you did again. What you should have done and did not.",
+  "t0": 6.155,
+  "t1": 10.991
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "LAMENTATIONS 3:22-23",
+  "sents": [
+   {
+    "text": "\"It is of the LORD's mercies that we are not consumed, because his compassions fail not.",
+    "quote": true,
+    "t0": 11.691,
+    "t1": 16.46
+   },
+   {
+    "text": "They are new every morning: great is thy faithfulness.\"",
+    "quote": false,
+    "t0": 16.69,
+    "t1": 20.105
+   }
+  ],
+  "text": "\"It is of the LORD's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.\"",
+  "t0": 11.691,
+  "t1": 20.105
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "NEW EVERY MORNING",
+  "sents": [
+   {
+    "text": "His mercy did not run out today.",
+    "quote": false,
+    "t0": 20.805,
+    "t1": 22.631
+   },
+   {
+    "text": "There is a new supply waiting for you when you wake up.",
+    "quote": false,
+    "t0": 23.171,
+    "t1": 26.769
+   }
+  ],
+  "text": "His mercy did not run out today. There is a new supply waiting for you when you wake up.",
+  "t0": 20.805,
+  "t1": 26.769
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Jesus, I come to You tonight just as I am.",
+    "quote": false,
+    "t0": 27.469,
+    "t1": 30.774
+   },
+   {
+    "text": "Thank You that You do not turn me away.",
+    "quote": false,
+    "t0": 31.145,
+    "t1": 33.574
+   },
+   {
+    "text": "Hold me close, even on a day like this.",
+    "quote": false,
+    "t0": 33.945,
+    "t1": 36.648
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 36.787,
+    "t1": 39.092
+   }
+  ],
+  "text": "Jesus, I come to You tonight just as I am. Thank You that You do not turn me away. Hold me close, even on a day like this. In Jesus' name, Amen.",
+  "t0": 27.469,
+  "t1": 39.092
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full night prayer is on our channel.",
+    "quote": false,
+    "t0": 39.792,
+    "t1": 42.404
+   },
+   {
+    "text": "Pray it with us.",
+    "quote": false,
+    "t0": 42.649,
+    "t1": 43.75
+   }
+  ],
+  "text": "The full night prayer is on our channel. Pray it with us.",
+  "t0": 39.792,
+  "t1": 43.75
+ }
+]

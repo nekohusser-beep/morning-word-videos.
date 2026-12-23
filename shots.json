@@ -1,0 +1,41 @@
+{
+"hook_cuts": [],
+"clips": {
+"d22_nw_hand2": "https://videos.pexels.com/video-files/8928261/8928261-uhd_3840_2160_25fps.mp4",
+"m_beach_walk5": "https://videos.pexels.com/video-files/5992734/5992734-uhd_3840_2160_25fps.mp4",
+"m_lighthouse_arc": "https://videos.pexels.com/video-files/5208606/5208606-uhd_3840_2160_30fps.mp4",
+"m_sr_tl4": "https://videos.pexels.com/video-files/8207246/8207246-uhd_3840_2160_30fps.mp4",
+"d22_riv1": "https://videos.pexels.com/video-files/9339071/9339071-uhd_3840_2160_24fps.mp4",
+"m_fog_land": "https://videos.pexels.com/video-files/2547258/2547258-uhd_3840_2160_30fps.mp4",
+"m_mtn_person": "https://videos.pexels.com/video-files/4763912/4763912-uhd_3840_2160_24fps.mp4",
+"m_mtn_drone": "https://videos.pexels.com/video-files/8489828/8489828-uhd_4096_2160_24fps.mp4",
+"m_bed_sit2": "https://videos.pexels.com/video-files/9902443/9902443-uhd_4096_2160_25fps.mp4",
+"w_church_cry3": "https://videos.pexels.com/video-files/6284278/6284278-uhd_4096_2160_25fps.mp4",
+"m_sea_mtn_sr": "https://videos.pexels.com/video-files/10074156/10074156-uhd_3840_2160_24fps.mp4"
+},
+"lines": [
+[
+"m_bed_sit2"
+],
+[
+"m_sea_mtn_sr",
+"m_lighthouse_arc",
+"d22_riv1"
+],
+[
+"m_mtn_drone"
+],
+[
+"d22_nw_hand2"
+],
+[
+"w_church_cry3",
+"m_fog_land",
+"m_mtn_person"
+],
+[
+"m_sr_tl4",
+"m_beach_walk5"
+]
+]
+}

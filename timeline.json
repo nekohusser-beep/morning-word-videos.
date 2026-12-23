@@ -1,0 +1,146 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "TOO SCARED TO PRAY?",
+  "sents": [
+   {
+    "text": "Too scared to even pray this morning?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 2.253
+   }
+  ],
+  "text": "Too scared to even pray this morning?",
+  "t0": 0.0,
+  "t1": 2.253
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "LORD, SAVE ME",
+  "sents": [
+   {
+    "text": "Peter stepped out of the boat and walked on the water.",
+    "quote": false,
+    "t0": 2.853,
+    "t1": 5.643
+   },
+   {
+    "text": "Then he looked at the wind.",
+    "quote": false,
+    "t0": 6.056,
+    "t1": 7.75
+   },
+   {
+    "text": "\"But when he saw the wind boisterous, he was afraid; and beginning to sink, he cried, saying, Lord, save me.\"",
+    "quote": true,
+    "t0": 8.15,
+    "t1": 15.644
+   }
+  ],
+  "text": "Peter stepped out of the boat and walked on the water. Then he looked at the wind. \"But when he saw the wind boisterous, he was afraid; and beginning to sink, he cried, saying, Lord, save me.\"",
+  "t0": 2.853,
+  "t1": 15.644
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "THREE WORDS",
+  "sents": [
+   {
+    "text": "Three words.",
+    "quote": false,
+    "t0": 16.244,
+    "t1": 17.147
+   },
+   {
+    "text": "That was the whole prayer.",
+    "quote": false,
+    "t0": 17.392,
+    "t1": 19.275
+   }
+  ],
+  "text": "Three words. That was the whole prayer.",
+  "t0": 16.244,
+  "t1": 19.275
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "MATTHEW 14:31",
+  "sents": [
+   {
+    "text": "\"And immediately Jesus stretched forth his hand, and caught him.\"",
+    "quote": true,
+    "t0": 19.875,
+    "t1": 23.094
+   }
+  ],
+  "text": "\"And immediately Jesus stretched forth his hand, and caught him.\"",
+  "t0": 19.875,
+  "t1": 23.094
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord Jesus, I am scared this morning, and I do not have the words.",
+    "quote": false,
+    "t0": 23.694,
+    "t1": 27.359
+   },
+   {
+    "text": "Save me.",
+    "quote": false,
+    "t0": 27.561,
+    "t1": 28.474
+   },
+   {
+    "text": "Take my hand before I sink.",
+    "quote": false,
+    "t0": 28.719,
+    "t1": 30.622
+   },
+   {
+    "text": "Keep my eyes on You and not on the wind.",
+    "quote": false,
+    "t0": 30.993,
+    "t1": 33.885
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 34.298,
+    "t1": 36.843
+   }
+  ],
+  "text": "Lord Jesus, I am scared this morning, and I do not have the words. Save me. Take my hand before I sink. Keep my eyes on You and not on the wind. In Jesus' name, Amen.",
+  "t0": 23.694,
+  "t1": 36.843
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full morning prayer, Don't Know What to Pray, is on our channel.",
+    "quote": false,
+    "t0": 37.443,
+    "t1": 41.258
+   },
+   {
+    "text": "Pray it with us.",
+    "quote": false,
+    "t0": 41.713,
+    "t1": 43.023
+   }
+  ],
+  "text": "The full morning prayer, Don't Know What to Pray, is on our channel. Pray it with us.",
+  "t0": 37.443,
+  "t1": 43.023
+ }
+]

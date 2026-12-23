@@ -1,0 +1,13 @@
+name: s1223-frames
+on: {push: {branches: [tmp-s1223-frames]}}
+permissions: {contents: write}
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1; mkdir o
+          while read n u; do curl -fsSL -A Mozilla/5.0 -o c.mp4 "$u" || continue; d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 c.mp4 </dev/null)
+            for p in 15 40 65 90; do t=$(python3 -c "print($d*0.$p)"); ffmpeg -nostdin -v error -y -ss $t -i c.mp4 -frames:v 1 -vf scale=1920:-2 -q:v 2 o/${n}_$p.jpg; done; done < urls.txt
+          cd o; git init -q; git checkout -q -b tmp-s1223-framesout; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm f; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1223-framesout

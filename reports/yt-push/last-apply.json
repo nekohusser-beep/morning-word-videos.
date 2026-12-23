@@ -1,16 +1,18 @@
 {
- "ChNh6ohPdrU-202612212200.json": [
+ "aPvElVAuG-k-202612222315.json": [
   {
-   "video_id": "ChNh6ohPdrU",
+   "video_id": "aPvElVAuG-k",
    "mode": "apply",
-   "time_utc": "2026-12-22T02:50:08",
+   "time_utc": "2026-12-23T04:16:34",
    "changed": [
-    "tags"
+    "playlist PLHiUbYqrFBJs",
+    "playlist PLfekl8f8NgP0"
    ],
-   "skipped": [],
+   "skipped": [
+    "metadata already matches"
+   ],
    "errors": [],
-   "live_title": "Stop Drifting From God Tonight | Judges 2:10",
-   "rollback": "reports/yt-push/rollback/ChNh6ohPdrU-20261222-025008.json"
+   "live_title": "Can't Sleep? Night Prayer for Anxiety Before Sleep | 1 Peter 5:7"
   }
  ]
 }

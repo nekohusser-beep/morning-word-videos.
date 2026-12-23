@@ -1,22 +1,25 @@
-name: s1223d-hw1-transcript
+name: s1223d-hw1-dry
 on: {push: {branches: [tmp-s1223d-hw1]}}
 permissions: {contents: write}
 jobs:
   t:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
-    env: {GH_TOKEN: "${{ github.token }}"}
+    timeout-minutes: 20
+    env:
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+      YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+      YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: {python-version: "3.11"}
-      - run: sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true; pip install -q faster-whisper
+        with: {ref: main, sparse-checkout: "tools/yt-push"}
+      - uses: actions/checkout@v4
+        with: {path: me}
+      - run: pip install -q cryptography
       - run: |
-          mkdir -p out
-          gh release download long-videos-2026-11-10 -R ${{ github.repository }} -p Heaven-Without-God-Would-You-Still-Go.mp4
-          ffprobe -v error -show_entries format=duration -of csv=p=0 Heaven-Without-God-Would-You-Still-Go.mp4 | tee out/duration.txt
-          ffmpeg -nostdin -v error -i Heaven-Without-God-Would-You-Still-Go.mp4 -ac 1 -ar 16000 a.wav
-          python3 asr.py
+          mkdir -p out; rm -f tools/yt-push/queue/*.json; cp me/job.json tools/yt-push/queue/
+          python3 -u tools/yt-push/yt_push.py dry 2>&1 | tee out/dry.txt
+          for s in "$YOUTUBE_API_KEY" "$YT_CLIENT_SECRET" "$YT_REFRESH_TOKEN" "$YT_CLIENT_ID"; do [ -n "$s" ] && sed -i "s|$s|[secret]|g" out/dry.txt; done; true
       - name: push
         if: always()
         run: |

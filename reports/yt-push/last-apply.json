@@ -1,17 +1,34 @@
 {
- "2026-12-24-restoration-thumb.json": [
+ "LgBLtCw2RCo-thumb-playlist-20261224.json": [
   {
-   "video_id": "UiZl75olgPA",
+   "video_id": "LgBLtCw2RCo",
    "mode": "apply",
-   "time_utc": "2026-12-24T13:18:14",
+   "time_utc": "2026-12-24T19:12:00",
    "changed": [
+    "playlist PLWCACU81qBPE",
     "thumbnail"
    ],
    "skipped": [
     "metadata already matches"
    ],
    "errors": [],
-   "live_title": "Pray This Before You Call | Prayer for Family Restoration"
+   "live_title": "Don't Know Which Way to Go? Morning Prayer for God's Guidance and Direction | Psalm 143:8"
+  }
+ ],
+ "iu-olllYL1w-thumb-playlist-20261224.json": [
+  {
+   "video_id": "iu-olllYL1w",
+   "mode": "apply",
+   "time_utc": "2026-12-24T19:12:03",
+   "changed": [
+    "playlist PLHiUbYqrFBJs",
+    "thumbnail"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Worried About Your Family Tonight? Night Prayer for Protection Over My Home | Psalm 91 Prayer"
   }
  ]
 }

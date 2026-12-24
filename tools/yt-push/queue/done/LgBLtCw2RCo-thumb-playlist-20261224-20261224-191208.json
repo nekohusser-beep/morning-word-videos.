@@ -1,0 +1,25 @@
+{
+ "job": {
+  "video_id": "LgBLtCw2RCo",
+  "thumbnail_file": "tools/yt-push/thumbs/which-way-thumbnail.jpg",
+  "playlist_names": [
+   "Morning Prayers | Start Your Day with God (KJV)"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "LgBLtCw2RCo",
+   "mode": "apply",
+   "time_utc": "2026-12-24T19:12:00",
+   "changed": [
+    "playlist PLWCACU81qBPE",
+    "thumbnail"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Don't Know Which Way to Go? Morning Prayer for God's Guidance and Direction | Psalm 143:8"
+  }
+ ]
+}

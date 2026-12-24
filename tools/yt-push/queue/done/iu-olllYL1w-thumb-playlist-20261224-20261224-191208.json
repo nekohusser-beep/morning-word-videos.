@@ -1,0 +1,25 @@
+{
+ "job": {
+  "video_id": "iu-olllYL1w",
+  "thumbnail_file": "tools/yt-push/thumbs/worried-about-them-thumbnail.jpg",
+  "playlist_names": [
+   "Bible Verses for Sleep | KJV Scripture to Fall Asleep To"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "iu-olllYL1w",
+   "mode": "apply",
+   "time_utc": "2026-12-24T19:12:03",
+   "changed": [
+    "playlist PLHiUbYqrFBJs",
+    "thumbnail"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Worried About Your Family Tonight? Night Prayer for Protection Over My Home | Psalm 91 Prayer"
+  }
+ ]
+}

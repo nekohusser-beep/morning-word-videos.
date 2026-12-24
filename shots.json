@@ -1,9 +1,9 @@
 {
 "hook_cuts": [],
 "clips": {
-"nx_phonebed2": "https://videos.pexels.com/video-files/6943545/6943545-uhd_4096_2160_25fps.mp4",
 "text_wom": "https://videos.pexels.com/video-files/8142388/8142388-uhd_4096_2160_24fps.mp4",
-"m_drive3": "https://videos.pexels.com/video-files/5910552/5910552-uhd_3840_2160_24fps.mp4",
+"m_street_city2": "https://videos.pexels.com/video-files/19022311/19022311-uhd_3840_2160_60fps.mp4",
+"m_drive4": "https://videos.pexels.com/video-files/9530765/9530765-uhd_4096_2160_25fps.mp4",
 "p_door_wood": "https://videos.pexels.com/video-files/6014548/6014548-uhd_4096_2160_24fps.mp4",
 "m_drive5": "https://videos.pexels.com/video-files/8630301/8630301-uhd_3840_2160_25fps.mp4",
 "star4": "https://videos.pexels.com/video-files/3877749/3877749-uhd_3840_2160_30fps.mp4",
@@ -14,11 +14,11 @@
 },
 "lines": [
 [
-"nx_phonebed2",
-"text_wom"
+"text_wom",
+"m_street_city2"
 ],
 [
-"m_drive3",
+"m_drive4",
 "p_door_wood"
 ],
 [

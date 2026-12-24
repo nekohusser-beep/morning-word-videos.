@@ -1,18 +1,31 @@
 {
- "aPvElVAuG-k-202612222315.json": [
+ "R2unfncqT8U-202612232145.json": [
   {
-   "video_id": "aPvElVAuG-k",
+   "video_id": "R2unfncqT8U",
    "mode": "apply",
-   "time_utc": "2026-12-23T04:16:34",
+   "time_utc": "2026-12-24T02:43:27",
    "changed": [
-    "playlist PLHiUbYqrFBJs",
-    "playlist PLfekl8f8NgP0"
+    "categoryId"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Prayer for Marriage in Every Storm | Ecclesiastes 4:12",
+   "rollback": "reports/yt-push/rollback/R2unfncqT8U-20261224-024327.json"
+  }
+ ],
+ "b35s21lIikg-202612232145.json": [
+  {
+   "video_id": "b35s21lIikg",
+   "mode": "apply",
+   "time_utc": "2026-12-24T02:43:37",
+   "changed": [
+    "playlist PLHiUbYqrFBJs"
    ],
    "skipped": [
     "metadata already matches"
    ],
    "errors": [],
-   "live_title": "Can't Sleep? Night Prayer for Anxiety Before Sleep | 1 Peter 5:7"
+   "live_title": "Messed Up Today? Night Prayer After a Bad Day | Lamentations 3:22-23"
   }
  ]
 }

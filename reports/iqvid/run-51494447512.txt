@@ -1,0 +1,74 @@
+=== KEYWORDS: prayer for restoration ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer for restoration                 | 44 medium    |  133.5K |    3.7K |  90% |   0%
+prayer for restoration of marriage     | 41 medium    |   48.8K |    1.7K |  70% |  30%
+prayer for restoration of relationship | 32 low       |   56.3K |    1.6K |  30% |  40%
+prayer for restoration of finances     | 39 low       |  229.2K |    5.1K |  30% |  10%
+prayer for restoration of broken relat | 36 low       |   51.4K |    1.4K |  30% |  30%
+prayer for restoration of family       | 40 medium    |  125.5K |    1.1K |  80% |  10%
+prayer for restoration of health       | 40 medium    |  928.8K |    9.4K |  20% |  20%
+prayer for restoration in my life      | 37 low       |   95.3K |    3.8K |  10% |   0%
+prayer for restoration joshua selman   | 40 medium    |  318.6K |    8.1K |  50% |  20%
+how to pray for restoration            | 37 low       |  101.3K |    3.7K |  10% |  10%
+how to pray for restoration of a relat | 30 low       |   22.5K |      1K |   0% |  50%
+MATCHING (74): prayer for restoration of marriage | prayer for restoration of relationship | prayer for restoration of finances | prayer for restoration of broken relationships | prayer for restoration of family | prayer for restoration of health | prayer for restoration in my life | prayer for restoration joshua selman | prayer for restoration of friendship | prayer for restoration of destiny | prayer for total restoration | prayer for restoration of faith | prayer for complete restoration | prayer for recovery and restoration | prayer for restoration and healing | prayer for restoration and breakthrough | prayer for restoration and protection | prayer for restoration and new beginnings | prayer for restoration by apostle joshua selman | prayer for restoration by dr olukoya | prayer for restoration by tb joshua | prayer for brain restoration | prayer for marriage restoration by apostle joshua selman | prayer of restoration by geraldine oduor | prayer of restoration bible verses | prayer for marriage restoration catholic | prayer for marriage restoration robert clancy | prayer for complete healing and restoration | christian prayer for marriage restoration | prayer for destiny restoration | prayer for divine restoration | prayer for marriage restoration during separation | prayer for marriage restoration after divorce | warfare prayer for marriage restoration day 1 | dominique renee prayer for restoration | prayer for divine healing and restoration | pastor jerry eze prayer for restoration | prayer for family restoration | prayer for friendship restoration | prayer for family restoration and protection
+QUESTIONS (2): how to pray for restoration | how to pray for restoration of a relationship
+RELATED (37): prayer for restoring relationships | prayer for restoring marriage | prayer to restore family | prayers for restoration and recovery | prayer to wash away sins | god restore me prayer | prayer for recovery and healing | prayer for recovery after surgery | prayer for recovery and healing in tamil | prayer for recovery and healing malayalam | prayer for recovery and healing hindi | prayer for car repair | prayer for debt recovery | prayer for destiny recovery | prayer for economic recovery | prayer for recovery from sickness | prayer for recovery from addiction | prayer for recovery from surgery | prayer for recovery from stroke | pray for healing restoration and new beginnings | prayer for health recovery | prayer for health recovery tamil | prayer for injury recovery | prayer for illness recovery | prayers for marriage restoration joshua selman | pray for marriage restoration | prayers for marriage restoration after separation | prayer for past recovery | prayer for quick recovery | prayer for stroke recovery | prayer for speedy recovery from sickness | prayer for sickness recovery | prayer for surgery recovery | prayer for speedy recovery | prayer for god to restore what the enemy has stolen | prayer for god to restore a relationship | prayer for vehicle repair
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer for broken relationships ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer for broken relationships        | 39 low       |   35.6K |      1K |  40% |  20%
+prayers for broken relationships to he | 37 low       |   47.4K |    1.3K |   0% |  30%
+prayer for broken relationship         | 39 low       |   47.1K |      1K |  50% |  30%
+prayer for broken relationship with bo | 33 low       |   67.2K |    1.7K |   0% |  10%
+prayer for broken family relationships | 33 low       |   18.8K |     821 |  30% |  50%
+prayer for broken heart                | 41 medium    |   37.7K |     996 |  50% |  30%
+prayer for broken heart catholic       | 37 low       |  270.1K |    7.8K |   0% |  10%
+prayer for fixing a broken relationshi | 33 low       |   51.4K |    1.3K |   0% |  20%
+pray for broken relationship           | 41 medium    |   54.7K |    1.4K |  50% |  20%
+MATCHING (4): prayer for broken family relationships | prayer for healing broken relationships | prayer for restoration of broken relationships | prayer for restoring broken relationships
+QUESTIONS (0): 
+RELATED (18): prayers for broken relationships to heal | prayer for broken relationship | prayer for broken relationship with boyfriend | prayer for broken heart | prayer for broken heart catholic | prayer for fixing a broken relationship | pray for broken relationship | prayer for bad relationship | morning prayer for broken heart | night prayer for broken heart | prayer for broken heart relationship | prayer for a broken relationship | praying for a broken relationship | prayer of relationship restoration | prayer for broken heart healing | prayer for my broken relationship | prayer for a broken heart to heal | prayers for a broken heart to mend
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer for family restoration ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer for family restoration          | 38 low       |  125.5K |   10.2K |  70% |  30%
+prayer for family restoration and prot | 37 low       |  353.1K |     13K |  20% |  10%
+prayer for broken family restoration   | 29 low       |    3.1K |     568 |  40% |  70%
+powerful prayer for family restoration | 34 low       |   14.1K |   10.3K |  30% |  50%
+prayer for family healing and restorat | 37 low       |  130.1K |    1.1K |  40% |   0%
+MATCHING (7): prayer for family restoration and protection | prayer for broken family restoration | powerful prayer for family restoration | prayer for family healing and restoration | prayer for restoration of marriage and family | prayer for my family restoration | prayer for restoration of family relationships
+QUESTIONS (0): 
+RELATED (3): prayer for problems in family | prayer for restoration of faith | prayer for family blessing
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer for marriage restoration ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer for marriage restoration        | 41 medium    |     38K |    1.8K |  70% |  20%
+prayer for marriage restoration cathol | 31 low       |   36.8K |    1.4K |  10% |  50%
+prayer for marriage restoration robert | 26 low       |   18.2K |    1.5K |  30% |  20%
+prayer for marriage restoration after  | 25 low       |   15.2K |    1.3K |  10% |  50%
+prayer for marriage restoration by apo | 30 low       |   76.5K |    2.7K |  10% |  10%
+prayer for marriage restoration after  | 28 low       |   22.5K |     452 |  10% |  30%
+prayer for marriage restoration during | 27 low       |   58.2K |    1.4K |   0% |  20%
+pray for marriage restoration          | 40 medium    |   40.3K |    1.5K |  70% |  20%
+prayers for marriage restoration after | 26 low       |   77.4K |    1.5K |   0% |  10%
+how to pray for marriage restoration   | 32 low       |   32.6K |    1.2K |   0% |  20%
+MATCHING (22): prayer for marriage restoration catholic | prayer for marriage restoration robert clancy | prayer for marriage restoration after adultery | prayer for marriage restoration by apostle joshua selman | prayer for marriage restoration after divorce | prayer for marriage restoration during separation | warfare prayer for marriage restoration | a prayer for marriage restoration | prayer for restoration of marriage and family | fasting and prayer for marriage restoration | christian prayer for marriage restoration | warfare prayer for marriage restoration day 1 | daily effective prayer for marriage restoration | powerful prayer for marriage restoration | prayer for restoration in marriage | morning prayer for marriage restoration | midnight prayer for marriage restoration | miracle prayer for marriage restoration | prayer for restoration of marriage | prayer points for marriage restoration | strong prayer for marriage restoration | urgent prayer for marriage restoration
+QUESTIONS (1): how to pray for marriage restoration
+RELATED (9): pray for marriage restoration | prayers for marriage restoration after separation | prayer for marital restoration | prayer for marriage reconciliation | prayer for marriage healing | prayer for troubled marriage | prayer for restoring relationships | prayers for marriage restoration joshua selman | prayers for marriage restoration
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer for reconciliation ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer for reconciliation              | 36 low       |     30K |    2.1K |  40% |  20%
+prayer for reconciliation of relations | 34 low       |   51.5K |    1.8K |  20% |  10%
+prayer for reconciliation of marriage  | 31 low       |   47.9K |    1.5K |   0% |  10%
+prayer for reconciliation with god     | 33 low       |   39.7K |    2.4K |  10% |  30%
+prayer for reconciliation after divorc | 27 low       |   29.8K |    1.3K |   0% |  30%
+prayer for reconciliation of broken re | 25 low       |   27.6K |     982 |   0% |  30%
+prayer for reconciliation with an ex   | 28 low       |   45.3K |     854 |   0% |  10%
+praying for reconciliation of a relati | 29 low       |   45.3K |    1.4K |   0% |  10%
+prayer for family reconciliation       | 34 low       |   37.3K |     998 |  40% |  40%
+MATCHING (15): prayer for reconciliation of relationship | prayer for reconciliation of marriage | prayer for reconciliation with god | prayer for reconciliation after divorce | prayer for reconciliation of broken relationship | prayer for reconciliation with an ex | prayer for family reconciliation | ho'oponopono prayer for reconciliation | prayer for relationship reconciliation | archangel chamuel prayer for reconciliation | prayer for husband and wife reconciliation | prayer for marriage reconciliation | hopono ho'oponopono prayer for reconciliation | prayer of reconciliation with god | prayer of reconciliation
+QUESTIONS (0): 
+RELATED (5): praying for reconciliation of a relationship | prayer for arguing spouses | prayers for reconciliation of a relationship | prayer for restoring relationships | prayer for restored relationship
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

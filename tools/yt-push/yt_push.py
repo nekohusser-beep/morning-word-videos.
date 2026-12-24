@@ -781,6 +781,53 @@ def mode_recent():
     return 0
 
 
+def mode_inventory():
+    """Read only: every PUBLIC upload with publish time, length, tags count and counts -> inventory.json."""
+    tok = get_token(allow_device=False)
+    if not tok:
+        return 2
+    yt = YT(token=tok)
+    st, js = yt.get("channels", {"part": "contentDetails", "id": CHANNEL_ID})
+    if st != 200 or not js.get("items"):
+        print("channel read failed", st, str(js)[:200])
+        return 1
+    pl = js["items"][0]["contentDetails"]["relatedPlaylists"]["uploads"]
+    ids, page = [], None
+    while True:
+        p = {"part": "contentDetails", "playlistId": pl, "maxResults": 50}
+        if page:
+            p["pageToken"] = page
+        st, js = yt.get("playlistItems", p)
+        if st != 200:
+            print("playlist read failed", st, str(js)[:200])
+            return 1
+        ids += [i["contentDetails"]["videoId"] for i in js.get("items", [])]
+        page = js.get("nextPageToken")
+        if not page:
+            break
+    vids, skipped = [], 0
+    for i in range(0, len(ids), 50):
+        st, js = yt.get("videos", {"part": "snippet,status,contentDetails,statistics", "id": ",".join(ids[i:i + 50])})
+        if st != 200:
+            print("video read failed", st, str(js)[:200])
+            return 1
+        for v in js.get("items", []):
+            if v["status"].get("privacyStatus") != "public":
+                skipped += 1  # this repo is public: never write private titles here
+                continue
+            sn, c = v["snippet"], v.get("statistics", {})
+            vids.append({"id": v["id"], "title": sn.get("title"), "published_utc": sn.get("publishedAt"),
+                         "seconds": _secs(v["contentDetails"].get("duration")), "tag_count": len(sn.get("tags", [])),
+                         "views": int(c.get("viewCount", 0)), "likes": int(c.get("likeCount", 0)),
+                         "comments": int(c.get("commentCount", 0))})
+    out = {"made_utc": dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).isoformat() + "Z", "videos": vids}
+    os.makedirs(REPORTS, exist_ok=True)
+    json.dump(out, open(os.path.join(REPORTS, "inventory.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
+    print("listed", len(ids), "public", len(vids), "not public (left out)", skipped)
+    git_publish([os.path.relpath(REPORTS, REPO)], "yt-push inventory")
+    return 0
+
+
 def mode_longs():
     """Read only: every public or scheduled long video (over 3 min) with its full description -> longs.json."""
     tok = get_token(allow_device=False)
@@ -1092,7 +1139,7 @@ def mode_upload():
 
 def main():
     mode = (sys.argv[1] if len(sys.argv) > 1 else "dry").lower()
-    if mode not in ("check", "dry", "apply", "verify", "signin", "recent", "longs", "upload"):
+    if mode not in ("check", "dry", "apply", "verify", "signin", "recent", "longs", "inventory", "upload"):
         print("mode must be check, dry, apply, verify, signin, recent, longs or upload")
         return 2
     print("profile:", PROFILE, "channel:", CHANNEL_NAME, CHANNEL_ID)
@@ -1100,6 +1147,8 @@ def main():
         return mode_upload()
     if mode == "recent":
         return mode_recent()
+    if mode == "inventory":
+        return mode_inventory()
     if mode == "longs":
         return mode_longs()
     if mode == "check":

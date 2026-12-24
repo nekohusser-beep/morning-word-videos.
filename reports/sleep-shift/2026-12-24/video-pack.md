@@ -6,7 +6,21 @@ Source angles (trend brief 2026-12-23): morning = niche #2 "Psalm 143:8, Ask God
 Voice: 21 Martyrs narrator speaking the script directly (Chatterbox, branch tmp-s1224-tts, 20 parallel jobs, each take checked with Whisper large-v3-turbo), rubberband 0.95 (Psalm 143:8 and Psalm 91:1 not stretched), CC0 piano bed at -31 LUFS. Every prayer closes "In Jesus' name, Amen." All 21 Scripture quotes matched word for word against the KJV text (github.com/thiagobodruk/bible en_kjv.json) before voicing.
 Clips: 74 new Pexels clips probed today (tmp-s1224-probeout), 41 came back, 6 dropped after looking (a Christmas tree and Santa hat, a dark doorway, a decorated temple door, two 720p, one 720p-only). Rest from clips our earlier builds already used and checked. Longs only 1080p+, Shorts only 4K. No clip twice in a video; the two longs share no clip.
 
-(Build results, QA and the full posting checklist for each video are below.)
+## Build results (QC-SOP passed)
+
+| Video | Length | Shots | Picture | Words heard (Whisper medium in build / large-v3 on the file) | Draft release (1080p) |
+|---|---|---|---|---|---|
+| Don't Know Which Way to Go? (morning) | 6:01 | 69, none twice, all 1080p+ | 8.8 Mbps | 970 / 969 of 974 | direction-ps1438-v1 |
+| Worried About Your Family Tonight? (night) | 5:38 | 55, none twice, all 1080p+ | 8.1 Mbps | 881 of 887 (v2) / 880 of 887 (v1) | covered-ps91-v2 |
+| Short 1a Which way do I go? | 51.7 s | 10, all 4K | ~13 Mbps | 141 / 141 of 142 | shorts1224-dra-v1 |
+| Short 1b Took the wrong road? | 46.9 s | 11, all 4K | 13.0 Mbps | 129 / 129 of 130 | shorts1224-drb-v3 |
+| Short 2a Worried about them? | 49.8 s | 10, all 4K | 13.1 Mbps | 127 / 128 of 129 | shorts1224-cva-v2 |
+| Short 2b Not home yet? | 44.7 s | 10, all 4K | 13.4 Mbps | 112 / 111 of 114 | shorts1224-cvb-v2 |
+
+What the misses are: spellings the KJV keeps that the checker writes the modern way ("lovingkindness", "labour", "flieth", "for evermore", "whithersoever", "Jesus'"). One real soft word ("checked" heard as "check" in the night long's house line) was re-voiced (new take scores 1.0) and the night long rebuilt as covered-ps91-v2; medium still writes "check" over the piano. Loudness -14.1 LUFS on both longs. Contact sheets looked at, frames from both 1080p masters checked at full size: no blocks, no banding.
+Fixes made after looking: Short 1b's second line opened on "The third crossroad" and had a dark shot at 6 s, so a new line was voiced ("You made the choice, and it went bad...") and the shot swapped; its father-son hug had a Christmas tree behind it and a wine bottle in another shot, both swapped (skip drb-v1, -v2). Short 2a's empty-sky shot and Short 2b's dark opener swapped (skip cva-v1, cvb-v1).
+Neko got the Shorts as full 1080p files and the longs as 720p at 3.6 Mbps with 160 kbps sound (the 1080p files are 340 to 400 MB and sit on the draft releases). Thumbnails: which-way-thumbnail.jpg (WHICH WAY DO I GO?), worried-about-them-thumbnail.jpg (WORRIED ABOUT THEM?), both from frames inside the long.
+Work branches: tmp-s1224-tts (+x, +y re-voice), tmp-s1224-probe(out), tmp-s1224-work-m, -n, -s1 to -s4, tmp-s1224-crf, tmp-s1224-asr(out). Build files in build/.
 
 ---
 

@@ -1,0 +1,18 @@
+name: rest-asr
+on: {push: {branches: [tmp-rest-asr]}}
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q faster-whisper
+      - run: |
+          python3 - <<'P'
+          from faster_whisper import WhisperModel
+          for M in ("large-v3","large-v3-turbo"):
+              m=WhisperModel(M,compute_type="int8")
+              for f in ("seg.mp3","full.mp3"):
+                  print("RES",M,f," ".join(s.text.strip() for s in m.transcribe(f,language="en",beam_size=5,condition_on_previous_text=False)[0]),flush=True)
+          P

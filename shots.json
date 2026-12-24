@@ -1,0 +1,107 @@
+{
+ "hook_cuts": [
+  7
+ ],
+ "clips": {
+  "bedm4": "https://videos.pexels.com/video-files/6943543/6943543-uhd_4096_2160_25fps.mp4",
+  "nw_rubface": "https://videos.pexels.com/video-files/6654092/6654092-uhd_3840_2160_25fps.mp4",
+  "man_paperwork": "https://videos.pexels.com/video-files/9464299/9464299-uhd_4096_2160_30fps.mp4",
+  "tuck1": "https://videos.pexels.com/video-files/6210002/6210002-uhd_3840_2160_25fps.mp4",
+  "n_dining_alone": "https://videos.pexels.com/video-files/6263197/6263197-uhd_4096_2160_25fps.mp4",
+  "n_hallway": "https://videos.pexels.com/video-files/7578548/7578548-uhd_3840_2160_30fps.mp4",
+  "rays3": "https://videos.pexels.com/video-files/18499673/18499673-uhd_3840_2160_25fps.mp4",
+  "m_sea_mtn_sr": "https://videos.pexels.com/video-files/10074156/10074156-uhd_3840_2160_24fps.mp4",
+  "nx_phonebed3": "https://videos.pexels.com/video-files/6943532/6943532-uhd_4096_2160_25fps.mp4",
+  "sitbed": "https://videos.pexels.com/video-files/8862327/8862327-uhd_4096_2160_25fps.mp4",
+  "m_drive4": "https://videos.pexels.com/video-files/9530765/9530765-uhd_4096_2160_25fps.mp4",
+  "praym_d": "https://videos.pexels.com/video-files/5206102/5206102-uhd_3840_2160_25fps.mp4",
+  "praym_a": "https://videos.pexels.com/video-files/5206032/5206032-uhd_3840_2160_25fps.mp4",
+  "kneel_bed": "https://videos.pexels.com/video-files/5206139/5206139-uhd_3840_2160_25fps.mp4",
+  "w_church_pray": "https://videos.pexels.com/video-files/7219765/7219765-uhd_3840_2160_25fps.mp4",
+  "elder_window": "https://videos.pexels.com/video-files/7522206/7522206-uhd_3840_2160_25fps.mp4",
+  "nx_phonebed2": "https://videos.pexels.com/video-files/6943545/6943545-uhd_4096_2160_25fps.mp4",
+  "nw_babyarms1": "https://videos.pexels.com/video-files/6849024/6849024-uhd_3840_2160_24fps.mp4",
+  "n_rain_slide": "https://videos.pexels.com/video-files/3130376/3130376-uhd_3840_2160_24fps.mp4",
+  "pray_knees": "https://videos.pexels.com/video-files/7218304/7218304-uhd_3840_2160_25fps.mp4",
+  "hands_up": "https://videos.pexels.com/video-files/19087710/19087710-uhd_3840_2160_60fps.mp4",
+  "shep_man": "https://videos.pexels.com/video-files/4928695/4928695-uhd_4096_2160_25fps.mp4",
+  "sun_mtn": "https://videos.pexels.com/video-files/3119307/3119307-uhd_3840_2160_30fps.mp4",
+  "mist_lake": "https://videos.pexels.com/video-files/2711140/2711140-uhd_3840_2160_24fps.mp4",
+  "n_candles": "https://videos.pexels.com/video-files/4707807/4707807-uhd_4096_2160_30fps.mp4",
+  "stream5": "https://videos.pexels.com/video-files/5301079/5301079-uhd_3840_2160_25fps.mp4",
+  "moon7": "https://videos.pexels.com/video-files/3579494/3579494-uhd_3840_2160_30fps.mp4",
+  "nw_boysleep1": "https://videos.pexels.com/video-files/7413268/7413268-uhd_3840_2160_25fps.mp4",
+  "m_drive1": "https://videos.pexels.com/video-files/5418712/5418712-uhd_3840_2160_25fps.mp4",
+  "star_mtn": "https://videos.pexels.com/video-files/13423306/13423306-uhd_3840_2160_24fps.mp4",
+  "moon3": "https://videos.pexels.com/video-files/15432968/15432968-uhd_3840_2160_30fps.mp4",
+  "star1": "https://videos.pexels.com/video-files/7534808/7534808-uhd_3840_2160_30fps.mp4",
+  "m_lake_sunrise": "https://videos.pexels.com/video-files/20649226/20649226-uhd_3840_2160_30fps.mp4",
+  "m_mtn_sunrise": "https://videos.pexels.com/video-files/11362099/11362099-uhd_3840_2160_24fps.mp4",
+  "wsleep1": "https://videos.pexels.com/video-files/6639660/6639660-uhd_4096_2160_25fps.mp4"
+ },
+ "lines": [
+  [
+   "bedm4@0.4",
+   "nw_rubface@0.02"
+  ],
+  [
+   "man_paperwork@0.3",
+   "tuck1@0.3",
+   "n_dining_alone@0.4",
+   "n_hallway@0.05"
+  ],
+  [
+   "rays3@0.1",
+   "m_sea_mtn_sr@0.4"
+  ],
+  [
+   "nx_phonebed3@0.1",
+   "sitbed@0.05",
+   "m_drive4@0.74"
+  ],
+  [
+   "praym_d@0.5"
+  ],
+  [
+   "praym_a@0.4",
+   "kneel_bed@0.45"
+  ],
+  [
+   "w_church_pray@0.42",
+   "elder_window@0.05",
+   "nx_phonebed2@0.4",
+   "nw_babyarms1@0.08",
+   "n_rain_slide@0.35"
+  ],
+  [
+   "pray_knees@0.3",
+   "hands_up@0.4"
+  ],
+  [
+   "shep_man@0.02",
+   "sun_mtn@0.02",
+   "mist_lake@0.4"
+  ],
+  [
+   "n_candles@0.3",
+   "stream5@0.2",
+   "moon7@0.3"
+  ],
+  [
+   "nw_boysleep1@0.1",
+   "m_drive1@0.3",
+   "star_mtn@0.3"
+  ],
+  [
+   "moon3@0.2",
+   "star1@0.3"
+  ],
+  [
+   "m_lake_sunrise@0.2",
+   "m_mtn_sunrise@0.3"
+  ],
+  [
+   "wsleep1@0.3"
+  ]
+ ]
+}

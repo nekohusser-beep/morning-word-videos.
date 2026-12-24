@@ -1,0 +1,164 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "TOOK THE WRONG ROAD?",
+  "sents": [
+   {
+    "text": "Took the wrong road?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 1.387
+   }
+  ],
+  "text": "Took the wrong road?",
+  "t0": 0.0,
+  "t1": 1.387
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "3: THE WRONG ROAD",
+  "sents": [
+   {
+    "text": "The third crossroad is when you already took the wrong road.",
+    "quote": false,
+    "t0": 2.187,
+    "t1": 5.543
+   },
+   {
+    "text": "You made the choice, and it went bad.",
+    "quote": false,
+    "t0": 5.661,
+    "t1": 8.153
+   },
+   {
+    "text": "Now you think it is too late to turn around.",
+    "quote": false,
+    "t0": 8.461,
+    "t1": 11.053
+   }
+  ],
+  "text": "The third crossroad is when you already took the wrong road. You made the choice, and it went bad. Now you think it is too late to turn around.",
+  "t0": 2.187,
+  "t1": 11.053
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "LUKE 15:20",
+  "sents": [
+   {
+    "text": "Jesus told about a son who wasted everything and came home with nothing.",
+    "quote": false,
+    "t0": 11.853,
+    "t1": 16.047
+   },
+   {
+    "text": "\"And he arose, and came to his father.",
+    "quote": true,
+    "t0": 16.334,
+    "t1": 19.166
+   },
+   {
+    "text": "But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.\"",
+    "quote": true,
+    "t0": 19.566,
+    "t1": 27.16
+   }
+  ],
+  "text": "Jesus told about a son who wasted everything and came home with nothing. \"And he arose, and came to his father. But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.\"",
+  "t0": 11.853,
+  "t1": 27.16
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "THE FATHER RAN",
+  "sents": [
+   {
+    "text": "The son walked.",
+    "quote": false,
+    "t0": 27.96,
+    "t1": 28.806
+   },
+   {
+    "text": "The Father ran.",
+    "quote": false,
+    "t0": 28.988,
+    "t1": 29.88
+   },
+   {
+    "text": "It is not too late to turn around.",
+    "quote": false,
+    "t0": 30.061,
+    "t1": 32.157
+   }
+  ],
+  "text": "The son walked. The Father ran. It is not too late to turn around.",
+  "t0": 27.96,
+  "t1": 32.157
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, I went my own way, and I am sorry.",
+    "quote": false,
+    "t0": 32.957,
+    "t1": 35.774
+   },
+   {
+    "text": "I am turning around this morning.",
+    "quote": false,
+    "t0": 36.04,
+    "t1": 37.69
+   },
+   {
+    "text": "Thank You for running to meet me.",
+    "quote": false,
+    "t0": 37.956,
+    "t1": 39.627
+   },
+   {
+    "text": "Put me back on Your road.",
+    "quote": false,
+    "t0": 39.851,
+    "t1": 41.438
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 41.661,
+    "t1": 44.135
+   }
+  ],
+  "text": "Father, I went my own way, and I am sorry. I am turning around this morning. Thank You for running to meet me. Put me back on Your road. In Jesus' name, Amen.",
+  "t0": 32.957,
+  "t1": 44.135
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full morning prayer for direction is on our channel.",
+    "quote": false,
+    "t0": 44.935,
+    "t1": 47.695
+   },
+   {
+    "text": "Pray it with us.",
+    "quote": false,
+    "t0": 48.003,
+    "t1": 49.271
+   }
+  ],
+  "text": "The full morning prayer for direction is on our channel. Pray it with us.",
+  "t0": 44.935,
+  "t1": 49.271
+ }
+]

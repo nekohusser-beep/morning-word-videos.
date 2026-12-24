@@ -1,0 +1,289 @@
+{
+ "s1": [
+  {
+   "screen": "WHICH WAY DO I GO?",
+   "ids": [
+    "x00_00"
+   ],
+   "clips": [
+    "p_man_window3",
+    "p_crossroads"
+   ],
+   "sec": 0
+  },
+  {
+   "screen": "TWO ROADS. NO ANSWER.",
+   "ids": [
+    "m01_00"
+   ],
+   "clips": [
+    "p_mtn_road5"
+   ],
+   "sec": 1
+  },
+  {
+   "screen": "PSALM 143:8",
+   "ids": [
+    "m02_00"
+   ],
+   "clips": [
+    "rays3",
+    "bible_open2",
+    "sun_mtn"
+   ],
+   "sec": 2
+  },
+  {
+   "screen": "ASK HIM FIRST",
+   "ids": [
+    "m03_00"
+   ],
+   "clips": [
+    "praym_a"
+   ],
+   "sec": 3
+  },
+  {
+   "screen": "PRAY WITH ME",
+   "ids": [
+    "m11_00"
+   ],
+   "clips": [
+    "praym2"
+   ],
+   "sec": 4
+  },
+  {
+   "screen": "PRAY WITH ME",
+   "ids": [
+    "m12_00",
+    "m12_01"
+   ],
+   "clips": [
+    "kneel_bed",
+    "pray_bible"
+   ],
+   "sec": 5
+  },
+  {
+   "screen": "FULL PRAYER ON OUR CHANNEL",
+   "ids": [
+    "x01_00"
+   ],
+   "clips": [
+    "walk_sunrise"
+   ],
+   "sec": 6
+  }
+ ],
+ "s2": [
+  {
+   "screen": "TOOK THE WRONG ROAD?",
+   "ids": [
+    "x02_00"
+   ],
+   "clips": [
+    "walk_back1"
+   ],
+   "sec": 0
+  },
+  {
+   "screen": "TOO LATE TO TURN AROUND?",
+   "ids": [
+    "x05_00"
+   ],
+   "clips": [
+    "man_paperwork",
+    "m_street_walk2"
+   ],
+   "sec": 1
+  },
+  {
+   "screen": "LUKE 15:20",
+   "ids": [
+    "m18_00",
+    "m18_01"
+   ],
+   "clips": [
+    "walk_desert",
+    "p_father_arms",
+    "dad_embrace"
+   ],
+   "sec": 2
+  },
+  {
+   "screen": "THE FATHER RAN",
+   "ids": [
+    "m19_00"
+   ],
+   "clips": [
+    "hug_boy_dad",
+    "p_boy_dad_park"
+   ],
+   "sec": 3
+  },
+  {
+   "screen": "PRAY WITH ME",
+   "ids": [
+    "m20_00"
+   ],
+   "clips": [
+    "praym_d",
+    "m_sea_mtn_sr"
+   ],
+   "sec": 4
+  },
+  {
+   "screen": "FULL PRAYER ON OUR CHANNEL",
+   "ids": [
+    "x01_00"
+   ],
+   "clips": [
+    "p_road_forest_dr"
+   ],
+   "sec": 5
+  }
+ ],
+ "s3": [
+  {
+   "screen": "WORRIED ABOUT THEM?",
+   "ids": [
+    "n00_00"
+   ],
+   "clips": [
+    "p_boy_sleep",
+    "p_mom_son_sleep"
+   ],
+   "sec": 0
+  },
+  {
+   "screen": "PSALM 91:4-5",
+   "ids": [
+    "n27_00",
+    "n27_01"
+   ],
+   "clips": [
+    "hug_mother",
+    "nw_boysleep1",
+    "p_shep_plaid"
+   ],
+   "sec": 1
+  },
+  {
+   "screen": "UNDER HIS WINGS",
+   "ids": [
+    "n28_00"
+   ],
+   "clips": [
+    "nw_babyarms1"
+   ],
+   "sec": 2
+  },
+  {
+   "screen": "PRAY WITH ME",
+   "ids": [
+    "n11_00"
+   ],
+   "clips": [
+    "pray_church"
+   ],
+   "sec": 3
+  },
+  {
+   "screen": "PRAY WITH ME",
+   "ids": [
+    "n29_00"
+   ],
+   "clips": [
+    "nx_wsleep2",
+    "n_candles"
+   ],
+   "sec": 4
+  },
+  {
+   "screen": "FULL PRAYER ON OUR CHANNEL",
+   "ids": [
+    "x04_00"
+   ],
+   "clips": [
+    "star_lake"
+   ],
+   "sec": 5
+  }
+ ],
+ "s4": [
+  {
+   "screen": "NOT HOME YET?",
+   "ids": [
+    "x03_00"
+   ],
+   "clips": [
+    "text_wom",
+    "m_street_city2"
+   ],
+   "sec": 0
+  },
+  {
+   "screen": "PSALM 121:8",
+   "ids": [
+    "n18_00"
+   ],
+   "clips": [
+    "m_drive4",
+    "p_door_wood"
+   ],
+   "sec": 1
+  },
+  {
+   "screen": "GOING OUT. COMING IN.",
+   "ids": [
+    "n19_00"
+   ],
+   "clips": [
+    "m_drive5"
+   ],
+   "sec": 2
+  },
+  {
+   "screen": "PSALM 121:4",
+   "ids": [
+    "n05_00"
+   ],
+   "clips": [
+    "star4"
+   ],
+   "sec": 3
+  },
+  {
+   "screen": "HE STAYS UP",
+   "ids": [
+    "n06_00"
+   ],
+   "clips": [
+    "nx_phonebed3"
+   ],
+   "sec": 4
+  },
+  {
+   "screen": "PRAY WITH ME",
+   "ids": [
+    "n20_00"
+   ],
+   "clips": [
+    "pray_group",
+    "w_church_pray"
+   ],
+   "sec": 5
+  },
+  {
+   "screen": "FULL PRAYER ON OUR CHANNEL",
+   "ids": [
+    "x04_00"
+   ],
+   "clips": [
+    "star_lake"
+   ],
+   "sec": 6
+  }
+ ]
+}

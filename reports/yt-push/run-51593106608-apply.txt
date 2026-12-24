@@ -1,3 +1,5 @@
 profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
 
 UiZl75olgPA | Pray This Before You Call | Prayer for Family Restoration
+
+SUMMARY mode=apply jobs=1 failed=0

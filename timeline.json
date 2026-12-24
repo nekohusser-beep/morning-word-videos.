@@ -178,24 +178,24 @@
     "text": "The first is the house itself.",
     "quote": false,
     "t0": 58.326,
-    "t1": 59.876
+    "t1": 60.087
    },
    {
     "text": "The doors, the windows, the cars in the driveway.",
     "quote": false,
-    "t0": 60.1,
-    "t1": 63.286
+    "t0": 60.353,
+    "t1": 63.519
    },
    {
     "text": "You checked the lock twice.",
     "quote": false,
-    "t0": 63.636,
-    "t1": 65.373
+    "t0": 63.911,
+    "t1": 65.543
    }
   ],
   "text": "The first is the house itself. The doors, the windows, the cars in the driveway. You checked the lock twice.",
   "t0": 58.326,
-  "t1": 65.373
+  "t1": 65.543
  },
  {
   "i": 9,
@@ -205,13 +205,13 @@
    {
     "text": "\"Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh but in vain.\"",
     "quote": true,
-    "t0": 66.223,
-    "t1": 74.512
+    "t0": 66.393,
+    "t1": 74.682
    }
   ],
   "text": "\"Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh but in vain.\"",
-  "t0": 66.223,
-  "t1": 74.512
+  "t0": 66.393,
+  "t1": 74.682
  },
  {
   "i": 10,
@@ -221,19 +221,19 @@
    {
     "text": "Locks are good.",
     "quote": false,
-    "t0": 75.362,
-    "t1": 76.31
+    "t0": 75.532,
+    "t1": 76.48
    },
    {
     "text": "But the Lord is the one who keeps the house.",
     "quote": false,
-    "t0": 76.723,
-    "t1": 78.943
+    "t0": 76.893,
+    "t1": 79.112
    }
   ],
   "text": "Locks are good. But the Lord is the one who keeps the house.",
-  "t0": 75.362,
-  "t1": 78.943
+  "t0": 75.532,
+  "t1": 79.112
  },
  {
   "i": 11,
@@ -243,13 +243,13 @@
    {
     "text": "Now, pray with me.",
     "quote": false,
-    "t0": 79.793,
-    "t1": 81.23
+    "t0": 79.962,
+    "t1": 81.399
    }
   ],
   "text": "Now, pray with me.",
-  "t0": 79.793,
-  "t1": 81.23
+  "t0": 79.962,
+  "t1": 81.399
  },
  {
   "i": 12,
@@ -259,37 +259,37 @@
    {
     "text": "Lord, I give You this house tonight.",
     "quote": false,
-    "t0": 82.08,
-    "t1": 83.577
+    "t0": 82.249,
+    "t1": 83.747
    },
    {
     "text": "Every door, every window, every room.",
     "quote": false,
-    "t0": 83.843,
-    "t1": 86.146
+    "t0": 84.012,
+    "t1": 86.315
    },
    {
     "text": "Keep watch over it while we sleep.",
     "quote": false,
-    "t0": 86.285,
-    "t1": 88.146
+    "t0": 86.455,
+    "t1": 88.315
    },
    {
     "text": "Let nothing come in here that You did not send.",
     "quote": false,
-    "t0": 88.411,
-    "t1": 90.735
+    "t0": 88.581,
+    "t1": 90.905
    },
    {
     "text": "In Jesus' name, Amen.",
     "quote": false,
-    "t0": 90.896,
-    "t1": 92.948
+    "t0": 91.065,
+    "t1": 93.118
    }
   ],
   "text": "Lord, I give You this house tonight. Every door, every window, every room. Keep watch over it while we sleep. Let nothing come in here that You did not send. In Jesus' name, Amen.",
-  "t0": 82.08,
-  "t1": 92.948
+  "t0": 82.249,
+  "t1": 93.118
  },
  {
   "i": 13,
@@ -299,25 +299,25 @@
    {
     "text": "The second is the children.",
     "quote": false,
-    "t0": 94.248,
-    "t1": 95.856
+    "t0": 94.418,
+    "t1": 96.025
    },
    {
     "text": "The little ones asleep down the hall.",
     "quote": false,
-    "t0": 96.206,
-    "t1": 98.445
+    "t0": 96.375,
+    "t1": 98.615
    },
    {
     "text": "Or the grown ones who live far away now, and you still worry like they are small.",
     "quote": false,
-    "t0": 98.564,
-    "t1": 103.413
+    "t0": 98.733,
+    "t1": 103.582
    }
   ],
   "text": "The second is the children. The little ones asleep down the hall. Or the grown ones who live far away now, and you still worry like they are small.",
-  "t0": 94.248,
-  "t1": 103.413
+  "t0": 94.418,
+  "t1": 103.582
  },
  {
   "i": 14,
@@ -327,13 +327,13 @@
    {
     "text": "\"For he shall give his angels charge over thee, to keep thee in all thy ways.\"",
     "quote": true,
-    "t0": 104.263,
-    "t1": 108.979
+    "t0": 104.432,
+    "t1": 109.148
    }
   ],
   "text": "\"For he shall give his angels charge over thee, to keep thee in all thy ways.\"",
-  "t0": 104.263,
-  "t1": 108.979
+  "t0": 104.432,
+  "t1": 109.148
  },
  {
   "i": 15,
@@ -343,13 +343,13 @@
    {
     "text": "\"And all thy children shall be taught of the LORD; and great shall be the peace of thy children.\"",
     "quote": true,
-    "t0": 109.829,
-    "t1": 114.871
+    "t0": 109.998,
+    "t1": 115.041
    }
   ],
   "text": "\"And all thy children shall be taught of the LORD; and great shall be the peace of thy children.\"",
-  "t0": 109.829,
-  "t1": 114.871
+  "t0": 109.998,
+  "t1": 115.041
  },
  {
   "i": 16,
@@ -359,37 +359,37 @@
    {
     "text": "Father, I put my children in Your hands tonight.",
     "quote": false,
-    "t0": 115.721,
-    "t1": 118.362
+    "t0": 115.891,
+    "t1": 118.532
    },
    {
     "text": "Give Your angels charge over them.",
     "quote": false,
-    "t0": 118.565,
-    "t1": 120.826
+    "t0": 118.735,
+    "t1": 120.995
    },
    {
     "text": "Keep them in all their ways.",
     "quote": false,
-    "t0": 121.155,
-    "t1": 122.952
+    "t0": 121.324,
+    "t1": 123.121
    },
    {
     "text": "Teach them to know You, and give them great peace.",
     "quote": false,
-    "t0": 123.344,
-    "t1": 126.194
+    "t0": 123.514,
+    "t1": 126.364
    },
    {
     "text": "In Jesus' name, Amen.",
     "quote": false,
-    "t0": 126.376,
-    "t1": 128.585
+    "t0": 126.545,
+    "t1": 128.754
    }
   ],
   "text": "Father, I put my children in Your hands tonight. Give Your angels charge over them. Keep them in all their ways. Teach them to know You, and give them great peace. In Jesus' name, Amen.",
-  "t0": 115.721,
-  "t1": 128.585
+  "t0": 115.891,
+  "t1": 128.754
  },
  {
   "i": 17,
@@ -399,37 +399,37 @@
    {
     "text": "The third is the one who is not home yet.",
     "quote": false,
-    "t0": 129.885,
-    "t1": 132.445
+    "t0": 130.054,
+    "t1": 132.615
    },
    {
     "text": "The late shift.",
     "quote": false,
-    "t0": 132.774,
-    "t1": 133.624
+    "t0": 132.944,
+    "t1": 133.794
    },
    {
     "text": "The long drive.",
     "quote": false,
-    "t0": 133.932,
-    "t1": 134.824
+    "t0": 134.101,
+    "t1": 134.994
    },
    {
     "text": "The text you are waiting on.",
     "quote": false,
-    "t0": 135.3,
-    "t1": 136.593
+    "t0": 135.47,
+    "t1": 136.762
    },
    {
     "text": "You keep looking at your phone.",
     "quote": false,
-    "t0": 136.753,
-    "t1": 138.502
+    "t0": 136.923,
+    "t1": 138.672
    }
   ],
   "text": "The third is the one who is not home yet. The late shift. The long drive. The text you are waiting on. You keep looking at your phone.",
-  "t0": 129.885,
-  "t1": 138.502
+  "t0": 130.054,
+  "t1": 138.672
  },
  {
   "i": 18,
@@ -439,13 +439,13 @@
    {
     "text": "\"The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore.\"",
     "quote": true,
-    "t0": 139.352,
-    "t1": 146.049
+    "t0": 139.522,
+    "t1": 146.219
    }
   ],
   "text": "\"The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore.\"",
-  "t0": 139.352,
-  "t1": 146.049
+  "t0": 139.522,
+  "t1": 146.219
  },
  {
   "i": 19,
@@ -455,19 +455,19 @@
    {
     "text": "Going out and coming in.",
     "quote": false,
-    "t0": 146.899,
-    "t1": 148.405
+    "t0": 147.069,
+    "t1": 148.575
    },
    {
     "text": "He watches both.",
     "quote": false,
-    "t0": 148.776,
-    "t1": 149.997
+    "t0": 148.946,
+    "t1": 150.167
    }
   ],
   "text": "Going out and coming in. He watches both.",
-  "t0": 146.899,
-  "t1": 149.997
+  "t0": 147.069,
+  "t1": 150.167
  },
  {
   "i": 20,
@@ -477,37 +477,37 @@
    {
     "text": "Lord, You know who I am waiting on tonight.",
     "quote": false,
-    "t0": 150.847,
-    "t1": 153.37
+    "t0": 151.017,
+    "t1": 153.539
    },
    {
     "text": "Ride with them.",
     "quote": false,
-    "t0": 153.635,
-    "t1": 154.633
+    "t0": 153.805,
+    "t1": 154.802
    },
    {
     "text": "Watch the road in front of them.",
     "quote": false,
-    "t0": 154.835,
-    "t1": 156.443
+    "t0": 155.005,
+    "t1": 156.613
    },
    {
     "text": "Bring them home safe, and give me peace while I wait.",
     "quote": false,
-    "t0": 156.709,
-    "t1": 159.538
+    "t0": 156.879,
+    "t1": 159.708
    },
    {
     "text": "In Jesus' name, Amen.",
     "quote": false,
-    "t0": 159.741,
-    "t1": 161.983
+    "t0": 159.91,
+    "t1": 162.152
    }
   ],
   "text": "Lord, You know who I am waiting on tonight. Ride with them. Watch the road in front of them. Bring them home safe, and give me peace while I wait. In Jesus' name, Amen.",
-  "t0": 150.847,
-  "t1": 161.983
+  "t0": 151.017,
+  "t1": 162.152
  },
  {
   "i": 21,
@@ -517,19 +517,19 @@
    {
     "text": "If somebody you love is on your heart tonight, stay right here.",
     "quote": false,
-    "t0": 163.283,
-    "t1": 167.551
+    "t0": 163.452,
+    "t1": 167.721
    },
    {
     "text": "Two more, and the last one is why your home is covered.",
     "quote": false,
-    "t0": 167.838,
-    "t1": 171.711
+    "t0": 168.008,
+    "t1": 171.881
    }
   ],
   "text": "If somebody you love is on your heart tonight, stay right here. Two more, and the last one is why your home is covered.",
-  "t0": 163.283,
-  "t1": 171.711
+  "t0": 163.452,
+  "t1": 171.881
  },
  {
   "i": 22,
@@ -539,31 +539,31 @@
    {
     "text": "The fourth is the sickness.",
     "quote": false,
-    "t0": 173.011,
-    "t1": 174.765
+    "t0": 173.181,
+    "t1": 174.934
    },
    {
     "text": "The cough in the next room.",
     "quote": false,
-    "t0": 175.073,
-    "t1": 176.891
+    "t0": 175.242,
+    "t1": 177.061
    },
    {
     "text": "The test result.",
     "quote": false,
-    "t0": 177.094,
-    "t1": 178.154
+    "t0": 177.263,
+    "t1": 178.324
    },
    {
     "text": "The parent who is not doing well.",
     "quote": false,
-    "t0": 178.399,
-    "t1": 180.729
+    "t0": 178.568,
+    "t1": 180.899
    }
   ],
   "text": "The fourth is the sickness. The cough in the next room. The test result. The parent who is not doing well.",
-  "t0": 173.011,
-  "t1": 180.729
+  "t0": 173.181,
+  "t1": 180.899
  },
  {
   "i": 23,
@@ -573,13 +573,13 @@
    {
     "text": "\"There shall no evil befall thee, neither shall any plague come nigh thy dwelling.\"",
     "quote": true,
-    "t0": 181.579,
-    "t1": 186.229
+    "t0": 181.749,
+    "t1": 186.399
    }
   ],
   "text": "\"There shall no evil befall thee, neither shall any plague come nigh thy dwelling.\"",
-  "t0": 181.579,
-  "t1": 186.229
+  "t0": 181.749,
+  "t1": 186.399
  },
  {
   "i": 24,
@@ -589,13 +589,13 @@
    {
     "text": "\"Who forgiveth all thine iniquities; who healeth all thy diseases;\"",
     "quote": true,
-    "t0": 187.079,
-    "t1": 191.167
+    "t0": 187.249,
+    "t1": 191.336
    }
   ],
   "text": "\"Who forgiveth all thine iniquities; who healeth all thy diseases;\"",
-  "t0": 187.079,
-  "t1": 191.167
+  "t0": 187.249,
+  "t1": 191.336
  },
  {
   "i": 25,
@@ -605,37 +605,37 @@
    {
     "text": "Father, I bring You every sick body in this house and in my family tonight.",
     "quote": false,
-    "t0": 192.017,
-    "t1": 196.525
+    "t0": 192.186,
+    "t1": 196.695
    },
    {
     "text": "You are the God who heals.",
     "quote": false,
-    "t0": 196.938,
-    "t1": 198.651
+    "t0": 197.108,
+    "t1": 198.821
    },
    {
     "text": "Touch them while they sleep.",
     "quote": false,
-    "t0": 199.212,
-    "t1": 200.462
+    "t0": 199.382,
+    "t1": 200.632
    },
    {
     "text": "Give strength to the weak and rest to the ones who hurt.",
     "quote": false,
-    "t0": 200.98,
-    "t1": 203.984
+    "t0": 201.15,
+    "t1": 204.154
    },
    {
     "text": "In Jesus' name, Amen.",
     "quote": false,
-    "t0": 204.684,
-    "t1": 206.539
+    "t0": 204.854,
+    "t1": 206.708
    }
   ],
   "text": "Father, I bring You every sick body in this house and in my family tonight. You are the God who heals. Touch them while they sleep. Give strength to the weak and rest to the ones who hurt. In Jesus' name, Amen.",
-  "t0": 192.017,
-  "t1": 206.539
+  "t0": 192.186,
+  "t1": 206.708
  },
  {
   "i": 26,
@@ -645,19 +645,19 @@
    {
     "text": "The fifth is the fear in your own chest.",
     "quote": false,
-    "t0": 207.839,
-    "t1": 210.532
+    "t0": 208.008,
+    "t1": 210.701
    },
    {
     "text": "The what ifs that show up as soon as the lights go off.",
     "quote": false,
-    "t0": 210.734,
-    "t1": 214.142
+    "t0": 210.904,
+    "t1": 214.312
    }
   ],
   "text": "The fifth is the fear in your own chest. The what ifs that show up as soon as the lights go off.",
-  "t0": 207.839,
-  "t1": 214.142
+  "t0": 208.008,
+  "t1": 214.312
  },
  {
   "i": 27,
@@ -667,19 +667,19 @@
    {
     "text": "\"He shall cover thee with his feathers, and under his wings shalt thou trust: his truth shall be thy shield and buckler.",
     "quote": true,
-    "t0": 214.992,
-    "t1": 222.872
+    "t0": 215.162,
+    "t1": 223.041
    },
    {
     "text": "Thou shalt not be afraid for the terror by night; nor for the arrow that flieth by day;\"",
     "quote": true,
-    "t0": 223.372,
-    "t1": 229.17
+    "t0": 223.541,
+    "t1": 229.339
    }
   ],
   "text": "\"He shall cover thee with his feathers, and under his wings shalt thou trust: his truth shall be thy shield and buckler. Thou shalt not be afraid for the terror by night; nor for the arrow that flieth by day;\"",
-  "t0": 214.992,
-  "t1": 229.17
+  "t0": 215.162,
+  "t1": 229.339
  },
  {
   "i": 28,
@@ -689,19 +689,19 @@
    {
     "text": "Like a bird pulling her little ones under her wings.",
     "quote": false,
-    "t0": 230.02,
-    "t1": 232.701
+    "t0": 230.189,
+    "t1": 232.87
    },
    {
     "text": "That is how close He keeps you tonight.",
     "quote": false,
-    "t0": 233.135,
-    "t1": 236.135
+    "t0": 233.304,
+    "t1": 236.304
    }
   ],
   "text": "Like a bird pulling her little ones under her wings. That is how close He keeps you tonight.",
-  "t0": 230.02,
-  "t1": 236.135
+  "t0": 230.189,
+  "t1": 236.304
  },
  {
   "i": 29,
@@ -711,37 +711,37 @@
    {
     "text": "Lord, the fear gets loud at night.",
     "quote": false,
-    "t0": 236.985,
-    "t1": 239.01
+    "t0": 237.154,
+    "t1": 239.179
    },
    {
     "text": "Cover me with Your feathers.",
     "quote": false,
-    "t0": 239.149,
-    "t1": 240.546
+    "t0": 239.319,
+    "t1": 240.716
    },
    {
     "text": "Be my shield tonight.",
     "quote": false,
-    "t0": 240.77,
-    "t1": 241.957
+    "t0": 240.94,
+    "t1": 242.126
    },
    {
     "text": "Quiet every what if, and let my sleep be sweet.",
     "quote": false,
-    "t0": 242.349,
-    "t1": 245.578
+    "t0": 242.519,
+    "t1": 245.747
    },
    {
     "text": "In Jesus' name, Amen.",
     "quote": false,
-    "t0": 245.781,
-    "t1": 247.96
+    "t0": 245.95,
+    "t1": 248.129
    }
   ],
   "text": "Lord, the fear gets loud at night. Cover me with Your feathers. Be my shield tonight. Quiet every what if, and let my sleep be sweet. In Jesus' name, Amen.",
-  "t0": 236.985,
-  "t1": 247.96
+  "t0": 237.154,
+  "t1": 248.129
  },
  {
   "i": 30,
@@ -751,19 +751,19 @@
    {
     "text": "And here is why your home is covered.",
     "quote": false,
-    "t0": 249.26,
-    "t1": 251.504
+    "t0": 249.429,
+    "t1": 251.673
    },
    {
     "text": "The night God brought His people out of Egypt, He told every family to put the blood of a lamb on the doorposts of their house.",
     "quote": false,
-    "t0": 252.296,
-    "t1": 260.477
+    "t0": 252.465,
+    "t1": 260.647
    }
   ],
   "text": "And here is why your home is covered. The night God brought His people out of Egypt, He told every family to put the blood of a lamb on the doorposts of their house.",
-  "t0": 249.26,
-  "t1": 260.477
+  "t0": 249.429,
+  "t1": 260.647
  },
  {
   "i": 31,
@@ -773,19 +773,19 @@
    {
     "text": "\"And the blood shall be to you for a token upon the houses where ye are:",
     "quote": true,
-    "t0": 261.327,
-    "t1": 266.103
+    "t0": 261.497,
+    "t1": 266.272
    },
    {
     "text": "and when I see the blood, I will pass over you, and the plague shall not be upon you to destroy you, when I smite the land of Egypt.\"",
     "quote": true,
-    "t0": 266.603,
-    "t1": 274.769
+    "t0": 266.772,
+    "t1": 274.938
    }
   ],
   "text": "\"And the blood shall be to you for a token upon the houses where ye are: and when I see the blood, I will pass over you, and the plague shall not be upon you to destroy you, when I smite the land of Egypt.\"",
-  "t0": 261.327,
-  "t1": 274.769
+  "t0": 261.497,
+  "t1": 274.938
  },
  {
   "i": 32,
@@ -795,25 +795,25 @@
    {
     "text": "That lamb pointed to Jesus.",
     "quote": false,
-    "t0": 275.619,
-    "t1": 277.344
+    "t0": 275.788,
+    "t1": 277.513
    },
    {
     "text": "He died on the cross for our sins, and His blood covers everyone who trusts Him.",
     "quote": false,
-    "t0": 277.652,
-    "t1": 282.712
+    "t0": 277.821,
+    "t1": 282.882
    },
    {
     "text": "Three days later He rose again.",
     "quote": false,
-    "t0": 283.146,
-    "t1": 285.442
+    "t0": 283.316,
+    "t1": 285.612
    }
   ],
   "text": "That lamb pointed to Jesus. He died on the cross for our sins, and His blood covers everyone who trusts Him. Three days later He rose again.",
-  "t0": 275.619,
-  "t1": 285.442
+  "t0": 275.788,
+  "t1": 285.612
  },
  {
   "i": 33,
@@ -823,13 +823,13 @@
    {
     "text": "\"I am the good shepherd: the good shepherd giveth his life for the sheep.\"",
     "quote": true,
-    "t0": 286.292,
-    "t1": 291.302
+    "t0": 286.462,
+    "t1": 291.472
    }
   ],
   "text": "\"I am the good shepherd: the good shepherd giveth his life for the sheep.\"",
-  "t0": 286.292,
-  "t1": 291.302
+  "t0": 286.462,
+  "t1": 291.472
  },
  {
   "i": 34,
@@ -839,25 +839,25 @@
    {
     "text": "The Good Shepherd gave His life for you.",
     "quote": false,
-    "t0": 292.152,
-    "t1": 294.284
+    "t0": 292.322,
+    "t1": 294.453
    },
    {
     "text": "He is not going to leave you alone tonight.",
     "quote": false,
-    "t0": 294.549,
-    "t1": 297.02
+    "t0": 294.719,
+    "t1": 297.19
    },
    {
     "text": "If you have never trusted Him, you can do it right now, lying right where you are.",
     "quote": false,
-    "t0": 297.286,
-    "t1": 302.791
+    "t0": 297.456,
+    "t1": 302.96
    }
   ],
   "text": "The Good Shepherd gave His life for you. He is not going to leave you alone tonight. If you have never trusted Him, you can do it right now, lying right where you are.",
-  "t0": 292.152,
-  "t1": 302.791
+  "t0": 292.322,
+  "t1": 302.96
  },
  {
   "i": 35,
@@ -867,13 +867,13 @@
    {
     "text": "Let's pray together.",
     "quote": false,
-    "t0": 304.091,
-    "t1": 305.268
+    "t0": 304.26,
+    "t1": 305.437
    }
   ],
   "text": "Let's pray together.",
-  "t0": 304.091,
-  "t1": 305.268
+  "t0": 304.26,
+  "t1": 305.437
  },
  {
   "i": 36,
@@ -883,43 +883,43 @@
    {
     "text": "Lord Jesus, thank You for Your blood that covers me.",
     "quote": false,
-    "t0": 306.118,
-    "t1": 309.102
+    "t0": 306.287,
+    "t1": 309.271
    },
    {
     "text": "I put my home, my family and my own heart under Your shadow tonight.",
     "quote": false,
-    "t0": 309.304,
-    "t1": 313.523
+    "t0": 309.474,
+    "t1": 313.692
    },
    {
     "text": "Watch over us while we sleep.",
     "quote": false,
-    "t0": 313.852,
-    "t1": 315.817
+    "t0": 314.021,
+    "t1": 315.987
    },
    {
     "text": "You are my refuge tonight.",
     "quote": false,
-    "t0": 316.167,
-    "t1": 318.304
+    "t0": 316.337,
+    "t1": 318.474
    },
    {
     "text": "I trust You.",
     "quote": false,
-    "t0": 319.004,
-    "t1": 319.822
+    "t0": 319.174,
+    "t1": 319.991
    },
    {
     "text": "In Jesus' name, Amen.",
     "quote": false,
-    "t0": 320.003,
-    "t1": 321.833
+    "t0": 320.173,
+    "t1": 322.003
    }
   ],
   "text": "Lord Jesus, thank You for Your blood that covers me. I put my home, my family and my own heart under Your shadow tonight. Watch over us while we sleep. You are my refuge tonight. I trust You. In Jesus' name, Amen.",
-  "t0": 306.118,
-  "t1": 321.833
+  "t0": 306.287,
+  "t1": 322.003
  },
  {
   "i": 37,
@@ -929,13 +929,13 @@
    {
     "text": "\"When thou liest down, thou shalt not be afraid: yea, thou shalt lie down, and thy sleep shall be sweet.\"",
     "quote": true,
-    "t0": 322.683,
-    "t1": 329.71
+    "t0": 322.853,
+    "t1": 329.88
    }
   ],
   "text": "\"When thou liest down, thou shalt not be afraid: yea, thou shalt lie down, and thy sleep shall be sweet.\"",
-  "t0": 322.683,
-  "t1": 329.71
+  "t0": 322.853,
+  "t1": 329.88
  },
  {
   "i": 38,
@@ -945,24 +945,24 @@
    {
     "text": "If you prayed that with me, type Covered in the comments.",
     "quote": false,
-    "t0": 330.56,
-    "t1": 333.628
+    "t0": 330.73,
+    "t1": 333.797
    },
    {
     "text": "Now rest.",
     "quote": false,
-    "t0": 333.788,
-    "t1": 334.343
+    "t0": 333.958,
+    "t1": 334.513
    },
    {
     "text": "He is awake.",
     "quote": false,
-    "t0": 334.525,
-    "t1": 335.552
+    "t0": 334.695,
+    "t1": 335.721
    }
   ],
   "text": "If you prayed that with me, type Covered in the comments. Now rest. He is awake.",
-  "t0": 330.56,
-  "t1": 335.552
+  "t0": 330.73,
+  "t1": 335.721
  }
 ]

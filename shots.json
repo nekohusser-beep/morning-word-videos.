@@ -1,0 +1,39 @@
+{
+"hook_cuts": [],
+"clips": {
+"p_boy_sleep": "https://videos.pexels.com/video-files/7413268/7413268-uhd_3840_2160_25fps.mp4",
+"p_mom_son_sleep": "https://videos.pexels.com/video-files/6210002/6210002-uhd_3840_2160_25fps.mp4",
+"p_bird_free": "https://videos.pexels.com/video-files/4438485/4438485-uhd_3840_2160_24fps.mp4",
+"nw_boysleep1": "https://videos.pexels.com/video-files/7413268/7413268-uhd_3840_2160_25fps.mp4",
+"p_shep_plaid": "https://videos.pexels.com/video-files/4928695/4928695-uhd_4096_2160_25fps.mp4",
+"nw_babyarms1": "https://videos.pexels.com/video-files/6849024/6849024-uhd_3840_2160_24fps.mp4",
+"pray_church": "https://videos.pexels.com/video-files/7219035/7219035-uhd_3840_2160_25fps.mp4",
+"nx_wsleep2": "https://videos.pexels.com/video-files/6639660/6639660-uhd_4096_2160_25fps.mp4",
+"n_candles": "https://videos.pexels.com/video-files/4707807/4707807-uhd_4096_2160_30fps.mp4",
+"star_lake": "https://videos.pexels.com/video-files/3493603/3493603-uhd_3840_2160_25fps.mp4"
+},
+"lines": [
+[
+"p_boy_sleep",
+"p_mom_son_sleep"
+],
+[
+"p_bird_free",
+"nw_boysleep1",
+"p_shep_plaid"
+],
+[
+"nw_babyarms1"
+],
+[
+"pray_church"
+],
+[
+"nx_wsleep2",
+"n_candles"
+],
+[
+"star_lake"
+]
+]
+}

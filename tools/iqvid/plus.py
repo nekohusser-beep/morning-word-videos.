@@ -94,7 +94,7 @@ def breakouts(q, a):
         ids = list(dict.fromkeys(ids))
         c = [v for v in videos(yt, ids) if 0 < v["sec"] <= 181 and 1 <= v["age"] <= a.days]
         ch = channels(yt, list({v["chid"] for v in c}))
-        c = [v for v in c if (ch.get(v["chid"], {}).get("subs") or 0) <= a.maxsubs]
+        c = [v for v in c if (ch.get(v["chid"], {}).get("subs") or 0) <= a.maxsubs and not (a.skip and re.search(a.skip, v["title"], re.I))]
         c.sort(key=lambda v: -v["views"])
         base = {}
         for v in c:
@@ -256,6 +256,7 @@ def main():
     p.add_argument("--extra", type=int, default=3); p.add_argument("--pages", type=int, default=2); p.add_argument("--days", type=int, default=90)
     p.add_argument("--maxsubs", type=int, default=50000); p.add_argument("--minviews", type=int, default=5000)
     p.add_argument("--channels", type=int, default=50); p.add_argument("--top", type=int, default=30)
+    p.add_argument("--skip", default=r"mantra|krishna|shiva|hanuman|buddh|quran|allah|sanatan|मंत्र", help="breakouts: drop titles matching this (other faiths)")
     p.add_argument("--sec", type=int, default=30); p.add_argument("--hour", type=int, default=19)
     a = p.parse_args()
     if a.mode == "snapshot": return snapshot()

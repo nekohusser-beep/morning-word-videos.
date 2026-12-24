@@ -1,0 +1,41 @@
+{
+"hook_cuts": [],
+"clips": {
+"nx_phonebed2": "https://videos.pexels.com/video-files/6943545/6943545-uhd_4096_2160_25fps.mp4",
+"text_wom": "https://videos.pexels.com/video-files/8142388/8142388-uhd_4096_2160_24fps.mp4",
+"m_drive3": "https://videos.pexels.com/video-files/5910552/5910552-uhd_3840_2160_24fps.mp4",
+"p_door_wood": "https://videos.pexels.com/video-files/6014548/6014548-uhd_4096_2160_24fps.mp4",
+"m_drive5": "https://videos.pexels.com/video-files/8630301/8630301-uhd_3840_2160_25fps.mp4",
+"star4": "https://videos.pexels.com/video-files/3877749/3877749-uhd_3840_2160_30fps.mp4",
+"nx_phonebed3": "https://videos.pexels.com/video-files/6943532/6943532-uhd_4096_2160_25fps.mp4",
+"pray_group": "https://videos.pexels.com/video-files/6861292/6861292-uhd_3840_2160_25fps.mp4",
+"w_church_pray": "https://videos.pexels.com/video-files/7219765/7219765-uhd_3840_2160_25fps.mp4",
+"star_lake": "https://videos.pexels.com/video-files/3493603/3493603-uhd_3840_2160_25fps.mp4"
+},
+"lines": [
+[
+"nx_phonebed2",
+"text_wom"
+],
+[
+"m_drive3",
+"p_door_wood"
+],
+[
+"m_drive5"
+],
+[
+"star4"
+],
+[
+"nx_phonebed3"
+],
+[
+"pray_group",
+"w_church_pray"
+],
+[
+"star_lake"
+]
+]
+}

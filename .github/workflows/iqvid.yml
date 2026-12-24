@@ -2,7 +2,7 @@ name: iqvid
 on:
   workflow_dispatch:
     inputs:
-      mode: {description: "kw | out | batch | shorts", required: true, default: "kw"}
+      mode: {description: "kw | out | batch | shorts | rank | breakouts | rivals | audit | history | forecast", required: true, default: "kw"}
       query: {description: "queries separated by |", required: true}
       opts: {description: "extra flags, e.g. --n 12 --top 30", required: false, default: ""}
 permissions:
@@ -21,9 +21,14 @@ jobs:
           MODE: ${{ inputs.mode }}
           QUERY: ${{ inputs.query }}
           OPTS: ${{ inputs.opts }}
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           mkdir -p reports/iqvid
-          python3 tools/iqvid/iqvid.py "$MODE" "$QUERY" --out "reports/iqvid/run-${{ github.run_id }}" $OPTS
+          case "$MODE" in breakouts|rivals|audit|history|forecast) TOOL=plus.py; pip install -q cryptography;; *) TOOL=iqvid.py;; esac
+          python3 "tools/iqvid/$TOOL" "$MODE" "$QUERY" --out "reports/iqvid/run-${{ github.run_id }}" $OPTS
       - name: Commit report
         run: |
           git config user.name "iqvid-bot"; git config user.email "actions@users.noreply.github.com"

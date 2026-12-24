@@ -778,7 +778,7 @@ def mode_recent():
               "lang", v["language"], "tags", v["tag_count"], "|", v["title"])
     print("playlists:", len(pls))
     git_publish([os.path.relpath(REPORTS, REPO)], "yt-push recent list")
-    return 0
+    return mode_inventory() if PROFILE == "bp" else 0  # nightly read also feeds IQ Vid history/audit
 
 
 def mode_inventory():
@@ -824,7 +824,10 @@ def mode_inventory():
     os.makedirs(REPORTS, exist_ok=True)
     json.dump(out, open(os.path.join(REPORTS, "inventory.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=0)
     print("listed", len(ids), "public", len(vids), "not public (left out)", skipped)
-    git_publish([os.path.relpath(REPORTS, REPO)], "yt-push inventory")
+    if PROFILE == "bp":
+        subprocess.run([sys.executable, os.path.join(REPO, "tools", "iqvid", "plus.py"), "snapshot"])
+    h = "reports/iqvid/own-history.jsonl"
+    git_publish([os.path.relpath(REPORTS, REPO)] + ([h] if os.path.exists(os.path.join(REPO, h)) else []), "yt-push inventory")
     return 0
 
 

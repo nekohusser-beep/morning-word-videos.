@@ -1,0 +1,55 @@
+name: s1224-crf15
+on: {push: {branches: [tmp-s1224-crf]}}
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy: {fail-fast: false, matrix: {j: [{"work": "tmp-s1224-work-s1", "out": "shorts1224-dra-v1", "name": "shorts1224-dra"}, {"work": "tmp-s1224-work-s2", "out": "shorts1224-drb-v1", "name": "shorts1224-drb"}, {"work": "tmp-s1224-work-s3", "out": "shorts1224-cva-v1", "name": "shorts1224-cva"}, {"work": "tmp-s1224-work-s4", "out": "shorts1224-cvb-v1", "name": "shorts1224-cvb"}]}}
+    env: {GH_TOKEN: "${{ github.token }}", R: "${{ github.repository }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: main}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: tools
+        run: |
+          sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null 2>&1 || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg fonts-dejavu-core >/dev/null)
+          pip install -q faster-whisper
+          ffmpeg -hide_banner -filters | grep -E " ass " 
+          mkdir -p w/fonts
+          for f in Poppins-ExtraBold Poppins-SemiBold; do curl -fsSL -o w/fonts/$f.ttf "https://github.com/google/fonts/raw/main/ofl/poppins/$f.ttf"; done
+          cp /usr/share/fonts/truetype/dejavu/DejaVuSerif*.ttf w/fonts/ || true
+          ls w/fonts
+      - name: inputs
+        run: |
+          git fetch -q --depth 1 origin "${{ matrix.j.work }}"
+          for f in voice.wav timeline.json shots.json; do git show "FETCH_HEAD:$f" > "w/$f"; done
+          git show "FETCH_HEAD:bed.mp3" > w/bed.mp3 2>/dev/null || rm -f w/bed.mp3  # optional music bed
+          ls -la w
+      - name: build
+        run: FINAL_CRF=15 SIZE="1080x1920" python3 tools/long-broll/build.py w
+      - name: qa
+        run: |
+          python3 tools/long-broll/qa.py w w/final.mp4 medium.en
+          mkdir -p w/sheet
+          CS="fps=1/20,scale=480:-2"; TL="tile=4x8"
+          case "1080x1920" in 1080x1920) CS="fps=1/3,scale=240:-2"; TL="tile=6x3";; esac
+          ffmpeg -nostdin -v error -i w/final.mp4 -vf "$CS,drawtext=text='%{pts\:hms}':x=6:y=6:fontsize=20:fontcolor=yellow:box=1:boxcolor=black@0.6,$TL" -frames:v 1 w/sheet/contact.jpg
+          ffmpeg -nostdin -v error -ss 0 -i w/final.mp4 -t 4 -vf "fps=4,scale=480:-2,tile=4x4" -frames:v 1 w/sheet/first4s.jpg
+      - name: preview
+        run: |
+          ffmpeg -nostdin -v error -y -i w/final.mp4 -vf "scale='if(gt(iw,ih),854,480)':-2" -c:v libx264 -preset medium -b:v 260k -maxrate 360k -bufsize 720k -c:a aac -b:a 64k -ac 1 -movflags +faststart w/preview.mp4
+          ls -la w/final.mp4 w/preview.mp4
+      - name: publish
+        if: always()
+        run: |
+          gh release view "${{ matrix.j.out }}" -R "$R" >/dev/null 2>&1 || gh release create "${{ matrix.j.out }}" -R "$R" --draft -t "${{ matrix.j.out }}" -n "draft: not public"
+          cd w; N="${{ matrix.j.name }}"
+          [ -f final.mp4 ] && cp final.mp4 "$N-1080p.mp4"
+          [ -f preview.mp4 ] && cp preview.mp4 "$N-preview-480p.mp4"
+          [ -f captions.srt ] && cp captions.srt "$N.srt"
+          for f in "$N-1080p.mp4" "$N-preview-480p.mp4" "$N.srt" text.ass qa.txt qa_transcript.txt words.json shots_used.json sheet/contact.jpg sheet/first4s.jpg; do
+            [ -f "$f" ] && gh release upload "${{ matrix.j.out }}" "$f" -R "$R" --clobber
+          done

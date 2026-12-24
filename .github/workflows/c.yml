@@ -6,7 +6,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     timeout-minutes: 180
-    strategy: {fail-fast: false, matrix: {j: [{"work": "tmp-s1224-work-s1", "out": "shorts1224-dra-v1", "name": "shorts1224-dra"}, {"work": "tmp-s1224-work-s2", "out": "shorts1224-drb-v1", "name": "shorts1224-drb"}, {"work": "tmp-s1224-work-s3", "out": "shorts1224-cva-v1", "name": "shorts1224-cva"}, {"work": "tmp-s1224-work-s4", "out": "shorts1224-cvb-v1", "name": "shorts1224-cvb"}]}}
+    strategy: {fail-fast: false, matrix: {j: [{"work": "tmp-s1224-work-s2", "out": "shorts1224-drb-v2", "name": "shorts1224-drb"}, {"work": "tmp-s1224-work-s3", "out": "shorts1224-cva-v2", "name": "shorts1224-cva"}, {"work": "tmp-s1224-work-s4", "out": "shorts1224-cvb-v2", "name": "shorts1224-cvb"}]}}
     env: {GH_TOKEN: "${{ github.token }}", R: "${{ github.repository }}"}
     steps:
       - uses: actions/checkout@v4

@@ -18,30 +18,24 @@
  {
   "i": 1,
   "sec": 1,
-  "screen": "3: THE WRONG ROAD",
+  "screen": "TOO LATE TO TURN AROUND?",
   "sents": [
-   {
-    "text": "The third crossroad is when you already took the wrong road.",
-    "quote": false,
-    "t0": 2.187,
-    "t1": 5.543
-   },
    {
     "text": "You made the choice, and it went bad.",
     "quote": false,
-    "t0": 5.661,
-    "t1": 8.153
+    "t0": 2.187,
+    "t1": 4.467
    },
    {
     "text": "Now you think it is too late to turn around.",
     "quote": false,
-    "t0": 8.461,
-    "t1": 11.053
+    "t0": 4.775,
+    "t1": 7.708
    }
   ],
-  "text": "The third crossroad is when you already took the wrong road. You made the choice, and it went bad. Now you think it is too late to turn around.",
+  "text": "You made the choice, and it went bad. Now you think it is too late to turn around.",
   "t0": 2.187,
-  "t1": 11.053
+  "t1": 7.708
  },
  {
   "i": 2,
@@ -51,25 +45,25 @@
    {
     "text": "Jesus told about a son who wasted everything and came home with nothing.",
     "quote": false,
-    "t0": 11.853,
-    "t1": 16.047
+    "t0": 8.508,
+    "t1": 12.702
    },
    {
     "text": "\"And he arose, and came to his father.",
     "quote": true,
-    "t0": 16.334,
-    "t1": 19.166
+    "t0": 12.988,
+    "t1": 15.82
    },
    {
     "text": "But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.\"",
     "quote": true,
-    "t0": 19.566,
-    "t1": 27.16
+    "t0": 16.22,
+    "t1": 23.814
    }
   ],
   "text": "Jesus told about a son who wasted everything and came home with nothing. \"And he arose, and came to his father. But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.\"",
-  "t0": 11.853,
-  "t1": 27.16
+  "t0": 8.508,
+  "t1": 23.814
  },
  {
   "i": 3,
@@ -79,25 +73,25 @@
    {
     "text": "The son walked.",
     "quote": false,
-    "t0": 27.96,
-    "t1": 28.806
+    "t0": 24.614,
+    "t1": 25.461
    },
    {
     "text": "The Father ran.",
     "quote": false,
-    "t0": 28.988,
-    "t1": 29.88
+    "t0": 25.642,
+    "t1": 26.534
    },
    {
     "text": "It is not too late to turn around.",
     "quote": false,
-    "t0": 30.061,
-    "t1": 32.157
+    "t0": 26.716,
+    "t1": 28.812
    }
   ],
   "text": "The son walked. The Father ran. It is not too late to turn around.",
-  "t0": 27.96,
-  "t1": 32.157
+  "t0": 24.614,
+  "t1": 28.812
  },
  {
   "i": 4,
@@ -107,37 +101,37 @@
    {
     "text": "Father, I went my own way, and I am sorry.",
     "quote": false,
-    "t0": 32.957,
-    "t1": 35.774
+    "t0": 29.612,
+    "t1": 32.429
    },
    {
     "text": "I am turning around this morning.",
     "quote": false,
-    "t0": 36.04,
-    "t1": 37.69
+    "t0": 32.695,
+    "t1": 34.345
    },
    {
     "text": "Thank You for running to meet me.",
     "quote": false,
-    "t0": 37.956,
-    "t1": 39.627
+    "t0": 34.611,
+    "t1": 36.282
    },
    {
     "text": "Put me back on Your road.",
     "quote": false,
-    "t0": 39.851,
-    "t1": 41.438
+    "t0": 36.505,
+    "t1": 38.092
    },
    {
     "text": "In Jesus' name, Amen.",
     "quote": false,
-    "t0": 41.661,
-    "t1": 44.135
+    "t0": 38.316,
+    "t1": 40.789
    }
   ],
   "text": "Father, I went my own way, and I am sorry. I am turning around this morning. Thank You for running to meet me. Put me back on Your road. In Jesus' name, Amen.",
-  "t0": 32.957,
-  "t1": 44.135
+  "t0": 29.612,
+  "t1": 40.789
  },
  {
   "i": 5,
@@ -147,18 +141,18 @@
    {
     "text": "The full morning prayer for direction is on our channel.",
     "quote": false,
-    "t0": 44.935,
-    "t1": 47.695
+    "t0": 41.589,
+    "t1": 44.349
    },
    {
     "text": "Pray it with us.",
     "quote": false,
-    "t0": 48.003,
-    "t1": 49.271
+    "t0": 44.657,
+    "t1": 45.926
    }
   ],
   "text": "The full morning prayer for direction is on our channel. Pray it with us.",
-  "t0": 44.935,
-  "t1": 49.271
+  "t0": 41.589,
+  "t1": 45.926
  }
 ]

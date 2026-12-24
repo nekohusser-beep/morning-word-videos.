@@ -38,5 +38,10 @@
  "thumbnail_file": "tools/yt-push/thumbs/which-way-thumbnail.jpg",
  "playlist_names": [
   "Morning Prayers | Start Your Day with God (KJV)"
- ]
+ ],
+ "result": {
+  "time_utc": "2026-12-24T19:06:29",
+  "video_id": "LgBLtCw2RCo",
+  "result": "uploaded; goes public 2026-12-30T11:00:00Z"
+ }
 }

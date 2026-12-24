@@ -1,0 +1,23 @@
+name: pr-rest-probe
+on: {push: {branches: [tmp-rest-probe]}}
+permissions: {contents: write}
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg >/dev/null)
+      - shell: bash
+        run: |
+          mkdir -p out/s
+          one(){ IFS='|' read -r n u <<< "$1"; mkdir -p r/$n; curl -fsSL -A "Mozilla/5.0" -o r/$n/c.mp4 "$u" || { echo "$n|FAIL"; return 0; }
+            d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 r/$n/c.mp4 </dev/null); wh=$(ffprobe -v error -select_streams v:0 -show_entries stream=width,height -of csv=p=0:s=x r/$n/c.mp4 </dev/null)
+            for p in 10 45 80; do t=$(python3 -c "print(round($d*0.$p,2))"); ffmpeg -nostdin -v error -y -ss $t -i r/$n/c.mp4 -frames:v 1 -vf "crop='min(iw,ih*9/16)':ih,scale=180:320" r/$n/$p.jpg; done
+            ffmpeg -nostdin -v error -y -i r/$n/10.jpg -i r/$n/45.jpg -i r/$n/80.jpg -filter_complex "[0][1][2]hstack=3,drawtext=text='$n $d':x=6:y=6:fontsize=18:fontcolor=yellow:box=1:boxcolor=black" out/s/$n.jpg; echo "$n|$d|$wh"; rm -rf r/$n; }
+          export -f one; xargs -d '\n' -P 4 -I{} bash -c 'one "$1"' _ {} < items.txt | tee out/log.txt
+          cd out; for k in 0 1 2 3; do ls s/*.jpg | awk "NR%4==$k" > l$k; ffmpeg -nostdin -v error -y $(sed 's/^/-i /' l$k | tr '\n' ' ') -filter_complex "$(python3 -c "
+          n=sum(1 for _ in open('l$k')); c=4
+          print(''.join(f'[{i}]' for i in range(n))+f'xstack=inputs={n}:fill=black:layout='+'|'.join(f'{(i%c)*540}_{(i//c)*320}' for i in range(n)))")" sheet$k.jpg; done
+          rm -rf s; git init -q; git checkout -q -b tmp-rest-probeout; git add .; git -c user.name=bot -c user.email=noreply@github.com commit -qm probe
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-rest-probeout

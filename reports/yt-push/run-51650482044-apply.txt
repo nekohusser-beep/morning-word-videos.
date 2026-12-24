@@ -3,3 +3,5 @@ profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
 LgBLtCw2RCo | Don't Know Which Way to Go? Morning Prayer for God's Guidance and Direction | Ps
 
 iu-olllYL1w | Worried About Your Family Tonight? Night Prayer for Protection Over My Home | Ps
+
+SUMMARY mode=apply jobs=2 failed=0

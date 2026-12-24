@@ -1,0 +1,156 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "WHICH WAY DO I GO?",
+  "sents": [
+   {
+    "text": "Don't know which way to go this morning?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 1.881
+   }
+  ],
+  "text": "Don't know which way to go this morning?",
+  "t0": 0.0,
+  "t1": 1.881
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "TWO ROADS. NO ANSWER.",
+  "sents": [
+   {
+    "text": "Two roads.",
+    "quote": false,
+    "t0": 2.681,
+    "t1": 3.415
+   },
+   {
+    "text": "Every one of them looks hard.",
+    "quote": false,
+    "t0": 3.681,
+    "t1": 5.415
+   },
+   {
+    "text": "And nobody can tell you which one is right.",
+    "quote": false,
+    "t0": 5.597,
+    "t1": 8.348
+   }
+  ],
+  "text": "Two roads. Every one of them looks hard. And nobody can tell you which one is right.",
+  "t0": 2.681,
+  "t1": 8.348
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "PSALM 143:8",
+  "sents": [
+   {
+    "text": "\"Cause me to hear thy lovingkindness in the morning; for in thee do I trust: cause me to know the way wherein I should walk; for I lift up my soul unto thee.\"",
+    "quote": true,
+    "t0": 9.148,
+    "t1": 18.998
+   }
+  ],
+  "text": "\"Cause me to hear thy lovingkindness in the morning; for in thee do I trust: cause me to know the way wherein I should walk; for I lift up my soul unto thee.\"",
+  "t0": 9.148,
+  "t1": 18.998
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "ASK HIM FIRST",
+  "sents": [
+   {
+    "text": "David prayed that in the morning, before he took one step.",
+    "quote": false,
+    "t0": 19.798,
+    "t1": 22.856
+   },
+   {
+    "text": "So before you decide anything today, ask Him first.",
+    "quote": false,
+    "t0": 23.121,
+    "t1": 27.063
+   }
+  ],
+  "text": "David prayed that in the morning, before he took one step. So before you decide anything today, ask Him first.",
+  "t0": 19.798,
+  "t1": 27.063
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Now, pray with me.",
+    "quote": false,
+    "t0": 27.863,
+    "t1": 29.301
+   }
+  ],
+  "text": "Now, pray with me.",
+  "t0": 27.863,
+  "t1": 29.301
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, I do not know what to do, and I am asking You for wisdom this morning.",
+    "quote": false,
+    "t0": 30.101,
+    "t1": 35.08
+   },
+   {
+    "text": "You said You would give it and not scold me for asking.",
+    "quote": false,
+    "t0": 35.283,
+    "t1": 38.911
+   },
+   {
+    "text": "Show me the right road, and give me peace when I find it.",
+    "quote": false,
+    "t0": 39.461,
+    "t1": 42.843
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 43.067,
+    "t1": 45.559
+   }
+  ],
+  "text": "Father, I do not know what to do, and I am asking You for wisdom this morning. You said You would give it and not scold me for asking. Show me the right road, and give me peace when I find it. In Jesus' name, Amen.",
+  "t0": 30.101,
+  "t1": 45.559
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full morning prayer for direction is on our channel.",
+    "quote": false,
+    "t0": 46.359,
+    "t1": 49.119
+   },
+   {
+    "text": "Pray it with us.",
+    "quote": false,
+    "t0": 49.427,
+    "t1": 50.695
+   }
+  ],
+  "text": "The full morning prayer for direction is on our channel. Pray it with us.",
+  "t0": 46.359,
+  "t1": 50.695
+ }
+]

@@ -9,6 +9,7 @@ on:
       out: {description: "draft release for outputs", required: true}
       name: {description: "output file stem", required: true, default: "video"}
       size: {description: "WxH; 1080x1920 for a vertical Short", required: false, default: "1920x1080"}
+      crf: {description: "final encode crf (15 for Shorts so they clear 9 Mbps)", required: false, default: "17"}
 permissions:
   contents: write
 jobs:
@@ -41,7 +42,7 @@ jobs:
           pip install -q torch torchaudio librosa praat-parselmouth scipy soundfile
           python3 tools/voice-gate/gate.py w/voice_gate.json w/voice.wav
       - name: build
-        run: SIZE="${{ inputs.size }}" python3 tools/long-broll/build.py w
+        run: FINAL_CRF="${{ inputs.crf }}" SIZE="${{ inputs.size }}" python3 tools/long-broll/build.py w
       - name: qa
         run: |
           python3 tools/long-broll/qa.py w w/final.mp4 medium.en

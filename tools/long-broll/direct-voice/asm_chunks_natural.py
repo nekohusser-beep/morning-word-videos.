@@ -37,7 +37,7 @@ def tight(a,W):
         x=int(cum[p+1]*sr);out[max(0,x-f):x]*=np.linspace(1,0,min(f,x));out[x:x+f]*=np.linspace(0,1,len(out[x:x+f]))
     g=lambda t:float(cum[min(len(a),max(0,int(t*sr)))])
     return out,[dict(w=w['w'],t0=g(w['t0']),t1=g(w['t1'])) for w in W]
-if len(sys.argv)>3: LN=json.load(open(sys.argv[3]))[tag]
+if len(sys.argv)>3: LN=json.load(open(sys.argv[3]))[tag];GS=GL;GP=GC  # Shorts: every line is its own section, keep it tight
 else:
     T=json.load(open(f'{S}/{tag}_tl.json'));LN=[dict(sec=l['sec'],screen=l['screen'],ids=[i for i,j in ALLJ.items() if i[0]==tag and j['li']==l['i']]) for l in T]
 TL={t:json.load(open(f'{S}/{t}_tl.json')) for t in 'mnx' if os.path.exists(f'{S}/{t}_tl.json')}

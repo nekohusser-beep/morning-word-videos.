@@ -17,7 +17,7 @@
  "language": "en",
  "made_for_kids": false,
  "synthetic": true,
- "publish_at_utc": "2026-12-30T23:00:00Z",
+ "publish_at_utc": "2027-01-01T17:00:00Z",
  "iqvid_source": "IQ Vid run 51592855796 (proven Shorts) + 51592849304/51592852437 (Dec 24 2026)",
  "glasser": "Lumi Dec 24 2026 12:53 PM ET, run app.glasser.ai/runs/b82005b2-4d94-469a-91a2-c07842460d11 ($0.01344): psalm 143:8 1,577/mo, psalm 121:8 1,119, psalm 91 prayer 1,017, luke 15:20 356",
  "comment": "Type one word: Lead. The full morning prayer is on our channel. Lord, show us the way today. In Jesus' name, Amen.",
@@ -28,8 +28,8 @@
  "neko_ok": "Dec 25 2026 ~4:35 PM ET: 'Yes, upload all 8' (replacements for the held robotic uploads, same titles and slots)",
  "voice_fix": "Dec 25 2026 re-voice, natural speed, voice gate PASS; replaces the held robotic upload (YFc0nTPt_6g)",
  "result": {
-  "time_utc": "2026-12-25T21:57:40",
-  "video_id": "YFc0nTPt_6g",
-  "result": "already on channel; scheduled 2026-12-30T23:00:00Z (200)"
+  "time_utc": "2026-12-25T22:17:06",
+  "video_id": "POT_3TbHX5Q",
+  "result": "uploaded; goes public 2027-01-01T17:00:00Z"
  }
 }

@@ -968,14 +968,25 @@ def _next_slot(after):
     return after
 
 
+def _retired():
+    """Videos pulled private and replaced by a new upload (Dec 25 2026 voice fix). Their old jobs hold no slot and their
+    titles do not count as 'already on channel', so the replacement uploads as a NEW video in the same slot."""
+    p = os.path.join(HERE, "retired.json")
+    return set(json.load(open(p, encoding="utf-8")).get("video_ids", [])) if os.path.exists(p) else set()
+
+
 def reslot(jobs):
     """Keeps the queue in order with no bunching: a job whose time has passed (sign-in came late, a day
     was missed) moves to the next free 12 PM / 6 PM slot after the job before it, and every later job
     moves along behind it. Times still in the future and in order are left alone."""
     now = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
     taken = set()  # never land on top of what's already scheduled
+    gone = _retired()
     for f in glob.glob(os.path.join(UPLOADS_DONE, "*.json")):
-        w = json.load(open(f, encoding="utf-8")).get("publish_at_utc")
+        d = json.load(open(f, encoding="utf-8"))
+        if ((d.get("result") or {}).get("video_id")) in gone:
+            continue
+        w = d.get("publish_at_utc")
         if w:
             taken.add(_utc(w))
     last = None
@@ -1087,6 +1098,8 @@ def mode_upload():
     jobs.sort()
     reslot(jobs)
     have = channel_videos(yt)
+    gone = _retired()
+    have = {k: v for k, v in have.items() if v["id"] not in gone}
     os.makedirs(UPLOADS_DONE, exist_ok=True)
     done_n, failures, uploaded = [], 0, 0
     for _, f, job in jobs:

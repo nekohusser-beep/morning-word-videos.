@@ -1,0 +1,19 @@
+name: s1225-gateyt
+on: {push: {branches: [tmp-s1225-gateyt]}}
+permissions: {contents: write}
+jobs:
+  g:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    env: {GITHUB_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true; pip install -q torch torchaudio librosa soundfile praat-parselmouth scipy yt-dlp
+      - run: |
+          mkdir a; for id in $(cat ids.txt); do yt-dlp -q -f bestaudio --extract-audio --audio-format wav -o "a/$id.%(ext)s" "https://www.youtube.com/watch?v=$id" 2>&1 | tail -1 || true; done; ls a | wc -l
+      - run: python3 gate.py r.json a/*.wav || true
+      - run: |
+          mkdir out; cp r.json out/ 2>/dev/null; cp ids.txt out/; cd out; git init -q; git checkout -q -b tmp-s1225-gateytout; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm g
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1225-gateytout

@@ -1,0 +1,974 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "WORRIED ABOUT THEM?",
+  "sents": [
+   {
+    "text": "You locked the door tonight.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 1.207
+   },
+   {
+    "text": "You checked on everybody.",
+    "quote": false,
+    "t0": 1.37,
+    "t1": 2.587
+   },
+   {
+    "text": "And you are still lying here worried about the people you love.",
+    "quote": false,
+    "t0": 2.835,
+    "t1": 5.839
+   }
+  ],
+  "text": "You locked the door tonight. You checked on everybody. And you are still lying here worried about the people you love.",
+  "t0": 0.0,
+  "t1": 5.839
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "YOU CAN'T GUARD IT ALL",
+  "sents": [
+   {
+    "text": "You cannot stay awake all night and guard them.",
+    "quote": false,
+    "t0": 6.179,
+    "t1": 8.693
+   },
+   {
+    "text": "But you know Someone who never sleeps.",
+    "quote": false,
+    "t0": 8.799,
+    "t1": 11.07
+   }
+  ],
+  "text": "You cannot stay awake all night and guard them. But you know Someone who never sleeps.",
+  "t0": 6.179,
+  "t1": 11.07
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "PSALM 91:1",
+  "sents": [
+   {
+    "text": "\"He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty.\"",
+    "quote": true,
+    "t0": 11.41,
+    "t1": 16.876
+   }
+  ],
+  "text": "\"He that dwelleth in the secret place of the most High shall abide under the shadow of the Almighty.\"",
+  "t0": 11.41,
+  "t1": 16.876
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "UNDER HIS SHADOW",
+  "sents": [
+   {
+    "text": "Tonight, we are going to put your home under that shadow.",
+    "quote": false,
+    "t0": 17.216,
+    "t1": 20.526
+   }
+  ],
+  "text": "Tonight, we are going to put your home under that shadow.",
+  "t0": 17.216,
+  "t1": 20.526
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "5 PRAYERS FOR YOUR HOME",
+  "sents": [
+   {
+    "text": "We are going to pray over five things that keep you awake.",
+    "quote": false,
+    "t0": 21.076,
+    "t1": 24.383
+   },
+   {
+    "text": "Your house, your children, the one who is not home yet, the sickness, and the fear in your own chest.",
+    "quote": false,
+    "t0": 24.533,
+    "t1": 30.513
+   },
+   {
+    "text": "Stay to the end, because the last one is why your home is covered.",
+    "quote": false,
+    "t0": 30.893,
+    "t1": 34.653
+   }
+  ],
+  "text": "We are going to pray over five things that keep you awake. Your house, your children, the one who is not home yet, the sickness, and the fear in your own chest. Stay to the end, because the last one is why your home is covered.",
+  "t0": 21.076,
+  "t1": 34.653
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "PSALM 121:4",
+  "sents": [
+   {
+    "text": "\"Behold, he that keepeth Israel shall neither slumber nor sleep.\"",
+    "quote": true,
+    "t0": 34.993,
+    "t1": 38.875
+   }
+  ],
+  "text": "\"Behold, he that keepeth Israel shall neither slumber nor sleep.\"",
+  "t0": 34.993,
+  "t1": 38.875
+ },
+ {
+  "i": 6,
+  "sec": 1,
+  "screen": "HE STAYS UP",
+  "sents": [
+   {
+    "text": "He stays up so you can lie down.",
+    "quote": false,
+    "t0": 39.215,
+    "t1": 40.897
+   }
+  ],
+  "text": "He stays up so you can lie down.",
+  "t0": 39.215,
+  "t1": 40.897
+ },
+ {
+  "i": 7,
+  "sec": 2,
+  "screen": "TYPE ONE WORD",
+  "sents": [
+   {
+    "text": "Before we pray, type one word in the comments.",
+    "quote": false,
+    "t0": 41.447,
+    "t1": 44.13
+   },
+   {
+    "text": "Covered.",
+    "quote": false,
+    "t0": 44.39,
+    "t1": 45.0
+   },
+   {
+    "text": "Then lie back, and let's pray.",
+    "quote": false,
+    "t0": 45.102,
+    "t1": 47.254
+   }
+  ],
+  "text": "Before we pray, type one word in the comments. Covered. Then lie back, and let's pray.",
+  "t0": 41.447,
+  "t1": 47.254
+ },
+ {
+  "i": 8,
+  "sec": 3,
+  "screen": "1: THE HOUSE",
+  "sents": [
+   {
+    "text": "The first is the house itself.",
+    "quote": false,
+    "t0": 47.804,
+    "t1": 49.309
+   },
+   {
+    "text": "The doors, the windows, the cars in the driveway.",
+    "quote": false,
+    "t0": 49.389,
+    "t1": 51.899
+   },
+   {
+    "text": "You made sure the door was locked.",
+    "quote": false,
+    "t0": 52.139,
+    "t1": 53.729
+   },
+   {
+    "text": "Twice.",
+    "quote": false,
+    "t0": 53.914,
+    "t1": 54.579
+   }
+  ],
+  "text": "The first is the house itself. The doors, the windows, the cars in the driveway. You made sure the door was locked. Twice.",
+  "t0": 47.804,
+  "t1": 54.579
+ },
+ {
+  "i": 9,
+  "sec": 3,
+  "screen": "PSALM 127:1",
+  "sents": [
+   {
+    "text": "\"Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh but in vain.\"",
+    "quote": true,
+    "t0": 54.919,
+    "t1": 62.608
+   }
+  ],
+  "text": "\"Except the LORD build the house, they labour in vain that build it: except the LORD keep the city, the watchman waketh but in vain.\"",
+  "t0": 54.919,
+  "t1": 62.608
+ },
+ {
+  "i": 10,
+  "sec": 3,
+  "screen": "LOCKS HELP. GOD KEEPS.",
+  "sents": [
+   {
+    "text": "Locks are good.",
+    "quote": false,
+    "t0": 62.948,
+    "t1": 63.806
+   },
+   {
+    "text": "But the Lord is the one who keeps the house.",
+    "quote": false,
+    "t0": 63.976,
+    "t1": 66.17
+   }
+  ],
+  "text": "Locks are good. But the Lord is the one who keeps the house.",
+  "t0": 62.948,
+  "t1": 66.17
+ },
+ {
+  "i": 11,
+  "sec": 3,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Now, pray with me.",
+    "quote": false,
+    "t0": 66.51,
+    "t1": 68.159
+   }
+  ],
+  "text": "Now, pray with me.",
+  "t0": 66.51,
+  "t1": 68.159
+ },
+ {
+  "i": 12,
+  "sec": 3,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, I give You this house tonight.",
+    "quote": false,
+    "t0": 68.499,
+    "t1": 70.149
+   },
+   {
+    "text": "Every door, every window, every room.",
+    "quote": false,
+    "t0": 70.459,
+    "t1": 73.149
+   },
+   {
+    "text": "Keep watch over it while we sleep.",
+    "quote": false,
+    "t0": 73.319,
+    "t1": 75.169
+   },
+   {
+    "text": "Let nothing come in here that You did not send.",
+    "quote": false,
+    "t0": 75.359,
+    "t1": 77.629
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 77.809,
+    "t1": 79.639
+   }
+  ],
+  "text": "Lord, I give You this house tonight. Every door, every window, every room. Keep watch over it while we sleep. Let nothing come in here that You did not send. In Jesus' name, Amen.",
+  "t0": 68.499,
+  "t1": 79.639
+ },
+ {
+  "i": 13,
+  "sec": 4,
+  "screen": "2: THE CHILDREN",
+  "sents": [
+   {
+    "text": "The second is the children.",
+    "quote": false,
+    "t0": 80.189,
+    "t1": 81.619
+   },
+   {
+    "text": "The little ones asleep down the hall.",
+    "quote": false,
+    "t0": 81.844,
+    "t1": 83.609
+   },
+   {
+    "text": "Or the grown ones who live far away now, and you still worry like they are small.",
+    "quote": false,
+    "t0": 83.704,
+    "t1": 88.075
+   }
+  ],
+  "text": "The second is the children. The little ones asleep down the hall. Or the grown ones who live far away now, and you still worry like they are small.",
+  "t0": 80.189,
+  "t1": 88.075
+ },
+ {
+  "i": 14,
+  "sec": 4,
+  "screen": "PSALM 91:11",
+  "sents": [
+   {
+    "text": "\"For he shall give his angels charge over thee, to keep thee in all thy ways.\"",
+    "quote": true,
+    "t0": 88.415,
+    "t1": 93.576
+   }
+  ],
+  "text": "\"For he shall give his angels charge over thee, to keep thee in all thy ways.\"",
+  "t0": 88.415,
+  "t1": 93.576
+ },
+ {
+  "i": 15,
+  "sec": 4,
+  "screen": "ISAIAH 54:13",
+  "sents": [
+   {
+    "text": "\"And all thy children shall be taught of the LORD; and great shall be the peace of thy children.\"",
+    "quote": true,
+    "t0": 93.916,
+    "t1": 98.93
+   }
+  ],
+  "text": "\"And all thy children shall be taught of the LORD; and great shall be the peace of thy children.\"",
+  "t0": 93.916,
+  "t1": 98.93
+ },
+ {
+  "i": 16,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, I put my children in Your hands tonight.",
+    "quote": false,
+    "t0": 99.27,
+    "t1": 102.093
+   },
+   {
+    "text": "Give Your angels charge over them.",
+    "quote": false,
+    "t0": 102.323,
+    "t1": 104.463
+   },
+   {
+    "text": "Keep them in all their ways.",
+    "quote": false,
+    "t0": 104.593,
+    "t1": 106.163
+   },
+   {
+    "text": "Teach them to know You, and give them great peace.",
+    "quote": false,
+    "t0": 106.313,
+    "t1": 109.383
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 109.58,
+    "t1": 111.403
+   }
+  ],
+  "text": "Father, I put my children in Your hands tonight. Give Your angels charge over them. Keep them in all their ways. Teach them to know You, and give them great peace. In Jesus' name, Amen.",
+  "t0": 99.27,
+  "t1": 111.403
+ },
+ {
+  "i": 17,
+  "sec": 5,
+  "screen": "3: NOT HOME YET",
+  "sents": [
+   {
+    "text": "The third is the one who is not home yet.",
+    "quote": false,
+    "t0": 111.953,
+    "t1": 114.762
+   },
+   {
+    "text": "The late shift.",
+    "quote": false,
+    "t0": 114.983,
+    "t1": 116.002
+   },
+   {
+    "text": "The long drive.",
+    "quote": false,
+    "t0": 116.302,
+    "t1": 117.372
+   },
+   {
+    "text": "The text you are waiting on.",
+    "quote": false,
+    "t0": 117.688,
+    "t1": 119.222
+   },
+   {
+    "text": "You keep looking at your phone.",
+    "quote": false,
+    "t0": 119.432,
+    "t1": 121.052
+   }
+  ],
+  "text": "The third is the one who is not home yet. The late shift. The long drive. The text you are waiting on. You keep looking at your phone.",
+  "t0": 111.953,
+  "t1": 121.052
+ },
+ {
+  "i": 18,
+  "sec": 5,
+  "screen": "PSALM 121:8",
+  "sents": [
+   {
+    "text": "\"The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore.\"",
+    "quote": true,
+    "t0": 121.392,
+    "t1": 127.256
+   }
+  ],
+  "text": "\"The LORD shall preserve thy going out and thy coming in from this time forth, and even for evermore.\"",
+  "t0": 121.392,
+  "t1": 127.256
+ },
+ {
+  "i": 19,
+  "sec": 5,
+  "screen": "GOING OUT. COMING IN.",
+  "sents": [
+   {
+    "text": "Going out and coming in.",
+    "quote": false,
+    "t0": 127.596,
+    "t1": 129.046
+   },
+   {
+    "text": "He watches both.",
+    "quote": false,
+    "t0": 129.196,
+    "t1": 130.295
+   }
+  ],
+  "text": "Going out and coming in. He watches both.",
+  "t0": 127.596,
+  "t1": 130.295
+ },
+ {
+  "i": 20,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, You know who I am waiting on tonight.",
+    "quote": false,
+    "t0": 130.635,
+    "t1": 133.223
+   },
+   {
+    "text": "Ride with them.",
+    "quote": false,
+    "t0": 133.493,
+    "t1": 134.323
+   },
+   {
+    "text": "Watch the road in front of them.",
+    "quote": false,
+    "t0": 134.513,
+    "t1": 136.043
+   },
+   {
+    "text": "Bring them home safe, and give me peace while I wait.",
+    "quote": false,
+    "t0": 136.323,
+    "t1": 139.373
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 139.54,
+    "t1": 141.613
+   }
+  ],
+  "text": "Lord, You know who I am waiting on tonight. Ride with them. Watch the road in front of them. Bring them home safe, and give me peace while I wait. In Jesus' name, Amen.",
+  "t0": 130.635,
+  "t1": 141.613
+ },
+ {
+  "i": 21,
+  "sec": 6,
+  "screen": "HALFWAY",
+  "sents": [
+   {
+    "text": "If somebody you love is on your heart tonight, stay right here.",
+    "quote": false,
+    "t0": 142.163,
+    "t1": 145.868
+   },
+   {
+    "text": "Two more, and the last one is why your home is covered.",
+    "quote": false,
+    "t0": 146.068,
+    "t1": 149.304
+   }
+  ],
+  "text": "If somebody you love is on your heart tonight, stay right here. Two more, and the last one is why your home is covered.",
+  "t0": 142.163,
+  "t1": 149.304
+ },
+ {
+  "i": 22,
+  "sec": 7,
+  "screen": "4: THE SICKNESS",
+  "sents": [
+   {
+    "text": "The fourth is the sickness.",
+    "quote": false,
+    "t0": 149.854,
+    "t1": 151.514
+   },
+   {
+    "text": "The cough in the next room.",
+    "quote": false,
+    "t0": 151.864,
+    "t1": 153.374
+   },
+   {
+    "text": "The test result.",
+    "quote": false,
+    "t0": 153.594,
+    "t1": 154.464
+   },
+   {
+    "text": "The parent who is not doing well.",
+    "quote": false,
+    "t0": 154.694,
+    "t1": 156.451
+   }
+  ],
+  "text": "The fourth is the sickness. The cough in the next room. The test result. The parent who is not doing well.",
+  "t0": 149.854,
+  "t1": 156.451
+ },
+ {
+  "i": 23,
+  "sec": 7,
+  "screen": "PSALM 91:10",
+  "sents": [
+   {
+    "text": "\"There shall no evil befall thee, neither shall any plague come nigh thy dwelling.\"",
+    "quote": true,
+    "t0": 156.791,
+    "t1": 161.54
+   }
+  ],
+  "text": "\"There shall no evil befall thee, neither shall any plague come nigh thy dwelling.\"",
+  "t0": 156.791,
+  "t1": 161.54
+ },
+ {
+  "i": 24,
+  "sec": 7,
+  "screen": "PSALM 103:3",
+  "sents": [
+   {
+    "text": "\"Who forgiveth all thine iniquities; who healeth all thy diseases;\"",
+    "quote": true,
+    "t0": 161.88,
+    "t1": 166.127
+   }
+  ],
+  "text": "\"Who forgiveth all thine iniquities; who healeth all thy diseases;\"",
+  "t0": 161.88,
+  "t1": 166.127
+ },
+ {
+  "i": 25,
+  "sec": 7,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, I bring You every sick body in this house and in my family tonight.",
+    "quote": false,
+    "t0": 166.467,
+    "t1": 171.414
+   },
+   {
+    "text": "You are the God who heals.",
+    "quote": false,
+    "t0": 171.664,
+    "t1": 173.134
+   },
+   {
+    "text": "Touch them while they sleep.",
+    "quote": false,
+    "t0": 173.464,
+    "t1": 174.694
+   },
+   {
+    "text": "Give strength to the weak and rest to the ones who hurt.",
+    "quote": false,
+    "t0": 174.924,
+    "t1": 177.767
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 178.147,
+    "t1": 180.102
+   }
+  ],
+  "text": "Father, I bring You every sick body in this house and in my family tonight. You are the God who heals. Touch them while they sleep. Give strength to the weak and rest to the ones who hurt. In Jesus' name, Amen.",
+  "t0": 166.467,
+  "t1": 180.102
+ },
+ {
+  "i": 26,
+  "sec": 8,
+  "screen": "5: THE FEAR IN YOU",
+  "sents": [
+   {
+    "text": "The fifth is the fear in your own chest.",
+    "quote": false,
+    "t0": 180.652,
+    "t1": 183.092
+   },
+   {
+    "text": "The what ifs that show up as soon as the lights go off.",
+    "quote": false,
+    "t0": 183.287,
+    "t1": 186.217
+   }
+  ],
+  "text": "The fifth is the fear in your own chest. The what ifs that show up as soon as the lights go off.",
+  "t0": 180.652,
+  "t1": 186.217
+ },
+ {
+  "i": 27,
+  "sec": 8,
+  "screen": "PSALM 91:4-5",
+  "sents": [
+   {
+    "text": "\"He shall cover thee with his feathers, and under his wings shalt thou trust: his truth shall be thy shield and buckler.",
+    "quote": true,
+    "t0": 186.557,
+    "t1": 193.386
+   },
+   {
+    "text": "Thou shalt not be afraid for the terror by night; nor for the arrow that flieth by day;\"",
+    "quote": true,
+    "t0": 193.686,
+    "t1": 199.25
+   }
+  ],
+  "text": "\"He shall cover thee with his feathers, and under his wings shalt thou trust: his truth shall be thy shield and buckler. Thou shalt not be afraid for the terror by night; nor for the arrow that flieth by day;\"",
+  "t0": 186.557,
+  "t1": 199.25
+ },
+ {
+  "i": 28,
+  "sec": 8,
+  "screen": "UNDER HIS WINGS",
+  "sents": [
+   {
+    "text": "Like a bird pulling her little ones under her wings.",
+    "quote": false,
+    "t0": 199.59,
+    "t1": 202.373
+   },
+   {
+    "text": "That is how close He keeps you tonight.",
+    "quote": false,
+    "t0": 202.623,
+    "t1": 204.923
+   }
+  ],
+  "text": "Like a bird pulling her little ones under her wings. That is how close He keeps you tonight.",
+  "t0": 199.59,
+  "t1": 204.923
+ },
+ {
+  "i": 29,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, the fear gets loud at night.",
+    "quote": false,
+    "t0": 205.263,
+    "t1": 207.075
+   },
+   {
+    "text": "Cover me with Your feathers.",
+    "quote": false,
+    "t0": 207.205,
+    "t1": 208.455
+   },
+   {
+    "text": "Be my shield tonight.",
+    "quote": false,
+    "t0": 208.625,
+    "t1": 209.635
+   },
+   {
+    "text": "Quiet every what if, and let my sleep be sweet.",
+    "quote": false,
+    "t0": 209.885,
+    "t1": 212.545
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 212.655,
+    "t1": 214.397
+   }
+  ],
+  "text": "Lord, the fear gets loud at night. Cover me with Your feathers. Be my shield tonight. Quiet every what if, and let my sleep be sweet. In Jesus' name, Amen.",
+  "t0": 205.263,
+  "t1": 214.397
+ },
+ {
+  "i": 30,
+  "sec": 9,
+  "screen": "WHY YOU ARE COVERED",
+  "sents": [
+   {
+    "text": "And here is why your home is covered.",
+    "quote": false,
+    "t0": 214.947,
+    "t1": 216.829
+   },
+   {
+    "text": "The night God brought His people out of Egypt, He told every family to put the blood of a lamb on the doorposts of their house.",
+    "quote": false,
+    "t0": 217.027,
+    "t1": 224.043
+   }
+  ],
+  "text": "And here is why your home is covered. The night God brought His people out of Egypt, He told every family to put the blood of a lamb on the doorposts of their house.",
+  "t0": 214.947,
+  "t1": 224.043
+ },
+ {
+  "i": 31,
+  "sec": 9,
+  "screen": "EXODUS 12:13",
+  "sents": [
+   {
+    "text": "\"And the blood shall be to you for a token upon the houses where ye are:",
+    "quote": true,
+    "t0": 224.383,
+    "t1": 228.254
+   },
+   {
+    "text": "and when I see the blood, I will pass over you, and the plague shall not be upon you to destroy you, when I smite the land of Egypt.\"",
+    "quote": true,
+    "t0": 228.554,
+    "t1": 236.024
+   }
+  ],
+  "text": "\"And the blood shall be to you for a token upon the houses where ye are: and when I see the blood, I will pass over you, and the plague shall not be upon you to destroy you, when I smite the land of Egypt.\"",
+  "t0": 224.383,
+  "t1": 236.024
+ },
+ {
+  "i": 32,
+  "sec": 9,
+  "screen": "THE LAMB OF GOD",
+  "sents": [
+   {
+    "text": "That lamb pointed to Jesus.",
+    "quote": false,
+    "t0": 236.364,
+    "t1": 237.746
+   },
+   {
+    "text": "He died on the cross for our sins, and His blood covers everyone who trusts Him.",
+    "quote": false,
+    "t0": 238.069,
+    "t1": 242.236
+   },
+   {
+    "text": "Three days later He rose again.",
+    "quote": false,
+    "t0": 242.374,
+    "t1": 244.256
+   }
+  ],
+  "text": "That lamb pointed to Jesus. He died on the cross for our sins, and His blood covers everyone who trusts Him. Three days later He rose again.",
+  "t0": 236.364,
+  "t1": 244.256
+ },
+ {
+  "i": 33,
+  "sec": 9,
+  "screen": "JOHN 10:11",
+  "sents": [
+   {
+    "text": "\"I am the good shepherd: the good shepherd giveth his life for the sheep.\"",
+    "quote": true,
+    "t0": 244.596,
+    "t1": 249.248
+   }
+  ],
+  "text": "\"I am the good shepherd: the good shepherd giveth his life for the sheep.\"",
+  "t0": 244.596,
+  "t1": 249.248
+ },
+ {
+  "i": 34,
+  "sec": 9,
+  "screen": "HE GAVE HIS LIFE",
+  "sents": [
+   {
+    "text": "The Good Shepherd gave His life for you.",
+    "quote": false,
+    "t0": 249.588,
+    "t1": 251.699
+   },
+   {
+    "text": "He is not going to leave you alone tonight.",
+    "quote": false,
+    "t0": 251.843,
+    "t1": 253.969
+   },
+   {
+    "text": "If you have never trusted Him, you can do it right now, lying right where you are.",
+    "quote": false,
+    "t0": 254.153,
+    "t1": 258.865
+   }
+  ],
+  "text": "The Good Shepherd gave His life for you. He is not going to leave you alone tonight. If you have never trusted Him, you can do it right now, lying right where you are.",
+  "t0": 249.588,
+  "t1": 258.865
+ },
+ {
+  "i": 35,
+  "sec": 10,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Let's pray together.",
+    "quote": false,
+    "t0": 259.415,
+    "t1": 260.688
+   }
+  ],
+  "text": "Let's pray together.",
+  "t0": 259.415,
+  "t1": 260.688
+ },
+ {
+  "i": 36,
+  "sec": 10,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord Jesus, thank You for Your blood that covers me.",
+    "quote": false,
+    "t0": 261.028,
+    "t1": 264.068
+   },
+   {
+    "text": "I put my home, my family and my own heart under Your shadow tonight.",
+    "quote": false,
+    "t0": 264.228,
+    "t1": 267.888
+   },
+   {
+    "text": "Watch over us while we sleep.",
+    "quote": false,
+    "t0": 268.158,
+    "t1": 269.788
+   },
+   {
+    "text": "You are my refuge tonight.",
+    "quote": false,
+    "t0": 269.953,
+    "t1": 271.529
+   },
+   {
+    "text": "I trust You.",
+    "quote": false,
+    "t0": 271.909,
+    "t1": 272.696
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 272.794,
+    "t1": 274.736
+   }
+  ],
+  "text": "Lord Jesus, thank You for Your blood that covers me. I put my home, my family and my own heart under Your shadow tonight. Watch over us while we sleep. You are my refuge tonight. I trust You. In Jesus' name, Amen.",
+  "t0": 261.028,
+  "t1": 274.736
+ },
+ {
+  "i": 37,
+  "sec": 10,
+  "screen": "PROVERBS 3:24",
+  "sents": [
+   {
+    "text": "\"When thou liest down, thou shalt not be afraid: yea, thou shalt lie down, and thy sleep shall be sweet.\"",
+    "quote": true,
+    "t0": 275.076,
+    "t1": 282.206
+   }
+  ],
+  "text": "\"When thou liest down, thou shalt not be afraid: yea, thou shalt lie down, and thy sleep shall be sweet.\"",
+  "t0": 275.076,
+  "t1": 282.206
+ },
+ {
+  "i": 38,
+  "sec": 10,
+  "screen": "TYPE: COVERED",
+  "sents": [
+   {
+    "text": "If you prayed that with me, type Covered in the comments.",
+    "quote": false,
+    "t0": 282.546,
+    "t1": 285.447
+   },
+   {
+    "text": "Now rest.",
+    "quote": false,
+    "t0": 285.597,
+    "t1": 286.287
+   },
+   {
+    "text": "He is awake.",
+    "quote": false,
+    "t0": 286.497,
+    "t1": 287.321
+   }
+  ],
+  "text": "If you prayed that with me, type Covered in the comments. Now rest. He is awake.",
+  "t0": 282.546,
+  "t1": 287.321
+ }
+]

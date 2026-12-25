@@ -1,0 +1,14 @@
+enhdef         n=6 MOS=4.34 HNR=8.75 flat=0.0392 hi5k=0.247 words=1.000
+dn             n=6 MOS=4.34 HNR=8.87 flat=0.0463 hi5k=0.273 words=0.985
+curDN          n=6 MOS=4.33 HNR=8.48 flat=0.0550 hi5k=0.268 words=0.985
+curdef         n=6 MOS=4.33 HNR=8.70 flat=0.0443 hi5k=0.267 words=1.000
+cur            n=6 MOS=4.32 HNR=8.43 flat=0.0466 hi5k=0.269 words=0.985
+enh            n=6 MOS=4.31 HNR=8.73 flat=0.0419 hi5k=0.248 words=0.970
+curdefENH      n=6 MOS=4.23 HNR=8.69 flat=0.0474 hi5k=0.246 words=0.992
+enhdefENH      n=6 MOS=4.19 HNR=8.49 flat=0.0467 hi5k=0.252 words=1.000
+REF_dn         n=1 MOS=4.16 HNR=7.26 flat=0.0607 hi5k=0.353 words=1.000
+REF_orig       n=1 MOS=4.13 HNR=6.88 flat=0.0530 hi5k=0.357 words=1.000
+REF_enh        n=1 MOS=4.02 HNR=7.61 flat=0.0533 hi5k=0.367 words=1.000
+curRB          n=6 MOS=3.44 HNR=7.35 flat=0.0597 hi5k=0.291 words=0.985
+SHIPPED_m      n=1 MOS=3.27 HNR=7.17 flat=0.0570 hi5k=0.301 words=1.000
+SHIPPED_n      n=1 MOS=3.22 HNR=6.92 flat=0.0579 hi5k=0.301 words=1.000

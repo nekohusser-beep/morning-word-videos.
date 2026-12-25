@@ -1,0 +1,23 @@
+{
+ "job": {
+  "video_id": "fiUIOyYQbZQ",
+  "privacy": "private",
+  "note": "Dec 25 2026: re-pull. The upload run re-scheduled this OLD robotic file instead of uploading the re-voiced one. Neko yes to pull (2:45 PM ET) stands."
+ },
+ "results": [
+  {
+   "video_id": "fiUIOyYQbZQ",
+   "mode": "apply",
+   "time_utc": "2026-12-25T21:59:24",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Scared God Won't Take You Back? Watch What the Father Did | Luke 15:20",
+   "rollback": "reports/yt-push/rollback/fiUIOyYQbZQ-20261225-215925.json"
+  }
+ ]
+}

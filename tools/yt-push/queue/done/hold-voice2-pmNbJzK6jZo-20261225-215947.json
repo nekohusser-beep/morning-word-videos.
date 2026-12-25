@@ -1,0 +1,23 @@
+{
+ "job": {
+  "video_id": "pmNbJzK6jZo",
+  "privacy": "private",
+  "note": "Dec 25 2026: re-pull. The upload run re-scheduled this OLD robotic file instead of uploading the re-voiced one. Neko yes to pull (2:45 PM ET) stands."
+ },
+ "results": [
+  {
+   "video_id": "pmNbJzK6jZo",
+   "mode": "apply",
+   "time_utc": "2026-12-25T21:59:39",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Know You Were Wrong? Pray This Before You Say Sorry | Proverbs 28:13",
+   "rollback": "reports/yt-push/rollback/pmNbJzK6jZo-20261225-215940.json"
+  }
+ ]
+}

@@ -1,0 +1,23 @@
+{
+ "job": {
+  "video_id": "YFc0nTPt_6g",
+  "privacy": "private",
+  "note": "Dec 25 2026: re-pull. The upload run re-scheduled this OLD robotic file instead of uploading the re-voiced one. Neko yes to pull (2:45 PM ET) stands."
+ },
+ "results": [
+  {
+   "video_id": "YFc0nTPt_6g",
+   "mode": "apply",
+   "time_utc": "2026-12-25T21:59:17",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Don't Know Which Way to Go? Prayer for Divine Direction | Psalm 143:8",
+   "rollback": "reports/yt-push/rollback/YFc0nTPt_6g-20261225-215917.json"
+  }
+ ]
+}

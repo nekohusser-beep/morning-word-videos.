@@ -1,0 +1,1018 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "WHICH WAY DO I GO?",
+  "sents": [
+   {
+    "text": "You woke up this morning with a choice in front of you, and you do not know which way to go.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 4.731
+   }
+  ],
+  "text": "You woke up this morning with a choice in front of you, and you do not know which way to go.",
+  "t0": 0.0,
+  "t1": 4.731
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "TWO ROADS. NO ANSWER.",
+  "sents": [
+   {
+    "text": "Two roads.",
+    "quote": false,
+    "t0": 5.071,
+    "t1": 5.754
+   },
+   {
+    "text": "Every one of them looks hard.",
+    "quote": false,
+    "t0": 5.944,
+    "t1": 7.304
+   },
+   {
+    "text": "And nobody can tell you which one is right.",
+    "quote": false,
+    "t0": 7.394,
+    "t1": 9.794
+   }
+  ],
+  "text": "Two roads. Every one of them looks hard. And nobody can tell you which one is right.",
+  "t0": 5.071,
+  "t1": 9.794
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "PSALM 143:8",
+  "sents": [
+   {
+    "text": "\"Cause me to hear thy lovingkindness in the morning; for in thee do I trust: cause me to know the way wherein I should walk; for I lift up my soul unto thee.\"",
+    "quote": true,
+    "t0": 10.134,
+    "t1": 19.548
+   }
+  ],
+  "text": "\"Cause me to hear thy lovingkindness in the morning; for in thee do I trust: cause me to know the way wherein I should walk; for I lift up my soul unto thee.\"",
+  "t0": 10.134,
+  "t1": 19.548
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "ASK HIM FIRST",
+  "sents": [
+   {
+    "text": "David prayed that in the morning, before he took one step.",
+    "quote": false,
+    "t0": 19.888,
+    "t1": 22.466
+   },
+   {
+    "text": "So before you decide anything today, ask Him first.",
+    "quote": false,
+    "t0": 22.633,
+    "t1": 26.113
+   }
+  ],
+  "text": "David prayed that in the morning, before he took one step. So before you decide anything today, ask Him first.",
+  "t0": 19.888,
+  "t1": 26.113
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "5 CROSSROADS",
+  "sents": [
+   {
+    "text": "This morning we are going to pray over five crossroads.",
+    "quote": false,
+    "t0": 26.663,
+    "t1": 30.149
+   },
+   {
+    "text": "Five places where you stand and you do not know which way to go.",
+    "quote": false,
+    "t0": 30.403,
+    "t1": 34.289
+   },
+   {
+    "text": "Stay to the end, because the last one is the road that leads home.",
+    "quote": false,
+    "t0": 34.423,
+    "t1": 38.546
+   }
+  ],
+  "text": "This morning we are going to pray over five crossroads. Five places where you stand and you do not know which way to go. Stay to the end, because the last one is the road that leads home.",
+  "t0": 26.663,
+  "t1": 38.546
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "PROVERBS 3:5-6",
+  "sents": [
+   {
+    "text": "\"Trust in the LORD with all thine heart; and lean not unto thine own understanding.",
+    "quote": true,
+    "t0": 38.886,
+    "t1": 44.078
+   },
+   {
+    "text": "In all thy ways acknowledge him, and he shall direct thy paths.\"",
+    "quote": true,
+    "t0": 44.268,
+    "t1": 48.287
+   }
+  ],
+  "text": "\"Trust in the LORD with all thine heart; and lean not unto thine own understanding. In all thy ways acknowledge him, and he shall direct thy paths.\"",
+  "t0": 38.886,
+  "t1": 48.287
+ },
+ {
+  "i": 6,
+  "sec": 1,
+  "screen": "HE DIRECTS. YOU TRUST.",
+  "sents": [
+   {
+    "text": "Your part is to trust Him.",
+    "quote": false,
+    "t0": 48.627,
+    "t1": 50.184
+   },
+   {
+    "text": "His part is to direct the path.",
+    "quote": false,
+    "t0": 50.317,
+    "t1": 52.204
+   },
+   {
+    "text": "You do not have to see the whole road.",
+    "quote": false,
+    "t0": 52.397,
+    "t1": 54.184
+   },
+   {
+    "text": "You just have to walk with the One who does.",
+    "quote": false,
+    "t0": 54.402,
+    "t1": 56.564
+   }
+  ],
+  "text": "Your part is to trust Him. His part is to direct the path. You do not have to see the whole road. You just have to walk with the One who does.",
+  "t0": 48.627,
+  "t1": 56.564
+ },
+ {
+  "i": 7,
+  "sec": 2,
+  "screen": "TYPE ONE WORD",
+  "sents": [
+   {
+    "text": "Before we pray, type one word in the comments.",
+    "quote": false,
+    "t0": 57.114,
+    "t1": 59.673
+   },
+   {
+    "text": "Lead.",
+    "quote": false,
+    "t0": 59.873,
+    "t1": 60.443
+   },
+   {
+    "text": "Lord, lead me today.",
+    "quote": false,
+    "t0": 60.553,
+    "t1": 62.245
+   }
+  ],
+  "text": "Before we pray, type one word in the comments. Lead. Lord, lead me today.",
+  "t0": 57.114,
+  "t1": 62.245
+ },
+ {
+  "i": 8,
+  "sec": 3,
+  "screen": "1: THE DECISION",
+  "sents": [
+   {
+    "text": "The first crossroad is the decision you cannot make.",
+    "quote": false,
+    "t0": 62.795,
+    "t1": 65.452
+   },
+   {
+    "text": "Take the job or stay.",
+    "quote": false,
+    "t0": 65.602,
+    "t1": 66.852
+   },
+   {
+    "text": "Move or stay put.",
+    "quote": false,
+    "t0": 67.062,
+    "t1": 68.412
+   },
+   {
+    "text": "Say yes or say no.",
+    "quote": false,
+    "t0": 68.662,
+    "t1": 69.912
+   },
+   {
+    "text": "You have gone back and forth until you are tired.",
+    "quote": false,
+    "t0": 70.09,
+    "t1": 72.489
+   }
+  ],
+  "text": "The first crossroad is the decision you cannot make. Take the job or stay. Move or stay put. Say yes or say no. You have gone back and forth until you are tired.",
+  "t0": 62.795,
+  "t1": 72.489
+ },
+ {
+  "i": 9,
+  "sec": 3,
+  "screen": "JAMES 1:5",
+  "sents": [
+   {
+    "text": "\"If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.\"",
+    "quote": true,
+    "t0": 72.829,
+    "t1": 80.058
+   }
+  ],
+  "text": "\"If any of you lack wisdom, let him ask of God, that giveth to all men liberally, and upbraideth not; and it shall be given him.\"",
+  "t0": 72.829,
+  "t1": 80.058
+ },
+ {
+  "i": 10,
+  "sec": 3,
+  "screen": "HE WON'T SCOLD YOU",
+  "sents": [
+   {
+    "text": "Upbraideth not.",
+    "quote": false,
+    "t0": 80.398,
+    "t1": 81.314
+   },
+   {
+    "text": "That means He will not scold you for asking.",
+    "quote": false,
+    "t0": 81.498,
+    "t1": 83.674
+   },
+   {
+    "text": "He will not roll His eyes at you.",
+    "quote": false,
+    "t0": 83.824,
+    "t1": 85.494
+   },
+   {
+    "text": "He gives.",
+    "quote": false,
+    "t0": 85.584,
+    "t1": 86.464
+   }
+  ],
+  "text": "Upbraideth not. That means He will not scold you for asking. He will not roll His eyes at you. He gives.",
+  "t0": 80.398,
+  "t1": 86.464
+ },
+ {
+  "i": 11,
+  "sec": 3,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Now, pray with me.",
+    "quote": false,
+    "t0": 86.804,
+    "t1": 88.453
+   }
+  ],
+  "text": "Now, pray with me.",
+  "t0": 86.804,
+  "t1": 88.453
+ },
+ {
+  "i": 12,
+  "sec": 3,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, I do not know what to do, and I am asking You for wisdom this morning.",
+    "quote": false,
+    "t0": 88.793,
+    "t1": 93.043
+   },
+   {
+    "text": "You said You would give it and not scold me for asking.",
+    "quote": false,
+    "t0": 93.233,
+    "t1": 96.188
+   },
+   {
+    "text": "Show me the right road, and give me peace when I find it.",
+    "quote": false,
+    "t0": 96.568,
+    "t1": 99.3
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 99.363,
+    "t1": 101.163
+   }
+  ],
+  "text": "Father, I do not know what to do, and I am asking You for wisdom this morning. You said You would give it and not scold me for asking. Show me the right road, and give me peace when I find it. In Jesus' name, Amen.",
+  "t0": 88.793,
+  "t1": 101.163
+ },
+ {
+  "i": 13,
+  "sec": 4,
+  "screen": "2: NOTHING IS MOVING",
+  "sents": [
+   {
+    "text": "The second crossroad is when you are ready to go, but nothing is moving.",
+    "quote": false,
+    "t0": 101.713,
+    "t1": 105.433
+   },
+   {
+    "text": "You prayed.",
+    "quote": false,
+    "t0": 105.653,
+    "t1": 106.333
+   },
+   {
+    "text": "You applied.",
+    "quote": false,
+    "t0": 106.603,
+    "t1": 107.173
+   },
+   {
+    "text": "You knocked.",
+    "quote": false,
+    "t0": 107.543,
+    "t1": 108.053
+   },
+   {
+    "text": "And the door just sits there.",
+    "quote": false,
+    "t0": 108.293,
+    "t1": 109.768
+   }
+  ],
+  "text": "The second crossroad is when you are ready to go, but nothing is moving. You prayed. You applied. You knocked. And the door just sits there.",
+  "t0": 101.713,
+  "t1": 109.768
+ },
+ {
+  "i": 14,
+  "sec": 4,
+  "screen": "PSALM 32:8",
+  "sents": [
+   {
+    "text": "\"I will instruct thee and teach thee in the way which thou shalt go: I will guide thee with mine eye.\"",
+    "quote": true,
+    "t0": 110.108,
+    "t1": 115.832
+   }
+  ],
+  "text": "\"I will instruct thee and teach thee in the way which thou shalt go: I will guide thee with mine eye.\"",
+  "t0": 110.108,
+  "t1": 115.832
+ },
+ {
+  "i": 15,
+  "sec": 4,
+  "screen": "HE SEES THE ROAD",
+  "sents": [
+   {
+    "text": "He sees the road you cannot see yet.",
+    "quote": false,
+    "t0": 116.172,
+    "t1": 118.31
+   },
+   {
+    "text": "When He says wait, the waiting is part of the way.",
+    "quote": false,
+    "t0": 118.44,
+    "t1": 121.184
+   }
+  ],
+  "text": "He sees the road you cannot see yet. When He says wait, the waiting is part of the way.",
+  "t0": 116.172,
+  "t1": 121.184
+ },
+ {
+  "i": 16,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, I am tired of standing still.",
+    "quote": false,
+    "t0": 121.524,
+    "t1": 123.616
+   },
+   {
+    "text": "Teach me to wait without giving up.",
+    "quote": false,
+    "t0": 123.866,
+    "t1": 125.736
+   },
+   {
+    "text": "Guide me with Your eye, and when it is time to move, let me hear You clearly.",
+    "quote": false,
+    "t0": 126.006,
+    "t1": 129.816
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 129.989,
+    "t1": 131.874
+   }
+  ],
+  "text": "Lord, I am tired of standing still. Teach me to wait without giving up. Guide me with Your eye, and when it is time to move, let me hear You clearly. In Jesus' name, Amen.",
+  "t0": 121.524,
+  "t1": 131.874
+ },
+ {
+  "i": 17,
+  "sec": 5,
+  "screen": "3: THE WRONG ROAD",
+  "sents": [
+   {
+    "text": "The third crossroad is when you already took the wrong road.",
+    "quote": false,
+    "t0": 132.424,
+    "t1": 135.68
+   },
+   {
+    "text": "You made the choice, and it went bad.",
+    "quote": false,
+    "t0": 135.83,
+    "t1": 137.97
+   },
+   {
+    "text": "Now you think it is too late to turn around.",
+    "quote": false,
+    "t0": 138.2,
+    "t1": 140.66
+   }
+  ],
+  "text": "The third crossroad is when you already took the wrong road. You made the choice, and it went bad. Now you think it is too late to turn around.",
+  "t0": 132.424,
+  "t1": 140.66
+ },
+ {
+  "i": 18,
+  "sec": 5,
+  "screen": "LUKE 15:20",
+  "sents": [
+   {
+    "text": "Jesus told about a son who wasted everything and came home with nothing.",
+    "quote": false,
+    "t0": 141.0,
+    "t1": 144.819
+   },
+   {
+    "text": "\"And he arose, and came to his father.",
+    "quote": true,
+    "t0": 144.989,
+    "t1": 147.362
+   },
+   {
+    "text": "But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.\"",
+    "quote": true,
+    "t0": 147.662,
+    "t1": 154.436
+   }
+  ],
+  "text": "Jesus told about a son who wasted everything and came home with nothing. \"And he arose, and came to his father. But when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.\"",
+  "t0": 141.0,
+  "t1": 154.436
+ },
+ {
+  "i": 19,
+  "sec": 5,
+  "screen": "THE FATHER RAN",
+  "sents": [
+   {
+    "text": "The son walked.",
+    "quote": false,
+    "t0": 154.776,
+    "t1": 155.684
+   },
+   {
+    "text": "The Father ran.",
+    "quote": false,
+    "t0": 155.854,
+    "t1": 156.904
+   },
+   {
+    "text": "It is not too late to turn around.",
+    "quote": false,
+    "t0": 157.074,
+    "t1": 159.191
+   }
+  ],
+  "text": "The son walked. The Father ran. It is not too late to turn around.",
+  "t0": 154.776,
+  "t1": 159.191
+ },
+ {
+  "i": 20,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, I went my own way, and I am sorry.",
+    "quote": false,
+    "t0": 159.531,
+    "t1": 162.041
+   },
+   {
+    "text": "I am turning around this morning.",
+    "quote": false,
+    "t0": 162.171,
+    "t1": 163.561
+   },
+   {
+    "text": "Thank You for running to meet me.",
+    "quote": false,
+    "t0": 163.771,
+    "t1": 165.121
+   },
+   {
+    "text": "Put me back on Your road.",
+    "quote": false,
+    "t0": 165.291,
+    "t1": 166.541
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 166.711,
+    "t1": 168.151
+   }
+  ],
+  "text": "Father, I went my own way, and I am sorry. I am turning around this morning. Thank You for running to meet me. Put me back on Your road. In Jesus' name, Amen.",
+  "t0": 159.531,
+  "t1": 168.151
+ },
+ {
+  "i": 21,
+  "sec": 6,
+  "screen": "HALFWAY",
+  "sents": [
+   {
+    "text": "If you are standing at one of these crossroads this morning, stay right here.",
+    "quote": false,
+    "t0": 168.701,
+    "t1": 172.087
+   },
+   {
+    "text": "Two more, and the last one is the road that leads home.",
+    "quote": false,
+    "t0": 172.217,
+    "t1": 175.616
+   }
+  ],
+  "text": "If you are standing at one of these crossroads this morning, stay right here. Two more, and the last one is the road that leads home.",
+  "t0": 168.701,
+  "t1": 175.616
+ },
+ {
+  "i": 22,
+  "sec": 7,
+  "screen": "4: WHEN FEAR SAYS STAY",
+  "sents": [
+   {
+    "text": "The fourth crossroad is when you know the way, but fear says stay put.",
+    "quote": false,
+    "t0": 176.166,
+    "t1": 180.372
+   },
+   {
+    "text": "You know what God told you to do.",
+    "quote": false,
+    "t0": 180.631,
+    "t1": 182.322
+   },
+   {
+    "text": "You are just scared to do it.",
+    "quote": false,
+    "t0": 182.492,
+    "t1": 184.058
+   }
+  ],
+  "text": "The fourth crossroad is when you know the way, but fear says stay put. You know what God told you to do. You are just scared to do it.",
+  "t0": 176.166,
+  "t1": 184.058
+ },
+ {
+  "i": 23,
+  "sec": 7,
+  "screen": "JOSHUA 1:9",
+  "sents": [
+   {
+    "text": "\"Have not I commanded thee?",
+    "quote": true,
+    "t0": 184.398,
+    "t1": 185.935
+   },
+   {
+    "text": "Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest.\"",
+    "quote": true,
+    "t0": 186.123,
+    "t1": 194.436
+   }
+  ],
+  "text": "\"Have not I commanded thee? Be strong and of a good courage; be not afraid, neither be thou dismayed: for the LORD thy God is with thee whithersoever thou goest.\"",
+  "t0": 184.398,
+  "t1": 194.436
+ },
+ {
+  "i": 24,
+  "sec": 7,
+  "screen": "WHEREVER YOU GO",
+  "sents": [
+   {
+    "text": "Whithersoever thou goest.",
+    "quote": false,
+    "t0": 194.776,
+    "t1": 196.452
+   },
+   {
+    "text": "Wherever you go today, He is already there.",
+    "quote": false,
+    "t0": 196.671,
+    "t1": 199.602
+   }
+  ],
+  "text": "Whithersoever thou goest. Wherever you go today, He is already there.",
+  "t0": 194.776,
+  "t1": 199.602
+ },
+ {
+  "i": 25,
+  "sec": 7,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, I know what You told me, and I am scared.",
+    "quote": false,
+    "t0": 199.942,
+    "t1": 202.611
+   },
+   {
+    "text": "Give me courage this morning.",
+    "quote": false,
+    "t0": 202.862,
+    "t1": 204.191
+   },
+   {
+    "text": "Go with me into every room I walk into today.",
+    "quote": false,
+    "t0": 204.441,
+    "t1": 206.891
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 207.107,
+    "t1": 208.991
+   }
+  ],
+  "text": "Lord, I know what You told me, and I am scared. Give me courage this morning. Go with me into every room I walk into today. In Jesus' name, Amen.",
+  "t0": 199.942,
+  "t1": 208.991
+ },
+ {
+  "i": 26,
+  "sec": 8,
+  "screen": "5: YOU CAN'T SEE AHEAD",
+  "sents": [
+   {
+    "text": "The fifth crossroad is when you cannot see past today.",
+    "quote": false,
+    "t0": 209.541,
+    "t1": 212.481
+   },
+   {
+    "text": "The future is foggy.",
+    "quote": false,
+    "t0": 212.731,
+    "t1": 214.201
+   },
+   {
+    "text": "You do not know what next month looks like, or next year.",
+    "quote": false,
+    "t0": 214.356,
+    "t1": 217.713
+   }
+  ],
+  "text": "The fifth crossroad is when you cannot see past today. The future is foggy. You do not know what next month looks like, or next year.",
+  "t0": 209.541,
+  "t1": 217.713
+ },
+ {
+  "i": 27,
+  "sec": 8,
+  "screen": "PSALM 119:105",
+  "sents": [
+   {
+    "text": "\"Thy word is a lamp unto my feet, and a light unto my path.\"",
+    "quote": true,
+    "t0": 218.053,
+    "t1": 222.15
+   }
+  ],
+  "text": "\"Thy word is a lamp unto my feet, and a light unto my path.\"",
+  "t0": 218.053,
+  "t1": 222.15
+ },
+ {
+  "i": 28,
+  "sec": 8,
+  "screen": "ONE STEP OF LIGHT",
+  "sents": [
+   {
+    "text": "A lamp does not light up the whole road.",
+    "quote": false,
+    "t0": 222.49,
+    "t1": 224.703
+   },
+   {
+    "text": "It lights up the next step.",
+    "quote": false,
+    "t0": 224.873,
+    "t1": 226.543
+   },
+   {
+    "text": "That is enough.",
+    "quote": false,
+    "t0": 226.693,
+    "t1": 227.663
+   },
+   {
+    "text": "Take the next step He shows you.",
+    "quote": false,
+    "t0": 227.953,
+    "t1": 229.624
+   }
+  ],
+  "text": "A lamp does not light up the whole road. It lights up the next step. That is enough. Take the next step He shows you.",
+  "t0": 222.49,
+  "t1": 229.624
+ },
+ {
+  "i": 29,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, I cannot see far ahead, but I can see the next step.",
+    "quote": false,
+    "t0": 229.964,
+    "t1": 233.496
+   },
+   {
+    "text": "Light it up with Your Word.",
+    "quote": false,
+    "t0": 233.594,
+    "t1": 234.936
+   },
+   {
+    "text": "Help me trust You with the rest.",
+    "quote": false,
+    "t0": 235.109,
+    "t1": 236.746
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 236.856,
+    "t1": 238.838
+   }
+  ],
+  "text": "Father, I cannot see far ahead, but I can see the next step. Light it up with Your Word. Help me trust You with the rest. In Jesus' name, Amen.",
+  "t0": 229.964,
+  "t1": 238.838
+ },
+ {
+  "i": 30,
+  "sec": 9,
+  "screen": "THE ROAD HOME",
+  "sents": [
+   {
+    "text": "And here is the road that leads home.",
+    "quote": false,
+    "t0": 239.388,
+    "t1": 241.396
+   },
+   {
+    "text": "The Bible says every one of us got lost.",
+    "quote": false,
+    "t0": 241.666,
+    "t1": 244.326
+   }
+  ],
+  "text": "And here is the road that leads home. The Bible says every one of us got lost.",
+  "t0": 239.388,
+  "t1": 244.326
+ },
+ {
+  "i": 31,
+  "sec": 9,
+  "screen": "ISAIAH 53:6",
+  "sents": [
+   {
+    "text": "\"All we like sheep have gone astray; we have turned every one to his own way; and the LORD hath laid on him the iniquity of us all.\"",
+    "quote": true,
+    "t0": 244.666,
+    "t1": 252.062
+   }
+  ],
+  "text": "\"All we like sheep have gone astray; we have turned every one to his own way; and the LORD hath laid on him the iniquity of us all.\"",
+  "t0": 244.666,
+  "t1": 252.062
+ },
+ {
+  "i": 32,
+  "sec": 9,
+  "screen": "HE CAME TO FIND YOU",
+  "sents": [
+   {
+    "text": "We went our own way.",
+    "quote": false,
+    "t0": 252.402,
+    "t1": 253.727
+   },
+   {
+    "text": "So Jesus came down the road to find us.",
+    "quote": false,
+    "t0": 253.917,
+    "t1": 256.367
+   },
+   {
+    "text": "He carried our sin to the cross, He died, and three days later He walked out of the grave.",
+    "quote": false,
+    "t0": 256.457,
+    "t1": 261.387
+   }
+  ],
+  "text": "We went our own way. So Jesus came down the road to find us. He carried our sin to the cross, He died, and three days later He walked out of the grave.",
+  "t0": 252.402,
+  "t1": 261.387
+ },
+ {
+  "i": 33,
+  "sec": 9,
+  "screen": "JOHN 14:6",
+  "sents": [
+   {
+    "text": "\"Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.\"",
+    "quote": true,
+    "t0": 261.727,
+    "t1": 269.318
+   }
+  ],
+  "text": "\"Jesus saith unto him, I am the way, the truth, and the life: no man cometh unto the Father, but by me.\"",
+  "t0": 261.727,
+  "t1": 269.318
+ },
+ {
+  "i": 34,
+  "sec": 9,
+  "screen": "HE IS THE WAY",
+  "sents": [
+   {
+    "text": "Jesus did not just show us the way.",
+    "quote": false,
+    "t0": 269.658,
+    "t1": 271.663
+   },
+   {
+    "text": "He is the way.",
+    "quote": false,
+    "t0": 271.953,
+    "t1": 273.023
+   },
+   {
+    "text": "If you have never walked that road, you can start this morning.",
+    "quote": false,
+    "t0": 273.193,
+    "t1": 276.273
+   },
+   {
+    "text": "Turn from your sin, and trust Him.",
+    "quote": false,
+    "t0": 276.453,
+    "t1": 278.609
+   }
+  ],
+  "text": "Jesus did not just show us the way. He is the way. If you have never walked that road, you can start this morning. Turn from your sin, and trust Him.",
+  "t0": 269.658,
+  "t1": 278.609
+ },
+ {
+  "i": 35,
+  "sec": 10,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Let's pray together.",
+    "quote": false,
+    "t0": 279.159,
+    "t1": 280.432
+   }
+  ],
+  "text": "Let's pray together.",
+  "t0": 279.159,
+  "t1": 280.432
+ },
+ {
+  "i": 36,
+  "sec": 10,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord Jesus, You are the way.",
+    "quote": false,
+    "t0": 280.772,
+    "t1": 282.596
+   },
+   {
+    "text": "Lead me today.",
+    "quote": false,
+    "t0": 282.742,
+    "t1": 283.636
+   },
+   {
+    "text": "Every choice, every step, every road.",
+    "quote": false,
+    "t0": 283.836,
+    "t1": 286.426
+   },
+   {
+    "text": "When I do not know where to go, I will follow You.",
+    "quote": false,
+    "t0": 286.596,
+    "t1": 289.116
+   },
+   {
+    "text": "Speak to me this morning.",
+    "quote": false,
+    "t0": 289.426,
+    "t1": 290.396
+   },
+   {
+    "text": "I trust You.",
+    "quote": false,
+    "t0": 290.506,
+    "t1": 291.326
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 291.706,
+    "t1": 293.661
+   }
+  ],
+  "text": "Lord Jesus, You are the way. Lead me today. Every choice, every step, every road. When I do not know where to go, I will follow You. Speak to me this morning. I trust You. In Jesus' name, Amen.",
+  "t0": 280.772,
+  "t1": 293.661
+ },
+ {
+  "i": 37,
+  "sec": 10,
+  "screen": "TYPE: LEAD",
+  "sents": [
+   {
+    "text": "If you prayed that with me, type Lead in the comments, and share this with somebody standing at a crossroad today.",
+    "quote": false,
+    "t0": 294.001,
+    "t1": 300.103
+   },
+   {
+    "text": "God bless you.",
+    "quote": false,
+    "t0": 300.306,
+    "t1": 301.578
+   }
+  ],
+  "text": "If you prayed that with me, type Lead in the comments, and share this with somebody standing at a crossroad today. God bless you.",
+  "t0": 294.001,
+  "t1": 301.578
+ }
+]

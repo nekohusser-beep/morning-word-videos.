@@ -8,11 +8,11 @@ MOS=lambda a,sr:float(U(torch.from_numpy(librosa.resample(a,orig_sr=sr,target_sr
 N=lambda t:[x for x in (re.sub(r"[^a-z0-9']","",y) for y in t.lower().replace("’","'").replace("-"," ").split()) if x]
 for j in J:
     R=N(j["text"])
-    for take in range(4):
-        torch.manual_seed(11+take*17)
+    for take in range(8):
+        torch.manual_seed(101+take*29)
         a=m.generate(j["text"],audio_prompt_path="ny_ref.wav",exaggeration=.5,cfg_weight=.5,temperature=.8).squeeze(0).numpy()
         f=f"o/{j['id']}_t{take}";sf.write(f+".wav",a,m.sr)
         W=[{"w":x.word.strip(),"t0":x.start,"t1":x.end} for s in w.transcribe(f+".wav",language="en",word_timestamps=True)[0] for x in s.words]
         H=N(" ".join(x["w"] for x in W));r=difflib.SequenceMatcher(None,R,H,autojunk=False).ratio();q=MOS(a,m.sr)
         json.dump({"ratio":r,"mos":q,"words":W,"dur":len(a)/m.sr},open(f+".json","w"));print(j["id"],take,round(r,3),round(q,2),round(len(a)/m.sr,1)," ".join(H),flush=True)
-        if take>=1 and r>=.985 and q>=4.1: break
+        if r>=.985 and q>=4.1: break

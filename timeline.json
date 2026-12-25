@@ -1,0 +1,130 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "AFRAID HE WON'T TAKE YOU BACK?",
+  "sents": [
+   {
+    "text": "Scared God will not take you back after what you did?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 2.978
+   }
+  ],
+  "text": "Scared God will not take you back after what you did?",
+  "t0": 0.0,
+  "t1": 2.978
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "THE SON CAME HOME",
+  "sents": [
+   {
+    "text": "Jesus told about a son who wasted everything his father gave him.",
+    "quote": false,
+    "t0": 3.318,
+    "t1": 6.487
+   },
+   {
+    "text": "He came home with a speech ready.",
+    "quote": false,
+    "t0": 6.637,
+    "t1": 8.147
+   },
+   {
+    "text": "\"Father, I have sinned against heaven, and before thee.\"",
+    "quote": true,
+    "t0": 8.313,
+    "t1": 11.276
+   },
+   {
+    "text": "But the Bible says, \"when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.\"",
+    "quote": false,
+    "t0": 11.576,
+    "t1": 19.676
+   }
+  ],
+  "text": "Jesus told about a son who wasted everything his father gave him. He came home with a speech ready. \"Father, I have sinned against heaven, and before thee.\" But the Bible says, \"when he was yet a great way off, his father saw him, and had compassion, and ran, and fell on his neck, and kissed him.\"",
+  "t0": 3.318,
+  "t1": 19.676
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "1 JOHN 1:9",
+  "sents": [
+   {
+    "text": "\"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.\"",
+    "quote": true,
+    "t0": 20.016,
+    "t1": 26.966
+   }
+  ],
+  "text": "\"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.\"",
+  "t0": 20.016,
+  "t1": 26.966
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, I have no excuse.",
+    "quote": false,
+    "t0": 27.306,
+    "t1": 28.745
+   },
+   {
+    "text": "I was wrong.",
+    "quote": false,
+    "t0": 28.745,
+    "t1": 29.645
+   },
+   {
+    "text": "I am coming home this morning.",
+    "quote": false,
+    "t0": 29.835,
+    "t1": 31.205
+   },
+   {
+    "text": "Thank You for running to meet me.",
+    "quote": false,
+    "t0": 31.395,
+    "t1": 32.965
+   },
+   {
+    "text": "Clean me and make me new.",
+    "quote": false,
+    "t0": 33.135,
+    "t1": 34.365
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 34.541,
+    "t1": 36.265
+   }
+  ],
+  "text": "Father, I have no excuse. I was wrong. I am coming home this morning. Thank You for running to meet me. Clean me and make me new. In Jesus' name, Amen.",
+  "t0": 27.306,
+  "t1": 36.265
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full morning prayer is on our channel. Pray it with us.",
+    "quote": false,
+    "t0": 36.605,
+    "t1": 40.11
+   }
+  ],
+  "text": "The full morning prayer is on our channel. Pray it with us.",
+  "t0": 36.605,
+  "t1": 40.11
+ }
+]

@@ -1,0 +1,39 @@
+{
+ "hook_cuts": [],
+ "clips": {
+  "mirror_tears": "https://videos.pexels.com/video-files/6654155/6654155-uhd_3840_2160_25fps.mp4",
+  "walk_desert": "https://videos.pexels.com/video-files/4513831/4513831-uhd_3840_2160_30fps.mp4",
+  "walk_fog": "https://videos.pexels.com/video-files/11792115/11792115-uhd_3840_2160_25fps.mp4",
+  "run2": "https://videos.pexels.com/video-files/14458142/14458142-uhd_3840_2160_24fps.mp4",
+  "hug_boy_dad": "https://videos.pexels.com/video-files/4297476/4297476-uhd_3840_2160_25fps.mp4",
+  "stream5": "https://videos.pexels.com/video-files/5301079/5301079-uhd_3840_2160_25fps.mp4",
+  "mist_lake": "https://videos.pexels.com/video-files/2711140/2711140-uhd_3840_2160_24fps.mp4",
+  "knees_side": "https://videos.pexels.com/video-files/7218304/7218304-uhd_3840_2160_25fps.mp4",
+  "hands_up": "https://videos.pexels.com/video-files/19087710/19087710-uhd_3840_2160_60fps.mp4",
+  "sun_mtn": "https://videos.pexels.com/video-files/3119307/3119307-uhd_3840_2160_30fps.mp4",
+  "walk_back1": "https://videos.pexels.com/video-files/14009143/14009143-uhd_3840_2160_60fps.mp4"
+ },
+ "lines": [
+  [
+   "mirror_tears"
+  ],
+  [
+   "walk_desert",
+   "walk_fog",
+   "run2",
+   "hug_boy_dad"
+  ],
+  [
+   "stream5",
+   "mist_lake"
+  ],
+  [
+   "knees_side",
+   "hands_up",
+   "sun_mtn"
+  ],
+  [
+   "walk_back1"
+  ]
+ ]
+}

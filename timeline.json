@@ -1,0 +1,112 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "STILL ANGRY?",
+  "sents": [
+   {
+    "text": "Still angry about what you said today? Do not sleep on it.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 3.342
+   }
+  ],
+  "text": "Still angry about what you said today? Do not sleep on it.",
+  "t0": 0.0,
+  "t1": 3.342
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "PSALM 4:4",
+  "sents": [
+   {
+    "text": "\"Stand in awe, and sin not: commune with your own heart upon your bed, and be still.\"",
+    "quote": true,
+    "t0": 3.682,
+    "t1": 9.148
+   }
+  ],
+  "text": "\"Stand in awe, and sin not: commune with your own heart upon your bed, and be still.\"",
+  "t0": 3.682,
+  "t1": 9.148
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "DON'T SLEEP ON IT ANGRY",
+  "sents": [
+   {
+    "text": "And Paul wrote, \"Be ye angry, and sin not: let not the sun go down upon your wrath.\"",
+    "quote": false,
+    "t0": 9.488,
+    "t1": 15.441
+   },
+   {
+    "text": "If you can fix it with one text before you sleep, send it.",
+    "quote": false,
+    "t0": 15.571,
+    "t1": 19.024
+   }
+  ],
+  "text": "And Paul wrote, \"Be ye angry, and sin not: let not the sun go down upon your wrath.\" If you can fix it with one text before you sleep, send it.",
+  "t0": 9.488,
+  "t1": 19.024
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, You heard every word I said today.",
+    "quote": false,
+    "t0": 19.364,
+    "t1": 22.165
+   },
+   {
+    "text": "Forgive me for the ones that hurt.",
+    "quote": false,
+    "t0": 22.395,
+    "t1": 24.125
+   },
+   {
+    "text": "Take the anger out of my heart before I sleep.",
+    "quote": false,
+    "t0": 24.375,
+    "t1": 26.905
+   },
+   {
+    "text": "Give me a gentle mouth tomorrow.",
+    "quote": false,
+    "t0": 27.135,
+    "t1": 28.825
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 29.109,
+    "t1": 31.026
+   }
+  ],
+  "text": "Father, You heard every word I said today. Forgive me for the ones that hurt. Take the anger out of my heart before I sleep. Give me a gentle mouth tomorrow. In Jesus' name, Amen.",
+  "t0": 19.364,
+  "t1": 31.026
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full night prayer is on our channel. Pray it with us.",
+    "quote": false,
+    "t0": 31.366,
+    "t1": 34.892
+   }
+  ],
+  "text": "The full night prayer is on our channel. Pray it with us.",
+  "t0": 31.366,
+  "t1": 34.892
+ }
+]

@@ -7,7 +7,21 @@ Voice: 21 Martyrs narrator speaking the script directly (Chatterbox, branch tmp-
 One line re-voiced before building: in the family line every take came back "are supposed to" instead of "were supposed to", so the line now reads "The ones who should have protected you are the ones who hurt you." (new takes score 1.0, branch tmp-s1225x-tts).
 Clips: 59 new Pexels clips probed today (found through the free Pexels title index on a GitHub runner, branch tmp-s1225-pexsearch), 43 came back, 14 dropped after looking at every strip (a Christmas tree behind a hug, real names on two headstones, a van parked in the shot, neon lighting, a call-center desk, 720p files, a mostly black fire shot, a littered stream). Rest from clips our earlier builds used and checked. Longs only 1080p+, Shorts only 4K. No clip twice in a video; the two longs share no clip.
 
-## Build results (QC-SOP passed)
+## VOICE FIX (Dec 25 2026 afternoon, Neko: no robotic or airy voice)
+The first build of this pack (v1/v2 releases) used the old recipe: voice slowed to 0.95 and cloned from the hissy reference. It measured 3.2 to 3.3 on the voice gate, so it was thrown out and never sent as final. REBUILT at natural speed from the cleaned reference, all 88 lines re-voiced:
+
+| Video | Length | Voice gate (bare voice) | Finished mix | Words heard, medium / large-v3 | Pace | Release |
+|---|---|---|---|---|---|---|
+| Can't Forgive Them? (morning) | 5:01 | PASS 4.44 (worst 10 s 4.33) | 4.20 | 99.2% / 99.2% | 183 wpm, 18% air | forgive-ep432-v2 |
+| Missing Someone Tonight? (night) | 4:24 | PASS 4.44 (worst 4.26) | 4.18 | 99.5% / 97.1% (large-v3 skipped one sentence medium heard) | 186 wpm, 19% | missing-ps1473-v2 |
+| Short 1a | 37 s | PASS 4.43 | 4.20 | 100% (large-v3) | 181 wpm | shorts1225-fga-v5 |
+| Short 1b | 44 s | PASS 4.43 | 4.14 | 100% | 190 wpm | shorts1225-fgb-v3 |
+| Short 2a | 43 s | PASS 4.44 | 4.19 | 100% | 182 wpm | shorts1225-msa-v3 |
+| Short 2b | 48 s | PASS 4.45 | 4.21 | 100% | 188 wpm | shorts1225-msb-v3 |
+
+Old recipe, same scripts: 3.0 to 3.2 finished mix. Chapters below are the new times.
+
+## First build (thrown out: old stretched voice)
 
 | Video | Length | Shots | Picture | Words heard (Whisper medium in build) | Draft release (1080p) |
 |---|---|---|---|---|---|
@@ -42,14 +56,14 @@ Can't forgive them? You woke up this morning and the first thing on your mind wa
 Type one word in the comments: Release.
 
 0:00 Can't forgive them?
-0:24 5 people who are hard to forgive
-1:01 1. The one who never said sorry
-1:43 2. Your own family
-2:31 3. The one you trusted
-3:20 4. The one who keeps doing it
-4:08 5. Yourself
-4:52 Why you can forgive
-5:30 Pray with me
+0:22 5 people who are hard to forgive
+0:50 1. The one who never said sorry
+1:27 2. Your own family
+2:07 3. The one you trusted
+2:48 4. The one who keeps doing it
+3:28 5. Yourself
+4:05 Why you can forgive
+4:37 Pray with me
 
 Scripture: King James Version. Narration: AI-generated voice.
 #morningprayer #forgiveness #ephesians432
@@ -81,14 +95,14 @@ Missing someone tonight? It is quiet, and you miss them so much it hurts to brea
 Type one word in the comments: Comfort.
 
 0:00 Missing someone tonight?
-0:24 5 prayers for grief
-0:54 1. The quiet house
-1:30 2. The words you never said
-2:03 3. Why, God?
-2:52 4. The long nights
-3:27 5. Will I see them again?
-3:58 Why there is hope
-4:44 Pray with me
+0:20 5 prayers for grief
+0:45 1. The quiet house
+1:17 2. The words you never said
+1:44 3. Why, God?
+2:26 4. The long nights
+2:55 5. Will I see them again?
+3:21 Why there is hope
+4:01 Pray with me
 
 Scripture: King James Version. Narration: AI-generated voice.
 #nightprayer #grief #psalm147

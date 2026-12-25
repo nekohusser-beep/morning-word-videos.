@@ -6,7 +6,7 @@ cuts dead air inside a take to .30 s, joins chunks with .30 s, lines .34 s, sect
 Writes DIR/w_TAG/voice.wav + timeline.json."""
 import json,sys,re,difflib,os,numpy as np,soundfile as sf
 S=sys.argv[1];tag=sys.argv[2];D=S+'/tts_out';sr=24000
-IN,GC,GL,GS,GP=.30,.30,.34,.55,.38
+IN,GC,GL,GS,GP=[float(os.environ.get(k,v)) for k,v in (('ASM_IN',.30),('ASM_GC',.30),('ASM_GL',.34),('ASM_GS',.55),('ASM_GP',.38))]
 ALLJ={j['id']:j for j in json.load(open(S+'/ny_chunks.json'))}
 N=lambda t:[x for x in (re.sub(r"[^a-z0-9']","",y) for y in t.lower().replace("’","'").replace("-"," ").split()) if x]
 OV=json.load(open(S+'/override.json')) if os.path.exists(S+'/override.json') else {}
@@ -17,6 +17,9 @@ def pick(j):
         if os.path.exists(f+'.json'): m=json.load(open(f+'.json'));C.append((m['ratio']>=.985,m.get('mos',0),round(m['ratio'],3),t,m))
     if j['id'] in OV: C=[c for c in C if c[3]==OV[j['id']]]
     C.sort(key=lambda c:(-c[0],-c[1],-c[2]))
+    if os.environ.get('ASM_PICK')=='fast':  # among takes with the right words and MOS 4.2+, the quickest one (pace gate)
+        ok=[c for c in C if c[0] and c[1]>=4.2]
+        if ok: C=sorted(ok,key=lambda c:c[4]['dur'])+[c for c in C if c not in ok]
     b=C[0]
     if b[1]<4.0: raise SystemExit(f"VOICE GATE: {j['id']} best take MOS {b[1]:.2f} < 4.0, re-voice it")
     if not b[0]: print('LOW WORDS',j['id'],b[2])
@@ -37,7 +40,7 @@ def tight(a,W):
         x=int(cum[p+1]*sr);out[max(0,x-f):x]*=np.linspace(1,0,min(f,x));out[x:x+f]*=np.linspace(0,1,len(out[x:x+f]))
     g=lambda t:float(cum[min(len(a),max(0,int(t*sr)))])
     return out,[dict(w=w['w'],t0=g(w['t0']),t1=g(w['t1'])) for w in W]
-if len(sys.argv)>3: LN=json.load(open(sys.argv[3]))[tag];GS=GL;GP=GC  # Shorts: every line is its own section, keep it tight
+if len(sys.argv)>3: LN=json.load(open(sys.argv[3]))[tag];GS=float(os.environ.get('ASM_GS',GL));GP=float(os.environ.get('ASM_GP',GC))  # Shorts: every line is its own section, keep it tight
 else:
     T=json.load(open(f'{S}/{tag}_tl.json'));LN=[dict(sec=l['sec'],screen=l['screen'],ids=[i for i,j in ALLJ.items() if i[0]==tag and j['li']==l['i']]) for l in T]
 TL={t:json.load(open(f'{S}/{t}_tl.json')) for t in 'mnx' if os.path.exists(f'{S}/{t}_tl.json')}

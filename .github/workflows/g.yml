@@ -1,5 +1,5 @@
-name: s1225-gaterel
-on: {push: {branches: [tmp-s1225-gaterel]}}
+name: s1225-gaterel2
+on: {push: {branches: [tmp-s1225-gaterel2]}}
 permissions: {contents: write}
 jobs:
   g:
@@ -18,7 +18,7 @@ jobs:
             AID=$(gh api "repos/${{ github.repository }}/releases/$RID/assets" --jq '.[]|select(.name|endswith("1080p.mp4"))|.id' | head -1)
             gh api -H "Accept: application/octet-stream" "repos/${{ github.repository }}/releases/assets/$AID" > v.mp4 && ffmpeg -nostdin -v error -y -i v.mp4 -vn -ac 1 -ar 24000 a/$r.wav; rm -f v.mp4
           done; ls a
-      - run: python3 gate.py r.json a/*.wav || true
+      - run: cp cards/*.wav a/ 2>/dev/null; python3 gate.py r.json a/*.wav || true
       - run: |
-          mkdir out; cp r.json out/; cd out; git init -q; git checkout -q -b tmp-s1225-gaterelout; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm g
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1225-gaterelout
+          mkdir out; cp r.json out/; cd out; git init -q; git checkout -q -b tmp-s1225-gaterel2out; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm g
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1225-gaterel2out

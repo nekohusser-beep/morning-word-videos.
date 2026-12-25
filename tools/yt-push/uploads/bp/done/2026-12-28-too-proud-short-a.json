@@ -17,7 +17,7 @@
  "language": "en",
  "made_for_kids": false,
  "synthetic": true,
- "publish_at_utc": "2026-12-28T23:00:00Z",
+ "publish_at_utc": "2026-12-28T17:00:00Z",
  "iqvid_source": "IQ Vid run 51251537678 (Dec 23 2026)",
  "glasser": "Lumi Dec 23 2026 1:00 AM ET, task lum427-glasser-6-videos-2026-12-23",
  "comment": "Type one word: Humble. The full morning prayer is on our channel. Lord, give us the courage to say it first. In Jesus' name, Amen.",
@@ -28,8 +28,8 @@
  "neko_ok": "Dec 25 2026 ~4:35 PM ET: 'Yes, upload all 8' (replacements for the held robotic uploads, same titles and slots)",
  "voice_fix": "Dec 25 2026 re-voice, natural speed, voice gate PASS; replaces the held robotic upload (pmNbJzK6jZo)",
  "result": {
-  "time_utc": "2026-12-25T21:57:35",
-  "video_id": "pmNbJzK6jZo",
-  "result": "already on channel; scheduled 2026-12-28T23:00:00Z (200)"
+  "time_utc": "2026-12-25T22:01:26",
+  "video_id": "bDFAkHh-664",
+  "result": "uploaded; goes public 2026-12-28T17:00:00Z"
  }
 }

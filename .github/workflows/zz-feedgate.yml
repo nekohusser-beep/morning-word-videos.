@@ -9,7 +9,7 @@ jobs:
       - run: pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q librosa praat-parselmouth scipy soundfile numpy imageio-ffmpeg
       - env: {GITHUB_TOKEN: "${{ github.token }}"}
         run: |
-          mkdir -p /tmp/t/queue/ready && cp queue/ready/*.json /tmp/t/queue/ready/
+          mkdir -p /tmp/t/queue/ready && ls queue/posted/*.json | tail -2 | xargs -I{} cp {} /tmp/t/queue/ready/
           cd /tmp/t && python3 - <<'PY' | tee /tmp/res.txt
           import sys,glob,json
           sys.path.insert(0,"/home/runner/work/morning-word-videos./morning-word-videos./tools")

@@ -1,34 +1,226 @@
 {
- "LgBLtCw2RCo-thumb-playlist-20261224.json": [
+ "hold-voice-5nlp7KT9ksA.json": [
+  {
+   "video_id": "5nlp7KT9ksA",
+   "mode": "apply",
+   "time_utc": "2026-12-25T19:26:31",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Took the Wrong Road? A Prodigal Son's Prayer | Luke 15:20",
+   "rollback": "reports/yt-push/rollback/5nlp7KT9ksA-20261225-192632.json"
+  }
+ ],
+ "hold-voice-DCDg0XRuUIk.json": [
+  {
+   "video_id": "DCDg0XRuUIk",
+   "mode": "apply",
+   "time_utc": "2026-12-25T19:26:39",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Someone You Love Not Home Yet? Prayer for Their Safety | Psalm 121:8",
+   "rollback": "reports/yt-push/rollback/DCDg0XRuUIk-20261225-192639.json"
+  }
+ ],
+ "hold-voice-F7JAMO3PFUo.json": [
+  {
+   "video_id": "F7JAMO3PFUo",
+   "mode": "apply",
+   "time_utc": "2026-12-25T19:26:47",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Worried About Your Family Tonight? Prayer for Family Protection | Psalm 91 Prayer",
+   "rollback": "reports/yt-push/rollback/F7JAMO3PFUo-20261225-192647.json"
+  }
+ ],
+ "hold-voice-I2pes0GxjdQ.json": [
+  {
+   "video_id": "I2pes0GxjdQ",
+   "mode": "apply",
+   "time_utc": "2026-12-25T19:26:55",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Still Angry Tonight? Don't Sleep On It | Ephesians 4:26",
+   "rollback": "reports/yt-push/rollback/I2pes0GxjdQ-20261225-192655.json"
+  }
+ ],
+ "hold-voice-LgBLtCw2RCo.json": [
   {
    "video_id": "LgBLtCw2RCo",
    "mode": "apply",
-   "time_utc": "2026-12-24T19:12:00",
+   "time_utc": "2026-12-25T19:27:02",
    "changed": [
-    "playlist PLWCACU81qBPE",
-    "thumbnail"
+    "privacy -> private, schedule cleared"
    ],
    "skipped": [
     "metadata already matches"
    ],
    "errors": [],
-   "live_title": "Don't Know Which Way to Go? Morning Prayer for God's Guidance and Direction | Psalm 143:8"
+   "live_title": "Don't Know Which Way to Go? Morning Prayer for God's Guidance and Direction | Psalm 143:8",
+   "rollback": "reports/yt-push/rollback/LgBLtCw2RCo-20261225-192702.json"
   }
  ],
- "iu-olllYL1w-thumb-playlist-20261224.json": [
+ "hold-voice-XS3yGhcR9mw.json": [
+  {
+   "video_id": "XS3yGhcR9mw",
+   "mode": "apply",
+   "time_utc": "2026-12-25T19:27:10",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Can't Sleep? Throw It on Him Tonight | 1 Peter 5:7",
+   "rollback": "reports/yt-push/rollback/XS3yGhcR9mw-20261225-192710.json"
+  }
+ ],
+ "hold-voice-YFc0nTPt_6g.json": [
+  {
+   "video_id": "YFc0nTPt_6g",
+   "mode": "apply",
+   "time_utc": "2026-12-25T19:27:17",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Don't Know Which Way to Go? Prayer for Divine Direction | Psalm 143:8",
+   "rollback": "reports/yt-push/rollback/YFc0nTPt_6g-20261225-192717.json"
+  }
+ ],
+ "hold-voice-_D9e0ut1A5k.json": [
+  {
+   "video_id": "_D9e0ut1A5k",
+   "mode": "apply",
+   "time_utc": "2026-12-25T19:27:25",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Storm in Your Mind Tonight? Peace, Be Still | Mark 4:39",
+   "rollback": "reports/yt-push/rollback/_D9e0ut1A5k-20261225-192725.json"
+  }
+ ],
+ "hold-voice-fiUIOyYQbZQ.json": [
+  {
+   "video_id": "fiUIOyYQbZQ",
+   "mode": "apply",
+   "time_utc": "2026-12-25T19:27:32",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Scared God Won't Take You Back? Watch What the Father Did | Luke 15:20",
+   "rollback": "reports/yt-push/rollback/fiUIOyYQbZQ-20261225-192733.json"
+  }
+ ],
+ "hold-voice-iu-olllYL1w.json": [
   {
    "video_id": "iu-olllYL1w",
    "mode": "apply",
-   "time_utc": "2026-12-24T19:12:03",
+   "time_utc": "2026-12-25T19:27:40",
    "changed": [
-    "playlist PLHiUbYqrFBJs",
-    "thumbnail"
+    "privacy -> private, schedule cleared"
    ],
    "skipped": [
     "metadata already matches"
    ],
    "errors": [],
-   "live_title": "Worried About Your Family Tonight? Night Prayer for Protection Over My Home | Psalm 91 Prayer"
+   "live_title": "Worried About Your Family Tonight? Night Prayer for Protection Over My Home | Psalm 91 Prayer",
+   "rollback": "reports/yt-push/rollback/iu-olllYL1w-20261225-192740.json"
+  }
+ ],
+ "hold-voice-mC7OLzSBpqA.json": [
+  {
+   "video_id": "mC7OLzSBpqA",
+   "mode": "apply",
+   "time_utc": "2026-12-25T19:27:47",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Messed Up Today? Pray This Before Bed | Lamentations 3:22-23",
+   "rollback": "reports/yt-push/rollback/mC7OLzSBpqA-20261225-192747.json"
+  }
+ ],
+ "hold-voice-n1TMXpHQ7Eg.json": [
+  {
+   "video_id": "n1TMXpHQ7Eg",
+   "mode": "apply",
+   "time_utc": "2026-12-25T19:27:55",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Scared of 2027? New Year Morning Prayer | Deuteronomy 31:8",
+   "rollback": "reports/yt-push/rollback/n1TMXpHQ7Eg-20261225-192755.json"
+  }
+ ],
+ "hold-voice-pmNbJzK6jZo.json": [
+  {
+   "video_id": "pmNbJzK6jZo",
+   "mode": "apply",
+   "time_utc": "2026-12-25T19:28:02",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Know You Were Wrong? Pray This Before You Say Sorry | Proverbs 28:13",
+   "rollback": "reports/yt-push/rollback/pmNbJzK6jZo-20261225-192802.json"
+  }
+ ],
+ "hold-voice-swWuYPjnSIc.json": [
+  {
+   "video_id": "swWuYPjnSIc",
+   "mode": "apply",
+   "time_utc": "2026-12-25T19:28:10",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Too Proud to Say Sorry? Prayer to Admit When You Are Wrong | Prayer for Humility | Proverbs 28:13",
+   "rollback": "reports/yt-push/rollback/swWuYPjnSIc-20261225-192810.json"
   }
  ]
 }

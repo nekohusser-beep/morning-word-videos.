@@ -1,0 +1,23 @@
+{
+ "job": {
+  "video_id": "5nlp7KT9ksA",
+  "privacy": "private",
+  "note": "Dec 25 2026 voice fix: held back (robotic stretched voice). Re-voiced file replaces it; old schedule saved in rollback."
+ },
+ "results": [
+  {
+   "video_id": "5nlp7KT9ksA",
+   "mode": "apply",
+   "time_utc": "2026-12-25T19:26:31",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Took the Wrong Road? A Prodigal Son's Prayer | Luke 15:20",
+   "rollback": "reports/yt-push/rollback/5nlp7KT9ksA-20261225-192632.json"
+  }
+ ]
+}

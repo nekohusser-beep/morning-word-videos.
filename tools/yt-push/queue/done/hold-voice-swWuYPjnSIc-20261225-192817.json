@@ -1,0 +1,23 @@
+{
+ "job": {
+  "video_id": "swWuYPjnSIc",
+  "privacy": "private",
+  "note": "Dec 25 2026 voice fix: held back (robotic stretched voice). Re-voiced file replaces it; old schedule saved in rollback."
+ },
+ "results": [
+  {
+   "video_id": "swWuYPjnSIc",
+   "mode": "apply",
+   "time_utc": "2026-12-25T19:28:10",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Too Proud to Say Sorry? Prayer to Admit When You Are Wrong | Prayer for Humility | Proverbs 28:13",
+   "rollback": "reports/yt-push/rollback/swWuYPjnSIc-20261225-192810.json"
+  }
+ ]
+}

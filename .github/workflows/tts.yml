@@ -1,5 +1,5 @@
-name: s1223v3-tts-direct
-on: {push: {branches: [tmp-s1223v3-tts]}}
+name: s1224v4-tts-direct
+on: {push: {branches: [tmp-s1224v4-tts]}}
 permissions: {contents: write}
 jobs:
   tts:
@@ -24,5 +24,5 @@ jobs:
         with: {path: art}
       - run: |
           mkdir out; cp art/*/* out/ ; cd out; ls | wc -l
-          git init -q; git checkout -q -b tmp-s1223v3-ttsout; git add .; git -c user.name=voice-bot -c user.email=noreply@github.com commit -qm tts
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1223v3-ttsout
+          git init -q; git checkout -q -b tmp-s1224v4-ttsout; git add .; git -c user.name=voice-bot -c user.email=noreply@github.com commit -qm tts
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1224v4-ttsout

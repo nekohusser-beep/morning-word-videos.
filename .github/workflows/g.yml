@@ -1,0 +1,16 @@
+name: s1225-gatecal
+on: {push: {branches: [tmp-s1225-gatecal]}}
+permissions: {contents: write}
+jobs:
+  g:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true; pip install -q torch torchaudio librosa soundfile praat-parselmouth scipy
+      - run: python3 gate.py r.json in/*.wav || true
+      - run: |
+          mkdir out; cp r.json out/; cd out; git init -q; git checkout -q -b tmp-s1225-gatecalout; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm g
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1225-gatecalout

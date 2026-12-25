@@ -1,0 +1,11 @@
+{
+ "494f7544d5583586b6aac986a46caeb966d99589d6117d9e863b73bf12f05cf0": {
+  "pass": true,
+  "summary": "PASS mean 4.21 min 4.106 flat 0.0405",
+  "label": "Took the Wrong Road? A Prodigal Son's Prayer | Luke 15:20",
+  "mos_mean": 4.21,
+  "mos_min": 4.106,
+  "flat": 0.0405,
+  "time_utc": "2026-12-25T23:25:14Z"
+ }
+}

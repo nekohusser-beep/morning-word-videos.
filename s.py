@@ -1,8 +1,8 @@
 import re,pandas as pd
 from huggingface_hub import snapshot_download
-p=snapshot_download('Corran/pexelvideos',repo_type='dataset')
+p=snapshot_download('Corran/pexelvideos',repo_type='dataset',revision='refs/convert/parquet')
 import glob
-fs=[f for f in glob.glob(p+'/**/*',recursive=True) if f.endswith(('.parquet','.csv','.json','.jsonl'))]
+fs=[f for f in glob.glob(p+'/**/*',recursive=True) if f.endswith('.parquet')] or [f for f in glob.glob(p+'/**/*',recursive=True) if f.endswith(('.parquet','.csv','.json','.jsonl'))]
 print(fs)
 D=[]
 for f in fs:

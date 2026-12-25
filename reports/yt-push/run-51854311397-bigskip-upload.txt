@@ -1,0 +1,12 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+2026-12-26-too-proud-short-b.json -> xotRs2exiZY uploaded; goes public 2026-12-26T17:00:00Z 
+2026-12-27-messed-up-short-a.json -> QZxjRwTcFEc uploaded; goes public 2026-12-27T17:00:00Z 
+2026-12-28-messed-up-short-b.json -> uvyyNFyz3uo uploaded; goes public 2026-12-28T02:00:00Z 
+2026-12-28-too-proud-short-a.json -> bDFAkHh-664 uploaded; goes public 2026-12-28T17:00:00Z 
+2026-12-30-covered-short-a.json -> VqPu3VUgMzU uploaded; goes public 2026-12-30T17:00:00Z 
+
+SUMMARY upload profile=bp done=5 failed=0 still queued=3
+=== profile bigskip ===
+profile: bigskip channel: Big Skip UCw_zfZtPSIg_LjQURb3o6MQ
+Nothing to upload.

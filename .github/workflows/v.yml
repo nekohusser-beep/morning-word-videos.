@@ -1,0 +1,74 @@
+name: s1225-voicelab
+on: {push: {branches: [tmp-s1225-vlab]}}
+permissions: {contents: write}
+jobs:
+  ref:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.10"}
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true; pip install -q resemble-enhance soundfile
+      - run: |
+          python3 enh.py 'in/ref.wav' refs_enh enh && mv refs_enh/ref.wav refs_enh/ref_enh.wav
+          python3 enh.py 'in/ref.wav' refs_dn dn && mv refs_dn/ref.wav refs_dn/ref_dn.wav
+          mkdir refs; cp refs_enh/*.wav refs_dn/*.wav refs/; for f in refs/*.wav; do ffmpeg -v error -y -i $f -ar 24000 -ac 1 ${f%.wav}_24.wav; done; ls -la refs
+      - uses: actions/upload-artifact@v4
+        with: {name: refs, path: refs/}
+  tts:
+    needs: ref
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix:
+        j: [{v: cur, ref: in/ref.wav, ex: "0.55", cfg: "0.35", t: "0.75"}, {v: curdef, ref: in/ref.wav, ex: "0.5", cfg: "0.5", t: "0.8"}, {v: enh, ref: refs/ref_enh_24.wav, ex: "0.55", cfg: "0.35", t: "0.75"}, {v: enhdef, ref: refs/ref_enh_24.wav, ex: "0.5", cfg: "0.5", t: "0.8"}, {v: dn, ref: refs/ref_dn_24.wav, ex: "0.5", cfg: "0.5", t: "0.8"}]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {name: refs, path: refs}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true; pip install -q chatterbox-tts soundfile
+      - run: python3 tts.py ${{ matrix.j.v }} ${{ matrix.j.ref }} ${{ matrix.j.ex }} ${{ matrix.j.cfg }} ${{ matrix.j.t }}
+      - uses: actions/upload-artifact@v4
+        with: {name: "tts-${{ matrix.j.v }}", path: o/}
+  post:
+    needs: tts
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: "tts-*", path: art, merge-multiple: true}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.10"}
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true; pip install -q resemble-enhance soundfile
+      - run: |
+          mkdir p
+          python3 enh.py 'art/cur_*.wav' p1 dn; for f in p1/*.wav; do b=$(basename $f); mv $f p/curDN_${b#cur_}; done
+          python3 enh.py 'art/enhdef_*.wav' p2 enh2; for f in p2/*.wav; do b=$(basename $f); mv $f p/enhdefENH_${b#enhdef_}; done
+          python3 enh.py 'art/curdef_*.wav' p3 enh2; for f in p3/*.wav; do b=$(basename $f); mv $f p/curdefENH_${b#curdef_}; done
+          ls p
+      - uses: actions/upload-artifact@v4
+        with: {name: post, path: p/}
+  score:
+    needs: [ref, tts, post]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: art}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get install -y -qq ffmpeg rubberband-cli >/dev/null 2>&1 || true; pip install -q torch torchaudio librosa soundfile praat-parselmouth faster-whisper scipy
+      - run: |
+          mkdir all; cp art/tts-*/*.wav art/post/*.wav all/ 2>/dev/null; cp art/refs/ref_enh.wav all/REF_enh.wav; cp art/refs/ref_dn.wav all/REF_dn.wav; cp in/ref.wav all/REF_orig.wav; cp in/shipped_m.wav all/SHIPPED_m.wav; cp in/shipped_n.wav all/SHIPPED_n.wav
+          ls all | wc -l
+          python3 score.py
+      - run: |
+          mkdir out; cp -r r all out/; cd out; git init -q; git checkout -q -b tmp-s1225-vlabout; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm v
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1225-vlabout

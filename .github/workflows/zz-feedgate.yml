@@ -1,0 +1,23 @@
+name: s1225-feedgate-test
+on: {push: {branches: [tmp-s1225-feedgate]}}
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q librosa praat-parselmouth scipy soundfile numpy
+      - env: {GITHUB_TOKEN: "${{ github.token }}"}
+        run: |
+          mkdir -p /tmp/t/queue/ready && cp queue/ready/*.json /tmp/t/queue/ready/
+          cd /tmp/t && python3 - <<'PY' | tee /tmp/res.txt
+          import sys,glob,json
+          sys.path.insert(0,"/home/runner/work/morning-word-videos./morning-word-videos./tools")
+          import types; sys.modules['buffer']=types.SimpleNamespace(gql=None,ORG=None,CHANNELS={},POST_FIELDS='')
+          sys.modules['captions']=types.SimpleNamespace(adapt_card=lambda x:x)
+          import feeder
+          for f in sorted(glob.glob("queue/ready/*.json")):
+              print(f, feeder.voice_ok(f, json.load(open(f))))
+          print(glob.glob("queue/*/*.json"))
+          PY
+          cat /home/runner/work/morning-word-videos./morning-word-videos./tools/voice-gate/ledger.json

@@ -8,12 +8,12 @@
     "text": "If you are too tired to pray tonight, let me pray for you.",
     "quote": false,
     "t0": 0.0,
-    "t1": 4.578
+    "t1": 3.52
    }
   ],
   "text": "If you are too tired to pray tonight, let me pray for you.",
   "t0": 0.0,
-  "t1": 4.578
+  "t1": 3.52
  },
  {
   "i": 1,
@@ -23,37 +23,37 @@
    {
     "text": "You took care of everybody today.",
     "quote": false,
-    "t0": 5.528,
-    "t1": 7.083
+    "t0": 4.02,
+    "t1": 5.573
    },
    {
     "text": "The job.",
     "quote": false,
-    "t0": 7.369,
-    "t1": 8.219
+    "t0": 5.783,
+    "t1": 6.483
    },
    {
     "text": "The bills.",
     "quote": false,
-    "t0": 8.443,
-    "t1": 9.188
+    "t0": 6.613,
+    "t1": 7.283
    },
    {
     "text": "The people who needed you.",
     "quote": false,
-    "t0": 9.412,
-    "t1": 10.683
+    "t0": 7.613,
+    "t1": 8.843
    },
    {
     "text": "And now the house is quiet, and you have nothing left.",
     "quote": false,
-    "t0": 10.822,
-    "t1": 13.857
+    "t0": 8.995,
+    "t1": 12.331
    }
   ],
   "text": "You took care of everybody today. The job. The bills. The people who needed you. And now the house is quiet, and you have nothing left.",
-  "t0": 5.528,
-  "t1": 13.857
+  "t0": 4.02,
+  "t1": 12.331
  },
  {
   "i": 2,
@@ -61,15 +61,21 @@
   "screen": "MATTHEW 11:28",
   "sents": [
    {
-    "text": "Jesus said, \"Come unto me, all ye that labour and are heavy laden, and I will give you rest.\"",
+    "text": "Jesus said,",
     "quote": false,
-    "t0": 14.557,
-    "t1": 21.496
+    "t0": 12.651,
+    "t1": 13.363
+   },
+   {
+    "text": "\"Come unto me, all ye that labour and are heavy laden, and I will give you rest.\"",
+    "quote": true,
+    "t0": 13.473,
+    "t1": 18.726
    }
   ],
   "text": "Jesus said, \"Come unto me, all ye that labour and are heavy laden, and I will give you rest.\"",
-  "t0": 14.557,
-  "t1": 21.496
+  "t0": 12.651,
+  "t1": 18.726
  },
  {
   "i": 3,
@@ -79,19 +85,19 @@
    {
     "text": "He said that to worn out people.",
     "quote": false,
-    "t0": 22.196,
-    "t1": 24.28
+    "t0": 19.046,
+    "t1": 21.175
    },
    {
     "text": "So come to Him the way you are, in the bed, in the chair, or still sitting in the car outside your house.",
     "quote": false,
-    "t0": 24.567,
-    "t1": 31.225
+    "t0": 21.425,
+    "t1": 27.155
    }
   ],
   "text": "He said that to worn out people. So come to Him the way you are, in the bed, in the chair, or still sitting in the car outside your house.",
-  "t0": 22.196,
-  "t1": 31.225
+  "t0": 19.046,
+  "t1": 27.155
  },
  {
   "i": 4,
@@ -101,13 +107,13 @@
    {
     "text": "Now, pray with me.",
     "quote": false,
-    "t0": 32.175,
-    "t1": 33.649
+    "t0": 27.655,
+    "t1": 28.988
    }
   ],
   "text": "Now, pray with me.",
-  "t0": 32.175,
-  "t1": 33.649
+  "t0": 27.655,
+  "t1": 28.988
  },
  {
   "i": 5,
@@ -117,19 +123,19 @@
    {
     "text": "Father, I am worn out.",
     "quote": false,
-    "t0": 34.349,
-    "t1": 36.013
+    "t0": 29.308,
+    "t1": 30.861
    },
    {
     "text": "I have been strong all day for everybody else, and I am coming to You with empty hands.",
     "quote": false,
-    "t0": 36.236,
-    "t1": 42.13
+    "t0": 31.011,
+    "t1": 35.892
    }
   ],
   "text": "Father, I am worn out. I have been strong all day for everybody else, and I am coming to You with empty hands.",
-  "t0": 34.349,
-  "t1": 42.13
+  "t0": 29.308,
+  "t1": 35.892
  },
  {
   "i": 6,
@@ -137,39 +143,39 @@
   "screen": "TAKE WHAT I CARRIED",
   "sents": [
    {
-    "text": "Lord, I give You what I carried today.",
+    "text": "Lord, I give You everything I carried through this day.",
     "quote": false,
-    "t0": 43.08,
-    "t1": 45.92
+    "t0": 36.392,
+    "t1": 39.086
    },
    {
     "text": "The bill I do not know how to pay.",
     "quote": false,
-    "t0": 46.144,
-    "t1": 48.657
+    "t0": 39.236,
+    "t1": 41.076
    },
    {
     "text": "The phone call I am dreading.",
     "quote": false,
-    "t0": 48.902,
-    "t1": 51.036
+    "t0": 41.287,
+    "t1": 42.786
    },
    {
     "text": "The child I cannot fix.",
     "quote": false,
-    "t0": 51.281,
-    "t1": 53.52
+    "t0": 42.976,
+    "t1": 44.386
    },
    {
     "text": "The words I wish I had not said.",
     "quote": false,
-    "t0": 53.807,
-    "t1": 56.391
+    "t0": 44.636,
+    "t1": 46.526
    }
   ],
-  "text": "Lord, I give You what I carried today. The bill I do not know how to pay. The phone call I am dreading. The child I cannot fix. The words I wish I had not said.",
-  "t0": 43.08,
-  "t1": 56.391
+  "text": "Lord, I give You everything I carried through this day. The bill I do not know how to pay. The phone call I am dreading. The child I cannot fix. The words I wish I had not said.",
+  "t0": 36.392,
+  "t1": 46.526
  },
  {
   "i": 7,
@@ -179,19 +185,19 @@
    {
     "text": "Forgive me for trying to carry it without You.",
     "quote": false,
-    "t0": 57.091,
-    "t1": 59.719
+    "t0": 46.846,
+    "t1": 49.238
    },
    {
     "text": "Jesus took my sin to the cross, and He paid for all of it.",
     "quote": false,
-    "t0": 60.322,
-    "t1": 64.099
+    "t0": 49.428,
+    "t1": 53.25
    }
   ],
   "text": "Forgive me for trying to carry it without You. Jesus took my sin to the cross, and He paid for all of it.",
-  "t0": 57.091,
-  "t1": 64.099
+  "t0": 46.846,
+  "t1": 53.25
  },
  {
   "i": 8,
@@ -199,21 +205,21 @@
   "screen": "MATTHEW 11:29-30",
   "sents": [
    {
-    "text": "You said, \"Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls.",
+    "text": "You said,",
     "quote": false,
-    "t0": 65.049,
-    "t1": 72.649
+    "t0": 53.75,
+    "t1": 54.287
    },
    {
-    "text": "For my yoke is easy, and my burden is light.\"",
+    "text": "\"Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls. For my yoke is easy, and my burden is light.\"",
     "quote": true,
-    "t0": 72.894,
-    "t1": 76.224
+    "t0": 54.287,
+    "t1": 64.205
    }
   ],
   "text": "You said, \"Take my yoke upon you, and learn of me; for I am meek and lowly in heart: and ye shall find rest unto your souls. For my yoke is easy, and my burden is light.\"",
-  "t0": 65.049,
-  "t1": 76.224
+  "t0": 53.75,
+  "t1": 64.205
  },
  {
   "i": 9,
@@ -223,37 +229,37 @@
    {
     "text": "Teach me that, Lord.",
     "quote": false,
-    "t0": 76.924,
-    "t1": 78.037
+    "t0": 64.525,
+    "t1": 65.603
    },
    {
     "text": "I do not know how to put things down.",
     "quote": false,
-    "t0": 78.303,
-    "t1": 80.332
+    "t0": 65.793,
+    "t1": 67.653
    },
    {
     "text": "Slow my mind.",
     "quote": false,
-    "t0": 80.619,
-    "t1": 81.848
+    "t0": 67.903,
+    "t1": 69.153
    },
    {
     "text": "Settle my heart.",
     "quote": false,
-    "t0": 82.008,
-    "t1": 83.048
+    "t0": 69.323,
+    "t1": 70.393
    },
    {
     "text": "Remind me that You are good, and You are near.",
     "quote": false,
-    "t0": 83.44,
-    "t1": 86.517
+    "t0": 70.673,
+    "t1": 73.453
    }
   ],
   "text": "Teach me that, Lord. I do not know how to put things down. Slow my mind. Settle my heart. Remind me that You are good, and You are near.",
-  "t0": 76.924,
-  "t1": 86.517
+  "t0": 64.525,
+  "t1": 73.453
  },
  {
   "i": 10,
@@ -263,25 +269,25 @@
    {
     "text": "Watch over this house tonight.",
     "quote": false,
-    "t0": 87.467,
-    "t1": 89.125
+    "t0": 73.953,
+    "t1": 75.24
    },
    {
     "text": "Watch over the ones asleep down the hall, and the ones who are far from home.",
     "quote": false,
-    "t0": 89.559,
-    "t1": 94.181
+    "t0": 75.56,
+    "t1": 79.77
    },
    {
     "text": "Be with the one working the night shift, and the one sitting up in a hospital chair.",
     "quote": false,
-    "t0": 94.631,
-    "t1": 99.025
+    "t0": 80.03,
+    "t1": 84.368
    }
   ],
   "text": "Watch over this house tonight. Watch over the ones asleep down the hall, and the ones who are far from home. Be with the one working the night shift, and the one sitting up in a hospital chair.",
-  "t0": 87.467,
-  "t1": 99.025
+  "t0": 73.953,
+  "t1": 84.368
  },
  {
   "i": 11,
@@ -291,19 +297,19 @@
    {
     "text": "And I will say what David said.",
     "quote": false,
-    "t0": 99.975,
-    "t1": 101.535
+    "t0": 84.868,
+    "t1": 86.414
    },
    {
     "text": "\"I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.\"",
     "quote": true,
-    "t0": 101.737,
-    "t1": 108.448
+    "t0": 86.508,
+    "t1": 92.56
    }
   ],
   "text": "And I will say what David said. \"I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.\"",
-  "t0": 99.975,
-  "t1": 108.448
+  "t0": 84.868,
+  "t1": 92.56
  },
  {
   "i": 12,
@@ -313,25 +319,25 @@
    {
     "text": "Tomorrow belongs to You.",
     "quote": false,
-    "t0": 109.148,
-    "t1": 110.636
+    "t0": 92.88,
+    "t1": 94.441
    },
    {
     "text": "Wake me up with strength for it.",
     "quote": false,
-    "t0": 110.902,
-    "t1": 112.762
+    "t0": 94.71,
+    "t1": 96.481
    },
    {
     "text": "In Jesus' name, Amen.",
     "quote": false,
-    "t0": 112.902,
-    "t1": 115.102
+    "t0": 96.731,
+    "t1": 98.371
    }
   ],
   "text": "Tomorrow belongs to You. Wake me up with strength for it. In Jesus' name, Amen.",
-  "t0": 109.148,
-  "t1": 115.102
+  "t0": 92.88,
+  "t1": 98.371
  },
  {
   "i": 13,
@@ -341,18 +347,18 @@
    {
     "text": "Now close your eyes.",
     "quote": false,
-    "t0": 116.052,
-    "t1": 117.431
+    "t0": 98.871,
+    "t1": 100.206
    },
    {
     "text": "He is staying up tonight.",
     "quote": false,
-    "t0": 117.549,
-    "t1": 118.978
+    "t0": 100.316,
+    "t1": 101.716
    }
   ],
   "text": "Now close your eyes. He is staying up tonight.",
-  "t0": 116.052,
-  "t1": 118.978
+  "t0": 98.871,
+  "t1": 101.716
  }
 ]

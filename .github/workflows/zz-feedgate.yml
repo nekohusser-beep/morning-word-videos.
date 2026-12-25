@@ -6,7 +6,7 @@ jobs:
     timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q librosa praat-parselmouth scipy soundfile numpy
+      - run: pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q librosa praat-parselmouth scipy soundfile numpy imageio-ffmpeg
       - env: {GITHUB_TOKEN: "${{ github.token }}"}
         run: |
           mkdir -p /tmp/t/queue/ready && cp queue/ready/*.json /tmp/t/queue/ready/

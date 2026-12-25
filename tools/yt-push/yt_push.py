@@ -1169,7 +1169,12 @@ def mode_upload():
         time.sleep(1)
     left = len(glob.glob(os.path.join(UPLOADS, "*.json")))
     print("\nSUMMARY upload profile=%s done=%d failed=%d still queued=%d" % (PROFILE, len(done_n), failures, left))
-    git_publish([os.path.relpath(UPLOADS, REPO)], "yt-push upload %s: %d done" % (PROFILE, len(done_n)))
+    keep = [os.path.relpath(UPLOADS, REPO)]
+    for extra in (os.path.join(os.path.dirname(os.path.abspath(__file__)), "hold", PROFILE),
+                  os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "voice-gate", "ledger.json")):
+        if os.path.exists(extra):
+            keep.append(os.path.relpath(extra, REPO))   # held jobs and the voice-gate record ride in the same commit
+    git_publish(keep, "yt-push upload %s: %d done" % (PROFILE, len(done_n)))
     return 1 if failures else 0
 
 

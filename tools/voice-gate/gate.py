@@ -5,10 +5,14 @@ FAIL if any window < WIN_MIN or the mean < MEAN_MIN or flatness > FLAT_MAX (see 
 Exit code 1 when any file fails, so a workflow step that runs it stops the build."""
 import sys,json,os,subprocess,tempfile,numpy as np,soundfile as sf,torch,librosa,parselmouth,scipy.signal as ss
 WIN_MIN=float(os.environ.get('GATE_WIN_MIN',3.8));MEAN_MIN=float(os.environ.get('GATE_MEAN_MIN',4.0));FLAT_MAX=float(os.environ.get('GATE_FLAT_MAX',0.054))
+import shutil
+FFMPEG=shutil.which('ffmpeg')
+if not FFMPEG:
+    import imageio_ffmpeg;FFMPEG=imageio_ffmpeg.get_ffmpeg_exe()
 pred=torch.hub.load("tarepan/SpeechMOS:v1.2.0","utmos22_strong",trust_repo=True,skip_validation=True)
 def load(f):
     if not f.endswith('.wav'):
-        t=tempfile.mktemp(suffix='.wav');subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',f,'-ac','1','-ar','24000',t],check=True);f=t
+        t=tempfile.mktemp(suffix='.wav');subprocess.run([FFMPEG,'-nostdin','-v','error','-y','-i',f,'-ac','1','-ar','24000',t],check=True);f=t
     a,sr=sf.read(f,dtype='float32');return (a if a.ndim==1 else a.mean(1)),sr
 def mos(a16): return float(pred(torch.from_numpy(a16.astype(np.float32)).unsqueeze(0),16000).item())
 def check(f):

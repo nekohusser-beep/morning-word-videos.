@@ -3,7 +3,7 @@ from chatterbox.tts import ChatterboxTTS
 from faster_whisper import WhisperModel
 k,n=int(sys.argv[1]),int(sys.argv[2]);J=json.load(open("ny_chunks.json"))[k::n];os.makedirs("o",exist_ok=True)
 m=ChatterboxTTS.from_pretrained(device="cpu");w=WhisperModel("large-v3-turbo",compute_type="int8")
-U=torch.hub.load("tarepan/SpeechMOS:v1.2.0","utmos22_strong",trust_repo=True)
+U=torch.hub.load("tarepan/SpeechMOS:v1.2.0","utmos22_strong",trust_repo=True,skip_validation=True)
 MOS=lambda a,sr:float(U(torch.from_numpy(librosa.resample(a,orig_sr=sr,target_sr=16000)).unsqueeze(0),16000).item())
 N=lambda t:[x for x in (re.sub(r"[^a-z0-9']","",y) for y in t.lower().replace("’","'").replace("-"," ").split()) if x]
 for j in J:

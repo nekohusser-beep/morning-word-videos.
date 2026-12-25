@@ -13,7 +13,7 @@ concurrency: {group: feeder, cancel-in-progress: false}
 jobs:
   feed:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -21,8 +21,11 @@ jobs:
       - name: IQ Vid on any card that has no record yet (before anything is fed)
         if: inputs.dry_run != 'true'
         run: timeout 600 python3 -u tools/iqvid/card_tags.py || true
+      - name: Install voice gate (every card is voice-gated before any channel, Neko Dec 25 2026)
+        run: pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q librosa praat-parselmouth scipy soundfile numpy
       - env:
           BUFFER_API_KEY: ${{ secrets.BUFFER_API_KEY }}
+          GITHUB_TOKEN: ${{ github.token }}
           CAP: ${{ vars.BUFFER_CAP || '10' }}
         run: |
           if [ "${{ inputs.dry_run }}" = "true" ]; then python3 tools/feeder.py --dry-run; else python3 tools/feeder.py; fi
@@ -41,7 +44,7 @@ jobs:
       - if: inputs.dry_run != 'true'
         run: |
           git config user.name "feeder-bot" && git config user.email "noreply@github.com"
-          git add -A queue reports/variety-audit tools/yt-push/hold tools/yt-push/uploads
+          git add -A queue tools/voice-gate/ledger.json reports/variety-audit tools/yt-push/hold tools/yt-push/uploads
           git diff --cached --quiet && exit 0
           git commit -m "feeder: queue update $(date -u +%F)"
           for i in 1 2 3 4 5; do git pull --rebase && git push && break; sleep 7; done

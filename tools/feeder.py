@@ -83,6 +83,34 @@ def yt_job(f, item, c):
     return "yt-push:" + os.path.basename(out)
 
 
+def voice_ok(f, it):
+    """VOICE GATE (HARD, Neko Dec 25 2026): the card's video is voice-gated before it goes to ANY channel.
+    A FAIL moves the card to queue/held/ with the reason; it is re-voiced, not posted."""
+    g = it.get("voice_gate") or {}
+    if g.get("pass"):
+        return True
+    import urllib.request, tempfile
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), "voice-gate"))
+    from check import gate_video
+    tmp = os.path.join(tempfile.gettempdir(), "card-gate.mp4")
+    try:
+        data = urllib.request.urlopen(urllib.request.Request(it["video"], headers={"User-Agent": "feeder"}), timeout=300).read()
+        open(tmp, "wb").write(data)
+        ok, why = gate_video(tmp, label=os.path.basename(f))
+    except Exception as e:
+        print("[VOICE GATE] could not check", os.path.basename(f), e, "; tries again next run")
+        return False
+    it["voice_gate"] = {"pass": ok, "why": why}
+    print("[VOICE GATE]", "PASS" if ok else "FAIL", os.path.basename(f), why)
+    if not ok:
+        os.makedirs("queue/held", exist_ok=True)
+        json.dump(it, open(f.replace("queue/ready/", "queue/held/"), "w"), indent=1)
+        os.remove(f)
+        return False
+    json.dump(it, open(f, "w"), indent=1)
+    return True
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--dry-run", action="store_true")
@@ -104,6 +132,8 @@ def main():
                 shutil.move(f, f.replace("queue/ready/", "queue/stale/"))
             continue
         adapt_card(it)
+        if not a.dry_run and not voice_ok(f, it):
+            continue
         done = it.setdefault("posted", {})
         for name, c in it["channels"].items():
             if name in done:

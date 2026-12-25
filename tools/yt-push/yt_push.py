@@ -45,6 +45,7 @@ MODES
 
 Exit codes: 0 ok / nothing queued, 1 a job failed, 2 missing credentials.
 """
+import tempfile
 import base64
 import datetime as dt
 import glob
@@ -1024,6 +1025,15 @@ def upload_one(yt, job):
         data = urllib.request.urlopen(req, timeout=300).read()
     if len(data) < 100000:
         return None, "video download too small (%d bytes) from %s" % (len(data), src)
+    # VOICE GATE (HARD, Neko Dec 25 2026): every video, every channel, every route. No robotic or airy voice goes out.
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "voice-gate"))
+    from check import gate_video
+    tmp = os.path.join(tempfile.gettempdir(), "ytpush-gate.mp4")
+    open(tmp, "wb").write(data)
+    ok, why = gate_video(tmp, label=job.get("title", "")[:80])
+    print("[VOICE GATE]", "PASS" if ok else "FAIL", job.get("title", "")[:60], why)
+    if not ok:
+        return None, "VOICE GATE FAIL: " + why
     h = {"Authorization": "Bearer " + yt.token, "Content-Type": "application/json; charset=UTF-8",
          "X-Upload-Content-Type": "video/mp4", "X-Upload-Content-Length": str(len(data))}
     url = UPLOAD_API + "/videos?" + urllib.parse.urlencode({"uploadType": "resumable", "part": "snippet,status"})
@@ -1128,6 +1138,16 @@ def mode_upload():
                 continue
             vid, info = upload_one(yt, job)
             uploaded += 1
+            if not vid and (info or "").startswith("VOICE GATE FAIL"):
+                # Held, not retried every day: moves to tools/yt-push/hold/<profile>/ with the reason. Re-voice it, then requeue.
+                hold = os.path.join(os.path.dirname(os.path.abspath(__file__)), "hold", PROFILE)
+                os.makedirs(hold, exist_ok=True)
+                job["held"] = {"time_utc": res["time_utc"], "why": info}
+                json.dump(job, open(os.path.join(hold, os.path.basename(f)), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+                os.remove(f)
+                print(os.path.basename(f), "-> HELD", info)
+                failures += 1
+                continue
             if vid:
                 res["video_id"], res["result"] = vid, "uploaded; goes public %s" % (info or "now")
             else:

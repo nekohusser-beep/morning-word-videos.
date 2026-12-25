@@ -1,0 +1,162 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "CAN'T FORGIVE YOURSELF?",
+  "sents": [
+   {
+    "text": "Can't forgive yourself?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 1.148
+   }
+  ],
+  "text": "Can't forgive yourself?",
+  "t0": 0.0,
+  "t1": 1.148
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "THE HARDEST ONE",
+  "sents": [
+   {
+    "text": "The fifth one is the hardest.",
+    "quote": false,
+    "t0": 1.488,
+    "t1": 3.008
+   },
+   {
+    "text": "It is you.",
+    "quote": false,
+    "t0": 3.298,
+    "t1": 4.118
+   },
+   {
+    "text": "The thing you did.",
+    "quote": false,
+    "t0": 4.233,
+    "t1": 5.548
+   },
+   {
+    "text": "The thing you cannot stop replaying.",
+    "quote": false,
+    "t0": 5.748,
+    "t1": 7.648
+   },
+   {
+    "text": "You forgave everybody else, but you will not forgive yourself.",
+    "quote": false,
+    "t0": 7.808,
+    "t1": 11.178
+   }
+  ],
+  "text": "The fifth one is the hardest. It is you. The thing you did. The thing you cannot stop replaying. You forgave everybody else, but you will not forgive yourself.",
+  "t0": 1.488,
+  "t1": 11.178
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "1 JOHN 1:9",
+  "sents": [
+   {
+    "text": "\"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.\"",
+    "quote": true,
+    "t0": 11.518,
+    "t1": 18.467
+   }
+  ],
+  "text": "\"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.\"",
+  "t0": 11.518,
+  "t1": 18.467
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "PSALM 103:12",
+  "sents": [
+   {
+    "text": "\"As far as the east is from the west, so far hath he removed our transgressions from us.\"",
+    "quote": true,
+    "t0": 18.807,
+    "t1": 23.839
+   }
+  ],
+  "text": "\"As far as the east is from the west, so far hath he removed our transgressions from us.\"",
+  "t0": 18.807,
+  "t1": 23.839
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "HE ALREADY LET IT GO",
+  "sents": [
+   {
+    "text": "If God removed it that far, you do not have to keep digging it back up.",
+    "quote": false,
+    "t0": 24.179,
+    "t1": 28.359
+   }
+  ],
+  "text": "If God removed it that far, you do not have to keep digging it back up.",
+  "t0": 24.179,
+  "t1": 28.359
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, I confess what I did.",
+    "quote": false,
+    "t0": 28.699,
+    "t1": 30.518
+   },
+   {
+    "text": "You said You would forgive me and cleanse me, and I believe You.",
+    "quote": false,
+    "t0": 30.669,
+    "t1": 33.658
+   },
+   {
+    "text": "Help me stop punishing myself for what You already took away.",
+    "quote": false,
+    "t0": 33.804,
+    "t1": 36.628
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 36.819,
+    "t1": 38.572
+   }
+  ],
+  "text": "Father, I confess what I did. You said You would forgive me and cleanse me, and I believe You. Help me stop punishing myself for what You already took away. In Jesus' name, Amen.",
+  "t0": 28.699,
+  "t1": 38.572
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full morning prayer to forgive is on our channel.",
+    "quote": false,
+    "t0": 38.912,
+    "t1": 41.84
+   },
+   {
+    "text": "Pray it with us.",
+    "quote": false,
+    "t0": 41.987,
+    "t1": 43.06
+   }
+  ],
+  "text": "The full morning prayer to forgive is on our channel. Pray it with us.",
+  "t0": 38.912,
+  "t1": 43.06
+ }
+]

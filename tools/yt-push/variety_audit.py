@@ -70,10 +70,13 @@ def item(src, ref, title, desc, at, fixable=None):
 
 def load():
     out = []
+    # Videos pulled private and replaced by a new upload (Dec 25 2026 voice fix) are not "already on YouTube".
+    rp = os.path.join(REPO, "tools/yt-push/retired.json")
+    retired = set(json.load(open(rp, encoding="utf-8")).get("video_ids", [])) if os.path.exists(rp) else set()
     p = os.path.join(REPO, "reports/yt-push/recent.json")
     if os.path.exists(p):
         for v in json.load(open(p, encoding="utf-8")).get("videos", []):
-            if v.get("kind") != "short":
+            if v.get("kind") != "short" or v.get("id") in retired:
                 continue
             out.append(item("youtube", v["id"], v.get("title"), "", when(v.get("publish_at_utc") or v.get("published_utc"))))
     for f in sorted(glob.glob(os.path.join(REPO, "tools/yt-push/uploads/bp/*.json"))):
@@ -95,6 +98,8 @@ def load():
         if not at or NOW - at > VERSE_WINDOW:
             continue
         vid = (j.get("result") or {}).get("video_id")
+        if vid in retired:
+            continue
         if vid and any(i["src"] == "youtube" and i["ref"] == vid for i in out):
             continue  # the same upload, already counted from the live list
         out.append(item("uploaded", os.path.basename(f), j.get("title"), j.get("description"), at))

@@ -1,0 +1,1000 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "CAN'T FORGIVE THEM?",
+  "sents": [
+   {
+    "text": "You woke up this morning and the first thing on your mind was what they did to you.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 3.742
+   }
+  ],
+  "text": "You woke up this morning and the first thing on your mind was what they did to you.",
+  "t0": 0.0,
+  "t1": 3.742
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "IT STILL HURTS",
+  "sents": [
+   {
+    "text": "It has been weeks.",
+    "quote": false,
+    "t0": 4.082,
+    "t1": 4.955
+   },
+   {
+    "text": "Maybe years.",
+    "quote": false,
+    "t0": 5.145,
+    "t1": 5.875
+   },
+   {
+    "text": "And it still hurts like it happened yesterday.",
+    "quote": false,
+    "t0": 6.065,
+    "t1": 8.085
+   }
+  ],
+  "text": "It has been weeks. Maybe years. And it still hurts like it happened yesterday.",
+  "t0": 4.082,
+  "t1": 8.085
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "EPHESIANS 4:32",
+  "sents": [
+   {
+    "text": "\"And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ's sake hath forgiven you.\"",
+    "quote": true,
+    "t0": 8.425,
+    "t1": 15.385
+   }
+  ],
+  "text": "\"And be ye kind one to another, tenderhearted, forgiving one another, even as God for Christ's sake hath forgiven you.\"",
+  "t0": 8.425,
+  "t1": 15.385
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "START WITH WHAT HE DID",
+  "sents": [
+   {
+    "text": "Notice where forgiveness starts.",
+    "quote": false,
+    "t0": 15.725,
+    "t1": 17.206
+   },
+   {
+    "text": "Not with what they did to you.",
+    "quote": false,
+    "t0": 17.45,
+    "t1": 19.336
+   },
+   {
+    "text": "With what God already did for you.",
+    "quote": false,
+    "t0": 19.506,
+    "t1": 21.452
+   }
+  ],
+  "text": "Notice where forgiveness starts. Not with what they did to you. With what God already did for you.",
+  "t0": 15.725,
+  "t1": 21.452
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "5 PEOPLE",
+  "sents": [
+   {
+    "text": "This morning we are going to pray over five people who are hard to forgive.",
+    "quote": false,
+    "t0": 22.002,
+    "t1": 25.886
+   },
+   {
+    "text": "Stay to the end, because the last one is the hardest one of all.",
+    "quote": false,
+    "t0": 26.132,
+    "t1": 29.871
+   }
+  ],
+  "text": "This morning we are going to pray over five people who are hard to forgive. Stay to the end, because the last one is the hardest one of all.",
+  "t0": 22.002,
+  "t1": 29.871
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "HEBREWS 12:15",
+  "sents": [
+   {
+    "text": "\"Looking diligently lest any man fail of the grace of God; lest any root of bitterness springing up trouble you, and thereby many be defiled;\"",
+    "quote": true,
+    "t0": 30.211,
+    "t1": 38.632
+   }
+  ],
+  "text": "\"Looking diligently lest any man fail of the grace of God; lest any root of bitterness springing up trouble you, and thereby many be defiled;\"",
+  "t0": 30.211,
+  "t1": 38.632
+ },
+ {
+  "i": 6,
+  "sec": 1,
+  "screen": "BITTERNESS HAS ROOTS",
+  "sents": [
+   {
+    "text": "Bitterness has roots.",
+    "quote": false,
+    "t0": 38.972,
+    "t1": 39.979
+   },
+   {
+    "text": "It starts small, and then it grows into everything.",
+    "quote": false,
+    "t0": 40.189,
+    "t1": 42.879
+   },
+   {
+    "text": "Today we pull it up.",
+    "quote": false,
+    "t0": 43.067,
+    "t1": 44.318
+   }
+  ],
+  "text": "Bitterness has roots. It starts small, and then it grows into everything. Today we pull it up.",
+  "t0": 38.972,
+  "t1": 44.318
+ },
+ {
+  "i": 7,
+  "sec": 2,
+  "screen": "TYPE ONE WORD",
+  "sents": [
+   {
+    "text": "Before we pray, type one word in the comments.",
+    "quote": false,
+    "t0": 44.868,
+    "t1": 47.556
+   },
+   {
+    "text": "Release.",
+    "quote": false,
+    "t0": 47.786,
+    "t1": 48.296
+   },
+   {
+    "text": "Lord, I release it today.",
+    "quote": false,
+    "t0": 48.653,
+    "t1": 50.443
+   }
+  ],
+  "text": "Before we pray, type one word in the comments. Release. Lord, I release it today.",
+  "t0": 44.868,
+  "t1": 50.443
+ },
+ {
+  "i": 8,
+  "sec": 3,
+  "screen": "1: NEVER SAID SORRY",
+  "sents": [
+   {
+    "text": "The first one is the person who never said sorry.",
+    "quote": false,
+    "t0": 50.993,
+    "t1": 53.659
+   },
+   {
+    "text": "They acted like nothing happened.",
+    "quote": false,
+    "t0": 53.829,
+    "t1": 55.579
+   },
+   {
+    "text": "They went on with their life, and you are still carrying it.",
+    "quote": false,
+    "t0": 55.809,
+    "t1": 58.574
+   }
+  ],
+  "text": "The first one is the person who never said sorry. They acted like nothing happened. They went on with their life, and you are still carrying it.",
+  "t0": 50.993,
+  "t1": 58.574
+ },
+ {
+  "i": 9,
+  "sec": 3,
+  "screen": "LUKE 23:34",
+  "sents": [
+   {
+    "text": "Hear what Jesus said from the cross, before anybody said sorry.",
+    "quote": false,
+    "t0": 58.914,
+    "t1": 62.621
+   },
+   {
+    "text": "\"Then said Jesus, Father, forgive them; for they know not what they do.\"",
+    "quote": true,
+    "t0": 63.021,
+    "t1": 67.061
+   }
+  ],
+  "text": "Hear what Jesus said from the cross, before anybody said sorry. \"Then said Jesus, Father, forgive them; for they know not what they do.\"",
+  "t0": 58.914,
+  "t1": 67.061
+ },
+ {
+  "i": 10,
+  "sec": 3,
+  "screen": "NOBODY APOLOGIZED",
+  "sents": [
+   {
+    "text": "Nobody at that cross apologized.",
+    "quote": false,
+    "t0": 67.401,
+    "t1": 69.131
+   },
+   {
+    "text": "He forgave them anyway.",
+    "quote": false,
+    "t0": 69.281,
+    "t1": 70.846
+   }
+  ],
+  "text": "Nobody at that cross apologized. He forgave them anyway.",
+  "t0": 67.401,
+  "t1": 70.846
+ },
+ {
+  "i": 11,
+  "sec": 3,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Now, pray with me.",
+    "quote": false,
+    "t0": 71.186,
+    "t1": 72.835
+   }
+  ],
+  "text": "Now, pray with me.",
+  "t0": 71.186,
+  "t1": 72.835
+ },
+ {
+  "i": 12,
+  "sec": 3,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, they never said sorry, and I have been waiting on it.",
+    "quote": false,
+    "t0": 73.175,
+    "t1": 76.478
+   },
+   {
+    "text": "Today I stop waiting.",
+    "quote": false,
+    "t0": 76.605,
+    "t1": 78.058
+   },
+   {
+    "text": "I forgive them, not because they earned it, but because You forgave me.",
+    "quote": false,
+    "t0": 78.285,
+    "t1": 82.658
+   },
+   {
+    "text": "Take this weight off of me.",
+    "quote": false,
+    "t0": 82.81,
+    "t1": 84.342
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 84.722,
+    "t1": 86.698
+   }
+  ],
+  "text": "Father, they never said sorry, and I have been waiting on it. Today I stop waiting. I forgive them, not because they earned it, but because You forgave me. Take this weight off of me. In Jesus' name, Amen.",
+  "t0": 73.175,
+  "t1": 86.698
+ },
+ {
+  "i": 13,
+  "sec": 4,
+  "screen": "2: YOUR OWN FAMILY",
+  "sents": [
+   {
+    "text": "The second one is family.",
+    "quote": false,
+    "t0": 87.248,
+    "t1": 88.795
+   },
+   {
+    "text": "A parent.",
+    "quote": false,
+    "t0": 89.008,
+    "t1": 89.735
+   },
+   {
+    "text": "A brother or sister.",
+    "quote": false,
+    "t0": 89.958,
+    "t1": 91.235
+   },
+   {
+    "text": "A husband or a wife.",
+    "quote": false,
+    "t0": 91.545,
+    "t1": 92.755
+   },
+   {
+    "text": "The ones who should have protected you are the ones who hurt you.",
+    "quote": false,
+    "t0": 92.945,
+    "t1": 96.339
+   }
+  ],
+  "text": "The second one is family. A parent. A brother or sister. A husband or a wife. The ones who should have protected you are the ones who hurt you.",
+  "t0": 87.248,
+  "t1": 96.339
+ },
+ {
+  "i": 14,
+  "sec": 4,
+  "screen": "GENESIS 50:20",
+  "sents": [
+   {
+    "text": "Joseph's own brothers sold him.",
+    "quote": false,
+    "t0": 96.679,
+    "t1": 98.745
+   },
+   {
+    "text": "Years later he looked at them and said, \"But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive.\"",
+    "quote": false,
+    "t0": 99.045,
+    "t1": 109.629
+   }
+  ],
+  "text": "Joseph's own brothers sold him. Years later he looked at them and said, \"But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive.\"",
+  "t0": 96.679,
+  "t1": 109.629
+ },
+ {
+  "i": 15,
+  "sec": 4,
+  "screen": "GOD MEANT IT FOR GOOD",
+  "sents": [
+   {
+    "text": "What they did was evil.",
+    "quote": false,
+    "t0": 109.969,
+    "t1": 111.311
+   },
+   {
+    "text": "What God did with it was good.",
+    "quote": false,
+    "t0": 111.559,
+    "t1": 113.571
+   },
+   {
+    "text": "He is not finished with your story either.",
+    "quote": false,
+    "t0": 113.809,
+    "t1": 115.971
+   }
+  ],
+  "text": "What they did was evil. What God did with it was good. He is not finished with your story either.",
+  "t0": 109.969,
+  "t1": 115.971
+ },
+ {
+  "i": 16,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, You know who in my family hurt me.",
+    "quote": false,
+    "t0": 116.311,
+    "t1": 118.735
+   },
+   {
+    "text": "I bring that name to You this morning.",
+    "quote": false,
+    "t0": 118.876,
+    "t1": 121.045
+   },
+   {
+    "text": "Heal what they broke.",
+    "quote": false,
+    "t0": 121.245,
+    "t1": 122.395
+   },
+   {
+    "text": "Take what they meant for evil, and turn it for good.",
+    "quote": false,
+    "t0": 122.591,
+    "t1": 125.095
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 125.246,
+    "t1": 127.105
+   }
+  ],
+  "text": "Lord, You know who in my family hurt me. I bring that name to You this morning. Heal what they broke. Take what they meant for evil, and turn it for good. In Jesus' name, Amen.",
+  "t0": 116.311,
+  "t1": 127.105
+ },
+ {
+  "i": 17,
+  "sec": 5,
+  "screen": "3: THE ONE YOU TRUSTED",
+  "sents": [
+   {
+    "text": "The third one is the one you trusted.",
+    "quote": false,
+    "t0": 127.655,
+    "t1": 129.79
+   },
+   {
+    "text": "A friend who talked behind your back.",
+    "quote": false,
+    "t0": 130.035,
+    "t1": 131.83
+   },
+   {
+    "text": "Somebody at church.",
+    "quote": false,
+    "t0": 132.06,
+    "t1": 133.05
+   },
+   {
+    "text": "Somebody you let all the way in.",
+    "quote": false,
+    "t0": 133.38,
+    "t1": 135.07
+   }
+  ],
+  "text": "The third one is the one you trusted. A friend who talked behind your back. Somebody at church. Somebody you let all the way in.",
+  "t0": 127.655,
+  "t1": 135.07
+ },
+ {
+  "i": 18,
+  "sec": 5,
+  "screen": "ROMANS 12:19",
+  "sents": [
+   {
+    "text": "\"Dearly beloved, avenge not yourselves, but rather give place unto wrath: for it is written, Vengeance is mine; I will repay, saith the Lord.\"",
+    "quote": true,
+    "t0": 135.41,
+    "t1": 143.859
+   }
+  ],
+  "text": "\"Dearly beloved, avenge not yourselves, but rather give place unto wrath: for it is written, Vengeance is mine; I will repay, saith the Lord.\"",
+  "t0": 135.41,
+  "t1": 143.859
+ },
+ {
+  "i": 19,
+  "sec": 5,
+  "screen": "LET HIM HANDLE IT",
+  "sents": [
+   {
+    "text": "You do not have to get even.",
+    "quote": false,
+    "t0": 144.199,
+    "t1": 145.966
+   },
+   {
+    "text": "You can put it in God's hands and walk away free.",
+    "quote": false,
+    "t0": 146.164,
+    "t1": 149.149
+   }
+  ],
+  "text": "You do not have to get even. You can put it in God's hands and walk away free.",
+  "t0": 144.199,
+  "t1": 149.149
+ },
+ {
+  "i": 20,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, I trusted them and they let me down.",
+    "quote": false,
+    "t0": 149.489,
+    "t1": 152.171
+   },
+   {
+    "text": "I want to get even, and I am giving that to You.",
+    "quote": false,
+    "t0": 152.349,
+    "t1": 154.891
+   },
+   {
+    "text": "You are the judge, not me.",
+    "quote": false,
+    "t0": 155.079,
+    "t1": 156.851
+   },
+   {
+    "text": "Guard my heart from bitterness today.",
+    "quote": false,
+    "t0": 157.061,
+    "t1": 158.891
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 159.094,
+    "t1": 160.909
+   }
+  ],
+  "text": "Father, I trusted them and they let me down. I want to get even, and I am giving that to You. You are the judge, not me. Guard my heart from bitterness today. In Jesus' name, Amen.",
+  "t0": 149.489,
+  "t1": 160.909
+ },
+ {
+  "i": 21,
+  "sec": 6,
+  "screen": "HALFWAY",
+  "sents": [
+   {
+    "text": "If one of these names is already in your head, stay right here.",
+    "quote": false,
+    "t0": 161.459,
+    "t1": 164.593
+   },
+   {
+    "text": "Two more, and the last one is the hardest.",
+    "quote": false,
+    "t0": 164.749,
+    "t1": 167.533
+   }
+  ],
+  "text": "If one of these names is already in your head, stay right here. Two more, and the last one is the hardest.",
+  "t0": 161.459,
+  "t1": 167.533
+ },
+ {
+  "i": 22,
+  "sec": 7,
+  "screen": "4: THEY KEEP DOING IT",
+  "sents": [
+   {
+    "text": "The fourth one is the person who keeps doing it.",
+    "quote": false,
+    "t0": 168.083,
+    "t1": 170.462
+   },
+   {
+    "text": "You forgave them, and they did it again.",
+    "quote": false,
+    "t0": 170.553,
+    "t1": 172.742
+   },
+   {
+    "text": "And again.",
+    "quote": false,
+    "t0": 172.742,
+    "t1": 173.672
+   }
+  ],
+  "text": "The fourth one is the person who keeps doing it. You forgave them, and they did it again. And again.",
+  "t0": 168.083,
+  "t1": 173.672
+ },
+ {
+  "i": 23,
+  "sec": 7,
+  "screen": "MATTHEW 18:21-22",
+  "sents": [
+   {
+    "text": "\"Then came Peter to him, and said, Lord, how oft shall my brother sin against me, and I forgive him? till seven times?",
+    "quote": true,
+    "t0": 174.012,
+    "t1": 181.095
+   },
+   {
+    "text": "Jesus saith unto him, I say not unto thee, Until seven times: but, Until seventy times seven.\"",
+    "quote": true,
+    "t0": 181.395,
+    "t1": 188.359
+   }
+  ],
+  "text": "\"Then came Peter to him, and said, Lord, how oft shall my brother sin against me, and I forgive him? till seven times? Jesus saith unto him, I say not unto thee, Until seven times: but, Until seventy times seven.\"",
+  "t0": 174.012,
+  "t1": 188.359
+ },
+ {
+  "i": 24,
+  "sec": 7,
+  "screen": "FORGIVE IS NOT TRUST",
+  "sents": [
+   {
+    "text": "Forgiving them does not mean you let them keep hurting you.",
+    "quote": false,
+    "t0": 188.699,
+    "t1": 191.562
+   },
+   {
+    "text": "It means you let go of the debt.",
+    "quote": false,
+    "t0": 191.674,
+    "t1": 193.552
+   },
+   {
+    "text": "Trust can be earned back slowly.",
+    "quote": false,
+    "t0": 193.812,
+    "t1": 195.322
+   },
+   {
+    "text": "Forgiveness is given today.",
+    "quote": false,
+    "t0": 195.612,
+    "t1": 197.072
+   }
+  ],
+  "text": "Forgiving them does not mean you let them keep hurting you. It means you let go of the debt. Trust can be earned back slowly. Forgiveness is given today.",
+  "t0": 188.699,
+  "t1": 197.072
+ },
+ {
+  "i": 25,
+  "sec": 7,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, I am tired of forgiving the same thing.",
+    "quote": false,
+    "t0": 197.412,
+    "t1": 199.9
+   },
+   {
+    "text": "Give me the strength to do it again.",
+    "quote": false,
+    "t0": 200.13,
+    "t1": 201.84
+   },
+   {
+    "text": "Give me wisdom to set the right limits, and keep my heart soft.",
+    "quote": false,
+    "t0": 202.01,
+    "t1": 205.4
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 205.617,
+    "t1": 207.6
+   }
+  ],
+  "text": "Lord, I am tired of forgiving the same thing. Give me the strength to do it again. Give me wisdom to set the right limits, and keep my heart soft. In Jesus' name, Amen.",
+  "t0": 197.412,
+  "t1": 207.6
+ },
+ {
+  "i": 26,
+  "sec": 8,
+  "screen": "5: YOURSELF",
+  "sents": [
+   {
+    "text": "The fifth one is the hardest.",
+    "quote": false,
+    "t0": 208.15,
+    "t1": 209.67
+   },
+   {
+    "text": "It is you.",
+    "quote": false,
+    "t0": 209.96,
+    "t1": 210.78
+   },
+   {
+    "text": "The thing you did.",
+    "quote": false,
+    "t0": 210.895,
+    "t1": 212.21
+   },
+   {
+    "text": "The thing you cannot stop replaying.",
+    "quote": false,
+    "t0": 212.41,
+    "t1": 214.31
+   },
+   {
+    "text": "You forgave everybody else, but you will not forgive yourself.",
+    "quote": false,
+    "t0": 214.47,
+    "t1": 217.84
+   }
+  ],
+  "text": "The fifth one is the hardest. It is you. The thing you did. The thing you cannot stop replaying. You forgave everybody else, but you will not forgive yourself.",
+  "t0": 208.15,
+  "t1": 217.84
+ },
+ {
+  "i": 27,
+  "sec": 8,
+  "screen": "1 JOHN 1:9",
+  "sents": [
+   {
+    "text": "\"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.\"",
+    "quote": true,
+    "t0": 218.18,
+    "t1": 225.129
+   }
+  ],
+  "text": "\"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.\"",
+  "t0": 218.18,
+  "t1": 225.129
+ },
+ {
+  "i": 28,
+  "sec": 8,
+  "screen": "PSALM 103:12",
+  "sents": [
+   {
+    "text": "\"As far as the east is from the west, so far hath he removed our transgressions from us.\"",
+    "quote": true,
+    "t0": 225.469,
+    "t1": 230.501
+   }
+  ],
+  "text": "\"As far as the east is from the west, so far hath he removed our transgressions from us.\"",
+  "t0": 225.469,
+  "t1": 230.501
+ },
+ {
+  "i": 29,
+  "sec": 8,
+  "screen": "HE ALREADY LET IT GO",
+  "sents": [
+   {
+    "text": "If God removed it that far, you do not have to keep digging it back up.",
+    "quote": false,
+    "t0": 230.841,
+    "t1": 235.021
+   }
+  ],
+  "text": "If God removed it that far, you do not have to keep digging it back up.",
+  "t0": 230.841,
+  "t1": 235.021
+ },
+ {
+  "i": 30,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, I confess what I did.",
+    "quote": false,
+    "t0": 235.361,
+    "t1": 237.18
+   },
+   {
+    "text": "You said You would forgive me and cleanse me, and I believe You.",
+    "quote": false,
+    "t0": 237.331,
+    "t1": 240.32
+   },
+   {
+    "text": "Help me stop punishing myself for what You already took away.",
+    "quote": false,
+    "t0": 240.466,
+    "t1": 243.29
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 243.481,
+    "t1": 245.234
+   }
+  ],
+  "text": "Father, I confess what I did. You said You would forgive me and cleanse me, and I believe You. Help me stop punishing myself for what You already took away. In Jesus' name, Amen.",
+  "t0": 235.361,
+  "t1": 245.234
+ },
+ {
+  "i": 31,
+  "sec": 9,
+  "screen": "WHY YOU CAN FORGIVE",
+  "sents": [
+   {
+    "text": "Here is why any of this is possible.",
+    "quote": false,
+    "t0": 245.784,
+    "t1": 247.862
+   },
+   {
+    "text": "We all owed God a debt we could never pay.",
+    "quote": false,
+    "t0": 248.064,
+    "t1": 250.916
+   }
+  ],
+  "text": "Here is why any of this is possible. We all owed God a debt we could never pay.",
+  "t0": 245.784,
+  "t1": 250.916
+ },
+ {
+  "i": 32,
+  "sec": 9,
+  "screen": "COLOSSIANS 3:13",
+  "sents": [
+   {
+    "text": "\"Forbearing one another, and forgiving one another, if any man have a quarrel against any: even as Christ forgave you, so also do ye.\"",
+    "quote": true,
+    "t0": 251.256,
+    "t1": 260.125
+   }
+  ],
+  "text": "\"Forbearing one another, and forgiving one another, if any man have a quarrel against any: even as Christ forgave you, so also do ye.\"",
+  "t0": 251.256,
+  "t1": 260.125
+ },
+ {
+  "i": 33,
+  "sec": 9,
+  "screen": "HE PAID IT",
+  "sents": [
+   {
+    "text": "Jesus paid that debt on the cross.",
+    "quote": false,
+    "t0": 260.465,
+    "t1": 262.434
+   },
+   {
+    "text": "He died for our sin, and three days later He rose again.",
+    "quote": false,
+    "t0": 262.664,
+    "t1": 266.234
+   },
+   {
+    "text": "Everyone who trusts Him is forgiven.",
+    "quote": false,
+    "t0": 266.44,
+    "t1": 268.364
+   },
+   {
+    "text": "All of it.",
+    "quote": false,
+    "t0": 268.57,
+    "t1": 269.23
+   }
+  ],
+  "text": "Jesus paid that debt on the cross. He died for our sin, and three days later He rose again. Everyone who trusts Him is forgiven. All of it.",
+  "t0": 260.465,
+  "t1": 269.23
+ },
+ {
+  "i": 34,
+  "sec": 9,
+  "screen": "FORGIVEN PEOPLE FORGIVE",
+  "sents": [
+   {
+    "text": "Forgiven people can forgive.",
+    "quote": false,
+    "t0": 269.57,
+    "t1": 270.994
+   },
+   {
+    "text": "If you have never asked Him to forgive you, you can do it this morning.",
+    "quote": false,
+    "t0": 271.315,
+    "t1": 274.824
+   },
+   {
+    "text": "Turn from your sin, and trust Jesus.",
+    "quote": false,
+    "t0": 275.005,
+    "t1": 277.384
+   }
+  ],
+  "text": "Forgiven people can forgive. If you have never asked Him to forgive you, you can do it this morning. Turn from your sin, and trust Jesus.",
+  "t0": 269.57,
+  "t1": 277.384
+ },
+ {
+  "i": 35,
+  "sec": 10,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Let's pray together.",
+    "quote": false,
+    "t0": 277.934,
+    "t1": 279.206
+   }
+  ],
+  "text": "Let's pray together.",
+  "t0": 277.934,
+  "t1": 279.206
+ },
+ {
+  "i": 36,
+  "sec": 10,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord Jesus, You forgave me when I did not deserve it.",
+    "quote": false,
+    "t0": 279.546,
+    "t1": 282.743
+   },
+   {
+    "text": "Today I choose to forgive.",
+    "quote": false,
+    "t0": 282.786,
+    "t1": 284.423
+   },
+   {
+    "text": "Every name I carried into this morning, I let go.",
+    "quote": false,
+    "t0": 284.631,
+    "t1": 287.533
+   },
+   {
+    "text": "Pull up every root of bitterness in me.",
+    "quote": false,
+    "t0": 287.701,
+    "t1": 289.957
+   },
+   {
+    "text": "Make my heart tender again.",
+    "quote": false,
+    "t0": 290.337,
+    "t1": 291.865
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 292.027,
+    "t1": 294.155
+   }
+  ],
+  "text": "Lord Jesus, You forgave me when I did not deserve it. Today I choose to forgive. Every name I carried into this morning, I let go. Pull up every root of bitterness in me. Make my heart tender again. In Jesus' name, Amen.",
+  "t0": 279.546,
+  "t1": 294.155
+ },
+ {
+  "i": 37,
+  "sec": 10,
+  "screen": "TYPE: RELEASE",
+  "sents": [
+   {
+    "text": "If you prayed that with me, type Release in the comments, and share this with somebody who is carrying a hurt today.",
+    "quote": false,
+    "t0": 294.495,
+    "t1": 300.36
+   },
+   {
+    "text": "God bless you.",
+    "quote": false,
+    "t0": 300.6,
+    "t1": 302.051
+   }
+  ],
+  "text": "If you prayed that with me, type Release in the comments, and share this with somebody who is carrying a hurt today. God bless you.",
+  "t0": 294.495,
+  "t1": 302.051
+ }
+]

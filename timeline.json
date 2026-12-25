@@ -1,0 +1,168 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "CAN'T FORGIVE THEM?",
+  "sents": [
+   {
+    "text": "Can't forgive them?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 0.997
+   }
+  ],
+  "text": "Can't forgive them?",
+  "t0": 0.0,
+  "t1": 0.997
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "IT STILL HURTS",
+  "sents": [
+   {
+    "text": "It has been weeks.",
+    "quote": false,
+    "t0": 1.597,
+    "t1": 2.519
+   },
+   {
+    "text": "Maybe years.",
+    "quote": false,
+    "t0": 2.764,
+    "t1": 3.698
+   },
+   {
+    "text": "And it still hurts like it happened yesterday.",
+    "quote": false,
+    "t0": 3.901,
+    "t1": 6.311
+   }
+  ],
+  "text": "It has been weeks. Maybe years. And it still hurts like it happened yesterday.",
+  "t0": 1.597,
+  "t1": 6.311
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "LUKE 23:34",
+  "sents": [
+   {
+    "text": "Hear what Jesus said from the cross, before anybody said sorry.",
+    "quote": false,
+    "t0": 6.911,
+    "t1": 10.3
+   },
+   {
+    "text": "\"Then said Jesus, Father, forgive them; for they know not what they do.\"",
+    "quote": true,
+    "t0": 10.692,
+    "t1": 15.467
+   }
+  ],
+  "text": "Hear what Jesus said from the cross, before anybody said sorry. \"Then said Jesus, Father, forgive them; for they know not what they do.\"",
+  "t0": 6.911,
+  "t1": 15.467
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "NOBODY APOLOGIZED",
+  "sents": [
+   {
+    "text": "Nobody at that cross apologized.",
+    "quote": false,
+    "t0": 16.067,
+    "t1": 17.693
+   },
+   {
+    "text": "He forgave them anyway.",
+    "quote": false,
+    "t0": 18.191,
+    "t1": 19.649
+   }
+  ],
+  "text": "Nobody at that cross apologized. He forgave them anyway.",
+  "t0": 16.067,
+  "t1": 19.649
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Now, pray with me.",
+    "quote": false,
+    "t0": 20.249,
+    "t1": 21.686
+   }
+  ],
+  "text": "Now, pray with me.",
+  "t0": 20.249,
+  "t1": 21.686
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, they never said sorry, and I have been waiting on it.",
+    "quote": false,
+    "t0": 22.286,
+    "t1": 25.976
+   },
+   {
+    "text": "Today I stop waiting.",
+    "quote": false,
+    "t0": 26.158,
+    "t1": 27.64
+   },
+   {
+    "text": "I forgive them, not because they earned it, but because You forgave me.",
+    "quote": false,
+    "t0": 27.863,
+    "t1": 32.229
+   },
+   {
+    "text": "Take this weight off of me.",
+    "quote": false,
+    "t0": 32.916,
+    "t1": 34.864
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 35.364,
+    "t1": 37.219
+   }
+  ],
+  "text": "Father, they never said sorry, and I have been waiting on it. Today I stop waiting. I forgive them, not because they earned it, but because You forgave me. Take this weight off of me. In Jesus' name, Amen.",
+  "t0": 22.286,
+  "t1": 37.219
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full morning prayer to forgive is on our channel.",
+    "quote": false,
+    "t0": 37.819,
+    "t1": 40.852
+   },
+   {
+    "text": "Pray it with us.",
+    "quote": false,
+    "t0": 41.181,
+    "t1": 42.483
+   }
+  ],
+  "text": "The full morning prayer to forgive is on our channel. Pray it with us.",
+  "t0": 37.819,
+  "t1": 42.483
+ }
+]

@@ -1,0 +1,134 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "WILL I SEE THEM AGAIN?",
+  "sents": [
+   {
+    "text": "Will I ever see them again?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 1.847
+   }
+  ],
+  "text": "Will I ever see them again?",
+  "t0": 0.0,
+  "t1": 1.847
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "1 THESSALONIANS 4:13-14",
+  "sents": [
+   {
+    "text": "\"But I would not have you to be ignorant, brethren, concerning them which are asleep, that ye sorrow not, even as others which have no hope.",
+    "quote": true,
+    "t0": 2.447,
+    "t1": 11.245
+   },
+   {
+    "text": "For if we believe that Jesus died and rose again, even so them also which sleep in Jesus will God bring with him.\"",
+    "quote": true,
+    "t0": 11.645,
+    "t1": 19.784
+   }
+  ],
+  "text": "\"But I would not have you to be ignorant, brethren, concerning them which are asleep, that ye sorrow not, even as others which have no hope. For if we believe that Jesus died and rose again, even so them also which sleep in Jesus will God bring with him.\"",
+  "t0": 2.447,
+  "t1": 19.784
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "NOT WITHOUT HOPE",
+  "sents": [
+   {
+    "text": "You still grieve.",
+    "quote": false,
+    "t0": 20.384,
+    "t1": 21.628
+   },
+   {
+    "text": "But you do not grieve like someone with no hope.",
+    "quote": false,
+    "t0": 21.768,
+    "t1": 24.995
+   }
+  ],
+  "text": "You still grieve. But you do not grieve like someone with no hope.",
+  "t0": 20.384,
+  "t1": 24.995
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "WHY THERE IS HOPE",
+  "sents": [
+   {
+    "text": "Here is why.",
+    "quote": false,
+    "t0": 25.595,
+    "t1": 26.785
+   },
+   {
+    "text": "Jesus walked into death Himself.",
+    "quote": false,
+    "t0": 27.387,
+    "t1": 29.374
+   },
+   {
+    "text": "He died on the cross for our sin, and on the third day He walked out of the grave.",
+    "quote": false,
+    "t0": 29.787,
+    "t1": 34.77
+   }
+  ],
+  "text": "Here is why. Jesus walked into death Himself. He died on the cross for our sin, and on the third day He walked out of the grave.",
+  "t0": 25.595,
+  "t1": 34.77
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "REVELATION 21:4",
+  "sents": [
+   {
+    "text": "\"And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain:",
+    "quote": true,
+    "t0": 35.37,
+    "t1": 44.989
+   },
+   {
+    "text": "for the former things are passed away.\"",
+    "quote": true,
+    "t0": 45.389,
+    "t1": 47.319
+   }
+  ],
+  "text": "\"And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away.\"",
+  "t0": 35.37,
+  "t1": 47.319
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full night prayer for a broken heart is on our channel.",
+    "quote": false,
+    "t0": 47.919,
+    "t1": 50.995
+   },
+   {
+    "text": "Pray it with us tonight.",
+    "quote": false,
+    "t0": 51.471,
+    "t1": 53.04
+   }
+  ],
+  "text": "The full night prayer for a broken heart is on our channel. Pray it with us tonight.",
+  "t0": 47.919,
+  "t1": 53.04
+ }
+]

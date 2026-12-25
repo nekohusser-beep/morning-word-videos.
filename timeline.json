@@ -1,0 +1,902 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "MISSING SOMEONE?",
+  "sents": [
+   {
+    "text": "It is quiet tonight, and you miss them so much it hurts to breathe.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 3.873
+   }
+  ],
+  "text": "It is quiet tonight, and you miss them so much it hurts to breathe.",
+  "t0": 0.0,
+  "t1": 3.873
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "THE EMPTY PLACE",
+  "sents": [
+   {
+    "text": "Their chair.",
+    "quote": false,
+    "t0": 4.213,
+    "t1": 4.774
+   },
+   {
+    "text": "Their number still in your phone.",
+    "quote": false,
+    "t0": 5.013,
+    "t1": 6.614
+   },
+   {
+    "text": "Their voice you would give anything to hear one more time.",
+    "quote": false,
+    "t0": 6.864,
+    "t1": 10.124
+   }
+  ],
+  "text": "Their chair. Their number still in your phone. Their voice you would give anything to hear one more time.",
+  "t0": 4.213,
+  "t1": 10.124
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "PSALM 147:3",
+  "sents": [
+   {
+    "text": "\"He healeth the broken in heart, and bindeth up their wounds.\"",
+    "quote": true,
+    "t0": 10.464,
+    "t1": 14.377
+   }
+  ],
+  "text": "\"He healeth the broken in heart, and bindeth up their wounds.\"",
+  "t0": 10.464,
+  "t1": 14.377
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "HE BINDS IT UP",
+  "sents": [
+   {
+    "text": "Tonight, you do not have to hold it together.",
+    "quote": false,
+    "t0": 14.717,
+    "t1": 17.259
+   },
+   {
+    "text": "Bring Him the broken heart, just like it is.",
+    "quote": false,
+    "t0": 17.517,
+    "t1": 20.281
+   }
+  ],
+  "text": "Tonight, you do not have to hold it together. Bring Him the broken heart, just like it is.",
+  "t0": 14.717,
+  "t1": 20.281
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "5 PRAYERS FOR GRIEF",
+  "sents": [
+   {
+    "text": "We are going to pray over five things grief does to you at night.",
+    "quote": false,
+    "t0": 20.831,
+    "t1": 24.138
+   },
+   {
+    "text": "Stay to the end, because the last one is the hope that you will see them again.",
+    "quote": false,
+    "t0": 24.268,
+    "t1": 28.333
+   }
+  ],
+  "text": "We are going to pray over five things grief does to you at night. Stay to the end, because the last one is the hope that you will see them again.",
+  "t0": 20.831,
+  "t1": 28.333
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "PSALM 34:18",
+  "sents": [
+   {
+    "text": "\"The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.\"",
+    "quote": true,
+    "t0": 28.673,
+    "t1": 34.72
+   }
+  ],
+  "text": "\"The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.\"",
+  "t0": 28.673,
+  "t1": 34.72
+ },
+ {
+  "i": 6,
+  "sec": 1,
+  "screen": "HE IS CLOSE",
+  "sents": [
+   {
+    "text": "He is not far from you tonight.",
+    "quote": false,
+    "t0": 35.06,
+    "t1": 36.593
+   },
+   {
+    "text": "He is close to the brokenhearted.",
+    "quote": false,
+    "t0": 36.765,
+    "t1": 38.853
+   }
+  ],
+  "text": "He is not far from you tonight. He is close to the brokenhearted.",
+  "t0": 35.06,
+  "t1": 38.853
+ },
+ {
+  "i": 7,
+  "sec": 2,
+  "screen": "TYPE ONE WORD",
+  "sents": [
+   {
+    "text": "Before we pray, type one word in the comments.",
+    "quote": false,
+    "t0": 39.403,
+    "t1": 42.247
+   },
+   {
+    "text": "Comfort.",
+    "quote": false,
+    "t0": 42.487,
+    "t1": 43.077
+   },
+   {
+    "text": "Then lie back, and let's pray.",
+    "quote": false,
+    "t0": 43.278,
+    "t1": 45.169
+   }
+  ],
+  "text": "Before we pray, type one word in the comments. Comfort. Then lie back, and let's pray.",
+  "t0": 39.403,
+  "t1": 45.169
+ },
+ {
+  "i": 8,
+  "sec": 3,
+  "screen": "1: THE QUIET HOUSE",
+  "sents": [
+   {
+    "text": "The first is the quiet.",
+    "quote": false,
+    "t0": 45.719,
+    "t1": 47.176
+   },
+   {
+    "text": "The house is too quiet now.",
+    "quote": false,
+    "t0": 47.386,
+    "t1": 48.836
+   },
+   {
+    "text": "The phone does not ring at the time it used to.",
+    "quote": false,
+    "t0": 49.034,
+    "t1": 51.347
+   }
+  ],
+  "text": "The first is the quiet. The house is too quiet now. The phone does not ring at the time it used to.",
+  "t0": 45.719,
+  "t1": 51.347
+ },
+ {
+  "i": 9,
+  "sec": 3,
+  "screen": "JOHN 11:35",
+  "sents": [
+   {
+    "text": "Jesus stood at the grave of His friend Lazarus.",
+    "quote": false,
+    "t0": 51.687,
+    "t1": 54.434
+   },
+   {
+    "text": "And the Bible says, \"Jesus wept.\"",
+    "quote": false,
+    "t0": 54.544,
+    "t1": 57.274
+   }
+  ],
+  "text": "Jesus stood at the grave of His friend Lazarus. And the Bible says, \"Jesus wept.\"",
+  "t0": 51.687,
+  "t1": 57.274
+ },
+ {
+  "i": 10,
+  "sec": 3,
+  "screen": "HE CRIED TOO",
+  "sents": [
+   {
+    "text": "He knew He was about to raise him, and He still cried.",
+    "quote": false,
+    "t0": 57.614,
+    "t1": 60.787
+   },
+   {
+    "text": "Your tears do not mean you have no faith.",
+    "quote": false,
+    "t0": 60.944,
+    "t1": 63.483
+   }
+  ],
+  "text": "He knew He was about to raise him, and He still cried. Your tears do not mean you have no faith.",
+  "t0": 57.614,
+  "t1": 63.483
+ },
+ {
+  "i": 11,
+  "sec": 3,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Now, pray with me.",
+    "quote": false,
+    "t0": 63.823,
+    "t1": 65.472
+   }
+  ],
+  "text": "Now, pray with me.",
+  "t0": 63.823,
+  "t1": 65.472
+ },
+ {
+  "i": 12,
+  "sec": 3,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, this house is so quiet without them.",
+    "quote": false,
+    "t0": 65.812,
+    "t1": 68.471
+   },
+   {
+    "text": "Sit with me in the quiet tonight.",
+    "quote": false,
+    "t0": 68.581,
+    "t1": 70.131
+   },
+   {
+    "text": "You cried at a grave too, so I know You understand.",
+    "quote": false,
+    "t0": 70.361,
+    "t1": 72.911
+   },
+   {
+    "text": "Hold me while I miss them.",
+    "quote": false,
+    "t0": 73.241,
+    "t1": 74.531
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 74.647,
+    "t1": 76.565
+   }
+  ],
+  "text": "Lord, this house is so quiet without them. Sit with me in the quiet tonight. You cried at a grave too, so I know You understand. Hold me while I miss them. In Jesus' name, Amen.",
+  "t0": 65.812,
+  "t1": 76.565
+ },
+ {
+  "i": 13,
+  "sec": 4,
+  "screen": "2: WHAT YOU DIDN'T SAY",
+  "sents": [
+   {
+    "text": "The second is the words you never got to say.",
+    "quote": false,
+    "t0": 77.115,
+    "t1": 79.398
+   },
+   {
+    "text": "The goodbye you missed.",
+    "quote": false,
+    "t0": 79.585,
+    "t1": 80.818
+   },
+   {
+    "text": "The sorry.",
+    "quote": false,
+    "t0": 81.028,
+    "t1": 81.718
+   },
+   {
+    "text": "The I love you.",
+    "quote": false,
+    "t0": 81.968,
+    "t1": 83.286
+   }
+  ],
+  "text": "The second is the words you never got to say. The goodbye you missed. The sorry. The I love you.",
+  "t0": 77.115,
+  "t1": 83.286
+ },
+ {
+  "i": 14,
+  "sec": 4,
+  "screen": "PSALM 56:8",
+  "sents": [
+   {
+    "text": "\"Thou tellest my wanderings: put thou my tears into thy bottle: are they not in thy book?\"",
+    "quote": true,
+    "t0": 83.626,
+    "t1": 88.8
+   }
+  ],
+  "text": "\"Thou tellest my wanderings: put thou my tears into thy bottle: are they not in thy book?\"",
+  "t0": 83.626,
+  "t1": 88.8
+ },
+ {
+  "i": 15,
+  "sec": 4,
+  "screen": "HE KEPT EVERY TEAR",
+  "sents": [
+   {
+    "text": "Not one of your tears was wasted.",
+    "quote": false,
+    "t0": 89.14,
+    "t1": 90.935
+   },
+   {
+    "text": "He saw every one.",
+    "quote": false,
+    "t0": 91.145,
+    "t1": 92.365
+   }
+  ],
+  "text": "Not one of your tears was wasted. He saw every one.",
+  "t0": 89.14,
+  "t1": 92.365
+ },
+ {
+  "i": 16,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, there are things I wish I had said.",
+    "quote": false,
+    "t0": 92.705,
+    "t1": 95.219
+   },
+   {
+    "text": "I cannot say them now, so I am saying them to You.",
+    "quote": false,
+    "t0": 95.389,
+    "t1": 98.099
+   },
+   {
+    "text": "Take the regret I keep replaying, and give me peace tonight.",
+    "quote": false,
+    "t0": 98.29,
+    "t1": 101.589
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 101.875,
+    "t1": 103.639
+   }
+  ],
+  "text": "Father, there are things I wish I had said. I cannot say them now, so I am saying them to You. Take the regret I keep replaying, and give me peace tonight. In Jesus' name, Amen.",
+  "t0": 92.705,
+  "t1": 103.639
+ },
+ {
+  "i": 17,
+  "sec": 5,
+  "screen": "3: WHY, GOD?",
+  "sents": [
+   {
+    "text": "The third is the question.",
+    "quote": false,
+    "t0": 104.189,
+    "t1": 105.817
+   },
+   {
+    "text": "Why did God let this happen?",
+    "quote": false,
+    "t0": 105.974,
+    "t1": 107.987
+   },
+   {
+    "text": "You prayed, and they still went home.",
+    "quote": false,
+    "t0": 108.139,
+    "t1": 110.509
+   }
+  ],
+  "text": "The third is the question. Why did God let this happen? You prayed, and they still went home.",
+  "t0": 104.189,
+  "t1": 110.509
+ },
+ {
+  "i": 18,
+  "sec": 5,
+  "screen": "PSALM 23:4",
+  "sents": [
+   {
+    "text": "\"Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.\"",
+    "quote": true,
+    "t0": 110.849,
+    "t1": 120.766
+   }
+  ],
+  "text": "\"Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.\"",
+  "t0": 110.849,
+  "t1": 120.766
+ },
+ {
+  "i": 19,
+  "sec": 5,
+  "screen": "YOU CAN ASK HIM",
+  "sents": [
+   {
+    "text": "You can bring Him the why.",
+    "quote": false,
+    "t0": 121.106,
+    "t1": 122.484
+   },
+   {
+    "text": "He is not afraid of your questions.",
+    "quote": false,
+    "t0": 122.734,
+    "t1": 124.384
+   },
+   {
+    "text": "He walks the valley with you.",
+    "quote": false,
+    "t0": 124.384,
+    "t1": 126.232
+   }
+  ],
+  "text": "You can bring Him the why. He is not afraid of your questions. He walks the valley with you.",
+  "t0": 121.106,
+  "t1": 126.232
+ },
+ {
+  "i": 20,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, I do not understand why.",
+    "quote": false,
+    "t0": 126.572,
+    "t1": 128.562
+   },
+   {
+    "text": "I am hurt, and I am honest with You about it.",
+    "quote": false,
+    "t0": 128.562,
+    "t1": 131.352
+   },
+   {
+    "text": "I still choose to trust You.",
+    "quote": false,
+    "t0": 131.522,
+    "t1": 133.272
+   },
+   {
+    "text": "Walk me through this valley one night at a time.",
+    "quote": false,
+    "t0": 133.672,
+    "t1": 136.002
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 136.152,
+    "t1": 138.222
+   }
+  ],
+  "text": "Lord, I do not understand why. I am hurt, and I am honest with You about it. I still choose to trust You. Walk me through this valley one night at a time. In Jesus' name, Amen.",
+  "t0": 126.572,
+  "t1": 138.222
+ },
+ {
+  "i": 21,
+  "sec": 6,
+  "screen": "HALFWAY",
+  "sents": [
+   {
+    "text": "If the tears are coming right now, that is all right.",
+    "quote": false,
+    "t0": 138.772,
+    "t1": 141.829
+   },
+   {
+    "text": "Stay right here.",
+    "quote": false,
+    "t0": 142.179,
+    "t1": 143.089
+   },
+   {
+    "text": "Two more, and the last one is the hope.",
+    "quote": false,
+    "t0": 143.277,
+    "t1": 145.945
+   }
+  ],
+  "text": "If the tears are coming right now, that is all right. Stay right here. Two more, and the last one is the hope.",
+  "t0": 138.772,
+  "t1": 145.945
+ },
+ {
+  "i": 22,
+  "sec": 7,
+  "screen": "4: THE NIGHTS ARE LONG",
+  "sents": [
+   {
+    "text": "The fourth is the night itself.",
+    "quote": false,
+    "t0": 146.495,
+    "t1": 148.392
+   },
+   {
+    "text": "The day keeps you busy.",
+    "quote": false,
+    "t0": 148.65,
+    "t1": 149.902
+   },
+   {
+    "text": "But when the lights go off, it all comes back.",
+    "quote": false,
+    "t0": 150.08,
+    "t1": 152.542
+   }
+  ],
+  "text": "The fourth is the night itself. The day keeps you busy. But when the lights go off, it all comes back.",
+  "t0": 146.495,
+  "t1": 152.542
+ },
+ {
+  "i": 23,
+  "sec": 7,
+  "screen": "PSALM 30:5",
+  "sents": [
+   {
+    "text": "\"For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning.\"",
+    "quote": true,
+    "t0": 152.882,
+    "t1": 160.13
+   }
+  ],
+  "text": "\"For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning.\"",
+  "t0": 152.882,
+  "t1": 160.13
+ },
+ {
+  "i": 24,
+  "sec": 7,
+  "screen": "MORNING IS COMING",
+  "sents": [
+   {
+    "text": "The weeping is real.",
+    "quote": false,
+    "t0": 160.47,
+    "t1": 161.562
+   },
+   {
+    "text": "But it does not get the last word.",
+    "quote": false,
+    "t0": 161.735,
+    "t1": 163.792
+   },
+   {
+    "text": "Morning is coming.",
+    "quote": false,
+    "t0": 163.982,
+    "t1": 165.118
+   }
+  ],
+  "text": "The weeping is real. But it does not get the last word. Morning is coming.",
+  "t0": 160.47,
+  "t1": 165.118
+ },
+ {
+  "i": 25,
+  "sec": 7,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, the nights are the hardest.",
+    "quote": false,
+    "t0": 165.458,
+    "t1": 167.31
+   },
+   {
+    "text": "Be my comfort when the lights go off.",
+    "quote": false,
+    "t0": 167.58,
+    "t1": 169.62
+   },
+   {
+    "text": "Let me sleep tonight, and give me the strength to face tomorrow.",
+    "quote": false,
+    "t0": 169.748,
+    "t1": 172.94
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 173.133,
+    "t1": 174.833
+   }
+  ],
+  "text": "Father, the nights are the hardest. Be my comfort when the lights go off. Let me sleep tonight, and give me the strength to face tomorrow. In Jesus' name, Amen.",
+  "t0": 165.458,
+  "t1": 174.833
+ },
+ {
+  "i": 26,
+  "sec": 8,
+  "screen": "5: WILL I SEE THEM AGAIN?",
+  "sents": [
+   {
+    "text": "The fifth is the question under all the others.",
+    "quote": false,
+    "t0": 175.383,
+    "t1": 178.068
+   },
+   {
+    "text": "Is this the end?",
+    "quote": false,
+    "t0": 178.308,
+    "t1": 179.238
+   },
+   {
+    "text": "Will I ever see them again?",
+    "quote": false,
+    "t0": 179.418,
+    "t1": 180.96
+   }
+  ],
+  "text": "The fifth is the question under all the others. Is this the end? Will I ever see them again?",
+  "t0": 175.383,
+  "t1": 180.96
+ },
+ {
+  "i": 27,
+  "sec": 8,
+  "screen": "1 THESSALONIANS 4:13-14",
+  "sents": [
+   {
+    "text": "\"But I would not have you to be ignorant, brethren, concerning them which are asleep, that ye sorrow not, even as others which have no hope.",
+    "quote": true,
+    "t0": 181.3,
+    "t1": 189.863
+   },
+   {
+    "text": "For if we believe that Jesus died and rose again, even so them also which sleep in Jesus will God bring with him.\"",
+    "quote": true,
+    "t0": 190.163,
+    "t1": 196.788
+   }
+  ],
+  "text": "\"But I would not have you to be ignorant, brethren, concerning them which are asleep, that ye sorrow not, even as others which have no hope. For if we believe that Jesus died and rose again, even so them also which sleep in Jesus will God bring with him.\"",
+  "t0": 181.3,
+  "t1": 196.788
+ },
+ {
+  "i": 28,
+  "sec": 8,
+  "screen": "NOT WITHOUT HOPE",
+  "sents": [
+   {
+    "text": "You still grieve.",
+    "quote": false,
+    "t0": 197.128,
+    "t1": 198.822
+   },
+   {
+    "text": "But you do not grieve like someone with no hope.",
+    "quote": false,
+    "t0": 198.968,
+    "t1": 201.382
+   }
+  ],
+  "text": "You still grieve. But you do not grieve like someone with no hope.",
+  "t0": 197.128,
+  "t1": 201.382
+ },
+ {
+  "i": 29,
+  "sec": 9,
+  "screen": "WHY THERE IS HOPE",
+  "sents": [
+   {
+    "text": "Here is why.",
+    "quote": false,
+    "t0": 201.932,
+    "t1": 203.002
+   },
+   {
+    "text": "Jesus walked into death Himself.",
+    "quote": false,
+    "t0": 203.167,
+    "t1": 204.952
+   },
+   {
+    "text": "He died on the cross for our sin, and on the third day He walked out of the grave.",
+    "quote": false,
+    "t0": 205.362,
+    "t1": 210.261
+   }
+  ],
+  "text": "Here is why. Jesus walked into death Himself. He died on the cross for our sin, and on the third day He walked out of the grave.",
+  "t0": 201.932,
+  "t1": 210.261
+ },
+ {
+  "i": 30,
+  "sec": 9,
+  "screen": "JOHN 11:25-26",
+  "sents": [
+   {
+    "text": "\"Jesus said unto her, I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live: And whosoever liveth and believeth in me shall never die.",
+    "quote": true,
+    "t0": 210.601,
+    "t1": 221.142
+   },
+   {
+    "text": "Believest thou this?\"",
+    "quote": true,
+    "t0": 221.442,
+    "t1": 222.728
+   }
+  ],
+  "text": "\"Jesus said unto her, I am the resurrection, and the life: he that believeth in me, though he were dead, yet shall he live: And whosoever liveth and believeth in me shall never die. Believest thou this?\"",
+  "t0": 210.601,
+  "t1": 222.728
+ },
+ {
+  "i": 31,
+  "sec": 9,
+  "screen": "BELIEVEST THOU THIS?",
+  "sents": [
+   {
+    "text": "He asks you the same thing tonight.",
+    "quote": false,
+    "t0": 223.068,
+    "t1": 224.732
+   },
+   {
+    "text": "If you have never trusted Him, you can do it right now, lying right where you are.",
+    "quote": false,
+    "t0": 224.948,
+    "t1": 229.536
+   }
+  ],
+  "text": "He asks you the same thing tonight. If you have never trusted Him, you can do it right now, lying right where you are.",
+  "t0": 223.068,
+  "t1": 229.536
+ },
+ {
+  "i": 32,
+  "sec": 9,
+  "screen": "REVELATION 21:4",
+  "sents": [
+   {
+    "text": "\"And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain:",
+    "quote": true,
+    "t0": 229.876,
+    "t1": 238.521
+   },
+   {
+    "text": "for the former things are passed away.\"",
+    "quote": true,
+    "t0": 238.821,
+    "t1": 240.973
+   }
+  ],
+  "text": "\"And God shall wipe away all tears from their eyes; and there shall be no more death, neither sorrow, nor crying, neither shall there be any more pain: for the former things are passed away.\"",
+  "t0": 229.876,
+  "t1": 240.973
+ },
+ {
+  "i": 33,
+  "sec": 10,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Let's pray together.",
+    "quote": false,
+    "t0": 241.523,
+    "t1": 242.795
+   }
+  ],
+  "text": "Let's pray together.",
+  "t0": 241.523,
+  "t1": 242.795
+ },
+ {
+  "i": 34,
+  "sec": 10,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord Jesus, You are the resurrection and the life.",
+    "quote": false,
+    "t0": 243.135,
+    "t1": 246.299
+   },
+   {
+    "text": "I give You this broken heart tonight.",
+    "quote": false,
+    "t0": 246.505,
+    "t1": 248.179
+   },
+   {
+    "text": "Thank You for every year I had with them.",
+    "quote": false,
+    "t0": 248.499,
+    "t1": 250.548
+   },
+   {
+    "text": "Hold me while I sleep, and fill me with the hope of seeing You face to face.",
+    "quote": false,
+    "t0": 250.928,
+    "t1": 255.199
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 255.389,
+    "t1": 257.289
+   }
+  ],
+  "text": "Lord Jesus, You are the resurrection and the life. I give You this broken heart tonight. Thank You for every year I had with them. Hold me while I sleep, and fill me with the hope of seeing You face to face. In Jesus' name, Amen.",
+  "t0": 243.135,
+  "t1": 257.289
+ },
+ {
+  "i": 35,
+  "sec": 10,
+  "screen": "TYPE: COMFORT",
+  "sents": [
+   {
+    "text": "If you prayed that with me, type Comfort in the comments, and the name of the one you miss.",
+    "quote": false,
+    "t0": 257.629,
+    "t1": 262.619
+   },
+   {
+    "text": "Now rest.",
+    "quote": false,
+    "t0": 262.789,
+    "t1": 263.599
+   },
+   {
+    "text": "He is close.",
+    "quote": false,
+    "t0": 263.769,
+    "t1": 264.715
+   }
+  ],
+  "text": "If you prayed that with me, type Comfort in the comments, and the name of the one you miss. Now rest. He is close.",
+  "t0": 257.629,
+  "t1": 264.715
+ }
+]

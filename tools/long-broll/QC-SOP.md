@@ -10,7 +10,8 @@ What went wrong that day: the phone copies were squeezed to 7 MB (70 kbps video,
 
 ## 2. Voice
 - Chatterbox takes: the chosen take must score 0.985+ with large-v3-turbo.
-- Slow it with rubberband (formant preserved), never atempo, and never slower than 0.95. Pace comes from the pauses, not the stretch.
+- NO time-stretch at all (Neko, Dec 25 2026: "Very robotic and slow speaking"; the old 0.95 stretch rule is dead). Build with direct-voice/assemble_natural.py: natural speed takes (exaggeration .5 to .7, cfg .5), pauses inside a line .30 s, between lines .32 s, between sections .50 s.
+- PACE GATE: python3 tools/long-broll/pace_gate.py words.json [--long] must PASS before Neko gets the file. It checks speed and dead air only. No tool here can hear 'robotic', so never tell him the voice is checked on word match alone.
 - A Short opens on the pain line, never "The first place..." / "The second fear...".
 
 ## 3. Encode (tools/long-broll/build.py defaults)

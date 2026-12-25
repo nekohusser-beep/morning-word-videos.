@@ -35,6 +35,10 @@ jobs:
           for f in voice.wav timeline.json shots.json; do git show "FETCH_HEAD:$f" > "w/$f"; done
           git show "FETCH_HEAD:bed.mp3" > w/bed.mp3 2>/dev/null || rm -f w/bed.mp3  # optional music bed
           ls -la w
+      - name: voice gate (no robotic or airy voice gets built, Neko Dec 25 2026)
+        run: |
+          pip install -q torch torchaudio librosa praat-parselmouth scipy soundfile
+          python3 tools/voice-gate/gate.py w/voice_gate.json w/voice.wav
       - name: build
         run: SIZE="${{ inputs.size }}" python3 tools/long-broll/build.py w
       - name: qa
@@ -57,6 +61,6 @@ jobs:
           [ -f final.mp4 ] && cp final.mp4 "$N-1080p.mp4"
           [ -f preview.mp4 ] && cp preview.mp4 "$N-preview-480p.mp4"
           [ -f captions.srt ] && cp captions.srt "$N.srt"
-          for f in "$N-1080p.mp4" "$N-preview-480p.mp4" "$N.srt" text.ass qa.txt qa_transcript.txt words.json shots_used.json sheet/contact.jpg sheet/first4s.jpg; do
+          for f in "$N-1080p.mp4" "$N-preview-480p.mp4" "$N.srt" text.ass qa.txt voice_gate.json qa_transcript.txt words.json shots_used.json sheet/contact.jpg sheet/first4s.jpg; do
             [ -f "$f" ] && gh release upload "${{ inputs.out }}" "$f" -R "$R" --clobber
           done

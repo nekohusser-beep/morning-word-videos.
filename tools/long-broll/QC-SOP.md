@@ -11,7 +11,8 @@ What went wrong that day: the phone copies were squeezed to 7 MB (70 kbps video,
 ## 2. Voice
 - Chatterbox takes: the chosen take must score 0.985+ with large-v3-turbo.
 - NO time-stretch at all (Neko, Dec 25 2026: "Very robotic and slow speaking"; the old 0.95 stretch rule is dead). Build with direct-voice/assemble_natural.py: natural speed takes (exaggeration .5 to .7, cfg .5), pauses inside a line .30 s, between lines .32 s, between sections .50 s.
-- PACE GATE: python3 tools/long-broll/pace_gate.py words.json [--long] must PASS before Neko gets the file. It checks speed and dead air only. No tool here can hear 'robotic', so never tell him the voice is checked on word match alone.
+- PACE GATE: python3 tools/long-broll/pace_gate.py words.json [--long] must PASS before Neko gets the file. It checks speed and dead air only.
+- VOICE GATE (Neko, Dec 25 2026: no robotic or airy sound, ever): tools/voice-gate/gate.py must PASS on voice.wav (UTMOS every 10 s window 3.8+, mean 4.0+, flatness 0.054 or less). long-broll.yml runs it before every build and stops on FAIL. Clone from direct-voice/martyrs_ref_clean.wav. Evidence and numbers: tools/voice-gate/README.md.
 - A Short opens on the pain line, never "The first place..." / "The second fear...".
 
 ## 3. Encode (tools/long-broll/build.py defaults)

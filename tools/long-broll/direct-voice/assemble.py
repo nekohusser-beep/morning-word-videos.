@@ -1,3 +1,4 @@
+raise SystemExit('RETIRED Dec 25 2026: this stretched the voice (atempo .92) and made it robotic. Use assemble_natural.py; tools/voice-gate/gate.py must PASS.')
 import json,sys,re,difflib,os,numpy as np,soundfile as sf
 S=sys.argv[1];D=S+'/tts';T=json.load(open(S+'/w/timeline2.json'));J=json.load(open(S+'/chunks.json'))
 N=lambda t:[x for x in (re.sub(r"[^a-z0-9']","",y) for y in t.lower().replace("’","'").replace("-"," ").split()) if x]

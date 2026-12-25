@@ -1,0 +1,53 @@
+=== KEYWORDS: prayer to forgive yourself ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer to forgive yourself             | 41 medium    |  112.8K |    3.3K |  40% |  20%
+prayer to forgive myself               | 34 low       |   68.8K |    2.4K |  10% |  10%
+what does it mean to forgive yourself  | 39 low       |  167.9K |    2.3K |   0% |   0%
+MATCHING (0): 
+QUESTIONS (1): what does it mean to forgive yourself
+RELATED (2): prayer to forgive myself | prayer to forgive someone who hurt you
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: a prayer when you lose a loved one ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+a prayer when you lose a loved one     | 38 low       |  189.5K |     918 |  10% |   0%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: will i see my loved ones in heaven ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+will i see my loved ones in heaven     | 45 medium    |  316.2K |   20.8K |  10% |  30%
+will you see your loved ones in heaven | 40 medium    |  286.8K |   13.2K |   0% |   0%
+will i know my loved ones in heaven    | 38 low       |   56.3K |      4K |  30% |  10%
+will i see my family in heaven         | 36 low       |   59.4K |    7.1K |  10% |  10%
+will i recognize my family in heaven   | 35 low       |  203.6K |    8.2K |  10% |  20%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (5): will you see your loved ones in heaven | will i know my loved ones in heaven | will i see my family in heaven | will i recognize my family in heaven | do your loved ones in heaven knows we miss them
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer to forgive someone who hurt you shorts ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer to forgive someone who hurt you | 26 low       |    3.6K |     215 |   0% |  60%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (1): prayer to forgive someone who hurt you
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: jesus wept ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+jesus wept                             | 42 medium    |  333.2K |   10.5K |  90% |  20%
+jesus wept too                         | 27 low       |    1.7K |     418 |  80% |  70%
+jesus wept demon hunter                | 17 very low  |     658 |     342 | 100% |  60%
+jesus wept scrim                       | 15 very low  |    2.9K |    4.5K |  90% |  60%
+jesus wept community                   | 20 low       |   58.2K |    1.4K |  10% |  10%
+jesus wept the chosen                  | 25 low       |   80.1K |    9.1K |  10% |  30%
+jesus wept baby's baby                 | 21 low       |   64.4K |   23.6K |   0% |  10%
+jesus wept suffocation                 | 14 very low  |    9.9K |     219 |  60% |  50%
+jesus wept sia                         | 17 very low  |    1.5K |     768 |  70% |  70%
+jesus wept song                        | 26 low       |    8.1K |    8.7K |  20% |  50%
+how jesus wept sia                     | 11 very low  |    1.5K |     760 |   0% |  90%
+why did jesus wept                     | 29 low       |   45.1K |    2.6K |   0% |  20%
+why jesus wept                         | 33 low       |   45.1K |    2.7K |  40% |  30%
+MATCHING (116): jesus wept too | jesus wept demon hunter | jesus wept scrim | jesus wept community | jesus wept the chosen | jesus wept baby's baby | jesus wept suffocation | jesus wept sia | jesus wept song | jesus wept the chosen scene | how jesus wept sia | why did jesus wept | why jesus wept | why jesus wept over lazarus | i'm why jesus wept | what does jesus wept mean | when jesus wept | when jesus wept william billings | when jesus wept william schuman | when jesus wept euphonium solo | when jesus wept the falling tear | when jesus wept billings | when jesus wept band | when jesus wept round | when jesus wept choir | when jesus wept gwyneth walker | when jesus wept canon | when jesus wept orchestra | jesus wept animation | jesus wept album | jesus wept angerfist | jesus wept by apostle johnson suleman | jesus wept full album | and jesus wept community | and jesus wept | and jesus wept efisio cross | jesus wept band | jesus wept broken crown | jesus wept bible verse | jesus wept bible story
+QUESTIONS (21): how jesus wept sia | why did jesus wept | why jesus wept | why jesus wept over lazarus | why jesus cried when lazarus died | why jesus cry | what does jesus wept mean | when jesus wept | when jesus wept william billings | when jesus wept william schuman | when jesus wept euphonium solo | when jesus wept the falling tear | when jesus wept billings | when jesus wept band | when jesus wept round | when jesus wept choir | when jesus wept gwyneth walker | when jesus wept canon | when jesus wept orchestra | did jesus cry | does jesus cry
+RELATED (43): jesus and cry | jesus crying chosen | jesus don't cry wilco | jesus don't cry karaoke | jesus cries edge of sanity | jesus cry edit | jesus weeping for lazarus | jesus cried for jerusalem | jesus weeps for jerusalem | jesus cries for john | jesus cry for me | jesus cry for you | jesus cry for you song | jesus cry holy | jesus crying in the garden | jesus praying in the garden the chosen | jesus crying in ferrari | jesus cries in the chosen | jesus i'm crying out | jesus i'm crying out ava thorne | jesus is crying | jesus weeping over jerusalem | jesus cries karaoke | jesus cries love you | jesus cry lyrics | jesus cry my living hope | jesus cries movie | jesus cry music | jesus cries nelson miller | jesus crying on the cross | jesus weeps over jerusalem the chosen | jesus cries out to god | jesus of cry | jesus cries riley clemmons | jesus cries riley clemmons lyrics | jesus cries riley clemmons karaoke | jesus cried runaway bride | jesus you want with me spalexma | jesus crying video | jesus cry with me
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

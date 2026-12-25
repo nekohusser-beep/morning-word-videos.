@@ -1,0 +1,27 @@
+name: s1225-finalcheck
+on: {push: {branches: [tmp-s1225-finalcheck]}}
+permissions: {contents: write}
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    env: {GITHUB_TOKEN: "${{ github.token }}", GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true; pip install -q torch torchaudio librosa soundfile praat-parselmouth scipy faster-whisper
+      - run: |
+          mkdir a
+          for r in $(cat rels.txt); do
+            RID=$(for pg in 1 2; do gh api "repos/${{ github.repository }}/releases?per_page=100&page=$pg" --jq ".[]|select(.tag_name==\"$r\")|.id"; done | head -1)
+            gh api "repos/${{ github.repository }}/releases/$RID/assets" --jq '.[]|[.id,.name]|@tsv' > as.tsv
+            V=$(grep -P '\t.*1080p\.mp4$' as.tsv | cut -f1 | head -1); S=$(grep -P '\t.*\.srt$' as.tsv | cut -f1 | head -1)
+            gh api -H "Accept: application/octet-stream" "repos/${{ github.repository }}/releases/assets/$V" > v.mp4 && ffmpeg -nostdin -v error -y -i v.mp4 -vn -ac 1 -ar 24000 a/$r.wav; rm -f v.mp4
+            gh api -H "Accept: application/octet-stream" "repos/${{ github.repository }}/releases/assets/$S" > a/$r.srt
+          done; ls a
+      - run: python3 gate.py r.json a/*.wav || true
+      - run: python3 asr.py
+      - run: |
+          mkdir out; cp r.json asr.json out/; cd out; git init -q; git checkout -q -b tmp-s1225-finalcheckout; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm f
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1225-finalcheckout

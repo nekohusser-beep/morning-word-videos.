@@ -1,0 +1,46 @@
+{
+ "covered-ps91-v3": {
+  "match": "886/890",
+  "pct": 99.6,
+  "missed": [
+   "in",
+   "labour",
+   "for evermore"
+  ]
+ },
+ "direction-ps1438-v2": {
+  "match": "969/974",
+  "pct": 99.5,
+  "missed": [
+   "lovingkindness",
+   "does",
+   "gives",
+   "two more"
+  ]
+ },
+ "messedup-lm322-v2": {
+  "match": "976/994",
+  "pct": 98.2,
+  "missed": [
+   "ones that hurt",
+   "jesus'",
+   "jesus'",
+   "jesus'",
+   "two",
+   "jesus'",
+   "for ever",
+   "jesus'",
+   "to day",
+   "shalt",
+   "shalt",
+   "shalt",
+   "jesus'",
+   "goodnight"
+  ]
+ },
+ "shorts1223-ada-v4": {
+  "match": "113/113",
+  "pct": 100.0,
+  "missed": []
+ }
+}

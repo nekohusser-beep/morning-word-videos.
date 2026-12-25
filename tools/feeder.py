@@ -94,7 +94,15 @@ def voice_ok(f, it):
     from check import gate_video
     tmp = os.path.join(tempfile.gettempdir(), "card-gate.mp4")
     try:
-        data = urllib.request.urlopen(urllib.request.Request(it["video"], headers={"User-Agent": "feeder"}), timeout=300).read()
+        import time
+        for n in range(4):  # the video host sometimes answers 503 (busy); wait and try again
+            try:
+                data = urllib.request.urlopen(urllib.request.Request(it["video"], headers={"User-Agent": "feeder"}), timeout=300).read()
+                break
+            except Exception:
+                if n == 3:
+                    raise
+                time.sleep(15 * (n + 1))
         open(tmp, "wb").write(data)
         ok, why = gate_video(tmp, label=os.path.basename(f))
     except Exception as e:

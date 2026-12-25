@@ -36,6 +36,7 @@ jobs:
           git show "FETCH_HEAD:bed.mp3" > w/bed.mp3 2>/dev/null || rm -f w/bed.mp3  # optional music bed
           ls -la w
       - name: voice gate (no robotic or airy voice gets built, Neko Dec 25 2026)
+        env: {GITHUB_TOKEN: "${{ github.token }}"}
         run: |
           pip install -q torch torchaudio librosa praat-parselmouth scipy soundfile
           python3 tools/voice-gate/gate.py w/voice_gate.json w/voice.wav

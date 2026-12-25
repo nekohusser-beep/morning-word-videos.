@@ -5,7 +5,7 @@ FAIL if any window < WIN_MIN or the mean < MEAN_MIN or flatness > FLAT_MAX (see 
 Exit code 1 when any file fails, so a workflow step that runs it stops the build."""
 import sys,json,os,subprocess,tempfile,numpy as np,soundfile as sf,torch,librosa,parselmouth,scipy.signal as ss
 WIN_MIN=float(os.environ.get('GATE_WIN_MIN',3.8));MEAN_MIN=float(os.environ.get('GATE_MEAN_MIN',4.0));FLAT_MAX=float(os.environ.get('GATE_FLAT_MAX',0.054))
-pred=torch.hub.load("tarepan/SpeechMOS:v1.2.0","utmos22_strong",trust_repo=True)
+pred=torch.hub.load("tarepan/SpeechMOS:v1.2.0","utmos22_strong",trust_repo=True,skip_validation=True)
 def load(f):
     if not f.endswith('.wav'):
         t=tempfile.mktemp(suffix='.wav');subprocess.run(['ffmpeg','-nostdin','-v','error','-y','-i',f,'-ac','1','-ar','24000',t],check=True);f=t

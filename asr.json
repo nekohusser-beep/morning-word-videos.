@@ -1,0 +1,87 @@
+{
+ "forgive-ep432-v2": {
+  "match": "914/921",
+  "pct": 99.2,
+  "missed": [
+   "said you",
+   "three days later",
+   "rose again"
+  ]
+ },
+ "missing-ps1473-v2": {
+  "match": "795/819",
+  "pct": 97.1,
+  "missed": [
+   "jesus'",
+   "every one",
+   "jesus'",
+   "yea",
+   "jesus'",
+   "favour",
+   "jesus'",
+   "here is why jesus walked into death himself he died on the cross for our",
+   "jesus'"
+  ]
+ },
+ "shorts1223-adb-v2": {
+  "match": "133/133",
+  "pct": 100.0,
+  "missed": []
+ },
+ "shorts1223-mua-v3": {
+  "match": "122/122",
+  "pct": 100.0,
+  "missed": []
+ },
+ "shorts1223-mub-v4": {
+  "match": "107/107",
+  "pct": 100.0,
+  "missed": []
+ },
+ "shorts1224-cva-v4": {
+  "match": "128/129",
+  "pct": 99.2,
+  "missed": [
+   "flieth"
+  ]
+ },
+ "shorts1224-cvb-v5": {
+  "match": "112/114",
+  "pct": 98.2,
+  "missed": [
+   "for evermore"
+  ]
+ },
+ "shorts1224-dra-v4": {
+  "match": "141/142",
+  "pct": 99.3,
+  "missed": [
+   "lovingkindness"
+  ]
+ },
+ "shorts1224-drb-v4": {
+  "match": "130/130",
+  "pct": 100.0,
+  "missed": []
+ },
+ "shorts1225-fga-v5": {
+  "match": "107/107",
+  "pct": 100.0,
+  "missed": []
+ },
+ "shorts1225-fgb-v3": {
+  "match": "136/136",
+  "pct": 100.0,
+  "missed": []
+ },
+ "shorts1225-msa-v3": {
+  "match": "126/126",
+  "pct": 100.0,
+  "missed": []
+ },
+ "shorts1225-msb-v3": {
+  "match": "147/147",
+  "pct": 100.0,
+  "missed": []
+ }
+}

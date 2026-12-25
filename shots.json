@@ -1,0 +1,41 @@
+{
+"hook_cuts": [],
+"clips": {
+"n_win_sad": "https://videos.pexels.com/video-files/6654157/6654157-uhd_3840_2160_25fps.mp4",
+"nx_phonebed2": "https://videos.pexels.com/video-files/6943545/6943545-uhd_4096_2160_25fps.mp4",
+"star_lake": "https://videos.pexels.com/video-files/3493603/3493603-uhd_3840_2160_25fps.mp4",
+"g_cemetery_drone": "https://videos.pexels.com/video-files/8178344/8178344-uhd_3840_2160_24fps.mp4",
+"n_win_beside": "https://videos.pexels.com/video-files/4360567/4360567-uhd_3840_2160_24fps.mp4",
+"n_candles": "https://videos.pexels.com/video-files/4707807/4707807-uhd_4096_2160_30fps.mp4",
+"n_elder_frame_cry": "https://videos.pexels.com/video-files/8861607/8861607-uhd_4096_2160_25fps.mp4",
+"pray_group": "https://videos.pexels.com/video-files/6861292/6861292-uhd_3840_2160_25fps.mp4",
+"n_stars3": "https://videos.pexels.com/video-files/14058189/14058189-uhd_3840_2160_24fps.mp4"
+},
+"lines": [
+[
+"n_win_sad"
+],
+[
+"nx_phonebed2"
+],
+[
+"star_lake"
+],
+[
+"g_cemetery_drone"
+],
+[
+"n_win_beside"
+],
+[
+"n_candles"
+],
+[
+"n_elder_frame_cry",
+"pray_group"
+],
+[
+"n_stars3"
+]
+]
+}

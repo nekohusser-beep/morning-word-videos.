@@ -1,0 +1,184 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "MISSING SOMEONE?",
+  "sents": [
+   {
+    "text": "Missing someone tonight?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 1.31
+   }
+  ],
+  "text": "Missing someone tonight?",
+  "t0": 0.0,
+  "t1": 1.31
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "THE EMPTY PLACE",
+  "sents": [
+   {
+    "text": "Their chair.",
+    "quote": false,
+    "t0": 1.65,
+    "t1": 2.211
+   },
+   {
+    "text": "Their number still in your phone.",
+    "quote": false,
+    "t0": 2.45,
+    "t1": 4.051
+   },
+   {
+    "text": "Their voice you would give anything to hear one more time.",
+    "quote": false,
+    "t0": 4.301,
+    "t1": 7.561
+   }
+  ],
+  "text": "Their chair. Their number still in your phone. Their voice you would give anything to hear one more time.",
+  "t0": 1.65,
+  "t1": 7.561
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "PSALM 147:3",
+  "sents": [
+   {
+    "text": "\"He healeth the broken in heart, and bindeth up their wounds.\"",
+    "quote": true,
+    "t0": 7.901,
+    "t1": 11.814
+   }
+  ],
+  "text": "\"He healeth the broken in heart, and bindeth up their wounds.\"",
+  "t0": 7.901,
+  "t1": 11.814
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "JOHN 11:35",
+  "sents": [
+   {
+    "text": "Jesus stood at the grave of His friend Lazarus.",
+    "quote": false,
+    "t0": 12.154,
+    "t1": 14.901
+   },
+   {
+    "text": "And the Bible says, \"Jesus wept.\"",
+    "quote": false,
+    "t0": 15.011,
+    "t1": 17.741
+   }
+  ],
+  "text": "Jesus stood at the grave of His friend Lazarus. And the Bible says, \"Jesus wept.\"",
+  "t0": 12.154,
+  "t1": 17.741
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "HE CRIED TOO",
+  "sents": [
+   {
+    "text": "He knew He was about to raise him, and He still cried.",
+    "quote": false,
+    "t0": 18.081,
+    "t1": 21.253
+   },
+   {
+    "text": "Your tears do not mean you have no faith.",
+    "quote": false,
+    "t0": 21.411,
+    "t1": 23.95
+   }
+  ],
+  "text": "He knew He was about to raise him, and He still cried. Your tears do not mean you have no faith.",
+  "t0": 18.081,
+  "t1": 23.95
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Now, pray with me.",
+    "quote": false,
+    "t0": 24.29,
+    "t1": 25.939
+   }
+  ],
+  "text": "Now, pray with me.",
+  "t0": 24.29,
+  "t1": 25.939
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, this house is so quiet without them.",
+    "quote": false,
+    "t0": 26.279,
+    "t1": 28.938
+   },
+   {
+    "text": "Sit with me in the quiet tonight.",
+    "quote": false,
+    "t0": 29.048,
+    "t1": 30.598
+   },
+   {
+    "text": "You cried at a grave too, so I know You understand.",
+    "quote": false,
+    "t0": 30.828,
+    "t1": 33.378
+   },
+   {
+    "text": "Hold me while I miss them.",
+    "quote": false,
+    "t0": 33.708,
+    "t1": 34.998
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 35.114,
+    "t1": 37.032
+   }
+  ],
+  "text": "Lord, this house is so quiet without them. Sit with me in the quiet tonight. You cried at a grave too, so I know You understand. Hold me while I miss them. In Jesus' name, Amen.",
+  "t0": 26.279,
+  "t1": 37.032
+ },
+ {
+  "i": 7,
+  "sec": 7,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full night prayer for a broken heart is on our channel.",
+    "quote": false,
+    "t0": 37.372,
+    "t1": 40.361
+   },
+   {
+    "text": "Pray it with us tonight.",
+    "quote": false,
+    "t0": 40.512,
+    "t1": 41.757
+   }
+  ],
+  "text": "The full night prayer for a broken heart is on our channel. Pray it with us tonight.",
+  "t0": 37.372,
+  "t1": 41.757
+ }
+]

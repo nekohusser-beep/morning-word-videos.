@@ -1,0 +1,92 @@
+[
+ {
+  "i": 0,
+  "sec": 9,
+  "screen": "MOMENT 4: THE MIRROR",
+  "sents": [
+   {
+    "text": "The fourth moment nobody else hears.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 1.817
+   },
+   {
+    "text": "It is the way you talk to yourself.",
+    "quote": false,
+    "t0": 2.047,
+    "t1": 3.847
+   },
+   {
+    "text": "You are so stupid.",
+    "quote": false,
+    "t0": 4.057,
+    "t1": 5.147
+   },
+   {
+    "text": "You always mess it up.",
+    "quote": false,
+    "t0": 5.357,
+    "t1": 6.547
+   },
+   {
+    "text": "Nobody wants you here.",
+    "quote": false,
+    "t0": 6.777,
+    "t1": 8.068
+   },
+   {
+    "text": "You would never let anyone speak to your friend like that, but you say it to yourself every day.",
+    "quote": false,
+    "t0": 8.368,
+    "t1": 13.221
+   }
+  ],
+  "text": "The fourth moment nobody else hears. It is the way you talk to yourself. You are so stupid. You always mess it up. Nobody wants you here. You would never let anyone speak to your friend like that, but you say it to yourself every day.",
+  "t0": 0.0,
+  "t1": 13.221
+ },
+ {
+  "i": 1,
+  "sec": 9,
+  "screen": "PSALM 19:14",
+  "sents": [
+   {
+    "text": "\"Let the words of my mouth, and the meditation of my heart, be acceptable in thy sight, O LORD, my strength, and my redeemer.\"",
+    "quote": true,
+    "t0": 13.561,
+    "t1": 21.481
+   },
+   {
+    "text": "The meditation of your heart counts too.",
+    "quote": false,
+    "t0": 21.661,
+    "t1": 23.916
+   },
+   {
+    "text": "The words in your own head are words God hears.",
+    "quote": false,
+    "t0": 24.216,
+    "t1": 27.058
+   }
+  ],
+  "text": "\"Let the words of my mouth, and the meditation of my heart, be acceptable in thy sight, O LORD, my strength, and my redeemer.\" The meditation of your heart counts too. The words in your own head are words God hears.",
+  "t0": 13.561,
+  "t1": 27.058
+ },
+ {
+  "i": 2,
+  "sec": 10,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full morning prayer to guard your words is on our channel. Pray it with us.",
+    "quote": false,
+    "t0": 27.398,
+    "t1": 31.761
+   }
+  ],
+  "text": "The full morning prayer to guard your words is on our channel. Pray it with us.",
+  "t0": 27.398,
+  "t1": 31.761
+ }
+]

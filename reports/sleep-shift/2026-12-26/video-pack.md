@@ -37,11 +37,11 @@ IQ Vid (run 51950081316): "perfect peace prayer" medium 42, 17.1K views a day la
 
 Title:
 ```
-Mind Racing Already? Morning Prayer for Perfect Peace of Mind | Isaiah 26:3
+Woke Up Worried? Morning Prayer for Perfect Peace | Isaiah 26:3
 ```
 Description:
 ```
-Mind racing already? Your eyes opened this morning and your mind was already running: the bills, the people you love, the what ifs. This morning prayer for perfect peace takes the five thoughts that race the hardest and stays your mind on Him, one at a time: the money, the people you can't fix, the what ifs, the replay of yesterday, and the voice that says "I can't do this." Then it goes to the cross, where your peace was paid for.
+Woke up worried? Your eyes opened this morning and your mind was already running: the bills, the people you love, the what ifs. This morning prayer for perfect peace takes the five thoughts that race the hardest and stays your mind on Him, one at a time: the money, the people you can't fix, the what ifs, the replay of yesterday, and the voice that says "I can't do this." Then it goes to the cross, where your peace was paid for.
 
 "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee." Isaiah 26:3
 
@@ -70,7 +70,7 @@ Pinned comment:
 ```
 Type one word: Peace. Whatever was racing through your mind when you woke up, give it to Him right now. Lord, keep every mind here stayed on You today. In Jesus' name, Amen.
 ```
-Thumbnail: peace-thumbnail.jpg (MIND ALREADY RACING?), a frame from a clip inside the long, no captions.
+Thumbnail: peace-thumbnail.jpg (WOKE UP WORRIED?), a frame from a clip inside the long, no captions.
 
 ## LONG 2 (night): Storm Raging Tonight? (Psalm 107:29)
 
@@ -121,10 +121,10 @@ IQ Vid proven Shorts (run 51950867941): the big ones say plainly what the prayer
 
 ### Short 1a (points to Long 1), 39 s
 ```
-Mind Racing the Second You Wake Up? A Prayer for Peace of Mind | Isaiah 26:3
+Worried the Second You Wake Up? A Prayer for Peace of Mind | Isaiah 26:3
 ```
 ```
-Mind racing the second you wake up? Not a little peace. Perfect peace, for the mind that stays on Him. The full morning prayer is on our channel: "Mind Racing Already? Morning Prayer for Perfect Peace of Mind | Isaiah 26:3".
+Mind racing the second you wake up? Not a little peace. Perfect peace, for the mind that stays on Him. The full morning prayer is on our channel: "Woke Up Worried? Morning Prayer for Perfect Peace | Isaiah 26:3".
 
 "Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee." Isaiah 26:3
 #shorts #prayer #peaceofmind
@@ -137,7 +137,7 @@ a prayer for peace of mind, prayer for peace of mind, perfect peace prayer, morn
 Scared of What Might Happen? A Prayer for Worry and Anxiety | Matthew 6:34
 ```
 ```
-Scared of what might happen today? Most of what you are carrying this morning has not even happened. The full morning prayer is on our channel: "Mind Racing Already? Morning Prayer for Perfect Peace of Mind | Isaiah 26:3".
+Scared of what might happen today? Most of what you are carrying this morning has not even happened. The full morning prayer is on our channel: "Woke Up Worried? Morning Prayer for Perfect Peace | Isaiah 26:3".
 
 "Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof." Matthew 6:34
 #shorts #prayer #worry
@@ -171,6 +171,12 @@ Feel like you are sinking tonight? Peter cried "Lord, save me," and Jesus caught
 ```
 lord save me prayer, jesus save me prayer, prayer when life feels like a storm, feel like sinking, prayer for money worries, matthew 14:30, peter walking on water, night prayer, christian shorts, kjv
 ```
+
+## Duplicate check (Dec 26, after Neko asked)
+- The first morning title "Mind Racing Already? ... | Isaiah 26:3" was almost the same as a card Short already public since Dec 12 (HXPV-l07w0Y "Mind Racing Already? Morning Prayer for Anxiety | Isaiah 26:3 KJV") and close to T_eEAYGeG08 "Mind Racing? Night Prayer Before Sleep" (Dec 19). Renamed: the long is now "Woke Up Worried? Morning Prayer for Perfect Peace | Isaiah 26:3", Short 1a is "Worried the Second You Wake Up? ...", new thumbnail WOKE UP WORRIED?. The videos themselves are new (new script, new voice, new edit).
+- No other title on the channel, in the upload jobs or in the card queue matches these 6 titles. Same verse used before in a card: Psalm 107:29 (GrRpuycCvDI, Dec 9 card), Psalm 46:1 (Qq6Jrnbq34M, Nov 25 card), Mark 4:39 inside the night long (tZ09rsWqgjc, Oct 28). Different format and title, not duplicates.
+- Close cousins in the unposted packs: the Dec 21 Short "No Words Left to Pray? Peter Only Said This | Matthew 14:30" uses the same Peter moment as Short 2b. Different angle (no words to pray vs money sinking); keep them at least a week apart when scheduling.
+- New Year long: replaces n1TMXpHQ7Eg (private, retired), not a second copy. The held Dec 27 card "Afraid of What's Next? Morning Prayer for Fear | Deuteronomy 31:8" uses the same verse; 4 days apart.
 
 ## Posting checklist (all 6, nothing done, waits on Glasser + your yes)
 

@@ -1,0 +1,39 @@
+name: s1226-finalcheck
+on: {push: {branches: [tmp-s1226-finalcheck]}}
+permissions: {contents: write}
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    strategy: {fail-fast: false, matrix: {r: [peace-is263-v1, storm-ps10729-v2, newyear-deut318-v4, shorts1226-pca-v1, shorts1226-pcb-v2, shorts1226-psc-v2, shorts1226-psd-v3, phone]}}
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1; pip install -q faster-whisper soundfile torch torchaudio librosa praat-parselmouth scipy imageio-ffmpeg
+          mkdir o
+          if [ "${{ matrix.r }}" = phone ]; then python3 voice-gate/check.py phone/*.mp4 > o/phone_gate.txt 2>&1 || true; cp voice-gate/ledger.json o/phone_ledger.json || true; exit 0; fi
+          RID=$(gh api "repos/${{ github.repository }}/releases?per_page=100" --jq '.[]|select(.tag_name=="${{ matrix.r }}" or .name=="${{ matrix.r }}")|.id' | head -1)
+          AID=$(gh api "repos/${{ github.repository }}/releases/$RID/assets" --jq '.[]|select(.name|endswith("1080p.mp4"))|.id')
+          gh api -H "Accept: application/octet-stream" "repos/${{ github.repository }}/releases/assets/$AID" > v.mp4
+          python3 voice-gate/check.py v.mp4 > o/${{ matrix.r }}_gate.txt 2>&1 || true; cp voice-gate/ledger.json o/${{ matrix.r }}_ledger.json || true
+          ffmpeg -nostdin -v error -i v.mp4 -ac 1 -ar 16000 a.wav
+          python3 -c "
+          from faster_whisper import WhisperModel
+          m=WhisperModel('large-v3',compute_type='int8')
+          import soundfile as sf; a,_=sf.read('a.wav',dtype='float32'); s,_=m.transcribe(a,language='en',beam_size=5,word_timestamps=False)
+          open('o/${{ matrix.r }}.txt','w').write('\n'.join('%.1f %s'%(x.start,x.text.strip()) for x in s))"
+      - uses: actions/upload-artifact@v4
+        with: {name: "${{ matrix.r }}", path: o/}
+  c:
+    needs: a
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {path: art}
+      - run: |
+          mkdir out; cp art/*/* out/; cd out; git init -q; git checkout -q -b tmp-s1226-finalcheckout; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm a
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1226-finalcheckout

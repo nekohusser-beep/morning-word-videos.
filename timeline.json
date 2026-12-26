@@ -1,0 +1,1442 @@
+[
+ {
+  "i": 0,
+  "sec": 1,
+  "screen": "YOU SAID IT AGAIN",
+  "sents": [
+   {
+    "text": "You said it again.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 0.829
+   },
+   {
+    "text": "The thing you promised yourself you would not say.",
+    "quote": false,
+    "t0": 0.97,
+    "t1": 3.9
+   }
+  ],
+  "text": "You said it again. The thing you promised yourself you would not say.",
+  "t0": 0.0,
+  "t1": 3.9
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "THE KITCHEN",
+  "sents": [
+   {
+    "text": "Maybe it came out in the kitchen before anybody had coffee.",
+    "quote": false,
+    "t0": 4.24,
+    "t1": 7.13
+   }
+  ],
+  "text": "Maybe it came out in the kitchen before anybody had coffee.",
+  "t0": 4.24,
+  "t1": 7.13
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "THE TEXT",
+  "sents": [
+   {
+    "text": "Maybe it was a text you sent too fast.",
+    "quote": false,
+    "t0": 7.47,
+    "t1": 9.558
+   }
+  ],
+  "text": "Maybe it was a text you sent too fast.",
+  "t0": 7.47,
+  "t1": 9.558
+ },
+ {
+  "i": 3,
+  "sec": 1,
+  "screen": "THE MIRROR",
+  "sents": [
+   {
+    "text": "Maybe it was the thing you whispered to yourself in the mirror.",
+    "quote": false,
+    "t0": 9.898,
+    "t1": 12.85
+   }
+  ],
+  "text": "Maybe it was the thing you whispered to yourself in the mirror.",
+  "t0": 9.898,
+  "t1": 12.85
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "GOD CAN GUARD IT",
+  "sents": [
+   {
+    "text": "And once a word is out, you cannot pull it back.",
+    "quote": false,
+    "t0": 13.19,
+    "t1": 15.349
+   },
+   {
+    "text": "But you can ask God to stand at the door before the next one leaves.",
+    "quote": false,
+    "t0": 15.495,
+    "t1": 18.957
+   }
+  ],
+  "text": "And once a word is out, you cannot pull it back. But you can ask God to stand at the door before the next one leaves.",
+  "t0": 13.19,
+  "t1": 18.957
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "PSALM 141:3",
+  "sents": [
+   {
+    "text": "\"Set a watch, O LORD, before my mouth; keep the door of my lips.\"",
+    "quote": true,
+    "t0": 19.297,
+    "t1": 23.382
+   }
+  ],
+  "text": "\"Set a watch, O LORD, before my mouth; keep the door of my lips.\"",
+  "t0": 19.297,
+  "t1": 23.382
+ },
+ {
+  "i": 6,
+  "sec": 2,
+  "screen": "FIVE MOMENTS",
+  "sents": [
+   {
+    "text": "That is our prayer this morning.",
+    "quote": false,
+    "t0": 23.932,
+    "t1": 25.963
+   },
+   {
+    "text": "We are going to walk through five moments where our words go wrong, and hand each one to the Lord before the day starts.",
+    "quote": false,
+    "t0": 26.167,
+    "t1": 32.923
+   },
+   {
+    "text": "Stay with me to the end, because the last one is the most important thing your mouth will ever say.",
+    "quote": false,
+    "t0": 33.223,
+    "t1": 38.058
+   }
+  ],
+  "text": "That is our prayer this morning. We are going to walk through five moments where our words go wrong, and hand each one to the Lord before the day starts. Stay with me to the end, because the last one is the most important thing your mouth will ever say.",
+  "t0": 23.932,
+  "t1": 38.058
+ },
+ {
+  "i": 7,
+  "sec": 3,
+  "screen": "A GUARD AT THE DOOR",
+  "sents": [
+   {
+    "text": "David wrote that prayer.",
+    "quote": false,
+    "t0": 38.608,
+    "t1": 39.818
+   },
+   {
+    "text": "A king.",
+    "quote": false,
+    "t0": 39.973,
+    "t1": 40.608
+   },
+   {
+    "text": "A warrior.",
+    "quote": false,
+    "t0": 40.798,
+    "t1": 41.488
+   },
+   {
+    "text": "A man who could command an army.",
+    "quote": false,
+    "t0": 41.798,
+    "t1": 43.528
+   },
+   {
+    "text": "And the thing he asked God to guard was not his palace.",
+    "quote": false,
+    "t0": 43.758,
+    "t1": 46.768
+   },
+   {
+    "text": "It was his mouth.",
+    "quote": false,
+    "t0": 46.938,
+    "t1": 48.064
+   },
+   {
+    "text": "He knew a tongue could do more damage than a sword.",
+    "quote": false,
+    "t0": 48.364,
+    "t1": 51.174
+   }
+  ],
+  "text": "David wrote that prayer. A king. A warrior. A man who could command an army. And the thing he asked God to guard was not his palace. It was his mouth. He knew a tongue could do more damage than a sword.",
+  "t0": 38.608,
+  "t1": 51.174
+ },
+ {
+  "i": 8,
+  "sec": 3,
+  "screen": "JAMES 3:5",
+  "sents": [
+   {
+    "text": "James says it this way.",
+    "quote": false,
+    "t0": 51.514,
+    "t1": 52.741
+   },
+   {
+    "text": "\"Even so the tongue is a little member, and boasteth great things.",
+    "quote": true,
+    "t0": 52.891,
+    "t1": 56.721
+   },
+   {
+    "text": "Behold, how great a matter a little fire kindleth!\"",
+    "quote": true,
+    "t0": 57.031,
+    "t1": 60.121
+   },
+   {
+    "text": "One spark.",
+    "quote": false,
+    "t0": 60.231,
+    "t1": 61.141
+   },
+   {
+    "text": "One sentence.",
+    "quote": false,
+    "t0": 61.371,
+    "t1": 62.221
+   },
+   {
+    "text": "A whole forest gone.",
+    "quote": false,
+    "t0": 62.531,
+    "t1": 64.062
+   }
+  ],
+  "text": "James says it this way. \"Even so the tongue is a little member, and boasteth great things. Behold, how great a matter a little fire kindleth!\" One spark. One sentence. A whole forest gone.",
+  "t0": 51.514,
+  "t1": 64.062
+ },
+ {
+  "i": 9,
+  "sec": 3,
+  "screen": "IT STARTS IN THE HEART",
+  "sents": [
+   {
+    "text": "And Jesus tells us where the spark comes from.",
+    "quote": false,
+    "t0": 64.402,
+    "t1": 66.939
+   },
+   {
+    "text": "\"for out of the abundance of the heart the mouth speaketh.\"",
+    "quote": true,
+    "t0": 67.002,
+    "t1": 69.699
+   },
+   {
+    "text": "So this is not only about biting your tongue.",
+    "quote": false,
+    "t0": 69.727,
+    "t1": 71.967
+   },
+   {
+    "text": "It is about letting God change what is underneath it.",
+    "quote": false,
+    "t0": 72.267,
+    "t1": 75.1
+   }
+  ],
+  "text": "And Jesus tells us where the spark comes from. \"for out of the abundance of the heart the mouth speaketh.\" So this is not only about biting your tongue. It is about letting God change what is underneath it.",
+  "t0": 64.402,
+  "t1": 75.1
+ },
+ {
+  "i": 10,
+  "sec": 4,
+  "screen": "ONE WORD",
+  "sents": [
+   {
+    "text": "Before we pray, type one word in the comments.",
+    "quote": false,
+    "t0": 75.65,
+    "t1": 78.311
+   },
+   {
+    "text": "The place your words get away from you most.",
+    "quote": false,
+    "t0": 78.521,
+    "t1": 80.731
+   },
+   {
+    "text": "Home.",
+    "quote": false,
+    "t0": 80.915,
+    "t1": 81.421
+   },
+   {
+    "text": "Work.",
+    "quote": false,
+    "t0": 81.611,
+    "t1": 82.131
+   },
+   {
+    "text": "Phone.",
+    "quote": false,
+    "t0": 82.421,
+    "t1": 82.971
+   },
+   {
+    "text": "Myself.",
+    "quote": false,
+    "t0": 83.161,
+    "t1": 83.671
+   },
+   {
+    "text": "Somebody will read it and pray with you.",
+    "quote": false,
+    "t0": 83.921,
+    "t1": 85.899
+   }
+  ],
+  "text": "Before we pray, type one word in the comments. The place your words get away from you most. Home. Work. Phone. Myself. Somebody will read it and pray with you.",
+  "t0": 75.65,
+  "t1": 85.899
+ },
+ {
+  "i": 11,
+  "sec": 5,
+  "screen": "MOMENT 1: HOME",
+  "sents": [
+   {
+    "text": "The first moment is home.",
+    "quote": false,
+    "t0": 86.449,
+    "t1": 87.884
+   },
+   {
+    "text": "The people we love most often get the worst of us.",
+    "quote": false,
+    "t0": 88.054,
+    "t1": 90.534
+   },
+   {
+    "text": "You are tired.",
+    "quote": false,
+    "t0": 90.664,
+    "t1": 91.434
+   },
+   {
+    "text": "The kids are loud.",
+    "quote": false,
+    "t0": 91.684,
+    "t1": 92.784
+   },
+   {
+    "text": "Your husband or wife says one thing, and you answer with ten.",
+    "quote": false,
+    "t0": 92.954,
+    "t1": 96.054
+   },
+   {
+    "text": "By eight in the morning, the whole house feels it.",
+    "quote": false,
+    "t0": 96.354,
+    "t1": 99.051
+   }
+  ],
+  "text": "The first moment is home. The people we love most often get the worst of us. You are tired. The kids are loud. Your husband or wife says one thing, and you answer with ten. By eight in the morning, the whole house feels it.",
+  "t0": 86.449,
+  "t1": 99.051
+ },
+ {
+  "i": 12,
+  "sec": 5,
+  "screen": "PROVERBS 15:1",
+  "sents": [
+   {
+    "text": "\"A soft answer turneth away wrath: but grievous words stir up anger.\"",
+    "quote": true,
+    "t0": 99.391,
+    "t1": 103.691
+   },
+   {
+    "text": "A soft answer is not a weak answer.",
+    "quote": false,
+    "t0": 103.911,
+    "t1": 106.011
+   },
+   {
+    "text": "It takes more strength to lower your voice than to raise it.",
+    "quote": false,
+    "t0": 106.181,
+    "t1": 108.981
+   }
+  ],
+  "text": "\"A soft answer turneth away wrath: but grievous words stir up anger.\" A soft answer is not a weak answer. It takes more strength to lower your voice than to raise it.",
+  "t0": 99.391,
+  "t1": 108.981
+ },
+ {
+  "i": 13,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Now, pray with me.",
+    "quote": false,
+    "t0": 109.321,
+    "t1": 110.97
+   }
+  ],
+  "text": "Now, pray with me.",
+  "t0": 109.321,
+  "t1": 110.97
+ },
+ {
+  "i": 14,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, You know how I talk to the people in my own house.",
+    "quote": false,
+    "t0": 111.31,
+    "t1": 114.564
+   },
+   {
+    "text": "Forgive me for the sharp words and the cold silence.",
+    "quote": false,
+    "t0": 114.694,
+    "t1": 117.444
+   },
+   {
+    "text": "Before I open my mouth today, slow me down.",
+    "quote": false,
+    "t0": 117.74,
+    "t1": 120.674
+   },
+   {
+    "text": "Give me a soft answer when I want to win the argument.",
+    "quote": false,
+    "t0": 121.054,
+    "t1": 123.457
+   },
+   {
+    "text": "Let my home hear more blessing than complaining from me.",
+    "quote": false,
+    "t0": 123.724,
+    "t1": 126.477
+   },
+   {
+    "text": "Set a watch before my mouth, starting at my own front door.",
+    "quote": false,
+    "t0": 126.589,
+    "t1": 129.894
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 130.274,
+    "t1": 132.229
+   }
+  ],
+  "text": "Father, You know how I talk to the people in my own house. Forgive me for the sharp words and the cold silence. Before I open my mouth today, slow me down. Give me a soft answer when I want to win the argument. Let my home hear more blessing than complaining from me. Set a watch before my mouth, starting at my own front door. In Jesus' name, Amen.",
+  "t0": 111.31,
+  "t1": 132.229
+ },
+ {
+  "i": 15,
+  "sec": 5,
+  "screen": "TYPE \"SOFT ANSWER\"",
+  "sents": [
+   {
+    "text": "If you need that soft answer today, type soft answer, and let it be your promise on record.",
+    "quote": false,
+    "t0": 132.569,
+    "t1": 138.276
+   }
+  ],
+  "text": "If you need that soft answer today, type soft answer, and let it be your promise on record.",
+  "t0": 132.569,
+  "t1": 138.276
+ },
+ {
+  "i": 16,
+  "sec": 6,
+  "screen": "MOMENT 2: THE PHONE",
+  "sents": [
+   {
+    "text": "The second moment is in your hand right now.",
+    "quote": false,
+    "t0": 138.826,
+    "t1": 141.086
+   },
+   {
+    "text": "The phone.",
+    "quote": false,
+    "t0": 141.276,
+    "t1": 141.826
+   },
+   {
+    "text": "The group chat.",
+    "quote": false,
+    "t0": 142.011,
+    "t1": 142.796
+   },
+   {
+    "text": "The comment section.",
+    "quote": false,
+    "t0": 142.966,
+    "t1": 143.916
+   },
+   {
+    "text": "The text you type with your thumbs shaking.",
+    "quote": false,
+    "t0": 144.216,
+    "t1": 146.202
+   },
+   {
+    "text": "It is so easy to say things on a screen we would never say to a face.",
+    "quote": false,
+    "t0": 146.502,
+    "t1": 150.462
+   }
+  ],
+  "text": "The second moment is in your hand right now. The phone. The group chat. The comment section. The text you type with your thumbs shaking. It is so easy to say things on a screen we would never say to a face.",
+  "t0": 138.826,
+  "t1": 150.462
+ },
+ {
+  "i": 17,
+  "sec": 6,
+  "screen": "JAMES 1:19",
+  "sents": [
+   {
+    "text": "\"Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath:\" Swift to hear.",
+    "quote": true,
+    "t0": 150.802,
+    "t1": 157.8
+   },
+   {
+    "text": "Slow to speak.",
+    "quote": false,
+    "t0": 158.261,
+    "t1": 159.231
+   },
+   {
+    "text": "Slow to send.",
+    "quote": false,
+    "t0": 159.521,
+    "t1": 160.71
+   }
+  ],
+  "text": "\"Wherefore, my beloved brethren, let every man be swift to hear, slow to speak, slow to wrath:\" Swift to hear. Slow to speak. Slow to send.",
+  "t0": 150.802,
+  "t1": 160.71
+ },
+ {
+  "i": 18,
+  "sec": 6,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, guard my thumbs as much as my lips.",
+    "quote": false,
+    "t0": 161.05,
+    "t1": 163.709
+   },
+   {
+    "text": "When I am angry, stop me before I hit send.",
+    "quote": false,
+    "t0": 163.919,
+    "t1": 166.739
+   },
+   {
+    "text": "Give me the patience to read it twice and pray once.",
+    "quote": false,
+    "t0": 167.049,
+    "t1": 170.151
+   },
+   {
+    "text": "If I already sent something I should not have, give me the humility to go back and make it right.",
+    "quote": false,
+    "t0": 170.531,
+    "t1": 175.814
+   },
+   {
+    "text": "Let what I post and what I type carry Your grace.",
+    "quote": false,
+    "t0": 175.964,
+    "t1": 179.034
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 179.236,
+    "t1": 181.083
+   }
+  ],
+  "text": "Lord, guard my thumbs as much as my lips. When I am angry, stop me before I hit send. Give me the patience to read it twice and pray once. If I already sent something I should not have, give me the humility to go back and make it right. Let what I post and what I type carry Your grace. In Jesus' name, Amen.",
+  "t0": 161.05,
+  "t1": 181.083
+ },
+ {
+  "i": 19,
+  "sec": 7,
+  "screen": "MOMENT 3: WORK",
+  "sents": [
+   {
+    "text": "The third moment is the job.",
+    "quote": false,
+    "t0": 181.633,
+    "t1": 183.295
+   },
+   {
+    "text": "The boss who talks down to you.",
+    "quote": false,
+    "t0": 183.463,
+    "t1": 185.255
+   },
+   {
+    "text": "The customer who yells about something you did not do.",
+    "quote": false,
+    "t0": 185.363,
+    "t1": 188.275
+   },
+   {
+    "text": "The coworker who takes credit for your work.",
+    "quote": false,
+    "t0": 188.503,
+    "t1": 190.95
+   },
+   {
+    "text": "Every part of you wants to say exactly what you think.",
+    "quote": false,
+    "t0": 191.25,
+    "t1": 194.442
+   }
+  ],
+  "text": "The third moment is the job. The boss who talks down to you. The customer who yells about something you did not do. The coworker who takes credit for your work. Every part of you wants to say exactly what you think.",
+  "t0": 181.633,
+  "t1": 194.442
+ },
+ {
+  "i": 20,
+  "sec": 7,
+  "screen": "COLOSSIANS 4:6",
+  "sents": [
+   {
+    "text": "\"Let your speech be alway with grace, seasoned with salt, that ye may know how ye ought to answer every man.\"",
+    "quote": true,
+    "t0": 194.782,
+    "t1": 200.278
+   },
+   {
+    "text": "Grace and salt.",
+    "quote": false,
+    "t0": 200.432,
+    "t1": 201.418
+   },
+   {
+    "text": "Kind, but not empty.",
+    "quote": false,
+    "t0": 201.612,
+    "t1": 203.058
+   },
+   {
+    "text": "Honest, but not cruel.",
+    "quote": false,
+    "t0": 203.328,
+    "t1": 204.603
+   }
+  ],
+  "text": "\"Let your speech be alway with grace, seasoned with salt, that ye may know how ye ought to answer every man.\" Grace and salt. Kind, but not empty. Honest, but not cruel.",
+  "t0": 194.782,
+  "t1": 204.603
+ },
+ {
+  "i": 21,
+  "sec": 7,
+  "screen": "JESUS HELD HIS PEACE",
+  "sents": [
+   {
+    "text": "And look at Jesus.",
+    "quote": false,
+    "t0": 204.943,
+    "t1": 206.165
+   },
+   {
+    "text": "When they lied about Him and mocked Him, the Bible says He \"reviled not again; when he suffered, he threatened not; but committed himself to him that judgeth righteously:\" He did not need the last word.",
+    "quote": false,
+    "t0": 206.465,
+    "t1": 217.465
+   },
+   {
+    "text": "He trusted the Father with it.",
+    "quote": false,
+    "t0": 217.765,
+    "t1": 219.329
+   }
+  ],
+  "text": "And look at Jesus. When they lied about Him and mocked Him, the Bible says He \"reviled not again; when he suffered, he threatened not; but committed himself to him that judgeth righteously:\" He did not need the last word. He trusted the Father with it.",
+  "t0": 204.943,
+  "t1": 219.329
+ },
+ {
+  "i": 22,
+  "sec": 7,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, You know the person at work who gets under my skin.",
+    "quote": false,
+    "t0": 219.669,
+    "t1": 222.938
+   },
+   {
+    "text": "Season my speech with grace today.",
+    "quote": false,
+    "t0": 223.148,
+    "t1": 225.218
+   },
+   {
+    "text": "Give me the right answer, at the right time, in the right tone.",
+    "quote": false,
+    "t0": 225.429,
+    "t1": 228.99
+   },
+   {
+    "text": "Where I need to speak up, give me courage.",
+    "quote": false,
+    "t0": 229.37,
+    "t1": 231.5
+   },
+   {
+    "text": "Where I need to stay quiet, give me peace.",
+    "quote": false,
+    "t0": 231.83,
+    "t1": 234.09
+   },
+   {
+    "text": "I hand You the last word.",
+    "quote": false,
+    "t0": 234.3,
+    "t1": 235.75
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 235.88,
+    "t1": 237.59
+   }
+  ],
+  "text": "Father, You know the person at work who gets under my skin. Season my speech with grace today. Give me the right answer, at the right time, in the right tone. Where I need to speak up, give me courage. Where I need to stay quiet, give me peace. I hand You the last word. In Jesus' name, Amen.",
+  "t0": 219.669,
+  "t1": 237.59
+ },
+ {
+  "i": 23,
+  "sec": 8,
+  "screen": "THREE WORDS TO A STORM",
+  "sents": [
+   {
+    "text": "Here is something to think about.",
+    "quote": false,
+    "t0": 238.14,
+    "t1": 239.656
+   },
+   {
+    "text": "Picture a small boat on the Sea of Galilee, waves coming over the side, and the disciples sure they are about to die.",
+    "quote": false,
+    "t0": 239.886,
+    "t1": 246.836
+   },
+   {
+    "text": "Jesus stands up and says three words.",
+    "quote": false,
+    "t0": 247.065,
+    "t1": 249.512
+   }
+  ],
+  "text": "Here is something to think about. Picture a small boat on the Sea of Galilee, waves coming over the side, and the disciples sure they are about to die. Jesus stands up and says three words.",
+  "t0": 238.14,
+  "t1": 249.512
+ },
+ {
+  "i": 24,
+  "sec": 8,
+  "screen": "MARK 4:39",
+  "sents": [
+   {
+    "text": "\"And he arose, and rebuked the wind, and said unto the sea, Peace, be still.",
+    "quote": true,
+    "t0": 249.852,
+    "t1": 254.522
+   },
+   {
+    "text": "And the wind ceased, and there was a great calm.\"",
+    "quote": true,
+    "t0": 254.722,
+    "t1": 257.582
+   }
+  ],
+  "text": "\"And he arose, and rebuked the wind, and said unto the sea, Peace, be still. And the wind ceased, and there was a great calm.\"",
+  "t0": 249.852,
+  "t1": 257.582
+ },
+ {
+  "i": 25,
+  "sec": 8,
+  "screen": "WORDS CARRY WEIGHT",
+  "sents": [
+   {
+    "text": "Three words, and a storm stopped.",
+    "quote": false,
+    "t0": 257.922,
+    "t1": 260.055
+   },
+   {
+    "text": "Your words will never calm a sea.",
+    "quote": false,
+    "t0": 260.232,
+    "t1": 262.035
+   },
+   {
+    "text": "But they can calm a room, or set one on fire.",
+    "quote": false,
+    "t0": 262.212,
+    "t1": 264.902
+   },
+   {
+    "text": "\"Death and life are in the power of the tongue:\" Which one will yours carry today?",
+    "quote": true,
+    "t0": 265.202,
+    "t1": 269.698
+   }
+  ],
+  "text": "Three words, and a storm stopped. Your words will never calm a sea. But they can calm a room, or set one on fire. \"Death and life are in the power of the tongue:\" Which one will yours carry today?",
+  "t0": 257.922,
+  "t1": 269.698
+ },
+ {
+  "i": 26,
+  "sec": 9,
+  "screen": "MOMENT 4: THE MIRROR",
+  "sents": [
+   {
+    "text": "The fourth moment nobody else hears.",
+    "quote": false,
+    "t0": 270.248,
+    "t1": 272.045
+   },
+   {
+    "text": "It is the way you talk to yourself.",
+    "quote": false,
+    "t0": 272.275,
+    "t1": 274.095
+   },
+   {
+    "text": "You are so stupid.",
+    "quote": false,
+    "t0": 274.305,
+    "t1": 275.415
+   },
+   {
+    "text": "You always mess it up.",
+    "quote": false,
+    "t0": 275.605,
+    "t1": 276.795
+   },
+   {
+    "text": "Nobody wants you here.",
+    "quote": false,
+    "t0": 277.025,
+    "t1": 278.316
+   },
+   {
+    "text": "You would never let anyone speak to your friend like that, but you say it to yourself every day.",
+    "quote": false,
+    "t0": 278.616,
+    "t1": 283.469
+   }
+  ],
+  "text": "The fourth moment nobody else hears. It is the way you talk to yourself. You are so stupid. You always mess it up. Nobody wants you here. You would never let anyone speak to your friend like that, but you say it to yourself every day.",
+  "t0": 270.248,
+  "t1": 283.469
+ },
+ {
+  "i": 27,
+  "sec": 9,
+  "screen": "PSALM 19:14",
+  "sents": [
+   {
+    "text": "\"Let the words of my mouth, and the meditation of my heart, be acceptable in thy sight, O LORD, my strength, and my redeemer.\"",
+    "quote": true,
+    "t0": 283.809,
+    "t1": 291.73
+   },
+   {
+    "text": "The meditation of your heart counts too.",
+    "quote": false,
+    "t0": 291.909,
+    "t1": 294.164
+   },
+   {
+    "text": "The words in your own head are words God hears.",
+    "quote": false,
+    "t0": 294.464,
+    "t1": 297.306
+   }
+  ],
+  "text": "\"Let the words of my mouth, and the meditation of my heart, be acceptable in thy sight, O LORD, my strength, and my redeemer.\" The meditation of your heart counts too. The words in your own head are words God hears.",
+  "t0": 283.809,
+  "t1": 297.306
+ },
+ {
+  "i": 28,
+  "sec": 9,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, I confess I have agreed with the enemy about who I am.",
+    "quote": false,
+    "t0": 297.646,
+    "t1": 301.149
+   },
+   {
+    "text": "I have called myself names You never called me.",
+    "quote": false,
+    "t0": 301.239,
+    "t1": 304.669
+   },
+   {
+    "text": "Take those words out of my mouth and out of my mind.",
+    "quote": false,
+    "t0": 304.836,
+    "t1": 307.767
+   },
+   {
+    "text": "Teach me to say what You say about me.",
+    "quote": false,
+    "t0": 308.147,
+    "t1": 310.052
+   },
+   {
+    "text": "That I am Yours.",
+    "quote": false,
+    "t0": 310.217,
+    "t1": 311.192
+   },
+   {
+    "text": "That I am loved.",
+    "quote": false,
+    "t0": 311.442,
+    "t1": 312.232
+   },
+   {
+    "text": "That Your mercy is new this morning.",
+    "quote": false,
+    "t0": 312.402,
+    "t1": 314.112
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 314.262,
+    "t1": 315.922
+   }
+  ],
+  "text": "Lord, I confess I have agreed with the enemy about who I am. I have called myself names You never called me. Take those words out of my mouth and out of my mind. Teach me to say what You say about me. That I am Yours. That I am loved. That Your mercy is new this morning. In Jesus' name, Amen.",
+  "t0": 297.646,
+  "t1": 315.922
+ },
+ {
+  "i": 29,
+  "sec": 9,
+  "screen": "LAMENTATIONS 3:22-23",
+  "sents": [
+   {
+    "text": "\"It is of the LORD's mercies that we are not consumed, because his compassions fail not.",
+    "quote": true,
+    "t0": 316.262,
+    "t1": 321.265
+   },
+   {
+    "text": "They are new every morning: great is thy faithfulness.\"",
+    "quote": true,
+    "t0": 321.455,
+    "t1": 325.049
+   }
+  ],
+  "text": "\"It is of the LORD's mercies that we are not consumed, because his compassions fail not. They are new every morning: great is thy faithfulness.\"",
+  "t0": 316.262,
+  "t1": 325.049
+ },
+ {
+  "i": 30,
+  "sec": 10,
+  "screen": "STILL WITH ME?",
+  "sents": [
+   {
+    "text": "Still with me?",
+    "quote": false,
+    "t0": 325.599,
+    "t1": 326.382
+   },
+   {
+    "text": "Take one slow breath.",
+    "quote": false,
+    "t0": 326.552,
+    "t1": 327.762
+   },
+   {
+    "text": "In.",
+    "quote": false,
+    "t0": 328.044,
+    "t1": 328.532
+   },
+   {
+    "text": "And out.",
+    "quote": false,
+    "t0": 328.532,
+    "t1": 329.352
+   },
+   {
+    "text": "One more moment, and then the most important words of all.",
+    "quote": false,
+    "t0": 329.502,
+    "t1": 332.608
+   }
+  ],
+  "text": "Still with me? Take one slow breath. In. And out. One more moment, and then the most important words of all.",
+  "t0": 325.599,
+  "t1": 332.608
+ },
+ {
+  "i": 31,
+  "sec": 11,
+  "screen": "MOMENT 5: THE WORD YOU NEVER SAID",
+  "sents": [
+   {
+    "text": "The fifth moment is the word you never said.",
+    "quote": false,
+    "t0": 333.158,
+    "t1": 335.324
+   },
+   {
+    "text": "The thank you you meant to give.",
+    "quote": false,
+    "t0": 335.473,
+    "t1": 337.074
+   },
+   {
+    "text": "The I'm proud of you your son needed to hear.",
+    "quote": false,
+    "t0": 337.233,
+    "t1": 339.324
+   },
+   {
+    "text": "The I'm sorry that has been sitting in your chest for years.",
+    "quote": false,
+    "t0": 339.483,
+    "t1": 342.484
+   },
+   {
+    "text": "Guarding your mouth is not only keeping bad words in.",
+    "quote": false,
+    "t0": 342.784,
+    "t1": 345.925
+   },
+   {
+    "text": "It is letting good words out.",
+    "quote": false,
+    "t0": 346.094,
+    "t1": 347.67
+   }
+  ],
+  "text": "The fifth moment is the word you never said. The thank you you meant to give. The I'm proud of you your son needed to hear. The I'm sorry that has been sitting in your chest for years. Guarding your mouth is not only keeping bad words in. It is letting good words out.",
+  "t0": 333.158,
+  "t1": 347.67
+ },
+ {
+  "i": 32,
+  "sec": 11,
+  "screen": "EPHESIANS 4:29",
+  "sents": [
+   {
+    "text": "\"Let no corrupt communication proceed out of your mouth, but that which is good to the use of edifying, that it may minister grace unto the hearers.\"",
+    "quote": true,
+    "t0": 348.01,
+    "t1": 355.688
+   },
+   {
+    "text": "Minister grace.",
+    "quote": false,
+    "t0": 355.82,
+    "t1": 357.011
+   },
+   {
+    "text": "Your words can be the way God reaches someone today.",
+    "quote": false,
+    "t0": 357.311,
+    "t1": 360.154
+   }
+  ],
+  "text": "\"Let no corrupt communication proceed out of your mouth, but that which is good to the use of edifying, that it may minister grace unto the hearers.\" Minister grace. Your words can be the way God reaches someone today.",
+  "t0": 348.01,
+  "t1": 360.154
+ },
+ {
+  "i": 33,
+  "sec": 11,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, show me who needs to hear from me today.",
+    "quote": false,
+    "t0": 360.494,
+    "t1": 362.949
+   },
+   {
+    "text": "Put the name on my heart right now.",
+    "quote": false,
+    "t0": 363.169,
+    "t1": 364.799
+   },
+   {
+    "text": "Give me the nerve to call, to text, to say it out loud.",
+    "quote": false,
+    "t0": 365.049,
+    "t1": 367.839
+   },
+   {
+    "text": "Use my mouth to build somebody up.",
+    "quote": false,
+    "t0": 368.129,
+    "t1": 369.907
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 370.287,
+    "t1": 372.242
+   }
+  ],
+  "text": "Father, show me who needs to hear from me today. Put the name on my heart right now. Give me the nerve to call, to text, to say it out loud. Use my mouth to build somebody up. In Jesus' name, Amen.",
+  "t0": 360.494,
+  "t1": 372.242
+ },
+ {
+  "i": 34,
+  "sec": 11,
+  "screen": "WHO NEEDS YOUR WORD?",
+  "sents": [
+   {
+    "text": "Type the first name that came to mind, then go tell them before the day gets away from you.",
+    "quote": false,
+    "t0": 372.582,
+    "t1": 377.091
+   }
+  ],
+  "text": "Type the first name that came to mind, then go tell them before the day gets away from you.",
+  "t0": 372.582,
+  "t1": 377.091
+ },
+ {
+  "i": 35,
+  "sec": 12,
+  "screen": "THE MOST IMPORTANT WORDS",
+  "sents": [
+   {
+    "text": "Now here are the most important words your mouth will ever say.",
+    "quote": false,
+    "t0": 377.641,
+    "t1": 380.972
+   },
+   {
+    "text": "Not to your family.",
+    "quote": false,
+    "t0": 381.131,
+    "t1": 382.232
+   },
+   {
+    "text": "Not at work.",
+    "quote": false,
+    "t0": 382.396,
+    "t1": 383.242
+   },
+   {
+    "text": "To God.",
+    "quote": false,
+    "t0": 383.352,
+    "t1": 384.032
+   },
+   {
+    "text": "We have all said things we cannot take back, and done things we cannot undo.",
+    "quote": false,
+    "t0": 384.206,
+    "t1": 388.124
+   },
+   {
+    "text": "The Bible calls it sin, and it puts a wall between us and Him.",
+    "quote": false,
+    "t0": 388.424,
+    "t1": 392.309
+   }
+  ],
+  "text": "Now here are the most important words your mouth will ever say. Not to your family. Not at work. To God. We have all said things we cannot take back, and done things we cannot undo. The Bible calls it sin, and it puts a wall between us and Him.",
+  "t0": 377.641,
+  "t1": 392.309
+ },
+ {
+  "i": 36,
+  "sec": 12,
+  "screen": "ROMANS 10:9",
+  "sents": [
+   {
+    "text": "But listen to this.",
+    "quote": false,
+    "t0": 392.649,
+    "t1": 393.638
+   },
+   {
+    "text": "\"That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.\"",
+    "quote": true,
+    "t0": 393.834,
+    "t1": 402.603
+   },
+   {
+    "text": "The same mouth that has hurt people can confess Jesus as Lord.",
+    "quote": false,
+    "t0": 402.903,
+    "t1": 406.635
+   },
+   {
+    "text": "He died on the cross for every careless word and every hidden sin, and He rose again on the third day.",
+    "quote": false,
+    "t0": 406.858,
+    "t1": 412.957
+   }
+  ],
+  "text": "But listen to this. \"That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.\" The same mouth that has hurt people can confess Jesus as Lord. He died on the cross for every careless word and every hidden sin, and He rose again on the third day.",
+  "t0": 392.649,
+  "t1": 412.957
+ },
+ {
+  "i": 37,
+  "sec": 12,
+  "screen": "SAY IT TO HIM",
+  "sents": [
+   {
+    "text": "If you have never said it, you can say it right now.",
+    "quote": false,
+    "t0": 413.297,
+    "t1": 416.172
+   },
+   {
+    "text": "Lord Jesus, I have sinned.",
+    "quote": false,
+    "t0": 416.312,
+    "t1": 418.342
+   },
+   {
+    "text": "I believe You died for me and that God raised You from the dead.",
+    "quote": false,
+    "t0": 418.432,
+    "t1": 421.972
+   },
+   {
+    "text": "I confess You as my Lord.",
+    "quote": false,
+    "t0": 422.142,
+    "t1": 423.953
+   },
+   {
+    "text": "Save me, and make me new.",
+    "quote": false,
+    "t0": 424.333,
+    "t1": 426.082
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 426.223,
+    "t1": 427.952
+   }
+  ],
+  "text": "If you have never said it, you can say it right now. Lord Jesus, I have sinned. I believe You died for me and that God raised You from the dead. I confess You as my Lord. Save me, and make me new. In Jesus' name, Amen.",
+  "t0": 413.297,
+  "t1": 427.952
+ },
+ {
+  "i": 38,
+  "sec": 12,
+  "screen": "1 JOHN 1:9",
+  "sents": [
+   {
+    "text": "And if you already know Him but your mouth has been far from Him lately, here is His promise.",
+    "quote": false,
+    "t0": 428.292,
+    "t1": 433.092
+   },
+   {
+    "text": "\"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.\"",
+    "quote": true,
+    "t0": 433.392,
+    "t1": 440.341
+   }
+  ],
+  "text": "And if you already know Him but your mouth has been far from Him lately, here is His promise. \"If we confess our sins, he is faithful and just to forgive us our sins, and to cleanse us from all unrighteousness.\"",
+  "t0": 428.292,
+  "t1": 440.341
+ },
+ {
+  "i": 39,
+  "sec": 13,
+  "screen": "ONE LAST PRAYER",
+  "sents": [
+   {
+    "text": "One last prayer for the whole day.",
+    "quote": false,
+    "t0": 440.891,
+    "t1": 442.834
+   }
+  ],
+  "text": "One last prayer for the whole day.",
+  "t0": 440.891,
+  "t1": 442.834
+ },
+ {
+  "i": 40,
+  "sec": 13,
+  "screen": "ONE LAST PRAYER",
+  "sents": [
+   {
+    "text": "Lord, set a watch before my mouth.",
+    "quote": false,
+    "t0": 443.174,
+    "t1": 445.332
+   },
+   {
+    "text": "Keep the door of my lips.",
+    "quote": false,
+    "t0": 445.399,
+    "t1": 446.682
+   },
+   {
+    "text": "Let my first words this morning be to You, and let every word after that sound like it came from someone who spent time with You.",
+    "quote": false,
+    "t0": 446.992,
+    "t1": 453.774
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 454.154,
+    "t1": 456.109
+   }
+  ],
+  "text": "Lord, set a watch before my mouth. Keep the door of my lips. Let my first words this morning be to You, and let every word after that sound like it came from someone who spent time with You. In Jesus' name, Amen.",
+  "t0": 443.174,
+  "t1": 456.109
+ },
+ {
+  "i": 41,
+  "sec": 14,
+  "screen": "SUBSCRIBE TO PRAY WITH US",
+  "sents": [
+   {
+    "text": "If this prayer helped you, subscribe, so tomorrow's morning prayer can find you.",
+    "quote": false,
+    "t0": 456.659,
+    "t1": 461.512
+   },
+   {
+    "text": "And send this to one person you love.",
+    "quote": false,
+    "t0": 461.639,
+    "t1": 463.892
+   },
+   {
+    "text": "Let that be the first good word you give away today.",
+    "quote": false,
+    "t0": 464.014,
+    "t1": 466.812
+   }
+  ],
+  "text": "If this prayer helped you, subscribe, so tomorrow's morning prayer can find you. And send this to one person you love. Let that be the first good word you give away today.",
+  "t0": 456.659,
+  "t1": 466.812
+ },
+ {
+  "i": 42,
+  "sec": 15,
+  "screen": "THE LORD BLESS THEE",
+  "sents": [
+   {
+    "text": "Now receive this blessing.",
+    "quote": false,
+    "t0": 467.362,
+    "t1": 469.377
+   }
+  ],
+  "text": "Now receive this blessing.",
+  "t0": 467.362,
+  "t1": 469.377
+ },
+ {
+  "i": 43,
+  "sec": 15,
+  "screen": "THE LORD BLESS THEE",
+  "sents": [
+   {
+    "text": "\"The LORD bless thee, and keep thee: The LORD make his face shine upon thee, and be gracious unto thee: The LORD lift up his countenance upon thee, and give thee peace.\"",
+    "quote": true,
+    "t0": 469.717,
+    "t1": 478.681
+   }
+  ],
+  "text": "\"The LORD bless thee, and keep thee: The LORD make his face shine upon thee, and be gracious unto thee: The LORD lift up his countenance upon thee, and give thee peace.\"",
+  "t0": 469.717,
+  "t1": 478.681
+ },
+ {
+  "i": 44,
+  "sec": 15,
+  "screen": "GUARD YOUR WORDS TODAY",
+  "sents": [
+   {
+    "text": "Go in peace, and guard your words today.",
+    "quote": false,
+    "t0": 479.021,
+    "t1": 481.464
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 481.656,
+    "t1": 483.56
+   }
+  ],
+  "text": "Go in peace, and guard your words today. In Jesus' name, Amen.",
+  "t0": 479.021,
+  "t1": 483.56
+ }
+]

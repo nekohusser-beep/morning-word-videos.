@@ -1,0 +1,25 @@
+name: s1226-postizbranch
+on: {push: {branches: [tmp-s1226-postizbranch]}}
+permissions: {contents: write}
+jobs:
+  u:
+    runs-on: ubuntu-latest
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - run: |
+          B=up-v1226-postiz-pack; mkdir w; cd w
+          get(){ T=$1; N=$2; RID=$(gh api "repos/${{ github.repository }}/releases?per_page=100" --jq ".[]|select(.tag_name==\"$T\")|.id" | head -1)
+            AID=$(gh api "repos/${{ github.repository }}/releases/$RID/assets" --jq '.[]|select(.name|endswith("1080p.mp4"))|.id')
+            gh api -H "Accept: application/octet-stream" "repos/${{ github.repository }}/releases/assets/$AID" > $N.mp4
+            sha256sum $N.mp4 >> sha256.txt
+            if [ $(stat -c %s $N.mp4) -gt 95000000 ]; then split -b 90000000 -d -a 2 $N.mp4 ${N}.mp4.part; rm $N.mp4; fi; }
+          get storm-ps10729-v2 1-Storm-Raging-Tonight-night-long
+          get peace-is263-v3 2-Woke-Up-Worried-morning-long
+          get newyear-deut318-v4 3-Scared-of-2027-New-Year-long
+          get shorts1226-psc-v3 4-Short-Storm-Outside-Tonight
+          get shorts1226-pcb-v2 5-Short-Scared-of-What-Might-Happen
+          get shorts1226-psd-v3 6-Short-Feel-Like-Youre-Sinking
+          get shorts1226-pca-v2 7-Short-Worried-the-Second-You-Wake-Up
+          ls -la; cat sha256.txt
+          git init -q; git checkout -q -b $B; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm "postiz pack Dec 26"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" $B

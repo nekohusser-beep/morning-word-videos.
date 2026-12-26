@@ -1,0 +1,134 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "SCARED OF WHAT MIGHT HAPPEN TODAY?",
+  "sents": [
+   {
+    "text": "Scared of what might happen today?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 2.033
+   }
+  ],
+  "text": "Scared of what might happen today?",
+  "t0": 0.0,
+  "t1": 2.033
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "3: THE WHAT IFS",
+  "sents": [
+   {
+    "text": "The third thought is the what if.",
+    "quote": false,
+    "t0": 2.533,
+    "t1": 4.185
+   },
+   {
+    "text": "What if the test comes back bad.",
+    "quote": false,
+    "t0": 4.455,
+    "t1": 6.405
+   },
+   {
+    "text": "What if they let me go.",
+    "quote": false,
+    "t0": 6.595,
+    "t1": 7.865
+   },
+   {
+    "text": "What if it all falls apart.",
+    "quote": false,
+    "t0": 8.038,
+    "t1": 9.65
+   }
+  ],
+  "text": "The third thought is the what if. What if the test comes back bad. What if they let me go. What if it all falls apart.",
+  "t0": 2.533,
+  "t1": 9.65
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "IT HASN'T HAPPENED",
+  "sents": [
+   {
+    "text": "Most of what you are carrying this morning has not even happened.",
+    "quote": false,
+    "t0": 10.15,
+    "t1": 14.036
+   }
+  ],
+  "text": "Most of what you are carrying this morning has not even happened.",
+  "t0": 10.15,
+  "t1": 14.036
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "MATTHEW 6:34",
+  "sents": [
+   {
+    "text": "\"Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof.\"",
+    "quote": true,
+    "t0": 14.536,
+    "t1": 21.951
+   }
+  ],
+  "text": "\"Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof.\"",
+  "t0": 14.536,
+  "t1": 21.951
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, give me today, and only today.",
+    "quote": false,
+    "t0": 22.451,
+    "t1": 24.646
+   },
+   {
+    "text": "I leave tomorrow in Your hands, because You are already there.",
+    "quote": false,
+    "t0": 24.646,
+    "t1": 28.136
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 28.286,
+    "t1": 30.294
+   }
+  ],
+  "text": "Lord, give me today, and only today. I leave tomorrow in Your hands, because You are already there. In Jesus' name, Amen.",
+  "t0": 22.451,
+  "t1": 30.294
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full morning prayer for perfect peace is on our channel.",
+    "quote": false,
+    "t0": 30.794,
+    "t1": 33.448
+   },
+   {
+    "text": "Pray it with us.",
+    "quote": false,
+    "t0": 33.598,
+    "t1": 34.387
+   }
+  ],
+  "text": "The full morning prayer for perfect peace is on our channel. Pray it with us.",
+  "t0": 30.794,
+  "t1": 34.387
+ }
+]

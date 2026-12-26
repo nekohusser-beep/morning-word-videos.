@@ -1,11 +1,11 @@
-name: s1226-finalcheck
-on: {push: {branches: [tmp-s1226-finalcheck]}}
+name: s1226-finalcheck2
+on: {push: {branches: [tmp-s1226-finalcheck2]}}
 permissions: {contents: write}
 jobs:
   a:
     runs-on: ubuntu-latest
     timeout-minutes: 150
-    strategy: {fail-fast: false, matrix: {r: [peace-is263-v1, storm-ps10729-v2, newyear-deut318-v4, shorts1226-pca-v1, shorts1226-pcb-v2, shorts1226-psc-v2, shorts1226-psd-v3, phone]}}
+    strategy: {fail-fast: false, matrix: {r: [peace-is263-v2, shorts1226-psc-v3, shorts1226-pca-v2]}}
     env: {GH_TOKEN: "${{ github.token }}"}
     steps:
       - uses: actions/checkout@v4
@@ -35,5 +35,5 @@ jobs:
       - uses: actions/download-artifact@v4
         with: {path: art}
       - run: |
-          mkdir out; cp art/*/* out/; cd out; git init -q; git checkout -q -b tmp-s1226-finalcheckout; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm a
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1226-finalcheckout
+          mkdir out; cp art/*/* out/; cd out; git init -q; git checkout -q -b tmp-s1226-finalcheck2out; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm a
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1226-finalcheck2out

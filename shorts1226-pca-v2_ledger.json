@@ -1,0 +1,11 @@
+{
+ "0fb3b293f5e5a3eed21c43f412b8c09379c2ae2d6331405ec4129e2878b17116": {
+  "pass": true,
+  "summary": "PASS mean 4.089 min 3.812 flat 0.0536",
+  "label": "v.mp4",
+  "mos_mean": 4.089,
+  "mos_min": 3.812,
+  "flat": 0.0536,
+  "time_utc": "2026-12-26T15:30:21Z"
+ }
+}

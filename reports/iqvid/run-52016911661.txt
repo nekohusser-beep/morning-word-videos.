@@ -1,0 +1,41 @@
+=== SHORTS BREAKING OUT: jesus calms the storm | channels up to 50,000 subs, last 90 days ===
+found 232 ids, 48 scored, 12 breakouts (3x their own typical Short and 5,000+ views)
+
+views | x own typical | views/day | subs | length | title [channel] link
+ 762,935 |  123.0x | 118,634 |  5,080 |  27s | Moments Jesus PROTECTION✝️#jesusprotects#faithshield#usa#sing#holyguard#edittren [MR.ROFIK.] https://youtube.com/shorts/MfNc-Hh8ibY
+ 102,339 |  504.1x | 30,208 |    229 |  30s | WHO IS OUR GOD? 🙌 David's Giant & Jesus Calms the Storm #shorts #bible [stories of the Bible ] https://youtube.com/shorts/7pm7XK8TEJM
+  64,535 |   30.7x |  3,193 |  5,980 |  78s | Why this moment from The Chosen is so powerful 😭 #TheChosen #Jesus [Every Day Faith Channel ] https://youtube.com/shorts/XQrCBwkTG0Q
+  39,901 |   22.6x |  2,720 |  1,070 |  70s | Jesus calms the storm [Jesus in our midst] https://youtube.com/shorts/WIlRaLDcxLY
+  29,226 |   13.2x |  5,971 | 32,500 |  11s | Jesus calms the storm #jesus  [Pnar,khasi Comedy] https://youtube.com/shorts/bL1VZ3kmsMQ
+  22,790 |   30.2x |  7,800 |    224 |  24s | The storm obeyed Him... Jesus calms the sea #shorts [Jesus] https://youtube.com/shorts/9w2NFqg-S3c
+  22,504 |   23.3x |  1,904 |    891 |  16s | Jesus Calms the Storm | Peace Be Still | Bible Story #shorts #jesus [SunshineSunshine] https://youtube.com/shorts/3cU-xuKB9qo
+  16,488 |    6.3x |  4,248 |  1,070 |  16s | Jesus calms the storm and saves His disciples from the giant waves. 🙏🌊 [Hidden Time History ] https://youtube.com/shorts/r1gQdnf-a5A
+  16,022 |   12.1x |  6,640 |    291 |  26s | Jesus Calms the Storm 🌊 | The Power of Jesus Christ | Bible Story #Shorts [VIBEZ WORLD  🌍 ] https://youtube.com/shorts/MhjcYgcH3CU
+  11,011 |    6.2x |  1,737 |    916 |  41s | Jesus Is My Rock – When Life Gets Hard, Jesus Gives Me Strength  Christian Inspi [SoulScript Daily] https://youtube.com/shorts/KZN-xwk-Wzw
+  10,097 |    3.4x |  1,086 |    502 |  61s | Everyone Was About to DIE… and Jesus Was Sleeping?! 😴 [Bible Clips] https://youtube.com/shorts/r637d7MO8Vg
+  10,024 |    6.8x |  1,498 |    455 |  16s | Jesus Calms the Storm! 🌊❤️ | A Powerful Bible Story | #Shorts #stickman_com #ani [STICKMAN_COM] https://youtube.com/shorts/lInj2iDEN_0
+
+Length check on ALL recent Shorts from these channels (each against its own channel's typical):
+length | Shorts | median vs typical | share at 3x or more
+  0-16 s |   188 |  1.02x | 17%
+ 17-30 s |   110 |  0.99x | 17%
+ 31-60 s |   442 |   1.0x | 14%
+61-120 s |   143 |  1.03x | 26%
+ 2-3 min |    57 |  1.18x | 33%
+(channels picked because one of their Shorts showed up in search, so read this as a lead to test, not proof)
+
+=== SHORTS BREAKING OUT: jesus asleep in the boat | channels up to 50,000 subs, last 90 days ===
+found 90 ids, 43 scored, 1 breakouts (3x their own typical Short and 5,000+ views)
+
+views | x own typical | views/day | subs | length | title [channel] link
+  10,097 |    3.4x |  1,086 |    502 |  61s | Everyone Was About to DIE… and Jesus Was Sleeping?! 😴 [Bible Clips] https://youtube.com/shorts/r637d7MO8Vg
+
+Length check on ALL recent Shorts from these channels (each against its own channel's typical):
+length | Shorts | median vs typical | share at 3x or more
+  0-16 s |   110 |  1.15x | 17%
+ 17-30 s |    85 |  1.16x | 16%
+ 31-60 s |   407 |  0.92x | 18%
+61-120 s |   245 |  0.98x | 17%
+ 2-3 min |    31 |   1.0x | 16%
+(channels picked because one of their Shorts showed up in search, so read this as a lead to test, not proof)
+

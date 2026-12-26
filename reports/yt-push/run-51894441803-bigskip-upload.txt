@@ -1,0 +1,9 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+[VOICE GATE] PASS Can't Sleep? Night Prayer for Anxiety Before Sleep | 1 Peter PASS mean 4.196 min 3.801 flat 0.0414
+2026-12-28-cant-sleep-long.json -> LUIDcYIucKU uploaded; goes public 2026-12-29T01:30:00Z 
+
+SUMMARY upload profile=bp done=1 failed=0 still queued=0
+=== profile bigskip ===
+profile: bigskip channel: Big Skip UCw_zfZtPSIg_LjQURb3o6MQ
+Nothing to upload.

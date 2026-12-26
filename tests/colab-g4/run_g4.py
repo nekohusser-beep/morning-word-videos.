@@ -55,9 +55,9 @@ if not up():
         time.sleep(2)
 log("server", up())
 NEG = "cartoon, painting, illustration, video game, cgi, blurry, low quality, warped, flicker, text, watermark, subtitles, logo, modern boat, motor, life jacket, modern clothes"
-def graph(name, prompt, L, seed):
+def graph(name, prompt, L, seed, img=None):
     c = lambda t, **k: {"class_type": t, "inputs": k}
-    return {
+    g = {
     "1": c("UnetLoaderGGUF", unet_name=UN),
     "2": c("DualCLIPLoaderGGUF", clip_name1=GE, clip_name2="ltx-2.3-22b-distilled_embeddings_connectors.safetensors", type="ltxv"),
     "3": c("VAELoader", vae_name="ltx-2.3-22b-distilled_video_vae.safetensors"),
@@ -84,9 +84,17 @@ def graph(name, prompt, L, seed):
     "18": c("LTXVAudioVAEDecode", samples=["16", 1], audio_vae=["4", 0]),
     "19": c("CreateVideo", images=["17", 0], audio=["18", 0], fps=24.0),
     "20": c("SaveVideo", video=["19", 0], filename_prefix=name, **{"format": "mp4", "format.codec": "h264", "format.codec.encoding": "re-encode", "format.codec.encoding.crf": 12.0})}
-def run(name, prompt, L, seed):
+    if img:  # start from a still: pin frame 1 at both passes
+        g["40"] = c("LoadImage", image=img)
+        g["41"] = c("LTXVPreprocess", image=["40", 0], img_compression=18)
+        g["42"] = c("LTXVImgToVideoInplace", vae=["3", 0], image=["41", 0], latent=["8", 0], strength=float(os.environ.get("ISTR", 0.9)), bypass=False)
+        g["10"]["inputs"]["video_latent"] = ["42", 0]
+        g["43"] = c("LTXVImgToVideoInplace", vae=["3", 0], image=["40", 0], latent=["31", 0], strength=1.0, bypass=False)
+        g["32"]["inputs"]["video_latent"] = ["43", 0]
+    return g
+def run(name, prompt, L, seed, img=None):
     t = time.time()
-    rq = urllib.request.Request(B + "/prompt", data=json.dumps({"prompt": graph(name, prompt, L, seed), "client_id": str(uuid.uuid4())}).encode(), headers={"Content-Type": "application/json"})
+    rq = urllib.request.Request(B + "/prompt", data=json.dumps({"prompt": graph(name, prompt, L, seed, img), "client_id": str(uuid.uuid4())}).encode(), headers={"Content-Type": "application/json"})
     try: pid = json.load(urllib.request.urlopen(rq))["prompt_id"]
     except urllib.error.HTTPError as e: print("HTTP", e.code, e.read().decode()[:3000]); return False
     while True:
@@ -102,8 +110,10 @@ S = [l.split("|", 2) for l in txt.splitlines() if l.strip()]
 tot = 0
 for take in range(int(os.environ.get("TAKES", 2))):
     for i, (n, L, p) in enumerate(S):
+        n, _, pic = n.partition("@")  # name@picture.jpg = image to video, pictures live in IMG_BASE
+        if pic and not os.path.exists(f"ComfyUI/input/{pic}"): urllib.request.urlretrieve(os.environ["IMG_BASE"] + pic, f"ComfyUI/input/{pic}")
         if (time.time() - T0) / 60 > CAP_MIN - 20: log("time guard, no more clips"); break
-        ok = run(f"{n}_t{take+1}", p, int(L), 20261226 + i * 31 + take * 1009); tot += ok
+        ok = run(f"{n}_t{take+1}", p, int(L), 20261226 + i * 31 + take * 1009, pic or None); tot += ok
         if not ok and tot == 0: log("first clip failed, stopping"); break
     if tot == 0: break
 log("CLIPS", tot, "peak", sh("nvidia-smi --query-gpu=memory.used --format=csv,noheader"))

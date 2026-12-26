@@ -1,6 +1,6 @@
 import os,sys,json
-sys.path[:0]=['m/tools/iqvid','m/tools/yt-push']
-os.chdir('m'); import plus; os.chdir('..')
+B=os.path.abspath('m');sys.path[:0]=[B+'/tools/iqvid',B+'/tools/yt-push']
+import plus
 yt=plus.api();os.makedirs('o',exist_ok=True);out={}
 for cid in ['UC6ITJIW6jgrrP5irR7WoHrw','UCGPfHvUQ0tQdmqMztZXbTdw']:
     ch=plus.channels(yt,[cid]).get(cid,{})

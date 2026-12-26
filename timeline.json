@@ -1,0 +1,862 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "STORM TONIGHT?",
+  "sents": [
+   {
+    "text": "The wind is pushing on the windows tonight, and it feels like the storm got inside the house too.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 5.554
+   }
+  ],
+  "text": "The wind is pushing on the windows tonight, and it feels like the storm got inside the house too.",
+  "t0": 0.0,
+  "t1": 5.554
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "YOU CAN'T SLEEP",
+  "sents": [
+   {
+    "text": "Maybe it is a real storm outside.",
+    "quote": false,
+    "t0": 5.874,
+    "t1": 7.647
+   },
+   {
+    "text": "Maybe it is your marriage, your body, your money, or your mind.",
+    "quote": false,
+    "t0": 8.017,
+    "t1": 11.327
+   },
+   {
+    "text": "Either way, you cannot sleep.",
+    "quote": false,
+    "t0": 11.499,
+    "t1": 13.227
+   }
+  ],
+  "text": "Maybe it is a real storm outside. Maybe it is your marriage, your body, your money, or your mind. Either way, you cannot sleep.",
+  "t0": 5.874,
+  "t1": 13.227
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "PSALM 107:29",
+  "sents": [
+   {
+    "text": "\"He maketh the storm a calm, so that the waves thereof are still.\"",
+    "quote": true,
+    "t0": 13.547,
+    "t1": 17.246
+   }
+  ],
+  "text": "\"He maketh the storm a calm, so that the waves thereof are still.\"",
+  "t0": 13.547,
+  "t1": 17.246
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "HE CALMS IT",
+  "sents": [
+   {
+    "text": "That is not a wish.",
+    "quote": false,
+    "t0": 17.566,
+    "t1": 18.936
+   },
+   {
+    "text": "That is what He does.",
+    "quote": false,
+    "t0": 19.326,
+    "t1": 20.496
+   },
+   {
+    "text": "He has done it before, and He can do it tonight.",
+    "quote": false,
+    "t0": 20.666,
+    "t1": 23.126
+   }
+  ],
+  "text": "That is not a wish. That is what He does. He has done it before, and He can do it tonight.",
+  "t0": 17.566,
+  "t1": 23.126
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "5 STORMS",
+  "sents": [
+   {
+    "text": "So tonight we are going to name five storms, and hand each one to the One who can speak to the wind.",
+    "quote": false,
+    "t0": 23.626,
+    "t1": 29.326
+   }
+  ],
+  "text": "So tonight we are going to name five storms, and hand each one to the One who can speak to the wind.",
+  "t0": 23.626,
+  "t1": 29.326
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "BREATHE",
+  "sents": [
+   {
+    "text": "Let your shoulders drop.",
+    "quote": false,
+    "t0": 29.646,
+    "t1": 30.942
+   },
+   {
+    "text": "Breathe slow.",
+    "quote": false,
+    "t0": 31.116,
+    "t1": 32.202
+   },
+   {
+    "text": "Stay with me.",
+    "quote": false,
+    "t0": 32.436,
+    "t1": 33.449
+   }
+  ],
+  "text": "Let your shoulders drop. Breathe slow. Stay with me.",
+  "t0": 29.646,
+  "t1": 33.449
+ },
+ {
+  "i": 6,
+  "sec": 2,
+  "screen": "1: THE STORM OUTSIDE",
+  "sents": [
+   {
+    "text": "The first storm is the one outside.",
+    "quote": false,
+    "t0": 33.949,
+    "t1": 35.686
+   },
+   {
+    "text": "The wind, the rain, the snow, the roads, the power that might go out.",
+    "quote": false,
+    "t0": 36.019,
+    "t1": 40.562
+   }
+  ],
+  "text": "The first storm is the one outside. The wind, the rain, the snow, the roads, the power that might go out.",
+  "t0": 33.949,
+  "t1": 40.562
+ },
+ {
+  "i": 7,
+  "sec": 2,
+  "screen": "HE SEES YOUR STREET",
+  "sents": [
+   {
+    "text": "Wherever you are tonight, He sees your street, your roof, and everyone under it.",
+    "quote": false,
+    "t0": 40.882,
+    "t1": 45.442
+   }
+  ],
+  "text": "Wherever you are tonight, He sees your street, your roof, and everyone under it.",
+  "t0": 40.882,
+  "t1": 45.442
+ },
+ {
+  "i": 8,
+  "sec": 2,
+  "screen": "PSALM 46:1",
+  "sents": [
+   {
+    "text": "\"God is our refuge and strength, a very present help in trouble.\"",
+    "quote": true,
+    "t0": 45.762,
+    "t1": 49.579
+   }
+  ],
+  "text": "\"God is our refuge and strength, a very present help in trouble.\"",
+  "t0": 45.762,
+  "t1": 49.579
+ },
+ {
+  "i": 9,
+  "sec": 2,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, cover my home tonight.",
+    "quote": false,
+    "t0": 49.899,
+    "t1": 51.356
+   },
+   {
+    "text": "Keep the people on the road safe, and the ones working through this storm.",
+    "quote": false,
+    "t0": 51.539,
+    "t1": 54.936
+   },
+   {
+    "text": "Be our refuge.",
+    "quote": false,
+    "t0": 55.026,
+    "t1": 56.036
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 56.186,
+    "t1": 58.086
+   }
+  ],
+  "text": "Lord, cover my home tonight. Keep the people on the road safe, and the ones working through this storm. Be our refuge. In Jesus' name, Amen.",
+  "t0": 49.899,
+  "t1": 58.086
+ },
+ {
+  "i": 10,
+  "sec": 3,
+  "screen": "2: THE STORM AT HOME",
+  "sents": [
+   {
+    "text": "The second storm is at home.",
+    "quote": false,
+    "t0": 58.586,
+    "t1": 59.968
+   },
+   {
+    "text": "The argument that never got settled.",
+    "quote": false,
+    "t0": 60.156,
+    "t1": 61.988
+   },
+   {
+    "text": "The quiet at the table.",
+    "quote": false,
+    "t0": 62.118,
+    "t1": 63.348
+   },
+   {
+    "text": "The door that closed too hard.",
+    "quote": false,
+    "t0": 63.551,
+    "t1": 65.832
+   }
+  ],
+  "text": "The second storm is at home. The argument that never got settled. The quiet at the table. The door that closed too hard.",
+  "t0": 58.586,
+  "t1": 65.832
+ },
+ {
+  "i": 11,
+  "sec": 3,
+  "screen": "SAME BOAT",
+  "sents": [
+   {
+    "text": "You are in the same boat with them, and it feels like it is taking on water.",
+    "quote": false,
+    "t0": 66.152,
+    "t1": 70.335
+   }
+  ],
+  "text": "You are in the same boat with them, and it feels like it is taking on water.",
+  "t0": 66.152,
+  "t1": 70.335
+ },
+ {
+  "i": 12,
+  "sec": 3,
+  "screen": "MARK 4:39",
+  "sents": [
+   {
+    "text": "\"And he arose, and rebuked the wind, and said unto the sea, Peace, be still. And the wind ceased, and there was a great calm.\"",
+    "quote": true,
+    "t0": 70.655,
+    "t1": 78.384
+   }
+  ],
+  "text": "\"And he arose, and rebuked the wind, and said unto the sea, Peace, be still. And the wind ceased, and there was a great calm.\"",
+  "t0": 70.655,
+  "t1": 78.384
+ },
+ {
+  "i": 13,
+  "sec": 3,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Jesus, speak peace into my home tonight.",
+    "quote": false,
+    "t0": 78.704,
+    "t1": 81.445
+   },
+   {
+    "text": "Calm what I cannot calm.",
+    "quote": false,
+    "t0": 81.695,
+    "t1": 83.405
+   },
+   {
+    "text": "Soften every heart in this house, starting with mine.",
+    "quote": false,
+    "t0": 83.795,
+    "t1": 86.565
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 86.735,
+    "t1": 88.775
+   }
+  ],
+  "text": "Jesus, speak peace into my home tonight. Calm what I cannot calm. Soften every heart in this house, starting with mine. In Jesus' name, Amen.",
+  "t0": 78.704,
+  "t1": 88.775
+ },
+ {
+  "i": 14,
+  "sec": 4,
+  "screen": "3: THE STORM IN YOUR BODY",
+  "sents": [
+   {
+    "text": "The third storm is in your body.",
+    "quote": false,
+    "t0": 89.275,
+    "t1": 91.435
+   },
+   {
+    "text": "The pain that will not let you lie still.",
+    "quote": false,
+    "t0": 91.645,
+    "t1": 93.795
+   },
+   {
+    "text": "The test results you are still waiting on.",
+    "quote": false,
+    "t0": 94.015,
+    "t1": 96.282
+   }
+  ],
+  "text": "The third storm is in your body. The pain that will not let you lie still. The test results you are still waiting on.",
+  "t0": 89.275,
+  "t1": 96.282
+ },
+ {
+  "i": 15,
+  "sec": 4,
+  "screen": "NOT ALONE",
+  "sents": [
+   {
+    "text": "You might be going through deep water, but you are not going through it alone.",
+    "quote": false,
+    "t0": 96.602,
+    "t1": 100.128
+   }
+  ],
+  "text": "You might be going through deep water, but you are not going through it alone.",
+  "t0": 96.602,
+  "t1": 100.128
+ },
+ {
+  "i": 16,
+  "sec": 4,
+  "screen": "ISAIAH 43:2",
+  "sents": [
+   {
+    "text": "\"When thou passest through the waters, I will be with thee; and through the rivers, they shall not overflow thee:",
+    "quote": true,
+    "t0": 100.448,
+    "t1": 106.772
+   }
+  ],
+  "text": "\"When thou passest through the waters, I will be with thee; and through the rivers, they shall not overflow thee:",
+  "t0": 100.448,
+  "t1": 106.772
+ },
+ {
+  "i": 17,
+  "sec": 4,
+  "screen": "ISAIAH 43:2",
+  "sents": [
+   {
+    "text": "when thou walkest through the fire, thou shalt not be burned; neither shall the flame kindle upon thee.\"",
+    "quote": true,
+    "t0": 107.092,
+    "t1": 112.994
+   }
+  ],
+  "text": "when thou walkest through the fire, thou shalt not be burned; neither shall the flame kindle upon thee.\"",
+  "t0": 107.092,
+  "t1": 112.994
+ },
+ {
+  "i": 18,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, You made this body.",
+    "quote": false,
+    "t0": 113.314,
+    "t1": 114.978
+   },
+   {
+    "text": "Touch it tonight.",
+    "quote": false,
+    "t0": 115.148,
+    "t1": 115.898
+   },
+   {
+    "text": "Give me rest, even in the pain, and give my doctors wisdom.",
+    "quote": false,
+    "t0": 116.048,
+    "t1": 119.278
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 119.508,
+    "t1": 121.38
+   }
+  ],
+  "text": "Lord, You made this body. Touch it tonight. Give me rest, even in the pain, and give my doctors wisdom. In Jesus' name, Amen.",
+  "t0": 113.314,
+  "t1": 121.38
+ },
+ {
+  "i": 19,
+  "sec": 5,
+  "screen": "4: THE STORM IN YOUR MONEY",
+  "sents": [
+   {
+    "text": "The fourth storm is the money.",
+    "quote": false,
+    "t0": 121.88,
+    "t1": 123.416
+   },
+   {
+    "text": "The account is low, the bills are high, and the waves keep coming.",
+    "quote": false,
+    "t0": 123.595,
+    "t1": 127.278
+   }
+  ],
+  "text": "The fourth storm is the money. The account is low, the bills are high, and the waves keep coming.",
+  "t0": 121.88,
+  "t1": 127.278
+ },
+ {
+  "i": 20,
+  "sec": 5,
+  "screen": "EYES ON THE WIND",
+  "sents": [
+   {
+    "text": "Peter walked on the water, until he looked at the wind.",
+    "quote": false,
+    "t0": 127.598,
+    "t1": 130.308
+   },
+   {
+    "text": "Then he started to sink.",
+    "quote": false,
+    "t0": 130.658,
+    "t1": 132.341
+   }
+  ],
+  "text": "Peter walked on the water, until he looked at the wind. Then he started to sink.",
+  "t0": 127.598,
+  "t1": 132.341
+ },
+ {
+  "i": 21,
+  "sec": 5,
+  "screen": "MATTHEW 14:30",
+  "sents": [
+   {
+    "text": "\"But when he saw the wind boisterous, he was afraid; and beginning to sink, he cried, saying, Lord, save me.\"",
+    "quote": true,
+    "t0": 132.661,
+    "t1": 138.81
+   }
+  ],
+  "text": "\"But when he saw the wind boisterous, he was afraid; and beginning to sink, he cried, saying, Lord, save me.\"",
+  "t0": 132.661,
+  "t1": 138.81
+ },
+ {
+  "i": 22,
+  "sec": 5,
+  "screen": "IMMEDIATELY",
+  "sents": [
+   {
+    "text": "And right away, Jesus reached out His hand and caught him.",
+    "quote": false,
+    "t0": 139.13,
+    "t1": 141.791
+   },
+   {
+    "text": "Not later.",
+    "quote": false,
+    "t0": 141.961,
+    "t1": 142.951
+   },
+   {
+    "text": "Right away.",
+    "quote": false,
+    "t0": 143.241,
+    "t1": 144.081
+   }
+  ],
+  "text": "And right away, Jesus reached out His hand and caught him. Not later. Right away.",
+  "t0": 139.13,
+  "t1": 144.081
+ },
+ {
+  "i": 23,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, save me.",
+    "quote": false,
+    "t0": 144.401,
+    "t1": 145.693
+   },
+   {
+    "text": "I have been looking at the wind.",
+    "quote": false,
+    "t0": 145.923,
+    "t1": 147.473
+   },
+   {
+    "text": "Turn my eyes back to You, and catch me where I am sinking.",
+    "quote": false,
+    "t0": 147.733,
+    "t1": 151.023
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 151.241,
+    "t1": 153.223
+   }
+  ],
+  "text": "Lord, save me. I have been looking at the wind. Turn my eyes back to You, and catch me where I am sinking. In Jesus' name, Amen.",
+  "t0": 144.401,
+  "t1": 153.223
+ },
+ {
+  "i": 24,
+  "sec": 6,
+  "screen": "5: THE STORM IN YOUR MIND",
+  "sents": [
+   {
+    "text": "The fifth storm is in your mind.",
+    "quote": false,
+    "t0": 153.723,
+    "t1": 155.443
+   },
+   {
+    "text": "The fear you cannot even name.",
+    "quote": false,
+    "t0": 155.613,
+    "t1": 157.423
+   },
+   {
+    "text": "The thoughts that get louder when the lights go off.",
+    "quote": false,
+    "t0": 157.613,
+    "t1": 160.043
+   }
+  ],
+  "text": "The fifth storm is in your mind. The fear you cannot even name. The thoughts that get louder when the lights go off.",
+  "t0": 153.723,
+  "t1": 160.043
+ },
+ {
+  "i": 25,
+  "sec": 6,
+  "screen": "A ROCK HIGHER THAN YOU",
+  "sents": [
+   {
+    "text": "When your heart is overwhelmed, you need a rock that is higher than you.",
+    "quote": false,
+    "t0": 160.363,
+    "t1": 164.118
+   }
+  ],
+  "text": "When your heart is overwhelmed, you need a rock that is higher than you.",
+  "t0": 160.363,
+  "t1": 164.118
+ },
+ {
+  "i": 26,
+  "sec": 6,
+  "screen": "PSALM 61:2",
+  "sents": [
+   {
+    "text": "\"From the end of the earth will I cry unto thee, when my heart is overwhelmed: lead me to the rock that is higher than I.\"",
+    "quote": true,
+    "t0": 164.438,
+    "t1": 171.515
+   }
+  ],
+  "text": "\"From the end of the earth will I cry unto thee, when my heart is overwhelmed: lead me to the rock that is higher than I.\"",
+  "t0": 164.438,
+  "t1": 171.515
+ },
+ {
+  "i": 27,
+  "sec": 6,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, my heart is overwhelmed.",
+    "quote": false,
+    "t0": 171.835,
+    "t1": 173.787
+   },
+   {
+    "text": "Lead me to the Rock tonight.",
+    "quote": false,
+    "t0": 174.025,
+    "t1": 175.487
+   },
+   {
+    "text": "Quiet my mind, and let me rest in You.",
+    "quote": false,
+    "t0": 175.637,
+    "t1": 178.047
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 178.19,
+    "t1": 180.043
+   }
+  ],
+  "text": "Father, my heart is overwhelmed. Lead me to the Rock tonight. Quiet my mind, and let me rest in You. In Jesus' name, Amen.",
+  "t0": 171.835,
+  "t1": 180.043
+ },
+ {
+  "i": 28,
+  "sec": 7,
+  "screen": "HE WAS ASLEEP",
+  "sents": [
+   {
+    "text": "In that boat, Jesus was asleep on a pillow while the disciples panicked.",
+    "quote": false,
+    "t0": 180.543,
+    "t1": 184.473
+   },
+   {
+    "text": "Not because He did not care.",
+    "quote": false,
+    "t0": 184.613,
+    "t1": 186.143
+   },
+   {
+    "text": "Because He was not afraid.",
+    "quote": false,
+    "t0": 186.323,
+    "t1": 187.943
+   }
+  ],
+  "text": "In that boat, Jesus was asleep on a pillow while the disciples panicked. Not because He did not care. Because He was not afraid.",
+  "t0": 180.543,
+  "t1": 187.943
+ },
+ {
+  "i": 29,
+  "sec": 7,
+  "screen": "HE OVERCAME",
+  "sents": [
+   {
+    "text": "Then He went to the cross and took the worst storm there is, our sin and our death.",
+    "quote": false,
+    "t0": 188.263,
+    "t1": 193.341
+   },
+   {
+    "text": "And three days later, He walked out of the grave.",
+    "quote": false,
+    "t0": 193.491,
+    "t1": 196.381
+   }
+  ],
+  "text": "Then He went to the cross and took the worst storm there is, our sin and our death. And three days later, He walked out of the grave.",
+  "t0": 188.263,
+  "t1": 196.381
+ },
+ {
+  "i": 30,
+  "sec": 7,
+  "screen": "JOHN 16:33",
+  "sents": [
+   {
+    "text": "\"These things I have spoken unto you, that in me ye might have peace. In the world ye shall have tribulation: but be of good cheer; I have overcome the world.\"",
+    "quote": true,
+    "t0": 196.701,
+    "t1": 205.936
+   }
+  ],
+  "text": "\"These things I have spoken unto you, that in me ye might have peace. In the world ye shall have tribulation: but be of good cheer; I have overcome the world.\"",
+  "t0": 196.701,
+  "t1": 205.936
+ },
+ {
+  "i": 31,
+  "sec": 7,
+  "screen": "YOU CAN LIE DOWN",
+  "sents": [
+   {
+    "text": "If you have never trusted Him, turn from your sin and trust Jesus tonight.",
+    "quote": false,
+    "t0": 206.256,
+    "t1": 210.685
+   },
+   {
+    "text": "The One in your boat has already overcome.",
+    "quote": false,
+    "t0": 210.935,
+    "t1": 213.235
+   }
+  ],
+  "text": "If you have never trusted Him, turn from your sin and trust Jesus tonight. The One in your boat has already overcome.",
+  "t0": 206.256,
+  "t1": 213.235
+ },
+ {
+  "i": 32,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Now, pray with me.",
+    "quote": false,
+    "t0": 213.735,
+    "t1": 215.101
+   }
+  ],
+  "text": "Now, pray with me.",
+  "t0": 213.735,
+  "t1": 215.101
+ },
+ {
+  "i": 33,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord Jesus, You are in my boat tonight.",
+    "quote": false,
+    "t0": 215.421,
+    "t1": 217.863
+   },
+   {
+    "text": "I give You the storm outside, and every storm inside me.",
+    "quote": false,
+    "t0": 217.863,
+    "t1": 221.945
+   }
+  ],
+  "text": "Lord Jesus, You are in my boat tonight. I give You the storm outside, and every storm inside me.",
+  "t0": 215.421,
+  "t1": 221.945
+ },
+ {
+  "i": 34,
+  "sec": 8,
+  "screen": "PEACE, BE STILL",
+  "sents": [
+   {
+    "text": "Speak to the wind in my life.",
+    "quote": false,
+    "t0": 222.265,
+    "t1": 223.717
+   },
+   {
+    "text": "Say peace, be still, over my home, my body, my money, and my mind.",
+    "quote": false,
+    "t0": 223.927,
+    "t1": 228.206
+   }
+  ],
+  "text": "Speak to the wind in my life. Say peace, be still, over my home, my body, my money, and my mind.",
+  "t0": 222.265,
+  "t1": 228.206
+ },
+ {
+  "i": 35,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "I lie down now, and I trust You to hold me until morning.",
+    "quote": false,
+    "t0": 228.526,
+    "t1": 231.945
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 232.115,
+    "t1": 234.293
+   }
+  ],
+  "text": "I lie down now, and I trust You to hold me until morning. In Jesus' name, Amen.",
+  "t0": 228.526,
+  "t1": 234.293
+ },
+ {
+  "i": 36,
+  "sec": 8,
+  "screen": "PSALM 3:5",
+  "sents": [
+   {
+    "text": "\"I laid me down and slept; I awaked; for the LORD sustained me.\"",
+    "quote": true,
+    "t0": 234.613,
+    "t1": 238.523
+   }
+  ],
+  "text": "\"I laid me down and slept; I awaked; for the LORD sustained me.\"",
+  "t0": 234.613,
+  "t1": 238.523
+ },
+ {
+  "i": 37,
+  "sec": 8,
+  "screen": "TYPE: CALM",
+  "sents": [
+   {
+    "text": "If you are in a storm tonight, type one word in the comments: Calm.",
+    "quote": false,
+    "t0": 238.843,
+    "t1": 242.813
+   },
+   {
+    "text": "Then lie down.",
+    "quote": false,
+    "t0": 243.088,
+    "t1": 244.163
+   },
+   {
+    "text": "He is awake.",
+    "quote": false,
+    "t0": 244.333,
+    "t1": 245.196
+   }
+  ],
+  "text": "If you are in a storm tonight, type one word in the comments: Calm. Then lie down. He is awake.",
+  "t0": 238.843,
+  "t1": 245.196
+ }
+]

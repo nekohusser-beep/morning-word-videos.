@@ -16,19 +16,19 @@ for i,l in enumerate(L):
         W=[dict(w=x.word.strip(),t0=x.start,t1=x.end) for s in w.transcribe('o/t.wav',language='en',word_timestamps=True)[0] for x in s.words]
         r=difflib.SequenceMatcher(None,N(l['text']),N(' '.join(x['w'] for x in W)),autojunk=False).ratio();q=MOS(a,sr)
         print(i,take,round(r,3),round(q,2),' '.join(x['w'] for x in W),flush=True);log.append([i,take,r,q])
-        k=(r>=.985,q)
+        k=(r>=.985,q>=4.3,-len(a)/sr if q>=4.3 else q)
         if best is None or k>best[0]: best=(k,a,W)
-        if take>=2 and r>=.985 and q>=4.2: break
-    (ok,q),a,W=best
+        if take>=3 and r>=.985 and q>=4.3: break
+    (ok,_,_),a,W=best;q=MOS(a,sr)
     if q<4.0 or not ok: raise SystemExit(f'line {i} best take r_ok={ok} mos={q:.2f}: not good enough')
     i0=np.where(np.abs(a)>.006)[0];s0=max(0,i0[0]-600);e=min(len(a),int((W[-1]['t1']+.25)*sr))
     a=a[s0:e];W=[dict(x,t0=x['t0']-s0/sr,t1=x['t1']-s0/sr) for x in W]
     a=a*(.09/np.sqrt(np.mean(a[np.abs(a)>.01]**2)));l['a']=a;l['W']=W;l['mos']=q
-G=[.55,.35,.35];t=0.05;out=[np.zeros(int(.05*sr),np.float32)]
+G=[.30,.22,.22];t=0.05;out=[np.zeros(int(.05*sr),np.float32)]
 for i,l in enumerate(L):
     l['n0']=t;out.append(l['a'].astype(np.float32));t+=len(l['a'])/sr;l['n1']=t
     if i<3: out.append(np.zeros(int(G[i]*sr),np.float32));t+=G[i]
-out.append(np.zeros(int(.9*sr),np.float32));t+=.9;T=t
+out.append(np.zeros(int(.6*sr),np.float32));t+=.6;T=t
 v=np.concatenate(out);v*=min(1,.95/np.abs(v).max());sf.write('voice.wav',v,sr,subtype='PCM_16')
 # video: each old segment re-timed to its new length
 segs=[]
@@ -43,11 +43,24 @@ fc.append(''.join(f'[s{k}]' for k in range(4))+'concat=n=4:v=1:a=0[cat]')
 # cover the old burned captions (bottom band) with a blurred copy of the picture band, as the original style
 fc.append("[cat]split[c1][c2];[c2]crop=1080:510:0:576,scale=1080:834,boxblur=40:2,eq=brightness=-0.18[bb];[c1][bb]overlay=0:1086[cv]")
 # captions from the new voice, 3-6 words a card
+def script_words(l):
+    # display words from the SCRIPT (KJV spelling and capitals), times from the take's Whisper words
+    flat=[]
+    for x in l['W']:
+        for t in N(x['w']): flat.append((t,x['t0'],x['t1']))
+    out=[];p=0
+    for sw in l['text'].split():
+        toks=N(sw)
+        if not toks: continue
+        seg=flat[p:p+len(toks)]
+        if len(seg)<len(toks): seg=flat[-1:]*len(toks)
+        out.append(dict(w=sw,t0=seg[0][1],t1=seg[-1][2]));p+=len(toks)
+    return out
 def cards(l):
-    W=l['W'];C=[];cur=[]
+    W=script_words(l);C=[];cur=[]
     for x in W:
         cur.append(x)
-        if len(cur)>=6 or (x['w'][-1] in ',.?' and len(cur)>=3): C.append(cur);cur=[]
+        if len(cur)>=4 or (x['w'][-1] in ',.?' and len(cur)>=2): C.append(cur);cur=[]
     if cur: C.append(cur)
     return [(l['n0']+c[0]['t0'],l['n0']+c[-1]['t1'],' '.join(y['w'] for y in c)) for c in C]
 def ts(s): return '%d:%02d:%05.2f'%(s//3600,(s%3600)//60,s%60)
@@ -61,7 +74,7 @@ PlayResX: 1080
 PlayResY: 1920
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
-Style: Cap,Oswald,58,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,3,1,8,90,90,1250,1
+Style: Cap,Oswald,92,&H00FFFFFF,&H00FFFFFF,&H00000000,&H64000000,1,0,0,0,100,100,0,0,1,5,2,8,70,70,1230,1
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
 """+'\n'.join(ev)+'\n')

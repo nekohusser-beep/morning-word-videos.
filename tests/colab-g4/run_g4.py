@@ -86,7 +86,7 @@ def graph(name, prompt, L, seed, img=None):
     "20": c("SaveVideo", video=["19", 0], filename_prefix=name, **{"format": "mp4", "format.codec": "h264", "format.codec.encoding": "re-encode", "format.codec.encoding.crf": 12.0})}
     if img:  # start from a still: pin frame 1 at both passes
         g["40"] = c("LoadImage", image=img)
-        g["41"] = c("LTXVPreprocess", image=["40", 0], img_compression=18)
+        g["41"] = c("LTXVPreprocess", image=["40", 0], img_compression=int(os.environ.get("IMGC", 18)))
         g["42"] = c("LTXVImgToVideoInplace", vae=["3", 0], image=["41", 0], latent=["8", 0], strength=float(os.environ.get("ISTR", 0.9)), bypass=False)
         g["10"]["inputs"]["video_latent"] = ["42", 0]
         g["43"] = c("LTXVImgToVideoInplace", vae=["3", 0], image=["40", 0], latent=["31", 0], strength=1.0, bypass=False)
@@ -113,7 +113,7 @@ for take in range(int(os.environ.get("TAKES", 2))):
         n, _, pic = n.partition("@")  # name@picture.jpg = image to video, pictures live in IMG_BASE
         if pic and not os.path.exists(f"ComfyUI/input/{pic}"): urllib.request.urlretrieve(os.environ["IMG_BASE"] + pic, f"ComfyUI/input/{pic}")
         if (time.time() - T0) / 60 > CAP_MIN - 20: log("time guard, no more clips"); break
-        ok = run(f"{n}_t{take+1}", p, int(L), 20261226 + i * 31 + take * 1009, pic or None); tot += ok
+        ok = run(f"{n}{os.environ.get('TAG', '')}_t{take+1}", p, int(L), 20261226 + i * 31 + take * 1009, pic or None); tot += ok
         if not ok and tot == 0: log("first clip failed, stopping"); break
     if tot == 0: break
 log("CLIPS", tot, "peak", sh("nvidia-smi --query-gpu=memory.used --format=csv,noheader"))

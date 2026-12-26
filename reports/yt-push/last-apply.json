@@ -1,98 +1,59 @@
 {
- "hold-voice3-3q0WajJLnBk.json": [
+ "4g1PlT5NKZI-202612252150.json": [
   {
-   "video_id": "3q0WajJLnBk",
+   "video_id": "4g1PlT5NKZI",
    "mode": "apply",
-   "time_utc": "2026-12-26T00:59:56",
+   "time_utc": "2026-12-26T02:43:30",
    "changed": [
-    "privacy -> private, schedule cleared"
+    "playlist PLWCACU81qBPE"
    ],
    "skipped": [
     "metadata already matches"
    ],
    "errors": [],
-   "live_title": "The Cruel Things You Say to Yourself | Pray This | Psalm 19:14",
-   "rollback": "reports/yt-push/rollback/3q0WajJLnBk-20261226-005956.json"
+   "live_title": "Too Proud to Say Sorry? Prayer to Admit When You Are Wrong | Prayer for Humility | Proverbs 28:13"
   }
  ],
- "hold-voice3-IJsbiP8Kv1s.json": [
+ "JDexb428W-8-202612252150.json": [
   {
-   "video_id": "IJsbiP8Kv1s",
+   "video_id": "JDexb428W-8",
    "mode": "apply",
-   "time_utc": "2026-12-26T01:00:04",
+   "time_utc": "2026-12-26T02:43:35",
    "changed": [
-    "privacy -> private, schedule cleared"
+    "categoryId"
    ],
-   "skipped": [
-    "metadata already matches"
-   ],
+   "skipped": [],
    "errors": [],
-   "live_title": "Said Something You Regret? Morning Prayer to Guard Your Mouth | Psalm 141:3",
-   "rollback": "reports/yt-push/rollback/IJsbiP8Kv1s-20261226-010004.json"
+   "live_title": "Why the Hard Road Grows Deep Roots | Christian Encouragement",
+   "rollback": "reports/yt-push/rollback/JDexb428W-8-20261226-024335.json"
   }
  ],
- "hold-voice3-LRRBJoWEmqI.json": [
+ "U-kC76eMLf4-202612252150.json": [
   {
-   "video_id": "LRRBJoWEmqI",
+   "video_id": "U-kC76eMLf4",
    "mode": "apply",
-   "time_utc": "2026-12-26T01:00:11",
+   "time_utc": "2026-12-26T02:43:44",
    "changed": [
-    "privacy -> private, schedule cleared"
+    "categoryId"
    ],
-   "skipped": [
-    "metadata already matches"
-   ],
+   "skipped": [],
    "errors": [],
-   "live_title": "Said It Again? Pray This Before You Speak | Psalm 141:3",
-   "rollback": "reports/yt-push/rollback/LRRBJoWEmqI-20261226-010012.json"
+   "live_title": "Can You See God? Is God Real? | John 20:29",
+   "rollback": "reports/yt-push/rollback/U-kC76eMLf4-20261226-024344.json"
   }
  ],
- "hold-voice3-aPvElVAuG-k.json": [
+ "_qs_DOjVyAE-202612252150.json": [
   {
-   "video_id": "aPvElVAuG-k",
+   "video_id": "_qs_DOjVyAE",
    "mode": "apply",
-   "time_utc": "2026-12-26T01:00:13",
+   "time_utc": "2026-12-26T02:43:53",
    "changed": [
-    "privacy -> private, schedule cleared"
+    "categoryId"
    ],
-   "skipped": [
-    "metadata already matches"
-   ],
+   "skipped": [],
    "errors": [],
-   "live_title": "Can't Sleep? Night Prayer for Anxiety Before Sleep | 1 Peter 5:7",
-   "rollback": "reports/yt-push/rollback/aPvElVAuG-k-20261226-010013.json"
-  }
- ],
- "hold-voice3-b35s21lIikg.json": [
-  {
-   "video_id": "b35s21lIikg",
-   "mode": "apply",
-   "time_utc": "2026-12-26T01:00:21",
-   "changed": [
-    "privacy -> private, schedule cleared"
-   ],
-   "skipped": [
-    "metadata already matches"
-   ],
-   "errors": [],
-   "live_title": "Messed Up Today? Night Prayer After a Bad Day | Lamentations 3:22-23",
-   "rollback": "reports/yt-push/rollback/b35s21lIikg-20261226-010021.json"
-  }
- ],
- "hold-voice3-xlSudTHk5cM.json": [
-  {
-   "video_id": "xlSudTHk5cM",
-   "mode": "apply",
-   "time_utc": "2026-12-26T01:00:23",
-   "changed": [
-    "privacy -> private, schedule cleared"
-   ],
-   "skipped": [
-    "metadata already matches"
-   ],
-   "errors": [],
-   "live_title": "When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer",
-   "rollback": "reports/yt-push/rollback/xlSudTHk5cM-20261226-010023.json"
+   "live_title": "Don't Wait to Fix It With Your Family | Matthew 5:24",
+   "rollback": "reports/yt-push/rollback/_qs_DOjVyAE-20261226-024354.json"
   }
  ]
 }

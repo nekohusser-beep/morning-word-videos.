@@ -1,0 +1,24 @@
+{
+ "job": {
+  "video_id": "4g1PlT5NKZI",
+  "playlist_names": [
+   "Morning Prayers | Start Your Day with God (KJV)"
+  ],
+  "note": "Studio finish Dec 25 2026: morning long due Dec 26 6 AM ET; confirm Morning Prayers playlist"
+ },
+ "results": [
+  {
+   "video_id": "4g1PlT5NKZI",
+   "mode": "apply",
+   "time_utc": "2026-12-26T02:43:30",
+   "changed": [
+    "playlist PLWCACU81qBPE"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Too Proud to Say Sorry? Prayer to Admit When You Are Wrong | Prayer for Humility | Proverbs 28:13"
+  }
+ ]
+}

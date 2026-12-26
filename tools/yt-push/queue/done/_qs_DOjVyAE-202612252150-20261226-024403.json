@@ -1,0 +1,21 @@
+{
+ "job": {
+  "video_id": "_qs_DOjVyAE",
+  "category_id": "22",
+  "note": "Studio finish Dec 25 2026: prayer/verse Short, category 27 -> 22"
+ },
+ "results": [
+  {
+   "video_id": "_qs_DOjVyAE",
+   "mode": "apply",
+   "time_utc": "2026-12-26T02:43:53",
+   "changed": [
+    "categoryId"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Don't Wait to Fix It With Your Family | Matthew 5:24",
+   "rollback": "reports/yt-push/rollback/_qs_DOjVyAE-20261226-024354.json"
+  }
+ ]
+}

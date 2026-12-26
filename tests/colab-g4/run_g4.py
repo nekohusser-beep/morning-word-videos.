@@ -21,6 +21,7 @@ if not os.path.isdir("ComfyUI"):
     sh("git clone -q --depth 1 https://github.com/Comfy-Org/ComfyUI")
     sh("git clone -q --depth 1 https://github.com/city96/ComfyUI-GGUF ComfyUI/custom_nodes/ComfyUI-GGUF")
     sh("pip install -q -r ComfyUI/requirements.txt gguf sentencepiece protobuf hf_transfer")
+if not os.path.exists("pb_ok"): sh("pip install -q -U protobuf"); sh("pkill -f [l]isten.127.0.0.1", ok=True); time.sleep(3); open("pb_ok", "w").close()  # sentencepiece needs a newer protobuf than Colab ships
 log("installed")
 DL = r'''
 import os, shutil, sys

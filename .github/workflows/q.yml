@@ -1,0 +1,15 @@
+name: s1226-uhdq
+on: {push: {branches: [tmp-s1226-uhdq]}}
+permissions: {contents: write}
+jobs:
+  q:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir o; for id in $(cat ids.txt); do got=""
+            for res in 3840_2160 4096_2160 2560_1440 3840_2026 4096_2304 3840_2024 2732_1440; do for fps in 25 30 24 50 60; do
+              u="https://videos.pexels.com/video-files/$id/$id-uhd_${res}_${fps}fps.mp4"
+              if curl -fsI -A "Mozilla/5.0" "$u" >/dev/null 2>&1; then got=$u; break 2; fi; done; done
+            echo "$id|$got" | tee -a o/uhd.txt; done
+          cd o; git init -q; git checkout -q -b tmp-s1226-uhdqout; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm r; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1226-uhdqout

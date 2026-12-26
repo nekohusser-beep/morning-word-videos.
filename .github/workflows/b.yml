@@ -1,0 +1,27 @@
+name: s1225-polybuild
+on: {push: {branches: [tmp-s1225-polybuild]}}
+permissions: {contents: write}
+jobs:
+  b:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+          pip install -q chatterbox-tts faster-whisper soundfile librosa praat-parselmouth scipy imageio-ffmpeg
+          mkdir -p fonts && curl -fsSL -o fonts/Oswald.ttf "https://github.com/google/fonts/raw/main/ofl/oswald/Oswald%5Bwght%5D.ttf"
+      - env: {GITHUB_TOKEN: "${{ github.token }}"}
+        run: |
+          python3 build.py
+          python3 check.py short-2-one-sentence-v2.mp4 | tee gate.txt || true
+          python3 - <<'PY'
+          from faster_whisper import WhisperModel
+          m=WhisperModel("large-v3",compute_type="int8")
+          print(" ".join(s.text.strip() for s in m.transcribe("short-2-one-sentence-v2.mp4",language="en")[0]))
+          PY
+          for t in 1 6 11 20; do ffmpeg -v error -y -ss $t -i short-2-one-sentence-v2.mp4 -frames:v 1 f$t.jpg; done
+          mkdir out; cp short-2-one-sentence-v2.mp4 build.json gate.txt ledger.json f*.jpg out/ 2>/dev/null; cd out; git init -q; git checkout -q -b tmp-s1225-polybuildout; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm b
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1225-polybuildout

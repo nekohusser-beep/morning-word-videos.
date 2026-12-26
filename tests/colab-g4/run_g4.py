@@ -15,6 +15,7 @@ def sh(c, ok=False):
     if r.returncode and not ok: print(c, r.stdout[-1500:], r.stderr[-2500:]); raise SystemExit("FAILED")
     return (r.stdout + r.stderr).strip()
 gpu = sh("nvidia-smi --query-gpu=name,memory.total --format=csv,noheader"); log("GPU", gpu)
+VR = int(gpu.split(",")[1].split()[0]) // 1000; os.environ["VR"] = str(VR)
 W = "/content/ltx"; O = "/content/out"; os.makedirs(W, exist_ok=True); os.makedirs(O, exist_ok=True); os.chdir(W)
 if not os.path.isdir("ComfyUI"):
     sh("git clone -q --depth 1 https://github.com/Comfy-Org/ComfyUI")
@@ -27,7 +28,7 @@ from concurrent.futures import ThreadPoolExecutor
 from huggingface_hub import hf_hub_download, list_repo_files
 M="ComfyUI/models"; R="unsloth/LTX-2.3-GGUF"; G="unsloth/gemma-3-12b-it-qat-GGUF"
 fs=list_repo_files(R); gf=[f for f in list_repo_files(G) if f.endswith(".gguf")]
-q=next(f for k in ("Q8_0","UD-Q8","Q6_K","Q5_K_M") for f in fs if f.startswith("distilled/") and k in f and f.endswith(".gguf"))
+V=int(os.environ["VR"]); q=next(f for k in (("Q5_K_M","Q4_K_M") if V<30 else ())+("Q8_0","UD-Q8","Q6_K","Q5_K_M") for f in fs if f.startswith("distilled/") and k in f and f.endswith(".gguf"))
 g=next(f for k in ("Q8_0","UD-Q6","Q6_K","UD-Q4_K_XL") for f in gf if k in f and "mmproj" not in f)
 J=[(R,q,"unet"),(R,"text_encoders/ltx-2.3-22b-distilled_embeddings_connectors.safetensors","text_encoders"),
 (R,"vae/ltx-2.3-22b-distilled_video_vae.safetensors","vae"),(R,"vae/ltx-2.3-22b-distilled_audio_vae.safetensors","checkpoints"),
@@ -47,7 +48,7 @@ def up():
     try: urllib.request.urlopen(B + "/system_stats", timeout=3); return True
     except Exception: return False
 if not up():
-    subprocess.Popen("cd ComfyUI && nohup python main.py --listen 127.0.0.1 --port 8188 --disable-auto-launch --highvram > ../comfy.log 2>&1 &", shell=True)
+    subprocess.Popen(f"cd ComfyUI && nohup python main.py --listen 127.0.0.1 --port 8188 --disable-auto-launch {'--highvram' if VR > 70 else ''} > ../comfy.log 2>&1 &", shell=True)
     for _ in range(90):
         if up(): break
         time.sleep(2)

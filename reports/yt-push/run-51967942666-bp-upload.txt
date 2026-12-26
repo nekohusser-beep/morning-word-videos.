@@ -1,0 +1,6 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+[VOICE GATE] PASS Will I See My Loved Ones in Heaven? A Prayer for Grief and H PASS mean 4.213 min 4.005 flat 0.0338
+2027-01-04-see-them-in-heaven-short.json -> u8J5swcuz2M uploaded; goes public 2027-01-04T22:00:00Z 
+
+SUMMARY upload profile=bp done=1 failed=0 still queued=0

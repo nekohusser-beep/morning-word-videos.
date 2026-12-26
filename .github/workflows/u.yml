@@ -1,0 +1,16 @@
+name: s1226-upbranch
+on: {push: {branches: [tmp-s1226-upbranch]}}
+permissions: {contents: write}
+jobs:
+  u:
+    runs-on: ubuntu-latest
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - run: |
+          T=newyear-deut318-v4; B=up-v1226-$T
+          RID=$(gh api "repos/${{ github.repository }}/releases?per_page=100" --jq ".[]|select(.tag_name==\"$T\")|.id" | head -1)
+          AID=$(gh api "repos/${{ github.repository }}/releases/$RID/assets" --jq '.[]|select(.name|endswith("1080p.mp4"))|.id')
+          mkdir w; cd w; gh api -H "Accept: application/octet-stream" "repos/${{ github.repository }}/releases/assets/$AID" > v.mp4
+          sha256sum v.mp4 | tee sha.txt; split -b 90000000 -d -a 2 v.mp4 ${T}_p; rm v.mp4; ls -la
+          git init -q; git checkout -q -b $B; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm "upload parts $T"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" $B

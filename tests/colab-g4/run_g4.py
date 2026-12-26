@@ -83,7 +83,7 @@ def graph(name, prompt, L, seed):
     "17": c("VAEDecodeTiled", samples=["36", 0], vae=["3", 0], tile_size=768, overlap=128, temporal_size=128, temporal_overlap=16),
     "18": c("LTXVAudioVAEDecode", samples=["16", 1], audio_vae=["4", 0]),
     "19": c("CreateVideo", images=["17", 0], audio=["18", 0], fps=24.0),
-    "20": c("SaveVideo", video=["19", 0], filename_prefix=name, **{"format": "mp4", "format.codec": "h264", "format.codec.encoding": "auto"})}
+    "20": c("SaveVideo", video=["19", 0], filename_prefix=name, **{"format": "mp4", "format.codec": "h264", "format.codec.encoding": "re-encode", "format.codec.encoding.crf": 12.0})}
 def run(name, prompt, L, seed):
     t = time.time()
     rq = urllib.request.Request(B + "/prompt", data=json.dumps({"prompt": graph(name, prompt, L, seed), "client_id": str(uuid.uuid4())}).encode(), headers={"Content-Type": "application/json"})

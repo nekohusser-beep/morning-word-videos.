@@ -1,0 +1,150 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "STORM OUTSIDE YOUR WINDOW TONIGHT?",
+  "sents": [
+   {
+    "text": "Storm outside your window tonight?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 1.795
+   }
+  ],
+  "text": "Storm outside your window tonight?",
+  "t0": 0.0,
+  "t1": 1.795
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "YOU CAN'T SLEEP",
+  "sents": [
+   {
+    "text": "Maybe it is a real storm outside.",
+    "quote": false,
+    "t0": 2.295,
+    "t1": 4.068
+   },
+   {
+    "text": "Maybe it is your marriage, your body, your money, or your mind.",
+    "quote": false,
+    "t0": 4.438,
+    "t1": 7.748
+   },
+   {
+    "text": "Either way, you cannot sleep.",
+    "quote": false,
+    "t0": 7.92,
+    "t1": 9.647
+   }
+  ],
+  "text": "Maybe it is a real storm outside. Maybe it is your marriage, your body, your money, or your mind. Either way, you cannot sleep.",
+  "t0": 2.295,
+  "t1": 9.647
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "PSALM 107:29",
+  "sents": [
+   {
+    "text": "\"He maketh the storm a calm, so that the waves thereof are still.\"",
+    "quote": true,
+    "t0": 10.147,
+    "t1": 13.846
+   }
+  ],
+  "text": "\"He maketh the storm a calm, so that the waves thereof are still.\"",
+  "t0": 10.147,
+  "t1": 13.846
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "HE SEES YOUR STREET",
+  "sents": [
+   {
+    "text": "Wherever you are tonight, He sees your street, your roof, and everyone under it.",
+    "quote": false,
+    "t0": 14.346,
+    "t1": 18.907
+   }
+  ],
+  "text": "Wherever you are tonight, He sees your street, your roof, and everyone under it.",
+  "t0": 14.346,
+  "t1": 18.907
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "PSALM 46:1",
+  "sents": [
+   {
+    "text": "\"God is our refuge and strength, a very present help in trouble.\"",
+    "quote": true,
+    "t0": 19.407,
+    "t1": 23.224
+   }
+  ],
+  "text": "\"God is our refuge and strength, a very present help in trouble.\"",
+  "t0": 19.407,
+  "t1": 23.224
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, cover my home tonight.",
+    "quote": false,
+    "t0": 23.724,
+    "t1": 25.18
+   },
+   {
+    "text": "Keep the people on the road safe, and the ones working through this storm.",
+    "quote": false,
+    "t0": 25.364,
+    "t1": 28.76
+   },
+   {
+    "text": "Be our refuge.",
+    "quote": false,
+    "t0": 28.85,
+    "t1": 29.86
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 30.01,
+    "t1": 31.91
+   }
+  ],
+  "text": "Lord, cover my home tonight. Keep the people on the road safe, and the ones working through this storm. Be our refuge. In Jesus' name, Amen.",
+  "t0": 23.724,
+  "t1": 31.91
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full night prayer for peace in the storm is on our channel.",
+    "quote": false,
+    "t0": 32.41,
+    "t1": 36.015
+   },
+   {
+    "text": "Pray it with us tonight.",
+    "quote": false,
+    "t0": 36.205,
+    "t1": 37.632
+   }
+  ],
+  "text": "The full night prayer for peace in the storm is on our channel. Pray it with us tonight.",
+  "t0": 32.41,
+  "t1": 37.632
+ }
+]

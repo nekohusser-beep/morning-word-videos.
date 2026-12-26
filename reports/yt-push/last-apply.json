@@ -1,9 +1,9 @@
 {
- "hold-voice2-5nlp7KT9ksA.json": [
+ "hold-voice3-3q0WajJLnBk.json": [
   {
-   "video_id": "5nlp7KT9ksA",
+   "video_id": "3q0WajJLnBk",
    "mode": "apply",
-   "time_utc": "2026-12-25T21:58:46",
+   "time_utc": "2026-12-26T00:59:56",
    "changed": [
     "privacy -> private, schedule cleared"
    ],
@@ -11,15 +11,15 @@
     "metadata already matches"
    ],
    "errors": [],
-   "live_title": "Took the Wrong Road? A Prodigal Son's Prayer | Luke 15:20",
-   "rollback": "reports/yt-push/rollback/5nlp7KT9ksA-20261225-215846.json"
+   "live_title": "The Cruel Things You Say to Yourself | Pray This | Psalm 19:14",
+   "rollback": "reports/yt-push/rollback/3q0WajJLnBk-20261226-005956.json"
   }
  ],
- "hold-voice2-DCDg0XRuUIk.json": [
+ "hold-voice3-IJsbiP8Kv1s.json": [
   {
-   "video_id": "DCDg0XRuUIk",
+   "video_id": "IJsbiP8Kv1s",
    "mode": "apply",
-   "time_utc": "2026-12-25T21:58:54",
+   "time_utc": "2026-12-26T01:00:04",
    "changed": [
     "privacy -> private, schedule cleared"
    ],
@@ -27,15 +27,15 @@
     "metadata already matches"
    ],
    "errors": [],
-   "live_title": "Someone You Love Not Home Yet? Prayer for Their Safety | Psalm 121:8",
-   "rollback": "reports/yt-push/rollback/DCDg0XRuUIk-20261225-215854.json"
+   "live_title": "Said Something You Regret? Morning Prayer to Guard Your Mouth | Psalm 141:3",
+   "rollback": "reports/yt-push/rollback/IJsbiP8Kv1s-20261226-010004.json"
   }
  ],
- "hold-voice2-F7JAMO3PFUo.json": [
+ "hold-voice3-LRRBJoWEmqI.json": [
   {
-   "video_id": "F7JAMO3PFUo",
+   "video_id": "LRRBJoWEmqI",
    "mode": "apply",
-   "time_utc": "2026-12-25T21:59:02",
+   "time_utc": "2026-12-26T01:00:11",
    "changed": [
     "privacy -> private, schedule cleared"
    ],
@@ -43,15 +43,15 @@
     "metadata already matches"
    ],
    "errors": [],
-   "live_title": "Worried About Your Family Tonight? Prayer for Family Protection | Psalm 91 Prayer",
-   "rollback": "reports/yt-push/rollback/F7JAMO3PFUo-20261225-215902.json"
+   "live_title": "Said It Again? Pray This Before You Speak | Psalm 141:3",
+   "rollback": "reports/yt-push/rollback/LRRBJoWEmqI-20261226-010012.json"
   }
  ],
- "hold-voice2-I2pes0GxjdQ.json": [
+ "hold-voice3-aPvElVAuG-k.json": [
   {
-   "video_id": "I2pes0GxjdQ",
+   "video_id": "aPvElVAuG-k",
    "mode": "apply",
-   "time_utc": "2026-12-25T21:59:09",
+   "time_utc": "2026-12-26T01:00:13",
    "changed": [
     "privacy -> private, schedule cleared"
    ],
@@ -59,15 +59,15 @@
     "metadata already matches"
    ],
    "errors": [],
-   "live_title": "Still Angry Tonight? Don't Sleep On It | Ephesians 4:26",
-   "rollback": "reports/yt-push/rollback/I2pes0GxjdQ-20261225-215909.json"
+   "live_title": "Can't Sleep? Night Prayer for Anxiety Before Sleep | 1 Peter 5:7",
+   "rollback": "reports/yt-push/rollback/aPvElVAuG-k-20261226-010013.json"
   }
  ],
- "hold-voice2-YFc0nTPt_6g.json": [
+ "hold-voice3-b35s21lIikg.json": [
   {
-   "video_id": "YFc0nTPt_6g",
+   "video_id": "b35s21lIikg",
    "mode": "apply",
-   "time_utc": "2026-12-25T21:59:17",
+   "time_utc": "2026-12-26T01:00:21",
    "changed": [
     "privacy -> private, schedule cleared"
    ],
@@ -75,15 +75,15 @@
     "metadata already matches"
    ],
    "errors": [],
-   "live_title": "Don't Know Which Way to Go? Prayer for Divine Direction | Psalm 143:8",
-   "rollback": "reports/yt-push/rollback/YFc0nTPt_6g-20261225-215917.json"
+   "live_title": "Messed Up Today? Night Prayer After a Bad Day | Lamentations 3:22-23",
+   "rollback": "reports/yt-push/rollback/b35s21lIikg-20261226-010021.json"
   }
  ],
- "hold-voice2-fiUIOyYQbZQ.json": [
+ "hold-voice3-xlSudTHk5cM.json": [
   {
-   "video_id": "fiUIOyYQbZQ",
+   "video_id": "xlSudTHk5cM",
    "mode": "apply",
-   "time_utc": "2026-12-25T21:59:24",
+   "time_utc": "2026-12-26T01:00:23",
    "changed": [
     "privacy -> private, schedule cleared"
    ],
@@ -91,40 +91,8 @@
     "metadata already matches"
    ],
    "errors": [],
-   "live_title": "Scared God Won't Take You Back? Watch What the Father Did | Luke 15:20",
-   "rollback": "reports/yt-push/rollback/fiUIOyYQbZQ-20261225-215925.json"
-  }
- ],
- "hold-voice2-mC7OLzSBpqA.json": [
-  {
-   "video_id": "mC7OLzSBpqA",
-   "mode": "apply",
-   "time_utc": "2026-12-25T21:59:32",
-   "changed": [
-    "privacy -> private, schedule cleared"
-   ],
-   "skipped": [
-    "metadata already matches"
-   ],
-   "errors": [],
-   "live_title": "Messed Up Today? Pray This Before Bed | Lamentations 3:22-23",
-   "rollback": "reports/yt-push/rollback/mC7OLzSBpqA-20261225-215932.json"
-  }
- ],
- "hold-voice2-pmNbJzK6jZo.json": [
-  {
-   "video_id": "pmNbJzK6jZo",
-   "mode": "apply",
-   "time_utc": "2026-12-25T21:59:39",
-   "changed": [
-    "privacy -> private, schedule cleared"
-   ],
-   "skipped": [
-    "metadata already matches"
-   ],
-   "errors": [],
-   "live_title": "Know You Were Wrong? Pray This Before You Say Sorry | Proverbs 28:13",
-   "rollback": "reports/yt-push/rollback/pmNbJzK6jZo-20261225-215940.json"
+   "live_title": "When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer",
+   "rollback": "reports/yt-push/rollback/xlSudTHk5cM-20261226-010023.json"
   }
  ]
 }

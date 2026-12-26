@@ -1,0 +1,23 @@
+{
+ "job": {
+  "video_id": "3q0WajJLnBk",
+  "privacy": "private",
+  "note": "Dec 25 2026 voice fix: public video fails the voice gate (robotic/airy). Neko Dec 25: \"Yes and set the others to private\". Re-voiced replacement uploads next; nothing deleted, rollback saved."
+ },
+ "results": [
+  {
+   "video_id": "3q0WajJLnBk",
+   "mode": "apply",
+   "time_utc": "2026-12-26T00:59:56",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "The Cruel Things You Say to Yourself | Pray This | Psalm 19:14",
+   "rollback": "reports/yt-push/rollback/3q0WajJLnBk-20261226-005956.json"
+  }
+ ]
+}

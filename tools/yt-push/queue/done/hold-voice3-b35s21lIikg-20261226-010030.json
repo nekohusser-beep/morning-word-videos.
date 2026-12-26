@@ -1,0 +1,23 @@
+{
+ "job": {
+  "video_id": "b35s21lIikg",
+  "privacy": "private",
+  "note": "Dec 25 2026 voice fix: public video fails the voice gate (robotic/airy). Neko Dec 25: \"Yes and set the others to private\". Re-voiced replacement uploads next; nothing deleted, rollback saved."
+ },
+ "results": [
+  {
+   "video_id": "b35s21lIikg",
+   "mode": "apply",
+   "time_utc": "2026-12-26T01:00:21",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Messed Up Today? Night Prayer After a Bad Day | Lamentations 3:22-23",
+   "rollback": "reports/yt-push/rollback/b35s21lIikg-20261226-010021.json"
+  }
+ ]
+}

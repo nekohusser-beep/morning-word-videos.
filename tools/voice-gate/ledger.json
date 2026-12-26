@@ -389,5 +389,14 @@
   "mos_min": 4.098,
   "flat": 0.0361,
   "time_utc": "2026-12-26T19:34:37Z"
+ },
+ "e79a64788512919050cf6426ed3b42bc84a5310f9540934d9b7aab993fea9f12": {
+  "pass": true,
+  "summary": "PASS mean 4.234 min 4.174 flat 0.0358",
+  "label": "Jesus-Was-Asleep_v3.mp4",
+  "mos_mean": 4.234,
+  "mos_min": 4.174,
+  "flat": 0.0358,
+  "time_utc": "2026-12-26T21:52:52Z"
  }
 }

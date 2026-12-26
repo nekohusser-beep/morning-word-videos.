@@ -1,0 +1,28 @@
+name: s1225p7-tts-direct
+on: {push: {branches: [tmp-s1225p7-tts]}}
+permissions: {contents: write}
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    strategy: {fail-fast: false, matrix: {k: [0,1,2,3,4,5,6,7,8,9,10,11,12,13,14,15,16,17,18,19]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true; pip install -q chatterbox-tts faster-whisper soundfile librosa
+      - env: {GITHUB_TOKEN: "${{ github.token }}"}
+        run: python3 tts2.py ${{ matrix.k }} 20
+      - uses: actions/upload-artifact@v4
+        with: {name: "o${{ matrix.k }}", path: o/}
+  collect:
+    needs: tts
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {path: art}
+      - run: |
+          mkdir out; cp art/*/* out/ ; cd out; ls | wc -l
+          git init -q; git checkout -q -b tmp-s1225p7-ttsout; git add .; git -c user.name=voice-bot -c user.email=noreply@github.com commit -qm tts
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1225p7-ttsout

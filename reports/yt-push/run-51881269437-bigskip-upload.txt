@@ -1,0 +1,11 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+[VOICE GATE] PASS Said It Again? Pray This Before You Speak | Psalm 141:3 PASS mean 4.281 min 4.225 flat 0.0412
+2026-12-29-guard-short-a.json -> hvFRMGBsqLM uploaded; goes public 2026-12-29T17:00:00Z 
+[VOICE GATE] PASS The Cruel Things You Say to Yourself | Pray This | Psalm 19: PASS mean 4.241 min 4.047 flat 0.032
+2026-12-31-guard-short-b.json -> IZA-WOjzlso uploaded; goes public 2026-12-31T17:00:00Z 
+
+SUMMARY upload profile=bp done=2 failed=0 still queued=0
+=== profile bigskip ===
+profile: bigskip channel: Big Skip UCw_zfZtPSIg_LjQURb3o6MQ
+Nothing to upload.

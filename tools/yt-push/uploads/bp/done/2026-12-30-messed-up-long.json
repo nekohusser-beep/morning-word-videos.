@@ -38,5 +38,10 @@
  "playlist_names": [
   "Bible Verses for Sleep | KJV Scripture to Fall Asleep To"
  ],
- "voice_fix": "Re-voiced at natural speed (no stretch), clean reference. Release messedup-lm322-v2: voice gate PASS, pace PASS, finished-mix gate PASS, Whisper medium + large-v3 checked. Replaces pulled b35s21lIikg."
+ "voice_fix": "Re-voiced at natural speed (no stretch), clean reference. Release messedup-lm322-v2: voice gate PASS, pace PASS, finished-mix gate PASS, Whisper medium + large-v3 checked. Replaces pulled b35s21lIikg.",
+ "result": {
+  "time_utc": "2026-12-26T01:35:34",
+  "video_id": "DaR3rFQXzsM",
+  "result": "uploaded; goes public 2026-12-31T01:30:00Z"
+ }
 }

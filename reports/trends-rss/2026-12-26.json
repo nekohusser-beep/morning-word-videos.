@@ -1,0 +1,202 @@
+{
+ "geo": "US",
+ "made_utc": "2026-12-26T16:41:11",
+ "items": [
+  {
+   "query": "jon gruden",
+   "traffic": "200+",
+   "pubDate": "Sat, 26 Dec 2026 08:20:00 -0800",
+   "news": [
+    {
+     "title": "Forever No. 1: Frankie Valli, \u2018Grease\u2019",
+     "source": "Billboard"
+    },
+    {
+     "title": "How a chance meeting in Maryland with Frankie Valli sparked a music career of 6 decades",
+     "source": "Baltimore Sun"
+    },
+    {
+     "title": "Frankie Valli\u2019s Granddaughter, Who Played Her Own \u2018Nana\u2019 In \u2018Jersey Boys,\u2019 Shares Tribute After His Death at 92",
+     "source": "TODAY.com"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "kaley cuoco",
+   "traffic": "200+",
+   "pubDate": "Sat, 26 Dec 2026 08:20:00 -0800",
+   "news": [
+    {
+     "title": "Kaley Cuoco, Tom Pelphrey Celebrate Daughter Philomena\u2019s First Christmas: Photos",
+     "source": "People.com"
+    },
+    {
+     "title": "Kaley Cuoco Jokes 10-Week-Old Baby Philomena Isn\u2019t \u2018Feeling the Magic of Christmas Yet\u2019",
+     "source": "People.com"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "virginia vs northwestern",
+   "traffic": "10000+",
+   "pubDate": "Sat, 26 Dec 2026 08:00:00 -0800",
+   "news": [
+    {
+     "title": "2026-27 College football bowl schedule, odds, betting, picks: Best bets for Virginia-Northwestern",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "How to watch Virginia vs. Northwestern: Live stream Pinstripe Bowl, TV channel",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "\u2018Cats Wrap Up 2026 Season at Pinstripe Bowl Against Virginia",
+     "source": "Northwestern Wildcats"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "shooting",
+   "traffic": "200+",
+   "pubDate": "Sat, 26 Dec 2026 08:00:00 -0800",
+   "news": [
+    {
+     "title": "1 dead in Christmas morning Waffle House shootout",
+     "source": "Daily Memphian"
+    },
+    {
+     "title": "1 dead, 1 injured in Waffle House shooting on Christmas Day",
+     "source": "WREG.com"
+    },
+    {
+     "title": "One dead, one injured after Christmas Day shooting at a Mississippi Waffle House",
+     "source": "Action News 5"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "xrp ledger",
+   "traffic": "200+",
+   "pubDate": "Sat, 26 Dec 2026 07:50:00 -0800",
+   "news": [
+    {
+     "title": "XRP\u2019s brutal year ends with a proposal to destroy $25 billion of Ripple\u2019s holdings",
+     "source": "CryptoSlate"
+    },
+    {
+     "title": "XRP Ledger proposal would burn $25 billion of Ripple\u2019s own escrowed XRP",
+     "source": "Cryptonews"
+    },
+    {
+     "title": "Ripple re-locked 8.4 billion of 12 billion XRP ...",
+     "source": "Pluang"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "sa-w vs indw",
+   "traffic": "2000+",
+   "pubDate": "Sat, 26 Dec 2026 07:30:00 -0800",
+   "news": [
+    {
+     "title": "South Africa bank on T20I pedigree to challenge strong India",
+     "source": "Cricinfo"
+    },
+    {
+     "title": "SA-W vs IND-W T20 2026: India set for another South Africa test after April setback - schedule, where to watch live",
+     "source": "Olympics"
+    },
+    {
+     "title": "\u2018ODI bowling was fantastic, want to take it forward\u2019: Aavishkar Salvi",
+     "source": "Mid-Day"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "sports today",
+   "traffic": "500+",
+   "pubDate": "Sat, 26 Dec 2026 07:30:00 -0800",
+   "news": [
+    {
+     "title": "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale",
+     "source": "ESPN"
+    },
+    {
+     "title": "Zach Ertz surprisingly snubbed during Eagles' loss to Texans on Christmas Eve",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "No targets, no club record for Zach Ertz. Nick Sirianni takes 'full responsibility' for all-time Eagle's snub.",
+     "source": "NFL.com"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "james maddison",
+   "traffic": "200+",
+   "pubDate": "Sat, 26 Dec 2026 07:20:00 -0800",
+   "news": [
+    {
+     "title": "Tottenham Hotspur vs Bournemouth live updates: Maddison has Spurs ahead",
+     "source": "NBC Sports"
+    },
+    {
+     "title": "Maddison nets Spurs\u2019 breakthrough v. Bournemouth",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Finding his form: James Maddison scores four in last five after one in first eight",
+     "source": "\u61c2\u7403\u5e1d"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "anthropic ai biology hypotheses criticism",
+   "traffic": "2000+",
+   "pubDate": "Sat, 26 Dec 2026 07:10:00 -0800",
+   "news": [
+    {
+     "title": "Harvard Researcher Says Anthropic's AI-Generated Biological Hypotheses Contain \"Obvious Biological and Chemical Constraints That Claude Has Overlooked\"",
+     "source": "Futurism"
+    },
+    {
+     "title": "Introducing Claude Conjectures",
+     "source": "Anthropic"
+    },
+    {
+     "title": "Anthropic Releases a Trove of Hypotheses in Biology, Generated by A.I.",
+     "source": "The New York Times"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "indonesia",
+   "traffic": "200+",
+   "pubDate": "Sat, 26 Dec 2026 07:00:00 -0800",
+   "news": [
+    {
+     "title": "Indonesia denies planning to buy S-400 air defence from Turkey",
+     "source": "Reuters"
+    },
+    {
+     "title": "Turkiye drops S-400s for F-35s: Is Russia losing the global arms market?",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Indonesia Denies Reports of Turkey\u2019s S-400 Missile System Delivery",
+     "source": "Jakarta Globe"
+    }
+   ],
+   "hook": false
+  }
+ ]
+}

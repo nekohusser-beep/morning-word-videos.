@@ -10,11 +10,11 @@ for j in J:
     R=N(j["text"]);good=0
     for take in range(6):
         ex,cf=[(.6,.5),(.5,.5),(.7,.5),(.8,.45)][take%4]
-        torch.manual_seed(11+take*17)
+        torch.manual_seed(101+take*29)
         a=m.generate(j["text"],audio_prompt_path="ny_ref.wav",exaggeration=ex,cfg_weight=cf,temperature=.8).squeeze(0).numpy()
-        f=f"o/{j['id']}_t{take}";sf.write(f+".wav",a,m.sr)
+        f=f"o/{j['id']}_t{take+10}";sf.write(f+".wav",a,m.sr)
         W=[{"w":x.word.strip(),"t0":x.start,"t1":x.end} for s in w.transcribe(f+".wav",language="en",word_timestamps=True)[0] for x in s.words]
         H=N(" ".join(x["w"] for x in W));r=difflib.SequenceMatcher(None,R,H,autojunk=False).ratio();q=MOS(a,m.sr)
         json.dump({"ratio":r,"mos":q,"words":W,"dur":len(a)/m.sr,"ex":ex,"cf":cf},open(f+".json","w"));print(j["id"],take,round(r,3),round(q,2),round(len(a)/m.sr,1)," ".join(H),flush=True)
         if r>=.985 and q>=4.1: good+=1
-        if good>=2 or (good>=1 and take>=2): break
+        pass

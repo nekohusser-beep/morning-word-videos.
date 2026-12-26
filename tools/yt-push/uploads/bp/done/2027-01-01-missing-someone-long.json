@@ -37,5 +37,10 @@
   "Bible Verses for Sleep | KJV Scripture to Fall Asleep To"
  ],
  "thumbnail_file": "tools/yt-push/thumbs/missing-someone-night-thumbnail.jpg",
- "voice_fix": "Rebuilt at natural speed from the clean reference. Release missing-ps1473-v2: voice gate PASS (bare voice 4.43-4.45), finished mix PASS, Whisper medium + large-v3 checked."
+ "voice_fix": "Rebuilt at natural speed from the clean reference. Release missing-ps1473-v2: voice gate PASS (bare voice 4.43-4.45), finished mix PASS, Whisper medium + large-v3 checked.",
+ "result": {
+  "time_utc": "2026-12-26T15:21:12",
+  "video_id": "y23NDLKp4vM",
+  "result": "uploaded; goes public 2027-01-02T01:30:00Z"
+ }
 }

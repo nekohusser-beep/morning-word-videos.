@@ -25,5 +25,10 @@
  ],
  "video_sha256": "777231ed4f23dd7325fbb9554cf1e661a0fab0feb0bb0c33152a17cf93a98fe2",
  "neko_ok": "Neko Dec 26 2026 ~10:05 AM ET: 'Load up the December 25th video' (after Lumi rundown from-lumi_TO-CLAUDE_rundown_2026-12-26.txt: no blocker, keep titles, YouTube not Buffer, no clash with Dec 26 slots)",
- "voice_fix": "Rebuilt at natural speed from the clean reference. Release shorts1225-fga-v5: voice gate PASS (bare voice 4.43-4.45), finished mix PASS, Whisper medium + large-v3 checked."
+ "voice_fix": "Rebuilt at natural speed from the clean reference. Release shorts1225-fga-v5: voice gate PASS (bare voice 4.43-4.45), finished mix PASS, Whisper medium + large-v3 checked.",
+ "result": {
+  "time_utc": "2026-12-26T15:20:46",
+  "video_id": "agatttTDtWY",
+  "result": "uploaded; goes public 2026-12-29T22:00:00Z"
+ }
 }

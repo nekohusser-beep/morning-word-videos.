@@ -37,5 +37,10 @@
   "Morning Prayers | Start Your Day with God (KJV)"
  ],
  "thumbnail_file": "tools/yt-push/thumbs/cant-forgive-them-morning-thumbnail.jpg",
- "voice_fix": "Rebuilt at natural speed from the clean reference. Release forgive-ep432-v2: voice gate PASS (bare voice 4.43-4.45), finished mix PASS, Whisper medium + large-v3 checked."
+ "voice_fix": "Rebuilt at natural speed from the clean reference. Release forgive-ep432-v2: voice gate PASS (bare voice 4.43-4.45), finished mix PASS, Whisper medium + large-v3 checked.",
+ "result": {
+  "time_utc": "2026-12-26T15:19:45",
+  "video_id": "DDCJJ_f0LSI",
+  "result": "uploaded; goes public 2026-12-28T11:00:00Z"
+ }
 }

@@ -25,5 +25,10 @@
  ],
  "video_sha256": "4b8945ddbb1ea8caeff4a02cf4e16ef3630f96582a7d85ede06826d011c2733b",
  "neko_ok": "Neko Dec 20 2026 ~9:15 AM ET 'we can run with the first one' (Guard My Mouth); 2:50 PM ET 'Whatever you want' to Claude's picks (Guard Tue Dec 22 6 AM, Shorts one a day after, Can't Sleep a night slot) | Dec 25 2026 ~8 PM ET: Neko 'Yes and set the others to private' to replacing the 7 public videos that fail the voice gate.",
- "voice_fix": "Re-voiced at natural speed (no stretch), clean reference. Release shorts1220-gmb-v2: voice gate PASS, pace PASS, Whisper medium checked. Replaces pulled 3q0WajJLnBk."
+ "voice_fix": "Re-voiced at natural speed (no stretch), clean reference. Release shorts1220-gmb-v2: voice gate PASS, pace PASS, Whisper medium checked. Replaces pulled 3q0WajJLnBk.",
+ "result": {
+  "time_utc": "2026-12-26T02:04:05",
+  "video_id": "IZA-WOjzlso",
+  "result": "uploaded; goes public 2026-12-31T17:00:00Z"
+ }
 }

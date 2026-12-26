@@ -1,0 +1,14 @@
+name: s1226-pexsearch
+on: {push: {branches: [tmp-s1226-pexsearch]}}
+permissions: {contents: write}
+jobs:
+  s:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q huggingface_hub pandas pyarrow
+      - run: python3 s.py
+      - run: |
+          mkdir o; cp res.tsv o/; cd o; git init -q; git checkout -q -b tmp-s1226-pexsearchout; git add .; git -c user.name=bot -c user.email=noreply@github.com commit -qm s
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1226-pexsearchout

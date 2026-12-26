@@ -35,3 +35,5 @@ fiUIOyYQbZQ short private 2026-12-23T19:48:27Z cat 22 lang en tags 10 | Scared G
 swWuYPjnSIc long private 2026-12-23T19:48:19Z cat 22 lang en tags 16 | Too Proud to Say Sorry? Prayer to Admit When You Are Wrong | Prayer for Humility | Proverbs 28:13
 nEgcwuMP8FQ short public 2026-12-23T10:00:06Z cat 22 lang en tags 16 | Holidays Feel Heavy? Morning Prayer for Joy | Luke 2:10-11 KJV
 playlists: 20
+listed 880 public 801 not public (left out) 79
+snapshot: 232 videos, 4 reads kept

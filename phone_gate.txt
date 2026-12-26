@@ -1,0 +1,4 @@
+PASS Short-1a-Mind-Racing-phone.mp4 PASS mean 4.089 min 3.812 flat 0.0536
+PASS Short-1b-What-Ifs-phone.mp4 PASS mean 4.105 min 3.801 flat 0.033
+PASS Short-2a-Storm-Outside-phone.mp4 PASS mean 4.198 min 3.815 flat 0.0403
+PASS Short-2b-Sinking-phone.mp4 PASS mean 4.088 min 3.908 flat 0.047

@@ -1,0 +1,38 @@
+{
+ "7494f99f5c90103085cb96536ac09fd67a80af2f877c8703f7bc681b6ae06bbf": {
+  "pass": true,
+  "summary": "PASS mean 4.089 min 3.812 flat 0.0536",
+  "label": "Short-1a-Mind-Racing-phone.mp4",
+  "mos_mean": 4.089,
+  "mos_min": 3.812,
+  "flat": 0.0536,
+  "time_utc": "2026-12-26T16:00:41Z"
+ },
+ "512bbd12137768f7669f86628c17b8284c49d6c085c4a368718c90cc805f18c1": {
+  "pass": true,
+  "summary": "PASS mean 4.105 min 3.801 flat 0.033",
+  "label": "Short-1b-What-Ifs-phone.mp4",
+  "mos_mean": 4.105,
+  "mos_min": 3.801,
+  "flat": 0.033,
+  "time_utc": "2026-12-26T16:00:50Z"
+ },
+ "333880dca8cd88d4cb21dc90244c635c32fded613a0ef07dca2c134637e05083": {
+  "pass": true,
+  "summary": "PASS mean 4.198 min 3.815 flat 0.0403",
+  "label": "Short-2a-Storm-Outside-phone.mp4",
+  "mos_mean": 4.198,
+  "mos_min": 3.815,
+  "flat": 0.0403,
+  "time_utc": "2026-12-26T16:00:59Z"
+ },
+ "b65a67e51e0ac1e06d85e50d1548c330033024b0ba311cd8971b41caebacba15": {
+  "pass": true,
+  "summary": "PASS mean 4.088 min 3.908 flat 0.047",
+  "label": "Short-2b-Sinking-phone.mp4",
+  "mos_mean": 4.088,
+  "mos_min": 3.908,
+  "flat": 0.047,
+  "time_utc": "2026-12-26T16:01:08Z"
+ }
+}

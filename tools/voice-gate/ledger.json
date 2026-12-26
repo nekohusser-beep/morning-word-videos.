@@ -34,5 +34,23 @@
   "mos_min": 4.047,
   "flat": 0.032,
   "time_utc": "2026-12-26T02:04:12Z"
+ },
+ "dc6a7314682dc3c1dcf5ec96a80c24ad4b0eb0d7e6b8fb4e11cf885c1366fdda": {
+  "pass": true,
+  "summary": "PASS mean 4.194 min 3.876 flat 0.0394",
+  "label": "Said Something You Regret? Morning Prayer to Guard Your Mouth | Psalm 141:3",
+  "mos_mean": 4.194,
+  "mos_min": 3.876,
+  "flat": 0.0394,
+  "time_utc": "2026-12-26T03:00:06Z"
+ },
+ "6bf1b71814fa5922d40e70f9af4ba88703cf7cdbe16fe8a5a1acde4a0eeb935b": {
+  "pass": true,
+  "summary": "PASS mean 4.187 min 3.894 flat 0.0413",
+  "label": "When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer",
+  "mos_mean": 4.187,
+  "mos_min": 3.894,
+  "flat": 0.0413,
+  "time_utc": "2026-12-26T03:02:27Z"
  }
 }

@@ -39,5 +39,10 @@
  "playlist_names": [
   "Morning Prayers | Start Your Day with God (KJV)"
  ],
- "voice_fix": "Re-voiced at natural speed (no stretch), clean reference. Release guard-ps1413-v2: voice gate PASS, pace PASS, finished-mix gate PASS, Whisper medium + large-v3 checked. Replaces pulled IJsbiP8Kv1s."
+ "voice_fix": "Re-voiced at natural speed (no stretch), clean reference. Release guard-ps1413-v2: voice gate PASS, pace PASS, finished-mix gate PASS, Whisper medium + large-v3 checked. Replaces pulled IJsbiP8Kv1s.",
+ "result": {
+  "time_utc": "2026-12-26T02:57:52",
+  "video_id": "npOWUrXLcVY",
+  "result": "uploaded; goes public 2026-12-27T11:00:00Z"
+ }
 }

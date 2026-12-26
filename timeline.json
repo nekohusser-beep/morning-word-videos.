@@ -1,0 +1,162 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "FEEL LIKE YOU ARE SINKING TONIGHT?",
+  "sents": [
+   {
+    "text": "Feel like you are sinking tonight?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 1.437
+   }
+  ],
+  "text": "Feel like you are sinking tonight?",
+  "t0": 0.0,
+  "t1": 1.437
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "4: THE STORM IN YOUR MONEY",
+  "sents": [
+   {
+    "text": "The fourth storm is the money.",
+    "quote": false,
+    "t0": 1.937,
+    "t1": 3.473
+   },
+   {
+    "text": "The account is low, the bills are high, and the waves keep coming.",
+    "quote": false,
+    "t0": 3.652,
+    "t1": 7.336
+   }
+  ],
+  "text": "The fourth storm is the money. The account is low, the bills are high, and the waves keep coming.",
+  "t0": 1.937,
+  "t1": 7.336
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "EYES ON THE WIND",
+  "sents": [
+   {
+    "text": "Peter walked on the water, until he looked at the wind.",
+    "quote": false,
+    "t0": 7.836,
+    "t1": 10.546
+   },
+   {
+    "text": "Then he started to sink.",
+    "quote": false,
+    "t0": 10.896,
+    "t1": 12.578
+   }
+  ],
+  "text": "Peter walked on the water, until he looked at the wind. Then he started to sink.",
+  "t0": 7.836,
+  "t1": 12.578
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "MATTHEW 14:30",
+  "sents": [
+   {
+    "text": "\"But when he saw the wind boisterous, he was afraid; and beginning to sink, he cried, saying, Lord, save me.\"",
+    "quote": true,
+    "t0": 13.078,
+    "t1": 19.227
+   }
+  ],
+  "text": "\"But when he saw the wind boisterous, he was afraid; and beginning to sink, he cried, saying, Lord, save me.\"",
+  "t0": 13.078,
+  "t1": 19.227
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "IMMEDIATELY",
+  "sents": [
+   {
+    "text": "And right away, Jesus reached out His hand and caught him.",
+    "quote": false,
+    "t0": 19.727,
+    "t1": 22.389
+   },
+   {
+    "text": "Not later.",
+    "quote": false,
+    "t0": 22.559,
+    "t1": 23.549
+   },
+   {
+    "text": "Right away.",
+    "quote": false,
+    "t0": 23.839,
+    "t1": 24.678
+   }
+  ],
+  "text": "And right away, Jesus reached out His hand and caught him. Not later. Right away.",
+  "t0": 19.727,
+  "t1": 24.678
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, save me.",
+    "quote": false,
+    "t0": 25.178,
+    "t1": 26.47
+   },
+   {
+    "text": "I have been looking at the wind.",
+    "quote": false,
+    "t0": 26.7,
+    "t1": 28.25
+   },
+   {
+    "text": "Turn my eyes back to You, and catch me where I am sinking.",
+    "quote": false,
+    "t0": 28.51,
+    "t1": 31.8
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 32.018,
+    "t1": 34.0
+   }
+  ],
+  "text": "Lord, save me. I have been looking at the wind. Turn my eyes back to You, and catch me where I am sinking. In Jesus' name, Amen.",
+  "t0": 25.178,
+  "t1": 34.0
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full night prayer for peace in the storm is on our channel.",
+    "quote": false,
+    "t0": 34.5,
+    "t1": 38.105
+   },
+   {
+    "text": "Pray it with us tonight.",
+    "quote": false,
+    "t0": 38.295,
+    "t1": 39.722
+   }
+  ],
+  "text": "The full night prayer for peace in the storm is on our channel. Pray it with us tonight.",
+  "t0": 34.5,
+  "t1": 39.722
+ }
+]

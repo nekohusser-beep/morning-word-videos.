@@ -1,0 +1,50 @@
+{
+"hook_cuts": [
+2,
+4
+],
+"clips": {
+"d22_nx_darksea4": "https://videos.pexels.com/video-files/7513671/7513671-uhd_3840_2160_24fps.mp4",
+"s_waves_storm": "https://videos.pexels.com/video-files/3729477/3729477-uhd_3840_2160_30fps.mp4",
+"nx_phonebed2": "https://videos.pexels.com/video-files/6943545/6943545-uhd_4096_2160_25fps.mp4",
+"man_paperwork": "https://videos.pexels.com/video-files/9464299/9464299-uhd_4096_2160_30fps.mp4",
+"type_phone1": "https://videos.pexels.com/video-files/7560581/7560581-uhd_3840_2160_25fps.mp4",
+"s_trees_sway2": "https://videos.pexels.com/video-files/3864103/3864103-uhd_3840_2160_25fps.mp4",
+"m_sea_clouds": "https://videos.pexels.com/video-files/855617/855617-uhd_3840_2160_25fps.mp4",
+"m_fog_rural": "https://videos.pexels.com/video-files/18675170/18675170-uhd_3840_2160_30fps.mp4",
+"dad_hold": "https://videos.pexels.com/video-files/4555433/4555433-uhd_3840_2160_25fps.mp4",
+"hands_up": "https://videos.pexels.com/video-files/19087710/19087710-uhd_3840_2160_60fps.mp4",
+"kneel_bed": "https://videos.pexels.com/video-files/5206139/5206139-uhd_3840_2160_25fps.mp4",
+"w_church_pray": "https://videos.pexels.com/video-files/7219765/7219765-uhd_3840_2160_25fps.mp4",
+"star_lake": "https://videos.pexels.com/video-files/3493603/3493603-uhd_3840_2160_25fps.mp4"
+},
+"lines": [
+[
+"d22_nx_darksea4",
+"s_waves_storm",
+"nx_phonebed2"
+],
+[
+"man_paperwork",
+"type_phone1"
+],
+[
+"s_trees_sway2"
+],
+[
+"m_sea_clouds",
+"m_fog_rural"
+],
+[
+"dad_hold",
+"hands_up"
+],
+[
+"kneel_bed",
+"w_church_pray"
+],
+[
+"star_lake"
+]
+]
+}

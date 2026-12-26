@@ -1,0 +1,7 @@
+dine_alone|6263197|48.240000|2048x1080|https://videos.pexels.com/video-files/6263197/6263197-hd_2048_1080_25fps.mp4
+din1|4298585|10.280000|1920x1080|https://videos.pexels.com/video-files/4298585/4298585-hd_1920_1080_25fps.mp4
+din2|4298588|14.920000|1920x1080|https://videos.pexels.com/video-files/4298588/4298588-hd_1920_1080_25fps.mp4
+din4|8769414|10.720000|1920x1080|https://videos.pexels.com/video-files/8769414/8769414-hd_1920_1080_25fps.mp4
+n_chair_sad|7274826|40.840000|2048x1080|https://videos.pexels.com/video-files/7274826/7274826-hd_2048_1080_25fps.mp4
+chairs_cafe|5524394|7.480000|1920x1080|https://videos.pexels.com/video-files/5524394/5524394-hd_1920_1080_25fps.mp4
+m_couple_table|5658262|17.800000|1920x1080|https://videos.pexels.com/video-files/5658262/5658262-hd_1920_1080_25fps.mp4

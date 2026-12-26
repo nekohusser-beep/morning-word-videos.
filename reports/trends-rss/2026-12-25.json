@@ -1,193 +1,206 @@
 {
  "geo": "US",
- "made_utc": "2026-12-25T17:26:30",
+ "made_utc": "2026-12-26T00:35:49",
  "items": [
   {
-   "query": "nfl",
-   "traffic": "200000+",
-   "pubDate": "Fri, 25 Dec 2026 09:10:00 -0800",
+   "query": "mr irrelevant",
+   "traffic": "10000+",
+   "pubDate": "Fri, 25 Dec 2026 16:20:00 -0800",
    "news": [
     {
-     "title": "Zach Ertz gets no targets, denied shot at Eagles record in likely home finale",
-     "source": "ESPN"
-    },
-    {
-     "title": "No targets, no club record for Zach Ertz. Nick Sirianni takes 'full responsibility' for all-time Eagle's snub.",
-     "source": "NFL.com"
-    },
-    {
-     "title": "Tony Gonzalez Rips Sirianni's Eagles Over Ertz's 0 Targets With Chance to Set Record in Home Finale",
-     "source": "Bleacher Report"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "wemby",
-   "traffic": "500+",
-   "pubDate": "Fri, 25 Dec 2026 09:10:00 -0800",
-   "news": [
-    {
-     "title": "Meet \u2018Park Wemby,\u2019 the Wembanyama lookalike taking over social media",
-     "source": "MySA"
-    },
-    {
-     "title": "\u2018Spurs the Night Before Christmas",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "get your Christmas Eve started the right way \ud83d\udc7d #spurs #nba #wemby",
-     "source": "BVM Sports"
-    }
-   ],
-   "hook": true
-  },
-  {
-   "query": "abc",
-   "traffic": "5000+",
-   "pubDate": "Fri, 25 Dec 2026 09:00:00 -0800",
-   "news": [
-    {
-     "title": "For Pilot Who Fled to Russia, a Life of Puzzling Turns",
+     "title": "\u2018Mr. Irrelevant\u2019 Review: The Last One Picked",
      "source": "The New York Times"
     },
     {
-     "title": "American fugitive on the run from FBI says he fled to Russia seeking protection",
-     "source": "ABC News - Breaking News, Latest News and Videos"
-    },
-    {
-     "title": "Andrew Mahn tells ABC News he's in Russia to 'receive protection' amid new investigation",
-     "source": "WMUR"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "seth rollins",
-   "traffic": "200+",
-   "pubDate": "Fri, 25 Dec 2026 09:00:00 -0800",
-   "news": [
-    {
-     "title": "\"You make it seem like they had full-blown s*x on TV\u201d - WWE legend reacts to controversial moment",
-     "source": "Sportskeeda"
-    },
-    {
-     "title": "WWE\u2019s Natalya reacts to CM Punk and Seth Rollin\u2019s viral kiss, reveals her surprising take on their partne",
-     "source": "The Times of India"
-    },
-    {
-     "title": "Je\u2019Von Evans Is Open To Defending Tag Team Titles Against CM Punk & Seth Rollins",
-     "source": "411Mania."
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "quinta brunson",
-   "traffic": "200+",
-   "pubDate": "Fri, 25 Dec 2026 09:00:00 -0800",
-   "news": [
-    {
-     "title": "What Happened When Jalen Brunson Met Quinta Brunson",
-     "source": "The Hollywood Reporter"
-    },
-    {
-     "title": "Chase Pairs Jalen Brunson and Quinta Brunson in Christmas Ad",
-     "source": "cwibc.co.id"
-    },
-    {
-     "title": "Are Jalen Brunson and Quinta Brunson related? No, despite the Chase Christmas ad and her 'cousin' joke",
-     "source": "Nacionale"
-    }
-   ],
-   "hook": true
-  },
-  {
-   "query": "benihana",
-   "traffic": "2000+",
-   "pubDate": "Fri, 25 Dec 2026 08:50:00 -0800",
-   "news": [
-    {
-     "title": "Benihana to open new fast casual concept in California mall",
-     "source": "SFGATE"
-    },
-    {
-     "title": "Hibachi without the table? Benihana debuts Express concept in Inner Harbor.",
-     "source": "The Baltimore Banner"
-    },
-    {
-     "title": "Benihana Is Betting Customers Want Its Food Without the Hibachi Show",
-     "source": "TODAY.com"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "vbl codes",
-   "traffic": "200+",
-   "pubDate": "Fri, 25 Dec 2026 08:50:00 -0800",
-   "news": [],
-   "hook": false
-  },
-  {
-   "query": "knicks game today",
-   "traffic": "500+",
-   "pubDate": "Fri, 25 Dec 2026 08:40:00 -0800",
-   "news": [
-    {
-     "title": "Jazz 127-114 Knicks (Dec 23, 2026) Game Recap",
+     "title": "'Mr. Irrelevant': John Tuggle's story delivers as a Giants tear-jerker",
      "source": "ESPN"
     },
     {
-     "title": "Game Recap: Jazz 127, Knicks 114 (Dec. 23)",
-     "source": "NBA.com"
-    },
-    {
-     "title": "The Jazz Down the Champs behind Keyonte\u2019s Career Night",
-     "source": "SLC Dunk"
+     "title": "What to watch: 'Mr. Irrelevant,' 'The Debut' top stellar week for new films",
+     "source": "The Mercury News"
     }
    ],
    "hook": false
   },
   {
-   "query": "rhode",
-   "traffic": "500+",
-   "pubDate": "Fri, 25 Dec 2026 08:40:00 -0800",
+   "query": "kirby smart georgia qb plans",
+   "traffic": "200+",
+   "pubDate": "Fri, 25 Dec 2026 16:20:00 -0800",
    "news": [
     {
-     "title": "WPRI 12 Weather Forecast 12/24/26",
-     "source": "WPRI.com"
+     "title": "Ryan Puglisi or the Transfer Portal? Kirby Smart will have a Big Decision to Make for Georgia Football",
+     "source": "Sports Illustrated"
     },
     {
-     "title": "Rhode Island Weather for Christmas, December 25, 2026",
-     "source": "RINewsToday"
+     "title": "Georgia QB recruiting target entering transfer portal",
+     "source": "Yahoo Sports"
     },
     {
-     "title": "WPRI 12 Weather Now 12/20/26: Dry and Blustery Monday; Tracking Holiday Storm",
-     "source": "WPRI.com"
+     "title": "Georgia Bulldogs\u2019 QB Has Transfer Decision Looming",
+     "source": "Heavy.com"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "bomb cyclone",
+   "traffic": "200+",
+   "pubDate": "Fri, 25 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "\u2018Nasty Nor\u2019easter\u2019 may become a bomb cyclone, delivering a second jolt to Northeast after Christmas storm",
+     "source": "AccuWeather"
+    },
+    {
+     "title": "Super El Ni\u00f1o-fueled nor'easter expected to slam millions along the East Coast as 2026 comes to a close",
+     "source": "FOX Weather"
+    },
+    {
+     "title": "Next storm system looks to bring more rain, winds to New England on Monday",
+     "source": "The Boston Globe"
     }
    ],
    "hook": true
   },
   {
-   "query": "who plays voldemort in new harry potter",
-   "traffic": "200+",
-   "pubDate": "Fri, 25 Dec 2026 08:40:00 -0800",
+   "query": "thunder vs timberwolves",
+   "traffic": "10000+",
+   "pubDate": "Fri, 25 Dec 2026 16:10:00 -0800",
    "news": [
     {
-     "title": "What we know about who will play Voldemort in the 'Harry Potter' HBO series",
-     "source": "Yahoo"
+     "title": "Game Preview #32: Wolves vs Thunder Discussion Thread",
+     "source": "Canis Hoopus"
     },
     {
-     "title": "Who will play Voldemort in the Harry Potter HBO TV series?",
-     "source": "Metro.co.uk"
+     "title": "Thunder vs Timberwolves Prediction, Top Picks & Best Bet: NBA Christmas Day",
+     "source": "Covers.com"
     },
     {
-     "title": "Harry Potter Featurette Shows Luke Thallon as Quirrell",
-     "source": "Tbreak UAE"
+     "title": "OKC Thunder vs. Minnesota Timberwolves Live NBA Updates, Scores and Highlights",
+     "source": "Bleacher Report"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "why is the moon so big tonight",
+   "traffic": "1000+",
+   "pubDate": "Fri, 25 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "Watch the last supermoon of the year in AP photos",
+     "source": "AP News"
+    },
+    {
+     "title": "December supermoon is the closest full moon of 2026",
+     "source": "WRAL"
+    },
+    {
+     "title": "Supermoon and Christmas Eve: photos of the day \u2013 Thursday",
+     "source": "The Guardian"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "anfernee simons",
+   "traffic": "200+",
+   "pubDate": "Fri, 25 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "Sixers' Nick Nurse addresses Tyrese Maxey-Anfernee Simons lineups",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "76ers are refusing to scrap a backcourt experiment that is not working",
+     "source": "The Sixer Sense"
+    },
+    {
+     "title": "Sixers mailbag: Why Tyrese Maxey and Anfernee Simons play together so often",
+     "source": "PhillyVoice"
     }
    ],
    "hook": false
+  },
+  {
+   "query": "khalil shakir",
+   "traffic": "20000+",
+   "pubDate": "Fri, 25 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "Buffalo Bills kicker Tyler Bass\u2019 39-yard field goal attempt misses wide to the right",
+     "source": "NFL.com"
+    },
+    {
+     "title": "Kirk Cousins shoulders blame for interception on Vikings' final offensive play",
+     "source": "ESPN"
+    },
+    {
+     "title": "Week 15 Observations: Still the Same",
+     "source": "Daily Norseman"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "glen powell",
+   "traffic": "1000+",
+   "pubDate": "Fri, 25 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "Glen Powell Suits Up As New Captain America For Post-Avengers: Secret Wars MCU Reboot In New Marvel Art",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Hulu Officially Renews Chad Powers For Third And Final Season",
+     "source": "TVLine"
+    },
+    {
+     "title": "Disney+ renews Glen Powell\u2019s comedy Chad Powers for a final season",
+     "source": "Sortir \u00e0 Paris"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "jean smart",
+   "traffic": "1000+",
+   "pubDate": "Fri, 25 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "Inside the real-life love stories behind \u2018Designing Women\u2019",
+     "source": "Entertainment Weekly"
+    },
+    {
+     "title": "\u2018The Family Stone\u2019 Sequel Wraps Production: \u201cA Most Deeply Meaningful Experience\u201d",
+     "source": "Deadline"
+    },
+    {
+     "title": "I Can\u2019t Stop Thinking About Diane Keaton After BTS Photos From The Family Stone Sequel Drop",
+     "source": "Cinemablend"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "kobe bryant",
+   "traffic": "500+",
+   "pubDate": "Fri, 25 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "Mavericks 117-111 Kings (Dec 23, 2026) Game Recap",
+     "source": "ESPN"
+    },
+    {
+     "title": "Cooper Flagg Makes NBA History Matching Kobe Bryant's Ultra-Rare Stat Before Christmas",
+     "source": "Bleacher Report"
+    },
+    {
+     "title": "Mavericks vs Kings Final Score: Dallas wins in Sacramento, 117-111",
+     "source": "Mavs Moneyball"
+    }
+   ],
+   "hook": true
   }
  ]
 }

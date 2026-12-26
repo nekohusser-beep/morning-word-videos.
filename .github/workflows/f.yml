@@ -1,5 +1,5 @@
-name: s1225-finalcheck4
-on: {push: {branches: [tmp-s1225-finalcheck4]}}
+name: s1225-finalcheck5
+on: {push: {branches: [tmp-s1225-finalcheck5]}}
 permissions: {contents: write}
 jobs:
   f:
@@ -23,5 +23,5 @@ jobs:
       - run: python3 gate.py r.json a/*.wav || true
       - run: python3 asr.py
       - run: |
-          mkdir out; cp r.json asr.json out/; cd out; git init -q; git checkout -q -b tmp-s1225-finalcheck4out; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm f
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1225-finalcheck4out
+          mkdir out; cp r.json asr.json out/; cd out; git init -q; git checkout -q -b tmp-s1225-finalcheck5out; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm f
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1225-finalcheck5out

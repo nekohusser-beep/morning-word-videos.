@@ -1,0 +1,25 @@
+{
+ "job": {
+  "video_id": "DDCJJ_f0LSI",
+  "thumbnail_file": "tools/yt-push/thumbs/cant-forgive-them-morning-thumbnail.jpg",
+  "playlist_names": [
+   "Morning Prayers | Start Your Day with God (KJV)"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "DDCJJ_f0LSI",
+   "mode": "apply",
+   "time_utc": "2026-12-26T15:29:55",
+   "changed": [
+    "playlist PLWCACU81qBPE",
+    "thumbnail"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Can't Forgive Them? Morning Prayer for a Heart That Forgives | Ephesians 4:32"
+  }
+ ]
+}

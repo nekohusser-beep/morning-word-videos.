@@ -1,59 +1,34 @@
 {
- "4g1PlT5NKZI-202612252150.json": [
+ "DDCJJ_f0LSI-202612261540.json": [
   {
-   "video_id": "4g1PlT5NKZI",
+   "video_id": "DDCJJ_f0LSI",
    "mode": "apply",
-   "time_utc": "2026-12-26T02:43:30",
+   "time_utc": "2026-12-26T15:29:55",
    "changed": [
-    "playlist PLWCACU81qBPE"
+    "playlist PLWCACU81qBPE",
+    "thumbnail"
    ],
    "skipped": [
     "metadata already matches"
    ],
    "errors": [],
-   "live_title": "Too Proud to Say Sorry? Prayer to Admit When You Are Wrong | Prayer for Humility | Proverbs 28:13"
+   "live_title": "Can't Forgive Them? Morning Prayer for a Heart That Forgives | Ephesians 4:32"
   }
  ],
- "JDexb428W-8-202612252150.json": [
+ "y23NDLKp4vM-202612261540.json": [
   {
-   "video_id": "JDexb428W-8",
+   "video_id": "y23NDLKp4vM",
    "mode": "apply",
-   "time_utc": "2026-12-26T02:43:35",
+   "time_utc": "2026-12-26T15:29:59",
    "changed": [
-    "categoryId"
+    "playlist PLHiUbYqrFBJs",
+    "thumbnail"
    ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "Why the Hard Road Grows Deep Roots | Christian Encouragement",
-   "rollback": "reports/yt-push/rollback/JDexb428W-8-20261226-024335.json"
-  }
- ],
- "U-kC76eMLf4-202612252150.json": [
-  {
-   "video_id": "U-kC76eMLf4",
-   "mode": "apply",
-   "time_utc": "2026-12-26T02:43:44",
-   "changed": [
-    "categoryId"
+   "skipped": [
+    "metadata already matches"
    ],
-   "skipped": [],
    "errors": [],
-   "live_title": "Can You See God? Is God Real? | John 20:29",
-   "rollback": "reports/yt-push/rollback/U-kC76eMLf4-20261226-024344.json"
-  }
- ],
- "_qs_DOjVyAE-202612252150.json": [
-  {
-   "video_id": "_qs_DOjVyAE",
-   "mode": "apply",
-   "time_utc": "2026-12-26T02:43:53",
-   "changed": [
-    "categoryId"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "Don't Wait to Fix It With Your Family | Matthew 5:24",
-   "rollback": "reports/yt-push/rollback/_qs_DOjVyAE-20261226-024354.json"
+   "live_title": "Missing Someone Tonight? Night Prayer for Comfort When You Miss a Loved One | Psalm 147:3"
   }
  ]
 }

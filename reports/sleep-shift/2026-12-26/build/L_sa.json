@@ -1,0 +1,65 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "MIND RACING THE SECOND YOU WAKE UP?",
+  "text": "Mind racing the second you wake up?",
+  "ids": [
+   "x00_00"
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "IT WON'T SLOW DOWN",
+  "text": "The bills. The people. The what ifs. It does not slow down, and you have not even had your coffee yet.",
+  "ids": [
+   "m01_00"
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "ISAIAH 26:3",
+  "text": "\"Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.\"",
+  "ids": [
+   "m02_00"
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "PERFECT PEACE",
+  "text": "Not a little peace. Not peace once everything gets fixed. Perfect peace, for the mind that stays on Him.",
+  "ids": [
+   "m03_00"
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "PERFECT PEACE",
+  "text": "Keep me in perfect peace today. When my mind starts running, bring it back to You. Every time.",
+  "ids": [
+   "m34_00"
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "text": "Thank You, Jesus, for paying for my peace at the cross. I trust You with this whole day. In Jesus' name, Amen.",
+  "ids": [
+   "m35_00"
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "text": "The full morning prayer for perfect peace is on our channel. Pray it with us.",
+  "ids": [
+   "x01_00"
+  ]
+ }
+]

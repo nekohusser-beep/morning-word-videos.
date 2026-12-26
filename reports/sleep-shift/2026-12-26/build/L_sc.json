@@ -1,0 +1,65 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "STORM OUTSIDE YOUR WINDOW TONIGHT?",
+  "text": "Storm outside your window tonight?",
+  "ids": [
+   "x03_00"
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "YOU CAN'T SLEEP",
+  "text": "Maybe it is a real storm outside. Maybe it is your marriage, your body, your money, or your mind. Either way, you cannot sleep.",
+  "ids": [
+   "n01_00"
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "PSALM 107:29",
+  "text": "\"He maketh the storm a calm, so that the waves thereof are still.\"",
+  "ids": [
+   "n02_00"
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "HE SEES YOUR STREET",
+  "text": "Wherever you are tonight, He sees your street, your roof, and everyone under it.",
+  "ids": [
+   "n07_00"
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "PSALM 46:1",
+  "text": "\"God is our refuge and strength, a very present help in trouble.\"",
+  "ids": [
+   "n08_00"
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "text": "Lord, cover my home tonight. Keep the people on the road safe, and the ones working through this storm. Be our refuge. In Jesus' name, Amen.",
+  "ids": [
+   "n09_00"
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "text": "The full night prayer for peace in the storm is on our channel. Pray it with us tonight.",
+  "ids": [
+   "x04_00"
+  ]
+ }
+]

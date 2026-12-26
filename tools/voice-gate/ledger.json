@@ -124,5 +124,225 @@
   "mos_min": 4.005,
   "flat": 0.0338,
   "time_utc": "2026-12-26T15:27:04Z"
+ },
+ "e91c655c81d8c5529110d82f184f7a17eda3c45022a344b973596853f9e23f9f": {
+  "pass": true,
+  "summary": "PASS mean 4.186 min 3.884 flat 0.0392",
+  "label": "v.mp4",
+  "mos_mean": 4.186,
+  "mos_min": 3.884,
+  "flat": 0.0392,
+  "time_utc": "2026-12-26T14:52:13Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, newyear-deut318-v4)"
+ },
+ "57f58416db4730f53df2855df4d279fedada49776e5cb182e6c0533dd44bbcf7": {
+  "pass": false,
+  "summary": "FAIL mean 4.154 min 3.732 flat 0.0456; window 30.0s scores 3.732 (< 3.8)",
+  "label": "v.mp4",
+  "mos_mean": 4.154,
+  "mos_min": 3.732,
+  "flat": 0.0456,
+  "time_utc": "2026-12-26T14:50:43Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, peace-is263-v1)"
+ },
+ "e1b7d9778816f094bc9749b76f3df7c6bf358f84cf63342da07876df596ede71": {
+  "pass": false,
+  "summary": "FAIL mean 4.043 min 3.653 flat 0.0509; window 95.0s scores 3.653 (< 3.8)",
+  "label": "Mind-Racing-Morning-Prayer-phone.mp4",
+  "mos_mean": 4.043,
+  "mos_min": 3.653,
+  "flat": 0.0509,
+  "time_utc": "2026-12-26T14:51:04Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, phone)"
+ },
+ "420493f3717ec5e3e620ad91946445adebd28dffcbffe65da43a6b00a2723ab1": {
+  "pass": false,
+  "summary": "FAIL mean 4.053 min 3.633 flat 0.0442; window 270.0s scores 3.633 (< 3.8)",
+  "label": "Scared-of-2027-New-Year-Prayer-phone.mp4",
+  "mos_mean": 4.053,
+  "mos_min": 3.633,
+  "flat": 0.0442,
+  "time_utc": "2026-12-26T14:52:48Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, phone)"
+ },
+ "ab9e532cfe0f8268567d841714e1a8c0609d52d521a90f7baa5e0bd91f170615": {
+  "pass": false,
+  "summary": "FAIL mean 4.032 min 3.721 flat 0.055; window 30.0s scores 3.721 (< 3.8); flatness 0.055 (> 0.054, airy/robotic)",
+  "label": "Short-1a-Mind-Racing-phone.mp4",
+  "mos_mean": 4.032,
+  "mos_min": 3.721,
+  "flat": 0.055,
+  "time_utc": "2026-12-26T14:53:00Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, phone)"
+ },
+ "58142b3c1354cbe62ef55d25b6082d4234a93f3d7724d5a1b3016bf66c3e8904": {
+  "pass": false,
+  "summary": "FAIL mean 3.984 min 3.625 flat 0.0357; window 30.0s scores 3.625 (< 3.8); mean 3.984 (< 4.0)",
+  "label": "Short-1b-What-Ifs-phone.mp4",
+  "mos_mean": 3.984,
+  "mos_min": 3.625,
+  "flat": 0.0357,
+  "time_utc": "2026-12-26T14:53:10Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, phone)"
+ },
+ "e5aa1e9f9795f19021d1b47fa7fe1dd5377a43457a4ba2da8a9aaca851807bcf": {
+  "pass": false,
+  "summary": "FAIL mean 4.164 min 3.708 flat 0.0429; window 30.0s scores 3.708 (< 3.8)",
+  "label": "Short-2a-Storm-Outside-phone.mp4",
+  "mos_mean": 4.164,
+  "mos_min": 3.708,
+  "flat": 0.0429,
+  "time_utc": "2026-12-26T14:53:21Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, phone)"
+ },
+ "e85014406bd87b7b5df8a836d0c954152e3fa7d3ad15abc4ac3fa51a664a28e2": {
+  "pass": false,
+  "summary": "FAIL mean 3.986 min 3.818 flat 0.0504; mean 3.986 (< 4.0)",
+  "label": "Short-2b-Sinking-phone.mp4",
+  "mos_mean": 3.986,
+  "mos_min": 3.818,
+  "flat": 0.0504,
+  "time_utc": "2026-12-26T14:53:34Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, phone)"
+ },
+ "d6479aec024385f02b2fe592c679b35aee43d985932edf70ba1599c97a73c4f0": {
+  "pass": false,
+  "summary": "FAIL mean 4.047 min 3.734 flat 0.0463; window 215.0s scores 3.734 (< 3.8)",
+  "label": "Storm-Raging-Night-Prayer-phone.mp4",
+  "mos_mean": 4.047,
+  "mos_min": 3.734,
+  "flat": 0.0463,
+  "time_utc": "2026-12-26T14:54:26Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, phone)"
+ },
+ "5470da18f69ba8bc9349e7303956420cfb49a787a1638405afe09bc9ed986fd8": {
+  "pass": false,
+  "summary": "FAIL mean 4.147 min 3.885 flat 0.0543; flatness 0.0543 (> 0.054, airy/robotic)",
+  "label": "v.mp4",
+  "mos_mean": 4.147,
+  "mos_min": 3.885,
+  "flat": 0.0543,
+  "time_utc": "2026-12-26T14:50:50Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, shorts1226-pca-v1)"
+ },
+ "49b8de6ccdc0fc4406a8aa844617779b92f2186b52ed144ed26122626ab46bc0": {
+  "pass": true,
+  "summary": "PASS mean 4.105 min 3.801 flat 0.033",
+  "label": "v.mp4",
+  "mos_mean": 4.105,
+  "mos_min": 3.801,
+  "flat": 0.033,
+  "time_utc": "2026-12-26T14:50:35Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, shorts1226-pcb-v2)"
+ },
+ "7fe0b296d8cd136c142a39671ea1ba35338d224e0ce7c44dee4727b691eaa1cf": {
+  "pass": false,
+  "summary": "FAIL mean 4.225 min 3.787 flat 0.0404; window 30.0s scores 3.787 (< 3.8)",
+  "label": "v.mp4",
+  "mos_mean": 4.225,
+  "mos_min": 3.787,
+  "flat": 0.0404,
+  "time_utc": "2026-12-26T14:50:24Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, shorts1226-psc-v2)"
+ },
+ "18ade146558d0efaf684bec6d1b45d6ae00486457cb4d8ce6455d9ba93609a0b": {
+  "pass": true,
+  "summary": "PASS mean 4.088 min 3.908 flat 0.047",
+  "label": "v.mp4",
+  "mos_mean": 4.088,
+  "mos_min": 3.908,
+  "flat": 0.047,
+  "time_utc": "2026-12-26T14:50:22Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, shorts1226-psd-v3)"
+ },
+ "8945cc581b712ba38bc697ae8d8a982ed67e956e73552814cd3d71f2ab9dc025": {
+  "pass": true,
+  "summary": "PASS mean 4.161 min 3.891 flat 0.0415",
+  "label": "v.mp4",
+  "mos_mean": 4.161,
+  "mos_min": 3.891,
+  "flat": 0.0415,
+  "time_utc": "2026-12-26T14:51:07Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, storm-ps10729-v2)"
+ },
+ "e15ed9251a31d3e857845e4b7c9d0d268a1bb7e07f65ea89e7e51edd03f9adaa": {
+  "pass": false,
+  "summary": "FAIL mean 4.132 min 3.763 flat 0.0457; window 30.0s scores 3.763 (< 3.8)",
+  "label": "v.mp4",
+  "mos_mean": 4.132,
+  "mos_min": 3.763,
+  "flat": 0.0457,
+  "time_utc": "2026-12-26T15:30:56Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheck2out, peace-is263-v2)"
+ },
+ "0fb3b293f5e5a3eed21c43f412b8c09379c2ae2d6331405ec4129e2878b17116": {
+  "pass": true,
+  "summary": "PASS mean 4.089 min 3.812 flat 0.0536",
+  "label": "v.mp4",
+  "mos_mean": 4.089,
+  "mos_min": 3.812,
+  "flat": 0.0536,
+  "time_utc": "2026-12-26T15:30:21Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheck2out, shorts1226-pca-v2)"
+ },
+ "5949aa7e6481b910235647e0635bac2f0df19fdff18a182d3068011f1771d6b7": {
+  "pass": true,
+  "summary": "PASS mean 4.198 min 3.815 flat 0.0403",
+  "label": "v.mp4",
+  "mos_mean": 4.198,
+  "mos_min": 3.815,
+  "flat": 0.0403,
+  "time_utc": "2026-12-26T15:30:11Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheck2out, shorts1226-psc-v3)"
+ },
+ "b47c875f4b803ab2f2e187be8a342fa36cc504f2bfed01f56d1b8fa0bf9d54b2": {
+  "pass": true,
+  "summary": "PASS mean 4.22 min 3.914 flat 0.0453",
+  "label": "v.mp4",
+  "mos_mean": 4.22,
+  "mos_min": 3.914,
+  "flat": 0.0453,
+  "time_utc": "2026-12-26T16:01:17Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheck3out, peace-is263-v3)"
+ },
+ "7494f99f5c90103085cb96536ac09fd67a80af2f877c8703f7bc681b6ae06bbf": {
+  "pass": true,
+  "summary": "PASS mean 4.089 min 3.812 flat 0.0536",
+  "label": "Short-1a-Mind-Racing-phone.mp4",
+  "mos_mean": 4.089,
+  "mos_min": 3.812,
+  "flat": 0.0536,
+  "time_utc": "2026-12-26T16:00:41Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheck3out, phone)"
+ },
+ "512bbd12137768f7669f86628c17b8284c49d6c085c4a368718c90cc805f18c1": {
+  "pass": true,
+  "summary": "PASS mean 4.105 min 3.801 flat 0.033",
+  "label": "Short-1b-What-Ifs-phone.mp4",
+  "mos_mean": 4.105,
+  "mos_min": 3.801,
+  "flat": 0.033,
+  "time_utc": "2026-12-26T16:00:50Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheck3out, phone)"
+ },
+ "333880dca8cd88d4cb21dc90244c635c32fded613a0ef07dca2c134637e05083": {
+  "pass": true,
+  "summary": "PASS mean 4.198 min 3.815 flat 0.0403",
+  "label": "Short-2a-Storm-Outside-phone.mp4",
+  "mos_mean": 4.198,
+  "mos_min": 3.815,
+  "flat": 0.0403,
+  "time_utc": "2026-12-26T16:00:59Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheck3out, phone)"
+ },
+ "b65a67e51e0ac1e06d85e50d1548c330033024b0ba311cd8971b41caebacba15": {
+  "pass": true,
+  "summary": "PASS mean 4.088 min 3.908 flat 0.047",
+  "label": "Short-2b-Sinking-phone.mp4",
+  "mos_mean": 4.088,
+  "mos_min": 3.908,
+  "flat": 0.047,
+  "time_utc": "2026-12-26T16:01:08Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheck3out, phone)"
  }
 }

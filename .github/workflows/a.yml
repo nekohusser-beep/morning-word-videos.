@@ -1,0 +1,23 @@
+name: s1225-polyasr
+on: {push: {branches: [tmp-s1225-polyasr]}}
+permissions: {contents: write}
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true; pip install -q faster-whisper
+      - run: |
+          python3 - <<'PY'
+          from faster_whisper import WhisperModel
+          import json
+          m=WhisperModel("large-v3",compute_type="int8")
+          seg,_=m.transcribe("s2.mp4",language="en",word_timestamps=True)
+          out=[dict(t0=s.start,t1=s.end,text=s.text.strip(),words=[dict(w=w.word.strip(),t0=w.start,t1=w.end) for w in s.words]) for s in seg]
+          json.dump(out,open("asr.json","w"),indent=1)
+          PY
+          ffmpeg -v error -i s2.mp4 -vf "select='gt(scene,0.25)',showinfo" -f null - 2>&1 | grep -o "pts_time:[0-9.]*" > cuts.txt || true
+          mkdir out; cp asr.json cuts.txt out/; cd out; git init -q; git checkout -q -b tmp-s1225-polyasrout; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm a
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1225-polyasrout

@@ -3,3 +3,5 @@ profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
 DDCJJ_f0LSI | Can't Forgive Them? Morning Prayer for a Heart That Forgives | Ephesians 4:32
 
 y23NDLKp4vM | Missing Someone Tonight? Night Prayer for Comfort When You Miss a Loved One | Ps
+
+SUMMARY mode=apply jobs=2 failed=0

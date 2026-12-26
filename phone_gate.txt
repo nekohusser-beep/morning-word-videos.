@@ -1,0 +1,7 @@
+FAIL Mind-Racing-Morning-Prayer-phone.mp4 FAIL mean 4.043 min 3.653 flat 0.0509; window 95.0s scores 3.653 (< 3.8)
+FAIL Scared-of-2027-New-Year-Prayer-phone.mp4 FAIL mean 4.053 min 3.633 flat 0.0442; window 270.0s scores 3.633 (< 3.8)
+FAIL Short-1a-Mind-Racing-phone.mp4 FAIL mean 4.032 min 3.721 flat 0.055; window 30.0s scores 3.721 (< 3.8); flatness 0.055 (> 0.054, airy/robotic)
+FAIL Short-1b-What-Ifs-phone.mp4 FAIL mean 3.984 min 3.625 flat 0.0357; window 30.0s scores 3.625 (< 3.8); mean 3.984 (< 4.0)
+FAIL Short-2a-Storm-Outside-phone.mp4 FAIL mean 4.164 min 3.708 flat 0.0429; window 30.0s scores 3.708 (< 3.8)
+FAIL Short-2b-Sinking-phone.mp4 FAIL mean 3.986 min 3.818 flat 0.0504; mean 3.986 (< 4.0)
+FAIL Storm-Raging-Night-Prayer-phone.mp4 FAIL mean 4.047 min 3.734 flat 0.0463; window 215.0s scores 3.734 (< 3.8)

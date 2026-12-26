@@ -1,0 +1,65 @@
+{
+ "e1b7d9778816f094bc9749b76f3df7c6bf358f84cf63342da07876df596ede71": {
+  "pass": false,
+  "summary": "FAIL mean 4.043 min 3.653 flat 0.0509; window 95.0s scores 3.653 (< 3.8)",
+  "label": "Mind-Racing-Morning-Prayer-phone.mp4",
+  "mos_mean": 4.043,
+  "mos_min": 3.653,
+  "flat": 0.0509,
+  "time_utc": "2026-12-26T14:51:04Z"
+ },
+ "420493f3717ec5e3e620ad91946445adebd28dffcbffe65da43a6b00a2723ab1": {
+  "pass": false,
+  "summary": "FAIL mean 4.053 min 3.633 flat 0.0442; window 270.0s scores 3.633 (< 3.8)",
+  "label": "Scared-of-2027-New-Year-Prayer-phone.mp4",
+  "mos_mean": 4.053,
+  "mos_min": 3.633,
+  "flat": 0.0442,
+  "time_utc": "2026-12-26T14:52:48Z"
+ },
+ "ab9e532cfe0f8268567d841714e1a8c0609d52d521a90f7baa5e0bd91f170615": {
+  "pass": false,
+  "summary": "FAIL mean 4.032 min 3.721 flat 0.055; window 30.0s scores 3.721 (< 3.8); flatness 0.055 (> 0.054, airy/robotic)",
+  "label": "Short-1a-Mind-Racing-phone.mp4",
+  "mos_mean": 4.032,
+  "mos_min": 3.721,
+  "flat": 0.055,
+  "time_utc": "2026-12-26T14:53:00Z"
+ },
+ "58142b3c1354cbe62ef55d25b6082d4234a93f3d7724d5a1b3016bf66c3e8904": {
+  "pass": false,
+  "summary": "FAIL mean 3.984 min 3.625 flat 0.0357; window 30.0s scores 3.625 (< 3.8); mean 3.984 (< 4.0)",
+  "label": "Short-1b-What-Ifs-phone.mp4",
+  "mos_mean": 3.984,
+  "mos_min": 3.625,
+  "flat": 0.0357,
+  "time_utc": "2026-12-26T14:53:10Z"
+ },
+ "e5aa1e9f9795f19021d1b47fa7fe1dd5377a43457a4ba2da8a9aaca851807bcf": {
+  "pass": false,
+  "summary": "FAIL mean 4.164 min 3.708 flat 0.0429; window 30.0s scores 3.708 (< 3.8)",
+  "label": "Short-2a-Storm-Outside-phone.mp4",
+  "mos_mean": 4.164,
+  "mos_min": 3.708,
+  "flat": 0.0429,
+  "time_utc": "2026-12-26T14:53:21Z"
+ },
+ "e85014406bd87b7b5df8a836d0c954152e3fa7d3ad15abc4ac3fa51a664a28e2": {
+  "pass": false,
+  "summary": "FAIL mean 3.986 min 3.818 flat 0.0504; mean 3.986 (< 4.0)",
+  "label": "Short-2b-Sinking-phone.mp4",
+  "mos_mean": 3.986,
+  "mos_min": 3.818,
+  "flat": 0.0504,
+  "time_utc": "2026-12-26T14:53:34Z"
+ },
+ "d6479aec024385f02b2fe592c679b35aee43d985932edf70ba1599c97a73c4f0": {
+  "pass": false,
+  "summary": "FAIL mean 4.047 min 3.734 flat 0.0463; window 215.0s scores 3.734 (< 3.8)",
+  "label": "Storm-Raging-Night-Prayer-phone.mp4",
+  "mos_mean": 4.047,
+  "mos_min": 3.734,
+  "flat": 0.0463,
+  "time_utc": "2026-12-26T14:54:26Z"
+ }
+}

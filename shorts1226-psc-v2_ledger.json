@@ -1,0 +1,11 @@
+{
+ "7fe0b296d8cd136c142a39671ea1ba35338d224e0ce7c44dee4727b691eaa1cf": {
+  "pass": false,
+  "summary": "FAIL mean 4.225 min 3.787 flat 0.0404; window 30.0s scores 3.787 (< 3.8)",
+  "label": "v.mp4",
+  "mos_mean": 4.225,
+  "mos_min": 3.787,
+  "flat": 0.0404,
+  "time_utc": "2026-12-26T14:50:24Z"
+ }
+}

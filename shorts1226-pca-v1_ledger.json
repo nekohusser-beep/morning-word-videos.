@@ -1,0 +1,11 @@
+{
+ "5470da18f69ba8bc9349e7303956420cfb49a787a1638405afe09bc9ed986fd8": {
+  "pass": false,
+  "summary": "FAIL mean 4.147 min 3.885 flat 0.0543; flatness 0.0543 (> 0.054, airy/robotic)",
+  "label": "v.mp4",
+  "mos_mean": 4.147,
+  "mos_min": 3.885,
+  "flat": 0.0543,
+  "time_utc": "2026-12-26T14:50:50Z"
+ }
+}

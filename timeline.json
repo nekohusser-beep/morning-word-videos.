@@ -1,0 +1,1436 @@
+[
+ {
+  "i": 0,
+  "sec": 1,
+  "screen": "THIS IS NOT THE PLAN",
+  "sents": [
+   {
+    "text": "This is not how you planned it.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 1.7
+   }
+  ],
+  "text": "This is not how you planned it.",
+  "t0": 0.0,
+  "t1": 1.7
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "THE JOB",
+  "sents": [
+   {
+    "text": "Not the job.",
+    "quote": false,
+    "t0": 2.04,
+    "t1": 3.097
+   }
+  ],
+  "text": "Not the job.",
+  "t0": 2.04,
+  "t1": 3.097
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "THE MARRIAGE",
+  "sents": [
+   {
+    "text": "Not the marriage, or the one that never came.",
+    "quote": false,
+    "t0": 3.437,
+    "t1": 6.038
+   }
+  ],
+  "text": "Not the marriage, or the one that never came.",
+  "t0": 3.437,
+  "t1": 6.038
+ },
+ {
+  "i": 3,
+  "sec": 1,
+  "screen": "THE BANK ACCOUNT",
+  "sents": [
+   {
+    "text": "Not the bank account.",
+    "quote": false,
+    "t0": 6.378,
+    "t1": 7.393
+   },
+   {
+    "text": "Not the age you are now, and where you thought you would be by now.",
+    "quote": false,
+    "t0": 7.543,
+    "t1": 11.227
+   }
+  ],
+  "text": "Not the bank account. Not the age you are now, and where you thought you would be by now.",
+  "t0": 6.378,
+  "t1": 11.227
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "HE STILL HAS ONE",
+  "sents": [
+   {
+    "text": "But your plan falling apart does not mean God's plan did.",
+    "quote": false,
+    "t0": 11.567,
+    "t1": 14.786
+   }
+  ],
+  "text": "But your plan falling apart does not mean God's plan did.",
+  "t0": 11.567,
+  "t1": 14.786
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "JEREMIAH 29:11",
+  "sents": [
+   {
+    "text": "\"For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end.\"",
+    "quote": true,
+    "t0": 15.126,
+    "t1": 23.203
+   }
+  ],
+  "text": "\"For I know the thoughts that I think toward you, saith the LORD, thoughts of peace, and not of evil, to give you an expected end.\"",
+  "t0": 15.126,
+  "t1": 23.203
+ },
+ {
+  "i": 6,
+  "sec": 2,
+  "screen": "FIVE PLACES",
+  "sents": [
+   {
+    "text": "That is our prayer this morning.",
+    "quote": false,
+    "t0": 23.753,
+    "t1": 25.53
+   },
+   {
+    "text": "We are going to take five places where life did not go the way you planned, and hand every one of them to the Lord before this day starts.",
+    "quote": false,
+    "t0": 25.688,
+    "t1": 33.139
+   },
+   {
+    "text": "Stay to the end, because the last plan we talk about is the one that changes all the others.",
+    "quote": false,
+    "t0": 33.439,
+    "t1": 38.538
+   }
+  ],
+  "text": "That is our prayer this morning. We are going to take five places where life did not go the way you planned, and hand every one of them to the Lord before this day starts. Stay to the end, because the last plan we talk about is the one that changes all the others.",
+  "t0": 23.753,
+  "t1": 38.538
+ },
+ {
+  "i": 7,
+  "sec": 3,
+  "screen": "WHO HEARD IT FIRST",
+  "sents": [
+   {
+    "text": "Most people put Jeremiah 29:11 on a coffee mug.",
+    "quote": false,
+    "t0": 39.088,
+    "t1": 42.515
+   },
+   {
+    "text": "Very few people know who heard it first.",
+    "quote": false,
+    "t0": 42.755,
+    "t1": 44.945
+   },
+   {
+    "text": "God sent those words in a letter to people who had lost everything.",
+    "quote": false,
+    "t0": 45.365,
+    "t1": 48.735
+   },
+   {
+    "text": "Their city was gone.",
+    "quote": false,
+    "t0": 48.955,
+    "t1": 50.319
+   },
+   {
+    "text": "Their temple was gone.",
+    "quote": false,
+    "t0": 50.619,
+    "t1": 51.947
+   },
+   {
+    "text": "They had been marched hundreds of miles away to Babylon as captives.",
+    "quote": false,
+    "t0": 52.184,
+    "t1": 56.106
+   }
+  ],
+  "text": "Most people put Jeremiah 29:11 on a coffee mug. Very few people know who heard it first. God sent those words in a letter to people who had lost everything. Their city was gone. Their temple was gone. They had been marched hundreds of miles away to Babylon as captives.",
+  "t0": 39.088,
+  "t1": 56.106
+ },
+ {
+  "i": 8,
+  "sec": 3,
+  "screen": "THE VERSE BEFORE",
+  "sents": [
+   {
+    "text": "And here is the verse right before it.",
+    "quote": false,
+    "t0": 56.446,
+    "t1": 58.48
+   }
+  ],
+  "text": "And here is the verse right before it.",
+  "t0": 56.446,
+  "t1": 58.48
+ },
+ {
+  "i": 9,
+  "sec": 3,
+  "screen": "JEREMIAH 29:10",
+  "sents": [
+   {
+    "text": "\"For thus saith the LORD, That after seventy years be accomplished at Babylon I will visit you, and perform my good word toward you, in causing you to return to this place.\"",
+    "quote": true,
+    "t0": 58.82,
+    "t1": 69.692
+   }
+  ],
+  "text": "\"For thus saith the LORD, That after seventy years be accomplished at Babylon I will visit you, and perform my good word toward you, in causing you to return to this place.\"",
+  "t0": 58.82,
+  "t1": 69.692
+ },
+ {
+  "i": 10,
+  "sec": 3,
+  "screen": "SEVENTY YEARS",
+  "sents": [
+   {
+    "text": "Seventy years.",
+    "quote": false,
+    "t0": 70.032,
+    "t1": 71.358
+   },
+   {
+    "text": "God did not promise them a fast way out.",
+    "quote": false,
+    "t0": 71.588,
+    "t1": 74.018
+   },
+   {
+    "text": "He promised them He had not forgotten them.",
+    "quote": false,
+    "t0": 74.188,
+    "t1": 76.343
+   },
+   {
+    "text": "He told them to build houses and plant gardens right where they were, and trust Him with the ending.",
+    "quote": false,
+    "t0": 76.643,
+    "t1": 82.153
+   }
+  ],
+  "text": "Seventy years. God did not promise them a fast way out. He promised them He had not forgotten them. He told them to build houses and plant gardens right where they were, and trust Him with the ending.",
+  "t0": 70.032,
+  "t1": 82.153
+ },
+ {
+  "i": 11,
+  "sec": 3,
+  "screen": "HE KNOWS THE ENDING",
+  "sents": [
+   {
+    "text": "So if you are in a place you did not choose, you are exactly the kind of person this verse was written for.",
+    "quote": false,
+    "t0": 82.493,
+    "t1": 89.055
+   }
+  ],
+  "text": "So if you are in a place you did not choose, you are exactly the kind of person this verse was written for.",
+  "t0": 82.493,
+  "t1": 89.055
+ },
+ {
+  "i": 12,
+  "sec": 4,
+  "screen": "ONE WORD",
+  "sents": [
+   {
+    "text": "Before we pray, type one word in the comments.",
+    "quote": false,
+    "t0": 89.605,
+    "t1": 92.106
+   },
+   {
+    "text": "The place your plans fell apart.",
+    "quote": false,
+    "t0": 92.216,
+    "t1": 93.916
+   },
+   {
+    "text": "Job.",
+    "quote": false,
+    "t0": 94.056,
+    "t1": 94.606
+   },
+   {
+    "text": "Family.",
+    "quote": false,
+    "t0": 94.816,
+    "t1": 95.426
+   },
+   {
+    "text": "Health.",
+    "quote": false,
+    "t0": 95.736,
+    "t1": 96.086
+   },
+   {
+    "text": "Money.",
+    "quote": false,
+    "t0": 96.436,
+    "t1": 96.726
+   },
+   {
+    "text": "Time.",
+    "quote": false,
+    "t0": 97.096,
+    "t1": 97.426
+   },
+   {
+    "text": "Somebody will read it and pray for you today.",
+    "quote": false,
+    "t0": 97.736,
+    "t1": 99.813
+   }
+  ],
+  "text": "Before we pray, type one word in the comments. The place your plans fell apart. Job. Family. Health. Money. Time. Somebody will read it and pray for you today.",
+  "t0": 89.605,
+  "t1": 99.813
+ },
+ {
+  "i": 13,
+  "sec": 5,
+  "screen": "PLACE 1: THE JOB",
+  "sents": [
+   {
+    "text": "The first place is work.",
+    "quote": false,
+    "t0": 100.363,
+    "t1": 101.88
+   },
+   {
+    "text": "The promotion went to somebody else.",
+    "quote": false,
+    "t0": 102.07,
+    "t1": 103.89
+   },
+   {
+    "text": "The business did not take off.",
+    "quote": false,
+    "t0": 104.06,
+    "t1": 105.72
+   },
+   {
+    "text": "The job you gave years to let you go with a box and a handshake.",
+    "quote": false,
+    "t0": 105.93,
+    "t1": 109.524
+   },
+   {
+    "text": "Or you are still there, clocking in every day, wondering if this is all there is.",
+    "quote": false,
+    "t0": 109.824,
+    "t1": 114.313
+   }
+  ],
+  "text": "The first place is work. The promotion went to somebody else. The business did not take off. The job you gave years to let you go with a box and a handshake. Or you are still there, clocking in every day, wondering if this is all there is.",
+  "t0": 100.363,
+  "t1": 114.313
+ },
+ {
+  "i": 14,
+  "sec": 5,
+  "screen": "PROVERBS 16:9",
+  "sents": [
+   {
+    "text": "\"A man's heart deviseth his way: but the LORD directeth his steps.\"",
+    "quote": true,
+    "t0": 114.653,
+    "t1": 118.835
+   },
+   {
+    "text": "You made the plan.",
+    "quote": false,
+    "t0": 119.045,
+    "t1": 120.165
+   },
+   {
+    "text": "That was not wrong.",
+    "quote": false,
+    "t0": 120.278,
+    "t1": 121.653
+   },
+   {
+    "text": "But God is the one who directs the steps, and some of His steps go through a door you never would have picked.",
+    "quote": false,
+    "t0": 121.953,
+    "t1": 127.365
+   }
+  ],
+  "text": "\"A man's heart deviseth his way: but the LORD directeth his steps.\" You made the plan. That was not wrong. But God is the one who directs the steps, and some of His steps go through a door you never would have picked.",
+  "t0": 114.653,
+  "t1": 127.365
+ },
+ {
+  "i": 15,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Pray with me.",
+    "quote": false,
+    "t0": 127.705,
+    "t1": 129.354
+   }
+  ],
+  "text": "Pray with me.",
+  "t0": 127.705,
+  "t1": 129.354
+ },
+ {
+  "i": 16,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, You know where I work and where I wanted to be.",
+    "quote": false,
+    "t0": 129.694,
+    "t1": 132.331
+   },
+   {
+    "text": "I bring You the job I have and the job I lost.",
+    "quote": false,
+    "t0": 132.449,
+    "t1": 135.081
+   },
+   {
+    "text": "Take away the bitterness.",
+    "quote": false,
+    "t0": 135.269,
+    "t1": 136.351
+   },
+   {
+    "text": "Give me faithfulness right where I stand today.",
+    "quote": false,
+    "t0": 136.861,
+    "t1": 138.969
+   },
+   {
+    "text": "Direct my steps, even the ones I do not understand yet.",
+    "quote": false,
+    "t0": 139.349,
+    "t1": 142.416
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 142.549,
+    "t1": 144.706
+   }
+  ],
+  "text": "Father, You know where I work and where I wanted to be. I bring You the job I have and the job I lost. Take away the bitterness. Give me faithfulness right where I stand today. Direct my steps, even the ones I do not understand yet. In Jesus' name, Amen.",
+  "t0": 129.694,
+  "t1": 144.706
+ },
+ {
+  "i": 17,
+  "sec": 6,
+  "screen": "PLACE 2: THE PERSON",
+  "sents": [
+   {
+    "text": "The second place is a person.",
+    "quote": false,
+    "t0": 145.256,
+    "t1": 147.016
+   },
+   {
+    "text": "The marriage that ended.",
+    "quote": false,
+    "t0": 147.256,
+    "t1": 148.566
+   },
+   {
+    "text": "The friend who walked away.",
+    "quote": false,
+    "t0": 148.956,
+    "t1": 150.346
+   },
+   {
+    "text": "The child who will not call.",
+    "quote": false,
+    "t0": 150.676,
+    "t1": 152.306
+   },
+   {
+    "text": "The husband or wife you prayed for, and you are still waiting.",
+    "quote": false,
+    "t0": 152.626,
+    "t1": 155.964
+   },
+   {
+    "text": "You planned your life around somebody, and the chair is empty.",
+    "quote": false,
+    "t0": 156.264,
+    "t1": 159.851
+   }
+  ],
+  "text": "The second place is a person. The marriage that ended. The friend who walked away. The child who will not call. The husband or wife you prayed for, and you are still waiting. You planned your life around somebody, and the chair is empty.",
+  "t0": 145.256,
+  "t1": 159.851
+ },
+ {
+  "i": 18,
+  "sec": 6,
+  "screen": "PSALM 147:3",
+  "sents": [
+   {
+    "text": "\"He healeth the broken in heart, and bindeth up their wounds.\"",
+    "quote": true,
+    "t0": 160.191,
+    "t1": 163.62
+   },
+   {
+    "text": "He does not tell you the hurt is not real.",
+    "quote": false,
+    "t0": 163.921,
+    "t1": 166.1
+   },
+   {
+    "text": "He binds it up, like someone who kneels down and wraps the wound with His own hands.",
+    "quote": false,
+    "t0": 166.326,
+    "t1": 170.913
+   }
+  ],
+  "text": "\"He healeth the broken in heart, and bindeth up their wounds.\" He does not tell you the hurt is not real. He binds it up, like someone who kneels down and wraps the wound with His own hands.",
+  "t0": 160.191,
+  "t1": 170.913
+ },
+ {
+  "i": 19,
+  "sec": 6,
+  "screen": "HEBREWS 13:5",
+  "sents": [
+   {
+    "text": "And He gives you a promise no person can make.",
+    "quote": false,
+    "t0": 171.253,
+    "t1": 173.838
+   },
+   {
+    "text": "\"for he hath said, I will never leave thee, nor forsake thee.\"",
+    "quote": true,
+    "t0": 173.998,
+    "t1": 177.8
+   }
+  ],
+  "text": "And He gives you a promise no person can make. \"for he hath said, I will never leave thee, nor forsake thee.\"",
+  "t0": 171.253,
+  "t1": 177.8
+ },
+ {
+  "i": 20,
+  "sec": 6,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, You see the name I am carrying this morning.",
+    "quote": false,
+    "t0": 178.14,
+    "t1": 180.898
+   },
+   {
+    "text": "I give You the person who left and the person I am still waiting on.",
+    "quote": false,
+    "t0": 181.1,
+    "t1": 184.538
+   },
+   {
+    "text": "Heal what they broke, and heal what I broke.",
+    "quote": false,
+    "t0": 184.645,
+    "t1": 187.125
+   },
+   {
+    "text": "Fill the empty place with Your presence until You fill it any other way.",
+    "quote": false,
+    "t0": 187.505,
+    "t1": 191.581
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 191.755,
+    "t1": 193.684
+   }
+  ],
+  "text": "Lord, You see the name I am carrying this morning. I give You the person who left and the person I am still waiting on. Heal what they broke, and heal what I broke. Fill the empty place with Your presence until You fill it any other way. In Jesus' name, Amen.",
+  "t0": 178.14,
+  "t1": 193.684
+ },
+ {
+  "i": 21,
+  "sec": 7,
+  "screen": "PLACE 3: THE BODY",
+  "sents": [
+   {
+    "text": "The third place is your body.",
+    "quote": false,
+    "t0": 194.234,
+    "t1": 196.174
+   },
+   {
+    "text": "The test results.",
+    "quote": false,
+    "t0": 196.244,
+    "t1": 197.334
+   },
+   {
+    "text": "The pain that does not go away.",
+    "quote": false,
+    "t0": 197.529,
+    "t1": 199.364
+   },
+   {
+    "text": "The thing you used to do easily that now takes everything you have.",
+    "quote": false,
+    "t0": 199.544,
+    "t1": 203.224
+   },
+   {
+    "text": "Nobody plans to get sick.",
+    "quote": false,
+    "t0": 203.394,
+    "t1": 205.124
+   },
+   {
+    "text": "Nobody plans to sit in a waiting room.",
+    "quote": false,
+    "t0": 205.424,
+    "t1": 207.392
+   }
+  ],
+  "text": "The third place is your body. The test results. The pain that does not go away. The thing you used to do easily that now takes everything you have. Nobody plans to get sick. Nobody plans to sit in a waiting room.",
+  "t0": 194.234,
+  "t1": 207.392
+ },
+ {
+  "i": 22,
+  "sec": 7,
+  "screen": "PSALM 73:26",
+  "sents": [
+   {
+    "text": "\"My flesh and my heart faileth: but God is the strength of my heart, and my portion for ever.\"",
+    "quote": true,
+    "t0": 207.732,
+    "t1": 212.284
+   },
+   {
+    "text": "The psalm does not pretend the body is fine.",
+    "quote": false,
+    "t0": 212.898,
+    "t1": 214.994
+   },
+   {
+    "text": "It says the body fails, and God does not.",
+    "quote": false,
+    "t0": 215.183,
+    "t1": 217.9
+   }
+  ],
+  "text": "\"My flesh and my heart faileth: but God is the strength of my heart, and my portion for ever.\" The psalm does not pretend the body is fine. It says the body fails, and God does not.",
+  "t0": 207.732,
+  "t1": 217.9
+ },
+ {
+  "i": 23,
+  "sec": 7,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, I bring You this body.",
+    "quote": false,
+    "t0": 218.24,
+    "t1": 220.258
+   },
+   {
+    "text": "You made it, and You know every part of it.",
+    "quote": false,
+    "t0": 220.428,
+    "t1": 222.858
+   },
+   {
+    "text": "Where I need healing, I ask for it.",
+    "quote": false,
+    "t0": 223.03,
+    "t1": 225.058
+   },
+   {
+    "text": "Where I need strength to keep going, give it to me today.",
+    "quote": false,
+    "t0": 225.278,
+    "t1": 228.358
+   },
+   {
+    "text": "And when my flesh is weak, be the strength of my heart.",
+    "quote": false,
+    "t0": 228.738,
+    "t1": 231.69
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 231.833,
+    "t1": 233.83
+   }
+  ],
+  "text": "Father, I bring You this body. You made it, and You know every part of it. Where I need healing, I ask for it. Where I need strength to keep going, give it to me today. And when my flesh is weak, be the strength of my heart. In Jesus' name, Amen.",
+  "t0": 218.24,
+  "t1": 233.83
+ },
+ {
+  "i": 24,
+  "sec": 8,
+  "screen": "PLACE 4: THE MONEY",
+  "sents": [
+   {
+    "text": "The fourth place is money.",
+    "quote": false,
+    "t0": 234.38,
+    "t1": 235.915
+   },
+   {
+    "text": "The bills came before the check did.",
+    "quote": false,
+    "t0": 236.055,
+    "t1": 237.705
+   },
+   {
+    "text": "The car broke the same week the rent was due.",
+    "quote": false,
+    "t0": 237.91,
+    "t1": 240.065
+   },
+   {
+    "text": "You did everything right and you are still behind.",
+    "quote": false,
+    "t0": 240.27,
+    "t1": 242.675
+   },
+   {
+    "text": "Or maybe you made choices you wish you could take back, and now you are paying for them every month.",
+    "quote": false,
+    "t0": 242.975,
+    "t1": 248.409
+   }
+  ],
+  "text": "The fourth place is money. The bills came before the check did. The car broke the same week the rent was due. You did everything right and you are still behind. Or maybe you made choices you wish you could take back, and now you are paying for them every month.",
+  "t0": 234.38,
+  "t1": 248.409
+ },
+ {
+  "i": 25,
+  "sec": 8,
+  "screen": "PHILIPPIANS 4:19",
+  "sents": [
+   {
+    "text": "\"But my God shall supply all your need according to his riches in glory by Christ Jesus.\"",
+    "quote": true,
+    "t0": 248.749,
+    "t1": 254.123
+   },
+   {
+    "text": "Not your want.",
+    "quote": false,
+    "t0": 254.429,
+    "t1": 255.603
+   },
+   {
+    "text": "Your need.",
+    "quote": false,
+    "t0": 255.753,
+    "t1": 256.643
+   },
+   {
+    "text": "And not from your bank.",
+    "quote": false,
+    "t0": 256.753,
+    "t1": 258.093
+   },
+   {
+    "text": "From His riches.",
+    "quote": false,
+    "t0": 258.183,
+    "t1": 259.263
+   }
+  ],
+  "text": "\"But my God shall supply all your need according to his riches in glory by Christ Jesus.\" Not your want. Your need. And not from your bank. From His riches.",
+  "t0": 248.749,
+  "t1": 259.263
+ },
+ {
+  "i": 26,
+  "sec": 8,
+  "screen": "MATTHEW 6:34",
+  "sents": [
+   {
+    "text": "Jesus said, \"Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself.",
+    "quote": false,
+    "t0": 259.603,
+    "t1": 265.119
+   },
+   {
+    "text": "Sufficient unto the day is the evil thereof.\"",
+    "quote": true,
+    "t0": 265.419,
+    "t1": 267.789
+   },
+   {
+    "text": "Today's bread for today.",
+    "quote": false,
+    "t0": 267.979,
+    "t1": 269.508
+   },
+   {
+    "text": "Tomorrow He will still be God.",
+    "quote": false,
+    "t0": 269.808,
+    "t1": 272.497
+   }
+  ],
+  "text": "Jesus said, \"Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof.\" Today's bread for today. Tomorrow He will still be God.",
+  "t0": 259.603,
+  "t1": 272.497
+ },
+ {
+  "i": 27,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, You know the numbers I am looking at.",
+    "quote": false,
+    "t0": 272.837,
+    "t1": 275.386
+   },
+   {
+    "text": "I lay every bill and every debt in front of You.",
+    "quote": false,
+    "t0": 275.437,
+    "t1": 278.386
+   },
+   {
+    "text": "Give me wisdom with what I have and peace about what I do not have.",
+    "quote": false,
+    "t0": 278.522,
+    "t1": 282.328
+   },
+   {
+    "text": "Supply what I need for today, and keep me honest and faithful while You work it out.",
+    "quote": false,
+    "t0": 282.708,
+    "t1": 287.676
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 287.768,
+    "t1": 289.63
+   }
+  ],
+  "text": "Lord, You know the numbers I am looking at. I lay every bill and every debt in front of You. Give me wisdom with what I have and peace about what I do not have. Supply what I need for today, and keep me honest and faithful while You work it out. In Jesus' name, Amen.",
+  "t0": 272.837,
+  "t1": 289.63
+ },
+ {
+  "i": 28,
+  "sec": 9,
+  "screen": "STILL WITH ME?",
+  "sents": [
+   {
+    "text": "Still with me?",
+    "quote": false,
+    "t0": 290.18,
+    "t1": 290.963
+   },
+   {
+    "text": "Take one slow breath.",
+    "quote": false,
+    "t0": 291.133,
+    "t1": 292.343
+   },
+   {
+    "text": "In.",
+    "quote": false,
+    "t0": 292.62,
+    "t1": 293.103
+   },
+   {
+    "text": "And out.",
+    "quote": false,
+    "t0": 293.103,
+    "t1": 294.003
+   },
+   {
+    "text": "Two more places, and then the plan that holds all of them together.",
+    "quote": false,
+    "t0": 294.113,
+    "t1": 297.713
+   }
+  ],
+  "text": "Still with me? Take one slow breath. In. And out. Two more places, and then the plan that holds all of them together.",
+  "t0": 290.18,
+  "t1": 297.713
+ },
+ {
+  "i": 29,
+  "sec": 10,
+  "screen": "PLACE 5: THE CLOCK",
+  "sents": [
+   {
+    "text": "The fifth place is time.",
+    "quote": false,
+    "t0": 298.263,
+    "t1": 299.839
+   },
+   {
+    "text": "You thought you would be married by now.",
+    "quote": false,
+    "t0": 300.093,
+    "t1": 301.719
+   },
+   {
+    "text": "Settled by now.",
+    "quote": false,
+    "t0": 301.869,
+    "t1": 302.759
+   },
+   {
+    "text": "Healed by now.",
+    "quote": false,
+    "t0": 302.969,
+    "t1": 303.859
+   },
+   {
+    "text": "Further along by now.",
+    "quote": false,
+    "t0": 304.2,
+    "t1": 305.356
+   },
+   {
+    "text": "You look at people your age and it feels like everybody got the plan but you.",
+    "quote": false,
+    "t0": 305.656,
+    "t1": 309.828
+   }
+  ],
+  "text": "The fifth place is time. You thought you would be married by now. Settled by now. Healed by now. Further along by now. You look at people your age and it feels like everybody got the plan but you.",
+  "t0": 298.263,
+  "t1": 309.828
+ },
+ {
+  "i": 30,
+  "sec": 10,
+  "screen": "PSALM 31:15",
+  "sents": [
+   {
+    "text": "David said it plainly.",
+    "quote": false,
+    "t0": 310.168,
+    "t1": 311.29
+   },
+   {
+    "text": "\"My times are in thy hand:\" Not the calendar's hand.",
+    "quote": true,
+    "t0": 311.383,
+    "t1": 314.38
+   },
+   {
+    "text": "Not the world's hand.",
+    "quote": false,
+    "t0": 314.51,
+    "t1": 315.52
+   },
+   {
+    "text": "His.",
+    "quote": false,
+    "t0": 315.69,
+    "t1": 316.285
+   }
+  ],
+  "text": "David said it plainly. \"My times are in thy hand:\" Not the calendar's hand. Not the world's hand. His.",
+  "t0": 310.168,
+  "t1": 316.285
+ },
+ {
+  "i": 31,
+  "sec": 10,
+  "screen": "HABAKKUK 2:3",
+  "sents": [
+   {
+    "text": "\"For the vision is yet for an appointed time, but at the end it shall speak, and not lie: though it tarry, wait for it; because it will surely come, it will not tarry.\"",
+    "quote": true,
+    "t0": 316.625,
+    "t1": 327.075
+   },
+   {
+    "text": "Late to you is not late to Him.",
+    "quote": false,
+    "t0": 327.375,
+    "t1": 329.203
+   }
+  ],
+  "text": "\"For the vision is yet for an appointed time, but at the end it shall speak, and not lie: though it tarry, wait for it; because it will surely come, it will not tarry.\" Late to you is not late to Him.",
+  "t0": 316.625,
+  "t1": 329.203
+ },
+ {
+  "i": 32,
+  "sec": 10,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, I confess I have been comparing my life to everyone else's.",
+    "quote": false,
+    "t0": 329.543,
+    "t1": 333.412
+   },
+   {
+    "text": "Forgive me.",
+    "quote": false,
+    "t0": 333.502,
+    "t1": 334.232
+   },
+   {
+    "text": "I put my calendar in Your hand.",
+    "quote": false,
+    "t0": 334.348,
+    "t1": 336.099
+   },
+   {
+    "text": "Teach me to wait without giving up, and to live fully right where I am, like Your people building houses in Babylon.",
+    "quote": false,
+    "t0": 336.479,
+    "t1": 342.427
+   },
+   {
+    "text": "You are not late.",
+    "quote": false,
+    "t0": 342.709,
+    "t1": 344.087
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 344.324,
+    "t1": 346.247
+   }
+  ],
+  "text": "Father, I confess I have been comparing my life to everyone else's. Forgive me. I put my calendar in Your hand. Teach me to wait without giving up, and to live fully right where I am, like Your people building houses in Babylon. You are not late. In Jesus' name, Amen.",
+  "t0": 329.543,
+  "t1": 346.247
+ },
+ {
+  "i": 33,
+  "sec": 11,
+  "screen": "THE PLAN THAT LOOKED LIKE LOSING",
+  "sents": [
+   {
+    "text": "Now here is the plan that changes all the others.",
+    "quote": false,
+    "t0": 346.797,
+    "t1": 349.633
+   },
+   {
+    "text": "Think about the worst day in the Bible.",
+    "quote": false,
+    "t0": 349.867,
+    "t1": 351.833
+   },
+   {
+    "text": "Jesus, the Son of God, arrested, beaten, and nailed to a cross.",
+    "quote": false,
+    "t0": 352.073,
+    "t1": 356.303
+   },
+   {
+    "text": "His friends ran.",
+    "quote": false,
+    "t0": 356.453,
+    "t1": 357.423
+   },
+   {
+    "text": "His mother watched.",
+    "quote": false,
+    "t0": 357.613,
+    "t1": 358.855
+   },
+   {
+    "text": "Everyone who loved Him thought the plan was over.",
+    "quote": false,
+    "t0": 359.155,
+    "t1": 361.502
+   }
+  ],
+  "text": "Now here is the plan that changes all the others. Think about the worst day in the Bible. Jesus, the Son of God, arrested, beaten, and nailed to a cross. His friends ran. His mother watched. Everyone who loved Him thought the plan was over.",
+  "t0": 346.797,
+  "t1": 361.502
+ },
+ {
+  "i": 34,
+  "sec": 11,
+  "screen": "ACTS 2:23",
+  "sents": [
+   {
+    "text": "But Peter said later, \"Him, being delivered by the determinate counsel and foreknowledge of God, ye have taken, and by wicked hands have crucified and slain:\" The cross was not God's plan failing.",
+    "quote": false,
+    "t0": 361.842,
+    "t1": 373.562
+   },
+   {
+    "text": "The cross was God's plan.",
+    "quote": false,
+    "t0": 373.862,
+    "t1": 375.581
+   }
+  ],
+  "text": "But Peter said later, \"Him, being delivered by the determinate counsel and foreknowledge of God, ye have taken, and by wicked hands have crucified and slain:\" The cross was not God's plan failing. The cross was God's plan.",
+  "t0": 361.842,
+  "t1": 375.581
+ },
+ {
+  "i": 35,
+  "sec": 11,
+  "screen": "ROMANS 5:8",
+  "sents": [
+   {
+    "text": "\"But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us.\"",
+    "quote": true,
+    "t0": 375.921,
+    "t1": 381.558
+   },
+   {
+    "text": "He died for every sin, every wrong turn, every plan we wrecked on our own.",
+    "quote": false,
+    "t0": 381.711,
+    "t1": 386.519
+   }
+  ],
+  "text": "\"But God commendeth his love toward us, in that, while we were yet sinners, Christ died for us.\" He died for every sin, every wrong turn, every plan we wrecked on our own.",
+  "t0": 375.921,
+  "t1": 386.519
+ },
+ {
+  "i": 36,
+  "sec": 11,
+  "screen": "ACTS 2:24",
+  "sents": [
+   {
+    "text": "And three days later, \"Whom God hath raised up, having loosed the pains of death: because it was not possible that he should be holden of it.\"",
+    "quote": false,
+    "t0": 386.859,
+    "t1": 394.178
+   }
+  ],
+  "text": "And three days later, \"Whom God hath raised up, having loosed the pains of death: because it was not possible that he should be holden of it.\"",
+  "t0": 386.859,
+  "t1": 394.178
+ },
+ {
+  "i": 37,
+  "sec": 11,
+  "screen": "YOUR WORST DAY",
+  "sents": [
+   {
+    "text": "If God could turn the worst day in history into the day that saved the world, He can do something with your worst day too.",
+    "quote": false,
+    "t0": 394.518,
+    "t1": 401.325
+   }
+  ],
+  "text": "If God could turn the worst day in history into the day that saved the world, He can do something with your worst day too.",
+  "t0": 394.518,
+  "t1": 401.325
+ },
+ {
+  "i": 38,
+  "sec": 12,
+  "screen": "START WITH HIM",
+  "sents": [
+   {
+    "text": "If you have never trusted Jesus with your life, that is where His plan for you starts.",
+    "quote": false,
+    "t0": 401.875,
+    "t1": 406.701
+   },
+   {
+    "text": "Not with a better job or a fixed bank account.",
+    "quote": false,
+    "t0": 406.971,
+    "t1": 409.801
+   },
+   {
+    "text": "With Him.",
+    "quote": false,
+    "t0": 409.91,
+    "t1": 410.792
+   }
+  ],
+  "text": "If you have never trusted Jesus with your life, that is where His plan for you starts. Not with a better job or a fixed bank account. With Him.",
+  "t0": 401.875,
+  "t1": 410.792
+ },
+ {
+  "i": 39,
+  "sec": 12,
+  "screen": "ROMANS 10:9",
+  "sents": [
+   {
+    "text": "\"That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.\"",
+    "quote": true,
+    "t0": 411.132,
+    "t1": 419.139
+   }
+  ],
+  "text": "\"That if thou shalt confess with thy mouth the Lord Jesus, and shalt believe in thine heart that God hath raised him from the dead, thou shalt be saved.\"",
+  "t0": 411.132,
+  "t1": 419.139
+ },
+ {
+  "i": 40,
+  "sec": 12,
+  "screen": "SAY IT TO HIM",
+  "sents": [
+   {
+    "text": "You can say it right now.",
+    "quote": false,
+    "t0": 419.479,
+    "t1": 420.676
+   },
+   {
+    "text": "Lord Jesus, I have sinned.",
+    "quote": false,
+    "t0": 420.906,
+    "t1": 422.916
+   },
+   {
+    "text": "I believe You died for me and that God raised You from the dead.",
+    "quote": false,
+    "t0": 423.026,
+    "t1": 426.796
+   },
+   {
+    "text": "I give You my life and my plans.",
+    "quote": false,
+    "t0": 426.984,
+    "t1": 428.946
+   },
+   {
+    "text": "Save me, and lead me from here.",
+    "quote": false,
+    "t0": 429.116,
+    "t1": 431.25
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 431.63,
+    "t1": 433.605
+   }
+  ],
+  "text": "You can say it right now. Lord Jesus, I have sinned. I believe You died for me and that God raised You from the dead. I give You my life and my plans. Save me, and lead me from here. In Jesus' name, Amen.",
+  "t0": 419.479,
+  "t1": 433.605
+ },
+ {
+  "i": 41,
+  "sec": 12,
+  "screen": "JEREMIAH 29:13",
+  "sents": [
+   {
+    "text": "And He answers that prayer.",
+    "quote": false,
+    "t0": 433.945,
+    "t1": 435.435
+   },
+   {
+    "text": "Read what comes after the famous verse.",
+    "quote": false,
+    "t0": 435.655,
+    "t1": 438.145
+   },
+   {
+    "text": "\"And ye shall seek me, and find me, when ye shall search for me with all your heart.\"",
+    "quote": true,
+    "t0": 438.365,
+    "t1": 443.015
+   }
+  ],
+  "text": "And He answers that prayer. Read what comes after the famous verse. \"And ye shall seek me, and find me, when ye shall search for me with all your heart.\"",
+  "t0": 433.945,
+  "t1": 443.015
+ },
+ {
+  "i": 42,
+  "sec": 13,
+  "screen": "ONE LAST PRAYER",
+  "sents": [
+   {
+    "text": "One last prayer for the whole day.",
+    "quote": false,
+    "t0": 443.565,
+    "t1": 445.508
+   }
+  ],
+  "text": "One last prayer for the whole day.",
+  "t0": 443.565,
+  "t1": 445.508
+ },
+ {
+  "i": 43,
+  "sec": 13,
+  "screen": "ONE LAST PRAYER",
+  "sents": [
+   {
+    "text": "Lord, I trust You with the plans I made and the plans I lost.",
+    "quote": false,
+    "t0": 445.848,
+    "t1": 449.55
+   },
+   {
+    "text": "You know the thoughts You think toward me.",
+    "quote": false,
+    "t0": 449.768,
+    "t1": 452.13
+   },
+   {
+    "text": "Thoughts of peace, and not of evil.",
+    "quote": false,
+    "t0": 452.258,
+    "t1": 454.191
+   },
+   {
+    "text": "Lead me through this day one step at a time, and let me find You in every one of them.",
+    "quote": false,
+    "t0": 454.571,
+    "t1": 459.067
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 459.191,
+    "t1": 461.097
+   }
+  ],
+  "text": "Lord, I trust You with the plans I made and the plans I lost. You know the thoughts You think toward me. Thoughts of peace, and not of evil. Lead me through this day one step at a time, and let me find You in every one of them. In Jesus' name, Amen.",
+  "t0": 445.848,
+  "t1": 461.097
+ },
+ {
+  "i": 44,
+  "sec": 14,
+  "screen": "SUBSCRIBE TO PRAY WITH US",
+  "sents": [
+   {
+    "text": "If this prayer helped you, subscribe so tomorrow's morning prayer can find you.",
+    "quote": false,
+    "t0": 461.647,
+    "t1": 466.047
+   },
+   {
+    "text": "And send it to one person whose plans just fell apart.",
+    "quote": false,
+    "t0": 466.047,
+    "t1": 469.247
+   },
+   {
+    "text": "They need to hear that God's did not.",
+    "quote": false,
+    "t0": 469.387,
+    "t1": 472.143
+   }
+  ],
+  "text": "If this prayer helped you, subscribe so tomorrow's morning prayer can find you. And send it to one person whose plans just fell apart. They need to hear that God's did not.",
+  "t0": 461.647,
+  "t1": 472.143
+ },
+ {
+  "i": 45,
+  "sec": 15,
+  "screen": "THE LORD BLESS THEE",
+  "sents": [
+   {
+    "text": "Now receive this blessing.",
+    "quote": false,
+    "t0": 472.693,
+    "t1": 474.708
+   }
+  ],
+  "text": "Now receive this blessing.",
+  "t0": 472.693,
+  "t1": 474.708
+ },
+ {
+  "i": 46,
+  "sec": 15,
+  "screen": "THE LORD BLESS THEE",
+  "sents": [
+   {
+    "text": "\"The LORD bless thee, and keep thee: The LORD make his face shine upon thee, and be gracious unto thee: The LORD lift up his countenance upon thee, and give thee peace.\"",
+    "quote": true,
+    "t0": 475.048,
+    "t1": 484.012
+   }
+  ],
+  "text": "\"The LORD bless thee, and keep thee: The LORD make his face shine upon thee, and be gracious unto thee: The LORD lift up his countenance upon thee, and give thee peace.\"",
+  "t0": 475.048,
+  "t1": 484.012
+ },
+ {
+  "i": 47,
+  "sec": 15,
+  "screen": "HE HAS THE ENDING",
+  "sents": [
+   {
+    "text": "Go in peace.",
+    "quote": false,
+    "t0": 484.352,
+    "t1": 485.041
+   },
+   {
+    "text": "He has the ending.",
+    "quote": false,
+    "t0": 485.191,
+    "t1": 486.001
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 486.191,
+    "t1": 488.111
+   }
+  ],
+  "text": "Go in peace. He has the ending. In Jesus' name, Amen.",
+  "t0": 484.352,
+  "t1": 488.111
+ }
+]

@@ -1,0 +1,8 @@
+w_anxious|https://videos.pexels.com/video-files/7273682/7273682-hd_2048_1080_25fps.mp4|2 4 6
+m_anxious|https://videos.pexels.com/video-files/6605949/6605949-hd_2048_1080_25fps.mp4|2 4 6
+bed_man_think|https://videos.pexels.com/video-files/10131067/10131067-hd_2048_1080_25fps.mp4|2 4 6
+s_rough_sea_clouds|https://videos.pexels.com/video-files/3830517/3830517-hd_1920_1080_30fps.mp4|3 10 20
+n_win_sad|https://videos.pexels.com/video-files/6654157/6654157-hd_1920_1080_25fps.mp4|3 10 20
+s_boat_rough|https://videos.pexels.com/video-files/4441578/4441578-hd_1920_1080_30fps.mp4|3 10 20
+s_window_rain_ltg|https://videos.pexels.com/video-files/5930874/5930874-hd_1920_1080_24fps.mp4|3 10 20
+s_lightning_tl|https://videos.pexels.com/video-files/3879471/3879471-hd_1920_1080_30fps.mp4|3 10 20

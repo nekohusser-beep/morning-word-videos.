@@ -1,0 +1,44 @@
+{
+ "hook_cuts": [
+  2,
+  4
+ ],
+ "clips": {
+  "door_openclose": "https://videos.pexels.com/video-files/2108274/2108274-hd_1920_1080_25fps.mp4",
+  "cpl_argue1": "https://videos.pexels.com/video-files/8135467/8135467-hd_1920_1080_25fps.mp4",
+  "mirror_look": "https://videos.pexels.com/video-files/7311779/7311779-hd_2048_1080_25fps.mp4",
+  "door_lock_woman": "https://videos.pexels.com/video-files/8293019/8293019-hd_1920_1080_30fps.mp4",
+  "man_text1": "https://videos.pexels.com/video-files/9898442/9898442-hd_2048_1080_25fps.mp4",
+  "mirror_tears": "https://videos.pexels.com/video-files/6654155/6654155-hd_1920_1080_25fps.mp4",
+  "phone_cry": "https://videos.pexels.com/video-files/6670431/6670431-hd_1920_1080_30fps.mp4",
+  "door_wood": "https://videos.pexels.com/video-files/6014548/6014548-hd_2048_1080_24fps.mp4",
+  "cpl_argue2": "https://videos.pexels.com/video-files/4110664/4110664-hd_1920_1080_25fps.mp4",
+  "sunrise_tl2": "https://videos.pexels.com/video-files/5799104/5799104-hd_1920_1080_30fps.mp4"
+ },
+ "lines": [
+  [
+   "mirror_look@0.2",
+   "cpl_argue2@0.3",
+   "phone_cry@0.2"
+  ],
+  [
+   "cpl_argue1@0.2"
+  ],
+  [
+   "man_text1@0.2"
+  ],
+  [
+   "mirror_tears@0.2"
+  ],
+  [
+   "door_lock_woman@0.2",
+   "door_wood@0.1"
+  ],
+  [
+   "door_openclose@0.2"
+  ],
+  [
+   "sunrise_tl2@0.4"
+  ]
+ ]
+}

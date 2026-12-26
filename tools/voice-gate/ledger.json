@@ -115,5 +115,14 @@
   "mos_min": 4.041,
   "flat": 0.0385,
   "time_utc": "2026-12-26T15:22:17Z"
+ },
+ "4f62488d3b1e3536e627f767a2dc777961c850653758d6edd124be1806a05157": {
+  "pass": true,
+  "summary": "PASS mean 4.213 min 4.005 flat 0.0338",
+  "label": "Will I See My Loved Ones in Heaven? A Prayer for Grief and Hope | 1 Thessalonian",
+  "mos_mean": 4.213,
+  "mos_min": 4.005,
+  "flat": 0.0338,
+  "time_utc": "2026-12-26T15:27:04Z"
  }
 }

@@ -36,3 +36,15 @@ Original public times (UTC) from yt-push recent run 51786749197. Re-voiced files
 Still held, not replaced: _D9e0ut1A5k, XS3yGhcR9mw (Can't Sleep Shorts, pass the gate but older pipeline), n1TMXpHQ7Eg (New Year long, borderline fail, script source not found).
 Public and failing the gate (replacing loses their views, Neko's call): b35s21lIikg (Messed up long, rebuilt as messedup-lm322-v2, PASS), IJsbiP8Kv1s, xlSudTHk5cM, aPvElVAuG-k, 3q0WajJLnBk, LRRBJoWEmqI.
 Browser-only finish (Related video, pinned comment) waits until each is public: [BROWSER-PENDING] for the 10 new IDs.
+
+## Public videos that failed the gate (Neko Dec 25 2026 ~8 PM ET: "Yes and set the others to private")
+All 6 YouTube ones set private + verified (run 51874373350), nothing deleted, added to retired.json. Each re-voiced at natural speed from the clean sample and passed voice gate, pace gate, finished-mix gate, Whisper:
+| Old (private) | Video | New | Goes public (UTC) |
+|---|---|---|---|
+| IJsbiP8Kv1s | Guard My Mouth long (guard-ps1413-v2) | npOWUrXLcVY | 2026-12-27 11:00 |
+| LRRBJoWEmqI | Guard Short a (shorts1220-gma-v2) | hvFRMGBsqLM | 2026-12-29 17:00 |
+| xlSudTHk5cM | Not How You Planned long (jer2911-v4) | 1J8aFRzDRJQ | 2026-12-29 11:00 |
+| b35s21lIikg | Messed Up long (messedup-lm322-v2) | DaR3rFQXzsM | 2026-12-31 01:30 (36 h clear of its Shorts' verse) |
+| 3q0WajJLnBk | Guard Short b (shorts1220-gmb-v2) | IZA-WOjzlso | 2026-12-31 17:00 |
+| aPvElVAuG-k | Can't Sleep long (night-1peter57-v3) | building | 2026-12-29 01:30 planned |
+Polycarp Short 2 (TikTok 7712527662018841870, Instagram DgNmq0_BhpH; never on YouTube, Buffer hit the daily limit): hide handed to Lumi (Drive from-claude_TO-LUMI_polycarp-short2-private_2026-12-25.txt). Re-voiced v2 (gate 4.17, 181 wpm) queued as card queue/ready/polycarp-short-2-one-sentence-v2.json for TikTok + Instagram, Dec 28 noon ET.

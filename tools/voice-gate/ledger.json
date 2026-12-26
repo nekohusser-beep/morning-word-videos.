@@ -344,5 +344,50 @@
   "flat": 0.047,
   "time_utc": "2026-12-26T16:01:08Z",
   "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheck3out, phone)"
+ },
+ "3d489ae91d8b19fb2c9de5c8ddbefcabad6a0efaae4eb744ebca7dcd1b781bbe": {
+  "pass": false,
+  "summary": "FAIL mean 3.391 min 2.879 flat 0.039; window 10.0s scores 2.879 (< 3.8); mean 3.391 (< 4.0)",
+  "label": "Jesus-Was-Asleep_v2.mp4",
+  "mos_mean": 3.391,
+  "mos_min": 2.879,
+  "flat": 0.039,
+  "time_utc": "2026-12-26T19:27:33Z"
+ },
+ "a85b3996fbf6dadf573f0d456c5cf062ffcc0ca42116977d53c764387e36379c": {
+  "pass": true,
+  "summary": "PASS mean 4.211 min 4.098 flat 0.0361",
+  "label": "Jesus-Was-Asleep_v2.mp4",
+  "mos_mean": 4.211,
+  "mos_min": 4.098,
+  "flat": 0.0361,
+  "time_utc": "2026-12-26T19:28:53Z"
+ },
+ "57d2d97a7322ecbd1b6c9b3d8b8bade56f4b6b6e1e6073d8d29f90ebc829bef3": {
+  "pass": true,
+  "summary": "PASS mean 4.303 min 4.243 flat 0.0361",
+  "label": "Jesus-Was-Asleep_v2.mp4",
+  "mos_mean": 4.303,
+  "mos_min": 4.243,
+  "flat": 0.0361,
+  "time_utc": "2026-12-26T19:30:06Z"
+ },
+ "953cf3480f3d0f011d84d13690a071774104237a6c7210f6cba0895b8892651a": {
+  "pass": true,
+  "summary": "PASS mean 4.35 min 4.301 flat 0.0358",
+  "label": "Jesus-Was-Asleep_v2.mp4",
+  "mos_mean": 4.35,
+  "mos_min": 4.301,
+  "flat": 0.0358,
+  "time_utc": "2026-12-26T19:31:18Z"
+ },
+ "eb0296fc1b4833c1e20b6c16a52dc90ed7ccad7b153637222191c0a2c16fda0d": {
+  "pass": true,
+  "summary": "PASS mean 4.211 min 4.098 flat 0.0361",
+  "label": "Jesus-Was-Asleep_v2.mp4",
+  "mos_mean": 4.211,
+  "mos_min": 4.098,
+  "flat": 0.0361,
+  "time_utc": "2026-12-26T19:34:37Z"
  }
 }

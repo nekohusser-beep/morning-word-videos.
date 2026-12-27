@@ -1,0 +1,8 @@
+m_phone_shock https://videos.pexels.com/video-files/7534960/7534960-hd_1920_1080_25fps.mp4
+w_phone_stress https://videos.pexels.com/video-files/5923356/5923356-hd_1920_1080_30fps.mp4
+m_anxious https://videos.pexels.com/video-files/6605949/6605949-hd_2048_1080_25fps.mp4
+bed_man_think https://videos.pexels.com/video-files/10131067/10131067-hd_2048_1080_25fps.mp4
+n_phone_bed1 https://videos.pexels.com/video-files/8070886/8070886-hd_2048_1080_25fps.mp4
+n_win_sad https://videos.pexels.com/video-files/6654157/6654157-hd_1920_1080_25fps.mp4
+n_clock5 https://videos.pexels.com/video-files/855782/855782-hd_1920_1080_25fps.mp4
+n_bed_his https://videos.pexels.com/video-files/5983688/5983688-hd_1920_1080_25fps.mp4

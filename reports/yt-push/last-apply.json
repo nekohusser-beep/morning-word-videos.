@@ -1,136 +1,17 @@
 {
- "ki-book-lines-20261226.json": [
+ "npOWUrXLcVY-202612262142.json": [
   {
-   "video_id": "HcakRt_lqRw",
+   "video_id": "npOWUrXLcVY",
    "mode": "apply",
-   "time_utc": "2026-12-26T20:22:03",
+   "time_utc": "2026-12-27T02:42:57",
    "changed": [
-    "description"
+    "playlist PLWCACU81qBPE"
    ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "⭐ The Unseen Wounds ⭐ #blessedprayers,",
-   "rollback": "reports/yt-push/rollback/HcakRt_lqRw-20261226-202203.json"
-  },
-  {
-   "video_id": "B0Rp3o7qOzc",
-   "mode": "apply",
-   "time_utc": "2026-12-26T20:22:12",
-   "changed": [
-    "description"
+   "skipped": [
+    "metadata already matches"
    ],
-   "skipped": [],
    "errors": [],
-   "live_title": "🔥Breaking Generational Chains: The Courage to Change Our Destiny",
-   "rollback": "reports/yt-push/rollback/B0Rp3o7qOzc-20261226-202212.json"
-  },
-  {
-   "video_id": "Ax1jpd8YwQo",
-   "mode": "apply",
-   "time_utc": "2026-12-26T20:22:22",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "Forgiveness Prayer | Heal Your Heart & Let Go 🙏",
-   "rollback": "reports/yt-push/rollback/Ax1jpd8YwQo-20261226-202222.json"
-  },
-  {
-   "video_id": "mJFu-6puwiM",
-   "mode": "apply",
-   "time_utc": "2026-12-26T20:22:31",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "Forgiveness: The Miracle Medicine That Heals You",
-   "rollback": "reports/yt-push/rollback/mJFu-6puwiM-20261226-202232.json"
-  },
-  {
-   "video_id": "ISVxTiJff-Y",
-   "mode": "apply",
-   "time_utc": "2026-12-26T20:22:41",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "⭐ ✨ The Transformative Power of Forgiveness🙏",
-   "rollback": "reports/yt-push/rollback/ISVxTiJff-Y-20261226-202241.json"
-  },
-  {
-   "video_id": "cZPVgNSGjQc",
-   "mode": "apply",
-   "time_utc": "2026-12-26T20:22:51",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "🙏 Praying for Those Who Mistreat You 🙏",
-   "rollback": "reports/yt-push/rollback/cZPVgNSGjQc-20261226-202251.json"
-  },
-  {
-   "video_id": "DfwszniysTE",
-   "mode": "apply",
-   "time_utc": "2026-12-26T20:23:00",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "🌟 Rising from the Pit: Joseph’s Betrayal and the Faithfulness of God",
-   "rollback": "reports/yt-push/rollback/DfwszniysTE-20261226-202300.json"
-  },
-  {
-   "video_id": "H23XsGMfX54",
-   "mode": "apply",
-   "time_utc": "2026-12-26T20:23:10",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "The HIDDEN Purpose of Marriage#BiblicalMarriage #ChristianRelationships  #ChristAndChurch",
-   "rollback": "reports/yt-push/rollback/H23XsGMfX54-20261226-202310.json"
-  },
-  {
-   "video_id": "hlSDFjSyFYY",
-   "mode": "apply",
-   "time_utc": "2026-12-26T20:23:19",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "\"Why Your Marriage Is Failing (It's Not What You Think)\"",
-   "rollback": "reports/yt-push/rollback/hlSDFjSyFYY-20261226-202319.json"
-  },
-  {
-   "video_id": "m9GVoV9ltqk",
-   "mode": "apply",
-   "time_utc": "2026-12-26T20:23:29",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "Broken Vows",
-   "rollback": "reports/yt-push/rollback/m9GVoV9ltqk-20261226-202329.json"
-  },
-  {
-   "video_id": "luNN6bQnUBw",
-   "mode": "apply",
-   "time_utc": "2026-12-26T20:23:39",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "A Prayer For Your Wife",
-   "rollback": "reports/yt-push/rollback/luNN6bQnUBw-20261226-202339.json"
+   "live_title": "Said Something You Regret? Morning Prayer to Guard Your Mouth | Psalm 141:3"
   }
  ]
 }

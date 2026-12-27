@@ -1,0 +1,150 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "WASTED THIS WHOLE YEAR?",
+  "sents": [
+   {
+    "text": "Feel like you wasted this whole year?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 2.087
+   }
+  ],
+  "text": "Feel like you wasted this whole year?",
+  "t0": 0.0,
+  "t1": 2.087
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "IT ATE IT ALL",
+  "sents": [
+   {
+    "text": "The time, the money, the people, the strength.",
+    "quote": false,
+    "t0": 2.587,
+    "t1": 5.359
+   },
+   {
+    "text": "It feels like something came through and ate it all.",
+    "quote": false,
+    "t0": 5.642,
+    "t1": 8.361
+   }
+  ],
+  "text": "The time, the money, the people, the strength. It feels like something came through and ate it all.",
+  "t0": 2.587,
+  "t1": 8.361
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "JOEL 2:25",
+  "sents": [
+   {
+    "text": "\"And I will restore to you the years that the locust hath eaten, the cankerworm, and the caterpiller, and the palmerworm, my great army which I sent among you.\"",
+    "quote": true,
+    "t0": 8.861,
+    "t1": 17.608
+   }
+  ],
+  "text": "\"And I will restore to you the years that the locust hath eaten, the cankerworm, and the caterpiller, and the palmerworm, my great army which I sent among you.\"",
+  "t0": 8.861,
+  "t1": 17.608
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "HE RESTORES",
+  "sents": [
+   {
+    "text": "God said that to people who had lost everything.",
+    "quote": false,
+    "t0": 18.108,
+    "t1": 20.657
+   },
+   {
+    "text": "He did not say He would forget the years.",
+    "quote": false,
+    "t0": 20.858,
+    "t1": 22.797
+   },
+   {
+    "text": "He said He would restore them.",
+    "quote": false,
+    "t0": 22.907,
+    "t1": 24.411
+   }
+  ],
+  "text": "God said that to people who had lost everything. He did not say He would forget the years. He said He would restore them.",
+  "t0": 18.108,
+  "t1": 24.411
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "RESTORE THE YEARS",
+  "sents": [
+   {
+    "text": "Restore the years the locust has eaten.",
+    "quote": false,
+    "t0": 24.911,
+    "t1": 27.174
+   },
+   {
+    "text": "Make something beautiful out of what I thought was wasted.",
+    "quote": false,
+    "t0": 27.384,
+    "t1": 30.329
+   }
+  ],
+  "text": "Restore the years the locust has eaten. Make something beautiful out of what I thought was wasted.",
+  "t0": 24.911,
+  "t1": 30.329
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "I lie down now, and I leave this whole year in Your hands.",
+    "quote": false,
+    "t0": 30.829,
+    "t1": 33.751
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 33.921,
+    "t1": 35.781
+   }
+  ],
+  "text": "I lie down now, and I leave this whole year in Your hands. In Jesus' name, Amen.",
+  "t0": 30.829,
+  "t1": 35.781
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full night prayer for the years you lost is on our channel.",
+    "quote": false,
+    "t0": 36.281,
+    "t1": 39.314
+   },
+   {
+    "text": "Pray it with us tonight.",
+    "quote": false,
+    "t0": 39.504,
+    "t1": 40.904
+   }
+  ],
+  "text": "The full night prayer for the years you lost is on our channel. Pray it with us tonight.",
+  "t0": 36.281,
+  "t1": 40.904
+ }
+]

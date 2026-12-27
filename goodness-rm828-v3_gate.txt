@@ -1,0 +1,1 @@
+PASS v.mp4 PASS mean 4.243 min 3.925 flat 0.0399

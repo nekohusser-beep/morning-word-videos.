@@ -1,0 +1,122 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "MEANT FOR EVIL AGAINST YOU?",
+  "sents": [
+   {
+    "text": "Did someone mean it for evil against you?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 2.151
+   }
+  ],
+  "text": "Did someone mean it for evil against you?",
+  "t0": 0.0,
+  "t1": 2.151
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "SOLD BY HIS BROTHERS",
+  "sents": [
+   {
+    "text": "Joseph was sold by his own brothers, and lied about, and forgotten in a prison.",
+    "quote": false,
+    "t0": 2.651,
+    "t1": 7.229
+   }
+  ],
+  "text": "Joseph was sold by his own brothers, and lied about, and forgotten in a prison.",
+  "t0": 2.651,
+  "t1": 7.229
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "GOD MEANT IT FOR GOOD",
+  "sents": [
+   {
+    "text": "Years later he looked at those same brothers and said this.",
+    "quote": false,
+    "t0": 7.729,
+    "t1": 11.22
+   }
+  ],
+  "text": "Years later he looked at those same brothers and said this.",
+  "t0": 7.729,
+  "t1": 11.22
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "GENESIS 50:20",
+  "sents": [
+   {
+    "text": "\"But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive.\"",
+    "quote": true,
+    "t0": 11.72,
+    "t1": 20.764
+   }
+  ],
+  "text": "\"But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive.\"",
+  "t0": 11.72,
+  "t1": 20.764
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, You saw what they did to me.",
+    "quote": false,
+    "t0": 21.264,
+    "t1": 23.253
+   },
+   {
+    "text": "Take what was meant to break me, and use it for good.",
+    "quote": false,
+    "t0": 23.383,
+    "t1": 25.633
+   },
+   {
+    "text": "Heal what they wounded.",
+    "quote": false,
+    "t0": 25.923,
+    "t1": 26.753
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 26.963,
+    "t1": 28.708
+   }
+  ],
+  "text": "Father, You saw what they did to me. Take what was meant to break me, and use it for good. Heal what they wounded. In Jesus' name, Amen.",
+  "t0": 21.264,
+  "t1": 28.708
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full morning prayer, God is working it for your good, is on our channel.",
+    "quote": false,
+    "t0": 29.208,
+    "t1": 33.721
+   },
+   {
+    "text": "Pray it with us.",
+    "quote": false,
+    "t0": 33.921,
+    "t1": 34.98
+   }
+  ],
+  "text": "The full morning prayer, God is working it for your good, is on our channel. Pray it with us.",
+  "t0": 29.208,
+  "t1": 34.98
+ }
+]

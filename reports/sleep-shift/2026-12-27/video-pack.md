@@ -146,6 +146,25 @@ Lying awake, crying over what you lost this year? When your heart breaks, He doe
 prayers for grief and sadness, prayer for grief at night, night prayer for broken heart, joy comes in the morning prayer, prayer for grief healing, psalm 34:18, psalm 30:5, night prayer, christian shorts, kjv
 ```
 
+
+## Checks (every finished file)
+
+Finished-file voice gate = tools/voice-gate/check.py on the final file with the piano (the same check yt-upload runs), on a runner (branches tmp-s1227-finalcheck, -finalcheck2). Words = Whisper large-v3 on the finished file against the script; the only misses are KJV spellings ("every thing", "caterpiller", "favour") and Whisper splitting "cankerworm"/"palmerworm". large-v3 also invented a repeated phrase in three places (a known Whisper habit; the medium check in the build and the large-v3-turbo check on each take hear each line once).
+
+| Video | Length | Voice gate, finished file | Words heard, large-v3 | Draft release |
+|---|---|---|---|---|
+| Nothing Going Right? (morning long) | 4:09 | PASS 4.24 (worst 10 s 3.93) | 792 of 794 | goodness-rm828-v3 |
+| Feel Like You Wasted This Year? (night long) | 3:55 | PASS 4.23 (worst 4.08) | 708 of 712 | restore-jl225-v2 |
+| Short 1a Feel like nothing is going right? | 46 s | PASS 4.22 (worst 4.06) | 136 of 138 | shorts1227-gda-v2 |
+| Short 1b Did someone mean it for evil against you? | 35 s | PASS 4.28 (worst 4.13) | 110 of 110 | shorts1227-gdb-v3 |
+| Short 2a Feel like you wasted this whole year? | 41 s | PASS 4.29 (worst 4.20) | 127 of 130 | shorts1227-rsa-v1 |
+| Short 2b Crying over what you lost this year? | 43 s | PASS 4.21 (worst 3.94) | 129 of 131 | shorts1227-rsb-v2 |
+| 2-minute Short (task 3) | 1:50 | PASS 4.28 (worst 4.16) | 324 of 329 | twomin1227-jl225-v3 |
+
+Longs 1920x1080 from 1080p+ sources, crf 17, 8.5-8.9 Mbps. Shorts and the 2-minute Short 1080x1920 from 4K sources only, crf 15, 11-13 Mbps. No clip twice inside any video. Thumbnails: goodness-thumbnail.jpg (NOTHING GOING RIGHT?), restore-thumbnail.jpg (WASTED THIS YEAR?), clean frames from clips inside each long.
+
+Fixes made after looking at every shot: Short 1b and Short 2b first used the long's "The second is..." / "The third is..." lines (wrong for a Short) and an older woman on screen for Joseph; re-voiced 4 new lines ("Joseph was sold by his own brothers...", "Maybe it is the people...", "Maybe it is the time...", "Maybe it is your strength...") and rebuilt. Short 1a lost an empty-bed shot on its second line. Night long lost 4 near-black shots (moon, stars at the end) and a man getting out of bed on "I lie down now". Morning long lost a confusing mirror shot (a hand pushing a woman) on "your own mistake" and a man drinking coffee during the prayer. 2-minute Short lost a near-black moon shot.
+
 ## Posting checklist (all 6, nothing done, waits on Glasser + your yes)
 
 | | Long 1 | Long 2 | Shorts 1a, 1b | Shorts 2a, 2b |
@@ -162,4 +181,20 @@ prayers for grief and sadness, prayer for grief at night, night prayer for broke
 | Description link to its long | n/a | n/a | goes in once Long 1 is live | goes in once Long 2 is live |
 | Voice gate check.py on the final file | done in this run (below), and again at upload | same | same | same |
 
-Scheduling note: Short 1b and the Dec 25 Short "Can't Forgive Them?" both touch being hurt by family; keep them at least 3 days apart. Short 2b and the Jan 3-4 "Missing Someone Tonight?" Shorts are both grief; same.
+## The 2-minute prayer Short (task 3, test #2 of IQPLUS1)
+Built from the night long's own voice and 4K shots, 1:50 vertical. Rival EverPresent Grace Prayers posts 1:44 to 2:59 Shorts that typically draw about 3,095 views; ours typically draw 19. IQ Vid (run 52111854973): "2 minute night prayer" low 39, 10.2K views a day reach the top 10, 20% of titles; "short night prayer before sleep" 22.7K a day, 0% of titles.
+```
+Can't Sleep, Thinking About This Year? 2 Minute Night Prayer | Joel 2:25
+```
+```
+Can't sleep, thinking about this year? A short night prayer before sleep for the time and the strength this year took. God did not say He would forget the years. He said He would restore them. The full night prayer is on our channel: "Feel Like You Wasted This Year? Night Prayer for the Years the Locust Has Eaten | Joel 2:25".
+
+"And I will restore to you the years that the locust hath eaten, the cankerworm, and the caterpiller, and the palmerworm, my great army which I sent among you." Joel 2:25
+#shorts #nightprayer #joel225
+```
+```
+2 minute night prayer, short night prayer before sleep, 2 minute bedtime prayer, short night time prayers before bed, night prayer for restoration, prayer for the years the locust has eaten, joel 2:25, psalm 31:15, isaiah 40:29, christian shorts, kjv
+```
+Pinned comment: "Type Restore, and pray this again tomorrow night." Related video: Long 2. Same checklist as the Shorts above.
+
+Scheduling note: Short 1b and the Dec 25 Short "Can't Forgive Them?" both touch being hurt by family; keep them at least 3 days apart. Another chat's Closed Doors Short (CD1, not built) also uses Romans 8:28; keep it a week from Long 1. Short 2b and the Jan 3-4 "Missing Someone Tonight?" Shorts are both grief; same.

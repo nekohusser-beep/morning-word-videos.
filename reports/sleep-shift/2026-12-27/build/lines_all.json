@@ -1,0 +1,782 @@
+{
+ "m": [
+  {
+   "i": 0,
+   "sec": 0,
+   "screen": "NOTHING GOING RIGHT?",
+   "text": "You woke up, and before anything even happened, you already felt it. Nothing is going right.",
+   "ids": [
+    "m00_00"
+   ]
+  },
+  {
+   "i": 1,
+   "sec": 0,
+   "screen": "ONE THING AFTER ANOTHER",
+   "text": "The car, the job, the phone call, the prayer that still has no answer. One thing after another.",
+   "ids": [
+    "m01_00"
+   ]
+  },
+  {
+   "i": 2,
+   "sec": 0,
+   "screen": "ROMANS 8:28",
+   "text": "\"And we know that all things work together for good to them that love God, to them who are the called according to his purpose.\"",
+   "ids": [
+    "m02_00"
+   ]
+  },
+  {
+   "i": 3,
+   "sec": 0,
+   "screen": "NOT EVERY THING IS GOOD",
+   "text": "It does not say every thing is good. Some of it hurts. It says God works all of it together, for good, for the ones who love Him.",
+   "ids": [
+    "m03_00"
+   ]
+  },
+  {
+   "i": 4,
+   "sec": 1,
+   "screen": "5 THINGS",
+   "text": "This morning we are going to take five things that feel like they are going wrong, and hand each one to the God who is working in them.",
+   "ids": [
+    "m04_00"
+   ]
+  },
+  {
+   "i": 5,
+   "sec": 1,
+   "screen": "STAY WITH ME",
+   "text": "Give Him these next few minutes before you give the day anything.",
+   "ids": [
+    "m05_00"
+   ]
+  },
+  {
+   "i": 6,
+   "sec": 2,
+   "screen": "1: THE PLAN THAT FELL THROUGH",
+   "text": "The first is the plan that fell through. The door you were sure He would open, and it stayed shut.",
+   "ids": [
+    "m06_00"
+   ]
+  },
+  {
+   "i": 7,
+   "sec": 2,
+   "screen": "HE DIRECTS YOUR STEPS",
+   "text": "You made the plan. He is still the One directing the steps.",
+   "ids": [
+    "m07_00"
+   ]
+  },
+  {
+   "i": 8,
+   "sec": 2,
+   "screen": "PROVERBS 16:9",
+   "text": "\"A man's heart deviseth his way: but the LORD directeth his steps.\"",
+   "ids": [
+    "m08_00"
+   ]
+  },
+  {
+   "i": 9,
+   "sec": 2,
+   "screen": "PRAY WITH ME",
+   "text": "Lord, I give You the plan that did not work. Direct my steps today, even when I cannot see where they go. In Jesus' name, Amen.",
+   "ids": [
+    "m09_00"
+   ]
+  },
+  {
+   "i": 10,
+   "sec": 3,
+   "screen": "2: THE ONE WHO HURT YOU",
+   "text": "The second is the person who hurt you. Joseph was sold by his own brothers, and lied about, and forgotten in a prison.",
+   "ids": [
+    "m10_00"
+   ]
+  },
+  {
+   "i": 11,
+   "sec": 3,
+   "screen": "GOD MEANT IT FOR GOOD",
+   "text": "Years later he looked at those same brothers and said this.",
+   "ids": [
+    "m11_00"
+   ]
+  },
+  {
+   "i": 12,
+   "sec": 3,
+   "screen": "GENESIS 50:20",
+   "text": "\"But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive.\"",
+   "ids": [
+    "m12_00"
+   ]
+  },
+  {
+   "i": 13,
+   "sec": 3,
+   "screen": "PRAY WITH ME",
+   "text": "Father, You saw what they did to me. Take what was meant to break me, and use it for good. Heal what they wounded. In Jesus' name, Amen.",
+   "ids": [
+    "m13_00"
+   ]
+  },
+  {
+   "i": 14,
+   "sec": 4,
+   "screen": "3: THE WAITING",
+   "text": "The third is the waiting. You have prayed the same prayer so long, you are tired of hearing yourself say it.",
+   "ids": [
+    "m14_00"
+   ]
+  },
+  {
+   "i": 15,
+   "sec": 4,
+   "screen": "WAITING IS NOT WASTED",
+   "text": "Waiting on God is not wasted time. It is where He builds the strength you are going to need.",
+   "ids": [
+    "m15_00"
+   ]
+  },
+  {
+   "i": 16,
+   "sec": 4,
+   "screen": "ISAIAH 40:31",
+   "text": "\"But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.\"",
+   "ids": [
+    "m16_00"
+   ]
+  },
+  {
+   "i": 17,
+   "sec": 4,
+   "screen": "PRAY WITH ME",
+   "text": "Lord, I am tired of waiting. Renew my strength this morning, and help me keep walking while You work. In Jesus' name, Amen.",
+   "ids": [
+    "m17_00"
+   ]
+  },
+  {
+   "i": 18,
+   "sec": 5,
+   "screen": "4: YOUR OWN MISTAKE",
+   "text": "The fourth is your own mistake. Not what someone else did. What you did, and you know it.",
+   "ids": [
+    "m18_00"
+   ]
+  },
+  {
+   "i": 19,
+   "sec": 5,
+   "screen": "NO CONDEMNATION",
+   "text": "If you belong to Jesus, that mistake does not get the last word over your life.",
+   "ids": [
+    "m19_00"
+   ]
+  },
+  {
+   "i": 20,
+   "sec": 5,
+   "screen": "ROMANS 8:1",
+   "text": "\"There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.\"",
+   "ids": [
+    "m20_00"
+   ]
+  },
+  {
+   "i": 21,
+   "sec": 5,
+   "screen": "PRAY WITH ME",
+   "text": "Jesus, I own what I did. Forgive me, and take even this, and work it for good in me. In Jesus' name, Amen.",
+   "ids": [
+    "m21_00"
+   ]
+  },
+  {
+   "i": 22,
+   "sec": 6,
+   "screen": "5: THE PAIN YOU CAN'T EXPLAIN",
+   "text": "The fifth is the pain you cannot explain. The loss, the diagnosis, the thing nobody can make sense of.",
+   "ids": [
+    "m22_00"
+   ]
+  },
+  {
+   "i": 23,
+   "sec": 6,
+   "screen": "NOT THE END",
+   "text": "You may not get the answer this side of heaven. But this pain is not the end of the story.",
+   "ids": [
+    "m23_00"
+   ]
+  },
+  {
+   "i": 24,
+   "sec": 6,
+   "screen": "ROMANS 8:18",
+   "text": "\"For I reckon that the sufferings of this present time are not worthy to be compared with the glory which shall be revealed in us.\"",
+   "ids": [
+    "m24_00"
+   ]
+  },
+  {
+   "i": 25,
+   "sec": 6,
+   "screen": "PRAY WITH ME",
+   "text": "Lord, I do not understand this. But I trust You with what I cannot explain. Hold me in the middle of it. In Jesus' name, Amen.",
+   "ids": [
+    "m25_00"
+   ]
+  },
+  {
+   "i": 26,
+   "sec": 7,
+   "screen": "HOW YOU KNOW",
+   "text": "So how do you know He is really working it for good? Look at the cross.",
+   "ids": [
+    "m26_00"
+   ]
+  },
+  {
+   "i": 27,
+   "sec": 7,
+   "screen": "THE WORST DAY",
+   "text": "The worst day in history was the day they killed the Son of God. And God used that day to save everyone who would trust Him.",
+   "ids": [
+    "m27_00"
+   ]
+  },
+  {
+   "i": 28,
+   "sec": 7,
+   "screen": "ROMANS 8:32",
+   "text": "\"He that spared not his own Son, but delivered him up for us all, how shall he not with him also freely give us all things?\"",
+   "ids": [
+    "m28_00"
+   ]
+  },
+  {
+   "i": 29,
+   "sec": 7,
+   "screen": "HE ROSE",
+   "text": "Three days later, Jesus walked out of the grave. If you have never trusted Him, turn from your sin and trust Him this morning.",
+   "ids": [
+    "m29_00"
+   ]
+  },
+  {
+   "i": 30,
+   "sec": 7,
+   "screen": "ROMANS 8:31",
+   "text": "\"What shall we then say to these things? If God be for us, who can be against us?\"",
+   "ids": [
+    "m30_00"
+   ]
+  },
+  {
+   "i": 31,
+   "sec": 8,
+   "screen": "PRAY WITH ME",
+   "text": "Now, pray with me.",
+   "ids": [
+    "m31_00"
+   ]
+  },
+  {
+   "i": 32,
+   "sec": 8,
+   "screen": "PRAY WITH ME",
+   "text": "Father, it feels like nothing is going right. But I know You are still working, even in this.",
+   "ids": [
+    "m32_00"
+   ]
+  },
+  {
+   "i": 33,
+   "sec": 8,
+   "screen": "I GIVE IT TO YOU",
+   "text": "I give You the plan that fell through, the one who hurt me, the waiting, my own mistake, and the pain I cannot explain.",
+   "ids": [
+    "m33_00"
+   ]
+  },
+  {
+   "i": 34,
+   "sec": 8,
+   "screen": "WORK IT FOR GOOD",
+   "text": "Work every bit of it together for good. Let me love You through this day, whatever it brings.",
+   "ids": [
+    "m34_00"
+   ]
+  },
+  {
+   "i": 35,
+   "sec": 8,
+   "screen": "PRAY WITH ME",
+   "text": "Thank You, Jesus, for the cross, where You took the worst and made it good. I trust You with today. In Jesus' name, Amen.",
+   "ids": [
+    "m35_00"
+   ]
+  },
+  {
+   "i": 36,
+   "sec": 8,
+   "screen": "PSALM 118:24",
+   "text": "\"This is the day which the LORD hath made; we will rejoice and be glad in it.\"",
+   "ids": [
+    "m36_00"
+   ]
+  },
+  {
+   "i": 37,
+   "sec": 8,
+   "screen": "TYPE: GOOD",
+   "text": "If you pressed play feeling like nothing is going right, type one word in the comments: Good. Because He is, and He is not done.",
+   "ids": [
+    "m37_00"
+   ]
+  }
+ ],
+ "n": [
+  {
+   "i": 0,
+   "sec": 0,
+   "screen": "WASTED THIS YEAR?",
+   "text": "You are lying in the dark, and it hits you. This whole year is almost gone, and it feels like you have nothing to show for it.",
+   "ids": [
+    "n00_00"
+   ]
+  },
+  {
+   "i": 1,
+   "sec": 0,
+   "screen": "IT ATE IT ALL",
+   "text": "The time, the money, the people, the strength. It feels like something came through and ate it all.",
+   "ids": [
+    "n01_00"
+   ]
+  },
+  {
+   "i": 2,
+   "sec": 0,
+   "screen": "JOEL 2:25",
+   "text": "\"And I will restore to you the years that the locust hath eaten, the cankerworm, and the caterpiller, and the palmerworm, my great army which I sent among you.\"",
+   "ids": [
+    "n02_00"
+   ]
+  },
+  {
+   "i": 3,
+   "sec": 0,
+   "screen": "HE RESTORES",
+   "text": "God said that to people who had lost everything. He did not say He would forget the years. He said He would restore them.",
+   "ids": [
+    "n03_00"
+   ]
+  },
+  {
+   "i": 4,
+   "sec": 1,
+   "screen": "5 THINGS YOU LOST",
+   "text": "So tonight we are going to name five things this year took, and hand each one to the God who restores.",
+   "ids": [
+    "n04_00"
+   ]
+  },
+  {
+   "i": 5,
+   "sec": 1,
+   "screen": "BREATHE",
+   "text": "Let your shoulders drop. Breathe slow. Stay with me.",
+   "ids": [
+    "n05_00"
+   ]
+  },
+  {
+   "i": 6,
+   "sec": 2,
+   "screen": "1: THE TIME",
+   "text": "The first is the time. The months you spent stuck, waiting, hurting, or just trying to get through the day.",
+   "ids": [
+    "n06_00"
+   ]
+  },
+  {
+   "i": 7,
+   "sec": 2,
+   "screen": "YOUR TIMES",
+   "text": "It feels like the clock beat you. But your time was never in the clock's hand.",
+   "ids": [
+    "n07_00"
+   ]
+  },
+  {
+   "i": 8,
+   "sec": 2,
+   "screen": "PSALM 31:15",
+   "text": "\"My times are in thy hand: deliver me from the hand of mine enemies, and from them that persecute me.\"",
+   "ids": [
+    "n08_00"
+   ]
+  },
+  {
+   "i": 9,
+   "sec": 2,
+   "screen": "PRAY WITH ME",
+   "text": "Lord, my times are in Your hand. Redeem the months I thought were wasted, and use every one of them. In Jesus' name, Amen.",
+   "ids": [
+    "n09_00"
+   ]
+  },
+  {
+   "i": 10,
+   "sec": 3,
+   "screen": "2: THE MONEY",
+   "text": "The second is the money. The savings that ran out, the bill that came at the worst time, the hole you are still climbing out of.",
+   "ids": [
+    "n10_00"
+   ]
+  },
+  {
+   "i": 11,
+   "sec": 3,
+   "screen": "HE SEES THE NEED",
+   "text": "He knows the number on that account better than you do.",
+   "ids": [
+    "n11_00"
+   ]
+  },
+  {
+   "i": 12,
+   "sec": 3,
+   "screen": "PHILIPPIANS 4:19",
+   "text": "\"But my God shall supply all your need according to his riches in glory by Christ Jesus.\"",
+   "ids": [
+    "n12_00"
+   ]
+  },
+  {
+   "i": 13,
+   "sec": 3,
+   "screen": "PRAY WITH ME",
+   "text": "Father, You see every need in this house. Supply what is short, and give me peace while You do it. In Jesus' name, Amen.",
+   "ids": [
+    "n13_00"
+   ]
+  },
+  {
+   "i": 14,
+   "sec": 4,
+   "screen": "3: THE PEOPLE",
+   "text": "The third is the people. The ones who walked away, the one you buried, the friendship that just went quiet.",
+   "ids": [
+    "n14_00"
+   ]
+  },
+  {
+   "i": 15,
+   "sec": 4,
+   "screen": "HE IS CLOSE",
+   "text": "When your heart breaks, He does not step back. He comes close.",
+   "ids": [
+    "n15_00"
+   ]
+  },
+  {
+   "i": 16,
+   "sec": 4,
+   "screen": "PSALM 34:18",
+   "text": "\"The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.\"",
+   "ids": [
+    "n16_00"
+   ]
+  },
+  {
+   "i": 17,
+   "sec": 4,
+   "screen": "PRAY WITH ME",
+   "text": "Lord, You know who I lost this year. Come close to my broken heart tonight, and fill the empty chair with Your presence. In Jesus' name, Amen.",
+   "ids": [
+    "n17_00"
+   ]
+  },
+  {
+   "i": 18,
+   "sec": 5,
+   "screen": "4: YOUR STRENGTH",
+   "text": "The fourth is your strength. You started this year strong, and you are ending it worn out.",
+   "ids": [
+    "n18_00"
+   ]
+  },
+  {
+   "i": 19,
+   "sec": 5,
+   "screen": "POWER TO THE FAINT",
+   "text": "He does not wait for you to be strong. He gives strength to the ones who have none left.",
+   "ids": [
+    "n19_00"
+   ]
+  },
+  {
+   "i": 20,
+   "sec": 5,
+   "screen": "ISAIAH 40:29",
+   "text": "\"He giveth power to the faint; and to them that have no might he increaseth strength.\"",
+   "ids": [
+    "n20_00"
+   ]
+  },
+  {
+   "i": 21,
+   "sec": 5,
+   "screen": "PRAY WITH ME",
+   "text": "Lord, I am faint tonight. I have no might left. Give me Your strength, and let me rest. In Jesus' name, Amen.",
+   "ids": [
+    "n21_00"
+   ]
+  },
+  {
+   "i": 22,
+   "sec": 6,
+   "screen": "5: YOUR FIRE",
+   "text": "The fifth is your fire. Somewhere this year you stopped praying like you used to. The fire went down to smoke.",
+   "ids": [
+    "n22_00"
+   ]
+  },
+  {
+   "i": 23,
+   "sec": 6,
+   "screen": "HE WON'T PUT IT OUT",
+   "text": "He does not snuff out what is barely burning. He fans it back to flame.",
+   "ids": [
+    "n23_00"
+   ]
+  },
+  {
+   "i": 24,
+   "sec": 6,
+   "screen": "ISAIAH 42:3",
+   "text": "\"A bruised reed shall he not break, and the smoking flax shall he not quench: he shall bring forth judgment unto truth.\"",
+   "ids": [
+    "n24_00"
+   ]
+  },
+  {
+   "i": 25,
+   "sec": 6,
+   "screen": "PRAY WITH ME",
+   "text": "Jesus, I am a bruised reed tonight. Do not let my faith go out. Light the fire in me again. In Jesus' name, Amen.",
+   "ids": [
+    "n25_00"
+   ]
+  },
+  {
+   "i": 26,
+   "sec": 7,
+   "screen": "NOTHING IS WASTED",
+   "text": "Here is why nothing you lost is wasted in His hands. Jesus lost everything for you.",
+   "ids": [
+    "n26_00"
+   ]
+  },
+  {
+   "i": 27,
+   "sec": 7,
+   "screen": "HE TOOK IT ALL",
+   "text": "He took our sin, our shame, and our death on the cross. And three days later, He walked out of the grave.",
+   "ids": [
+    "n27_00"
+   ]
+  },
+  {
+   "i": 28,
+   "sec": 7,
+   "screen": "2 CORINTHIANS 5:17",
+   "text": "\"Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.\"",
+   "ids": [
+    "n28_00"
+   ]
+  },
+  {
+   "i": 29,
+   "sec": 7,
+   "screen": "ALL THINGS NEW",
+   "text": "If you have never trusted Him, turn from your sin and trust Jesus tonight. He makes all things new, starting with you.",
+   "ids": [
+    "n29_00"
+   ]
+  },
+  {
+   "i": 30,
+   "sec": 8,
+   "screen": "PRAY WITH ME",
+   "text": "Now, pray with me.",
+   "ids": [
+    "n30_00"
+   ]
+  },
+  {
+   "i": 31,
+   "sec": 8,
+   "screen": "PRAY WITH ME",
+   "text": "Lord, this year took a lot from me. I bring You the time, the money, the people, my strength, and my fire.",
+   "ids": [
+    "n31_00"
+   ]
+  },
+  {
+   "i": 32,
+   "sec": 8,
+   "screen": "RESTORE THE YEARS",
+   "text": "Restore the years the locust has eaten. Make something beautiful out of what I thought was wasted.",
+   "ids": [
+    "n32_00"
+   ]
+  },
+  {
+   "i": 33,
+   "sec": 8,
+   "screen": "PRAY WITH ME",
+   "text": "I lie down now, and I leave this whole year in Your hands. In Jesus' name, Amen.",
+   "ids": [
+    "n33_00"
+   ]
+  },
+  {
+   "i": 34,
+   "sec": 8,
+   "screen": "PSALM 30:5",
+   "text": "\"For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning.\"",
+   "ids": [
+    "n34_00"
+   ]
+  },
+  {
+   "i": 35,
+   "sec": 8,
+   "screen": "TYPE: RESTORE",
+   "text": "If this year took something from you, type one word in the comments: Restore. Then lie down. Joy is coming in the morning.",
+   "ids": [
+    "n35_00"
+   ]
+  }
+ ],
+ "x": [
+  {
+   "i": 0,
+   "sec": 0,
+   "screen": "",
+   "text": "Feel like nothing is going right?",
+   "ids": [
+    "x00_00"
+   ]
+  },
+  {
+   "i": 1,
+   "sec": 1,
+   "screen": "",
+   "text": "The full morning prayer, God is working it for your good, is on our channel. Pray it with us.",
+   "ids": [
+    "x01_00"
+   ]
+  },
+  {
+   "i": 2,
+   "sec": 2,
+   "screen": "",
+   "text": "Did someone mean it for evil against you?",
+   "ids": [
+    "x02_00"
+   ]
+  },
+  {
+   "i": 3,
+   "sec": 3,
+   "screen": "",
+   "text": "Feel like you wasted this whole year?",
+   "ids": [
+    "x03_00"
+   ]
+  },
+  {
+   "i": 4,
+   "sec": 4,
+   "screen": "",
+   "text": "The full night prayer for the years you lost is on our channel. Pray it with us tonight.",
+   "ids": [
+    "x04_00"
+   ]
+  },
+  {
+   "i": 5,
+   "sec": 5,
+   "screen": "",
+   "text": "Lying awake, crying over what you lost this year?",
+   "ids": [
+    "x05_00"
+   ]
+  },
+  {
+   "i": 6,
+   "sec": 6,
+   "screen": "",
+   "text": "Lord, work it all together for good today. In Jesus' name, Amen.",
+   "ids": [
+    "x06_00"
+   ]
+  },
+  {
+   "i": 7,
+   "sec": 7,
+   "screen": "",
+   "text": "The full night prayer is on our channel. Pray it with us tonight.",
+   "ids": [
+    "x07_00"
+   ]
+  },
+  {
+   "i": 8,
+   "sec": 8,
+   "screen": "",
+   "text": "Joseph was sold by his own brothers, and lied about, and forgotten in a prison.",
+   "ids": [
+    "x08_00"
+   ]
+  },
+  {
+   "i": 9,
+   "sec": 9,
+   "screen": "",
+   "text": "Maybe it is the people. The ones who walked away, the one you buried, the friendship that just went quiet.",
+   "ids": [
+    "x09_00"
+   ]
+  },
+  {
+   "i": 10,
+   "sec": 10,
+   "screen": "",
+   "text": "Maybe it is the time. The months you spent stuck, waiting, hurting, or just trying to get through the day.",
+   "ids": [
+    "x10_00"
+   ]
+  },
+  {
+   "i": 11,
+   "sec": 11,
+   "screen": "",
+   "text": "Maybe it is your strength. You started this year strong, and you are ending it worn out.",
+   "ids": [
+    "x11_00"
+   ]
+  }
+ ]
+}

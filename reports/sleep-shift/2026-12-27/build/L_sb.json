@@ -1,0 +1,56 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "MEANT FOR EVIL AGAINST YOU?",
+  "text": "Did someone mean it for evil against you?",
+  "ids": [
+   "x02_00"
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "SOLD BY HIS BROTHERS",
+  "text": "Joseph was sold by his own brothers, and lied about, and forgotten in a prison.",
+  "ids": [
+   "x08_00"
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "GOD MEANT IT FOR GOOD",
+  "text": "Years later he looked at those same brothers and said this.",
+  "ids": [
+   "m11_00"
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "GENESIS 50:20",
+  "text": "\"But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive.\"",
+  "ids": [
+   "m12_00"
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "text": "Father, You saw what they did to me. Take what was meant to break me, and use it for good. Heal what they wounded. In Jesus' name, Amen.",
+  "ids": [
+   "m13_00"
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "text": "The full morning prayer, God is working it for your good, is on our channel. Pray it with us.",
+  "ids": [
+   "x01_00"
+  ]
+ }
+]

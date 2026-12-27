@@ -1,0 +1,144 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "CRYING OVER WHAT YOU LOST?",
+  "sents": [
+   {
+    "text": "Lying awake, crying over what you lost this year?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 2.936
+   }
+  ],
+  "text": "Lying awake, crying over what you lost this year?",
+  "t0": 0.0,
+  "t1": 2.936
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "THE PEOPLE",
+  "sents": [
+   {
+    "text": "Maybe it is the people.",
+    "quote": false,
+    "t0": 3.436,
+    "t1": 4.479
+   },
+   {
+    "text": "The ones who walked away, the one you buried, the friendship that just went quiet.",
+    "quote": false,
+    "t0": 4.669,
+    "t1": 9.441
+   }
+  ],
+  "text": "Maybe it is the people. The ones who walked away, the one you buried, the friendship that just went quiet.",
+  "t0": 3.436,
+  "t1": 9.441
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "HE IS CLOSE",
+  "sents": [
+   {
+    "text": "When your heart breaks, He does not step back.",
+    "quote": false,
+    "t0": 9.941,
+    "t1": 12.523
+   },
+   {
+    "text": "He comes close.",
+    "quote": false,
+    "t0": 12.613,
+    "t1": 13.718
+   }
+  ],
+  "text": "When your heart breaks, He does not step back. He comes close.",
+  "t0": 9.941,
+  "t1": 13.718
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "PSALM 34:18",
+  "sents": [
+   {
+    "text": "\"The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.\"",
+    "quote": true,
+    "t0": 14.218,
+    "t1": 20.239
+   }
+  ],
+  "text": "\"The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.\"",
+  "t0": 14.218,
+  "t1": 20.239
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, You know who I lost this year.",
+    "quote": false,
+    "t0": 20.739,
+    "t1": 23.009
+   },
+   {
+    "text": "Come close to my broken heart tonight, and fill the empty chair with Your presence.",
+    "quote": false,
+    "t0": 23.179,
+    "t1": 27.129
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 27.379,
+    "t1": 29.339
+   }
+  ],
+  "text": "Lord, You know who I lost this year. Come close to my broken heart tonight, and fill the empty chair with Your presence. In Jesus' name, Amen.",
+  "t0": 20.739,
+  "t1": 29.339
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "PSALM 30:5",
+  "sents": [
+   {
+    "text": "\"For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning.\"",
+    "quote": true,
+    "t0": 29.839,
+    "t1": 37.748
+   }
+  ],
+  "text": "\"For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning.\"",
+  "t0": 29.839,
+  "t1": 37.748
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full night prayer for the years you lost is on our channel.",
+    "quote": false,
+    "t0": 38.248,
+    "t1": 41.281
+   },
+   {
+    "text": "Pray it with us tonight.",
+    "quote": false,
+    "t0": 41.471,
+    "t1": 42.871
+   }
+  ],
+  "text": "The full night prayer for the years you lost is on our channel. Pray it with us tonight.",
+  "t0": 38.248,
+  "t1": 42.871
+ }
+]

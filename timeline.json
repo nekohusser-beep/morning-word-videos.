@@ -1,0 +1,156 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "NOTHING GOING RIGHT?",
+  "sents": [
+   {
+    "text": "Feel like nothing is going right?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 1.787
+   }
+  ],
+  "text": "Feel like nothing is going right?",
+  "t0": 0.0,
+  "t1": 1.787
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "ONE THING AFTER ANOTHER",
+  "sents": [
+   {
+    "text": "The car, the job, the phone call, the prayer that still has no answer.",
+    "quote": false,
+    "t0": 2.287,
+    "t1": 6.719
+   },
+   {
+    "text": "One thing after another.",
+    "quote": false,
+    "t0": 7.019,
+    "t1": 8.529
+   }
+  ],
+  "text": "The car, the job, the phone call, the prayer that still has no answer. One thing after another.",
+  "t0": 2.287,
+  "t1": 8.529
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "ROMANS 8:28",
+  "sents": [
+   {
+    "text": "\"And we know that all things work together for good to them that love God, to them who are the called according to his purpose.\"",
+    "quote": true,
+    "t0": 9.029,
+    "t1": 15.576
+   }
+  ],
+  "text": "\"And we know that all things work together for good to them that love God, to them who are the called according to his purpose.\"",
+  "t0": 9.029,
+  "t1": 15.576
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "NOT EVERY THING IS GOOD",
+  "sents": [
+   {
+    "text": "It does not say every thing is good.",
+    "quote": false,
+    "t0": 16.076,
+    "t1": 18.296
+   },
+   {
+    "text": "Some of it hurts.",
+    "quote": false,
+    "t0": 18.526,
+    "t1": 19.546
+   },
+   {
+    "text": "It says God works all of it together, for good, for the ones who love Him.",
+    "quote": false,
+    "t0": 19.761,
+    "t1": 24.621
+   }
+  ],
+  "text": "It does not say every thing is good. Some of it hurts. It says God works all of it together, for good, for the ones who love Him.",
+  "t0": 16.076,
+  "t1": 24.621
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "WORK IT FOR GOOD",
+  "sents": [
+   {
+    "text": "Work every bit of it together for good.",
+    "quote": false,
+    "t0": 25.121,
+    "t1": 27.124
+   },
+   {
+    "text": "Let me love You through this day, whatever it brings.",
+    "quote": false,
+    "t0": 27.301,
+    "t1": 30.574
+   }
+  ],
+  "text": "Work every bit of it together for good. Let me love You through this day, whatever it brings.",
+  "t0": 25.121,
+  "t1": 30.574
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Thank You, Jesus, for the cross, where You took the worst and made it good.",
+    "quote": false,
+    "t0": 31.074,
+    "t1": 34.781
+   },
+   {
+    "text": "I trust You with today.",
+    "quote": false,
+    "t0": 34.851,
+    "t1": 36.461
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 36.669,
+    "t1": 38.651
+   }
+  ],
+  "text": "Thank You, Jesus, for the cross, where You took the worst and made it good. I trust You with today. In Jesus' name, Amen.",
+  "t0": 31.074,
+  "t1": 38.651
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full morning prayer, God is working it for your good, is on our channel.",
+    "quote": false,
+    "t0": 39.151,
+    "t1": 43.664
+   },
+   {
+    "text": "Pray it with us.",
+    "quote": false,
+    "t0": 43.864,
+    "t1": 44.923
+   }
+  ],
+  "text": "The full morning prayer, God is working it for your good, is on our channel. Pray it with us.",
+  "t0": 39.151,
+  "t1": 44.923
+ }
+]

@@ -1,0 +1,794 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "WASTED THIS YEAR?",
+  "sents": [
+   {
+    "text": "You are lying in the dark, and it hits you.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 2.542
+   },
+   {
+    "text": "This whole year is almost gone, and it feels like you have nothing to show for it.",
+    "quote": false,
+    "t0": 2.675,
+    "t1": 6.954
+   }
+  ],
+  "text": "You are lying in the dark, and it hits you. This whole year is almost gone, and it feels like you have nothing to show for it.",
+  "t0": 0.0,
+  "t1": 6.954
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "IT ATE IT ALL",
+  "sents": [
+   {
+    "text": "The time, the money, the people, the strength.",
+    "quote": false,
+    "t0": 7.274,
+    "t1": 10.046
+   },
+   {
+    "text": "It feels like something came through and ate it all.",
+    "quote": false,
+    "t0": 10.329,
+    "t1": 13.048
+   }
+  ],
+  "text": "The time, the money, the people, the strength. It feels like something came through and ate it all.",
+  "t0": 7.274,
+  "t1": 13.048
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "JOEL 2:25",
+  "sents": [
+   {
+    "text": "\"And I will restore to you the years that the locust hath eaten, the cankerworm, and the caterpiller, and the palmerworm, my great army which I sent among you.\"",
+    "quote": true,
+    "t0": 13.368,
+    "t1": 22.115
+   }
+  ],
+  "text": "\"And I will restore to you the years that the locust hath eaten, the cankerworm, and the caterpiller, and the palmerworm, my great army which I sent among you.\"",
+  "t0": 13.368,
+  "t1": 22.115
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "HE RESTORES",
+  "sents": [
+   {
+    "text": "God said that to people who had lost everything.",
+    "quote": false,
+    "t0": 22.435,
+    "t1": 24.984
+   },
+   {
+    "text": "He did not say He would forget the years.",
+    "quote": false,
+    "t0": 25.185,
+    "t1": 27.124
+   },
+   {
+    "text": "He said He would restore them.",
+    "quote": false,
+    "t0": 27.234,
+    "t1": 28.738
+   }
+  ],
+  "text": "God said that to people who had lost everything. He did not say He would forget the years. He said He would restore them.",
+  "t0": 22.435,
+  "t1": 28.738
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "5 THINGS YOU LOST",
+  "sents": [
+   {
+    "text": "So tonight we are going to name five things this year took, and hand each one to the God who restores.",
+    "quote": false,
+    "t0": 29.238,
+    "t1": 35.421
+   }
+  ],
+  "text": "So tonight we are going to name five things this year took, and hand each one to the God who restores.",
+  "t0": 29.238,
+  "t1": 35.421
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "BREATHE",
+  "sents": [
+   {
+    "text": "Let your shoulders drop.",
+    "quote": false,
+    "t0": 35.741,
+    "t1": 37.037
+   },
+   {
+    "text": "Breathe slow.",
+    "quote": false,
+    "t0": 37.211,
+    "t1": 38.297
+   },
+   {
+    "text": "Stay with me.",
+    "quote": false,
+    "t0": 38.531,
+    "t1": 39.545
+   }
+  ],
+  "text": "Let your shoulders drop. Breathe slow. Stay with me.",
+  "t0": 35.741,
+  "t1": 39.545
+ },
+ {
+  "i": 6,
+  "sec": 2,
+  "screen": "1: THE TIME",
+  "sents": [
+   {
+    "text": "The first is the time.",
+    "quote": false,
+    "t0": 40.045,
+    "t1": 41.464
+   },
+   {
+    "text": "The months you spent stuck, waiting, hurting, or just trying to get through the day.",
+    "quote": false,
+    "t0": 41.585,
+    "t1": 46.284
+   }
+  ],
+  "text": "The first is the time. The months you spent stuck, waiting, hurting, or just trying to get through the day.",
+  "t0": 40.045,
+  "t1": 46.284
+ },
+ {
+  "i": 7,
+  "sec": 2,
+  "screen": "YOUR TIMES",
+  "sents": [
+   {
+    "text": "It feels like the clock beat you.",
+    "quote": false,
+    "t0": 46.604,
+    "t1": 48.469
+   },
+   {
+    "text": "But your time was never in the clock's hand.",
+    "quote": false,
+    "t0": 48.594,
+    "t1": 51.126
+   }
+  ],
+  "text": "It feels like the clock beat you. But your time was never in the clock's hand.",
+  "t0": 46.604,
+  "t1": 51.126
+ },
+ {
+  "i": 8,
+  "sec": 2,
+  "screen": "PSALM 31:15",
+  "sents": [
+   {
+    "text": "\"My times are in thy hand: deliver me from the hand of mine enemies, and from them that persecute me.\"",
+    "quote": true,
+    "t0": 51.446,
+    "t1": 57.997
+   }
+  ],
+  "text": "\"My times are in thy hand: deliver me from the hand of mine enemies, and from them that persecute me.\"",
+  "t0": 51.446,
+  "t1": 57.997
+ },
+ {
+  "i": 9,
+  "sec": 2,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, my times are in Your hand.",
+    "quote": false,
+    "t0": 58.317,
+    "t1": 60.402
+   },
+   {
+    "text": "Redeem the months I thought were wasted, and use every one of them.",
+    "quote": false,
+    "t0": 60.532,
+    "t1": 64.082
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 64.192,
+    "t1": 66.158
+   }
+  ],
+  "text": "Lord, my times are in Your hand. Redeem the months I thought were wasted, and use every one of them. In Jesus' name, Amen.",
+  "t0": 58.317,
+  "t1": 66.158
+ },
+ {
+  "i": 10,
+  "sec": 3,
+  "screen": "2: THE MONEY",
+  "sents": [
+   {
+    "text": "The second is the money.",
+    "quote": false,
+    "t0": 66.658,
+    "t1": 68.119
+   },
+   {
+    "text": "The savings that ran out, the bill that came at the worst time, the hole you are still climbing out of.",
+    "quote": false,
+    "t0": 68.253,
+    "t1": 74.005
+   }
+  ],
+  "text": "The second is the money. The savings that ran out, the bill that came at the worst time, the hole you are still climbing out of.",
+  "t0": 66.658,
+  "t1": 74.005
+ },
+ {
+  "i": 11,
+  "sec": 3,
+  "screen": "HE SEES THE NEED",
+  "sents": [
+   {
+    "text": "He knows the number on that account better than you do.",
+    "quote": false,
+    "t0": 74.325,
+    "t1": 76.688
+   }
+  ],
+  "text": "He knows the number on that account better than you do.",
+  "t0": 74.325,
+  "t1": 76.688
+ },
+ {
+  "i": 12,
+  "sec": 3,
+  "screen": "PHILIPPIANS 4:19",
+  "sents": [
+   {
+    "text": "\"But my God shall supply all your need according to his riches in glory by Christ Jesus.\"",
+    "quote": true,
+    "t0": 77.008,
+    "t1": 83.334
+   }
+  ],
+  "text": "\"But my God shall supply all your need according to his riches in glory by Christ Jesus.\"",
+  "t0": 77.008,
+  "t1": 83.334
+ },
+ {
+  "i": 13,
+  "sec": 3,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, You see every need in this house.",
+    "quote": false,
+    "t0": 83.654,
+    "t1": 86.136
+   },
+   {
+    "text": "Supply what is short, and give me peace while You do it.",
+    "quote": false,
+    "t0": 86.346,
+    "t1": 89.256
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 89.346,
+    "t1": 91.266
+   }
+  ],
+  "text": "Father, You see every need in this house. Supply what is short, and give me peace while You do it. In Jesus' name, Amen.",
+  "t0": 83.654,
+  "t1": 91.266
+ },
+ {
+  "i": 14,
+  "sec": 4,
+  "screen": "3: THE PEOPLE",
+  "sents": [
+   {
+    "text": "The third is the people.",
+    "quote": false,
+    "t0": 91.766,
+    "t1": 93.452
+   },
+   {
+    "text": "The ones who walked away, the one you buried, the friendship that just went quiet.",
+    "quote": false,
+    "t0": 93.686,
+    "t1": 98.231
+   }
+  ],
+  "text": "The third is the people. The ones who walked away, the one you buried, the friendship that just went quiet.",
+  "t0": 91.766,
+  "t1": 98.231
+ },
+ {
+  "i": 15,
+  "sec": 4,
+  "screen": "HE IS CLOSE",
+  "sents": [
+   {
+    "text": "When your heart breaks, He does not step back.",
+    "quote": false,
+    "t0": 98.551,
+    "t1": 101.133
+   },
+   {
+    "text": "He comes close.",
+    "quote": false,
+    "t0": 101.223,
+    "t1": 102.328
+   }
+  ],
+  "text": "When your heart breaks, He does not step back. He comes close.",
+  "t0": 98.551,
+  "t1": 102.328
+ },
+ {
+  "i": 16,
+  "sec": 4,
+  "screen": "PSALM 34:18",
+  "sents": [
+   {
+    "text": "\"The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.\"",
+    "quote": true,
+    "t0": 102.648,
+    "t1": 108.668
+   }
+  ],
+  "text": "\"The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.\"",
+  "t0": 102.648,
+  "t1": 108.668
+ },
+ {
+  "i": 17,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, You know who I lost this year.",
+    "quote": false,
+    "t0": 108.988,
+    "t1": 111.259
+   },
+   {
+    "text": "Come close to my broken heart tonight, and fill the empty chair with Your presence.",
+    "quote": false,
+    "t0": 111.428,
+    "t1": 115.379
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 115.629,
+    "t1": 117.589
+   }
+  ],
+  "text": "Lord, You know who I lost this year. Come close to my broken heart tonight, and fill the empty chair with Your presence. In Jesus' name, Amen.",
+  "t0": 108.988,
+  "t1": 117.589
+ },
+ {
+  "i": 18,
+  "sec": 5,
+  "screen": "4: YOUR STRENGTH",
+  "sents": [
+   {
+    "text": "The fourth is your strength.",
+    "quote": false,
+    "t0": 118.089,
+    "t1": 119.969
+   },
+   {
+    "text": "You started this year strong, and you are ending it worn out.",
+    "quote": false,
+    "t0": 120.139,
+    "t1": 123.772
+   }
+  ],
+  "text": "The fourth is your strength. You started this year strong, and you are ending it worn out.",
+  "t0": 118.089,
+  "t1": 123.772
+ },
+ {
+  "i": 19,
+  "sec": 5,
+  "screen": "POWER TO THE FAINT",
+  "sents": [
+   {
+    "text": "He does not wait for you to be strong.",
+    "quote": false,
+    "t0": 124.092,
+    "t1": 126.089
+   },
+   {
+    "text": "He gives strength to the ones who have none left.",
+    "quote": false,
+    "t0": 126.237,
+    "t1": 128.91
+   }
+  ],
+  "text": "He does not wait for you to be strong. He gives strength to the ones who have none left.",
+  "t0": 124.092,
+  "t1": 128.91
+ },
+ {
+  "i": 20,
+  "sec": 5,
+  "screen": "ISAIAH 40:29",
+  "sents": [
+   {
+    "text": "\"He giveth power to the faint; and to them that have no might he increaseth strength.\"",
+    "quote": true,
+    "t0": 129.23,
+    "t1": 134.174
+   }
+  ],
+  "text": "\"He giveth power to the faint; and to them that have no might he increaseth strength.\"",
+  "t0": 129.23,
+  "t1": 134.174
+ },
+ {
+  "i": 21,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, I am faint tonight.",
+    "quote": false,
+    "t0": 134.494,
+    "t1": 135.847
+   },
+   {
+    "text": "I have no might left.",
+    "quote": false,
+    "t0": 136.077,
+    "t1": 137.327
+   },
+   {
+    "text": "Give me Your strength, and let me rest.",
+    "quote": false,
+    "t0": 137.519,
+    "t1": 139.677
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 139.827,
+    "t1": 141.677
+   }
+  ],
+  "text": "Lord, I am faint tonight. I have no might left. Give me Your strength, and let me rest. In Jesus' name, Amen.",
+  "t0": 134.494,
+  "t1": 141.677
+ },
+ {
+  "i": 22,
+  "sec": 6,
+  "screen": "5: YOUR FIRE",
+  "sents": [
+   {
+    "text": "The fifth is your fire.",
+    "quote": false,
+    "t0": 142.177,
+    "t1": 143.61
+   },
+   {
+    "text": "Somewhere this year you stopped praying like you used to.",
+    "quote": false,
+    "t0": 143.807,
+    "t1": 146.43
+   },
+   {
+    "text": "The fire went down to smoke.",
+    "quote": false,
+    "t0": 146.587,
+    "t1": 148.226
+   }
+  ],
+  "text": "The fifth is your fire. Somewhere this year you stopped praying like you used to. The fire went down to smoke.",
+  "t0": 142.177,
+  "t1": 148.226
+ },
+ {
+  "i": 23,
+  "sec": 6,
+  "screen": "HE WON'T PUT IT OUT",
+  "sents": [
+   {
+    "text": "He does not snuff out what is barely burning.",
+    "quote": false,
+    "t0": 148.546,
+    "t1": 150.889
+   },
+   {
+    "text": "He fans it back to flame.",
+    "quote": false,
+    "t0": 151.079,
+    "t1": 153.0
+   }
+  ],
+  "text": "He does not snuff out what is barely burning. He fans it back to flame.",
+  "t0": 148.546,
+  "t1": 153.0
+ },
+ {
+  "i": 24,
+  "sec": 6,
+  "screen": "ISAIAH 42:3",
+  "sents": [
+   {
+    "text": "\"A bruised reed shall he not break, and the smoking flax shall he not quench: he shall bring forth judgment unto truth.\"",
+    "quote": true,
+    "t0": 153.32,
+    "t1": 160.271
+   }
+  ],
+  "text": "\"A bruised reed shall he not break, and the smoking flax shall he not quench: he shall bring forth judgment unto truth.\"",
+  "t0": 153.32,
+  "t1": 160.271
+ },
+ {
+  "i": 25,
+  "sec": 6,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Jesus, I am a bruised reed tonight.",
+    "quote": false,
+    "t0": 160.591,
+    "t1": 163.1
+   },
+   {
+    "text": "Do not let my faith go out.",
+    "quote": false,
+    "t0": 163.39,
+    "t1": 165.08
+   },
+   {
+    "text": "Light the fire in me again.",
+    "quote": false,
+    "t0": 165.39,
+    "t1": 166.62
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 166.77,
+    "t1": 168.807
+   }
+  ],
+  "text": "Jesus, I am a bruised reed tonight. Do not let my faith go out. Light the fire in me again. In Jesus' name, Amen.",
+  "t0": 160.591,
+  "t1": 168.807
+ },
+ {
+  "i": 26,
+  "sec": 7,
+  "screen": "NOTHING IS WASTED",
+  "sents": [
+   {
+    "text": "Here is why nothing you lost is wasted in His hands.",
+    "quote": false,
+    "t0": 169.307,
+    "t1": 172.289
+   },
+   {
+    "text": "Jesus lost everything for you.",
+    "quote": false,
+    "t0": 172.539,
+    "t1": 174.63
+   }
+  ],
+  "text": "Here is why nothing you lost is wasted in His hands. Jesus lost everything for you.",
+  "t0": 169.307,
+  "t1": 174.63
+ },
+ {
+  "i": 27,
+  "sec": 7,
+  "screen": "HE TOOK IT ALL",
+  "sents": [
+   {
+    "text": "He took our sin, our shame, and our death on the cross.",
+    "quote": false,
+    "t0": 174.95,
+    "t1": 178.717
+   },
+   {
+    "text": "And three days later, He walked out of the grave.",
+    "quote": false,
+    "t0": 178.967,
+    "t1": 181.807
+   }
+  ],
+  "text": "He took our sin, our shame, and our death on the cross. And three days later, He walked out of the grave.",
+  "t0": 174.95,
+  "t1": 181.807
+ },
+ {
+  "i": 28,
+  "sec": 7,
+  "screen": "2 CORINTHIANS 5:17",
+  "sents": [
+   {
+    "text": "\"Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.\"",
+    "quote": true,
+    "t0": 182.127,
+    "t1": 189.375
+   }
+  ],
+  "text": "\"Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.\"",
+  "t0": 182.127,
+  "t1": 189.375
+ },
+ {
+  "i": 29,
+  "sec": 7,
+  "screen": "ALL THINGS NEW",
+  "sents": [
+   {
+    "text": "If you have never trusted Him, turn from your sin and trust Jesus tonight.",
+    "quote": false,
+    "t0": 189.695,
+    "t1": 193.701
+   },
+   {
+    "text": "He makes all things new, starting with you.",
+    "quote": false,
+    "t0": 194.031,
+    "t1": 196.577
+   }
+  ],
+  "text": "If you have never trusted Him, turn from your sin and trust Jesus tonight. He makes all things new, starting with you.",
+  "t0": 189.695,
+  "t1": 196.577
+ },
+ {
+  "i": 30,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Now, pray with me.",
+    "quote": false,
+    "t0": 197.077,
+    "t1": 198.443
+   }
+  ],
+  "text": "Now, pray with me.",
+  "t0": 197.077,
+  "t1": 198.443
+ },
+ {
+  "i": 31,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, this year took a lot from me.",
+    "quote": false,
+    "t0": 198.763,
+    "t1": 200.693
+   },
+   {
+    "text": "I bring You the time, the money, the people, my strength, and my fire.",
+    "quote": false,
+    "t0": 200.803,
+    "t1": 205.926
+   }
+  ],
+  "text": "Lord, this year took a lot from me. I bring You the time, the money, the people, my strength, and my fire.",
+  "t0": 198.763,
+  "t1": 205.926
+ },
+ {
+  "i": 32,
+  "sec": 8,
+  "screen": "RESTORE THE YEARS",
+  "sents": [
+   {
+    "text": "Restore the years the locust has eaten.",
+    "quote": false,
+    "t0": 206.246,
+    "t1": 208.509
+   },
+   {
+    "text": "Make something beautiful out of what I thought was wasted.",
+    "quote": false,
+    "t0": 208.719,
+    "t1": 211.664
+   }
+  ],
+  "text": "Restore the years the locust has eaten. Make something beautiful out of what I thought was wasted.",
+  "t0": 206.246,
+  "t1": 211.664
+ },
+ {
+  "i": 33,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "I lie down now, and I leave this whole year in Your hands.",
+    "quote": false,
+    "t0": 211.984,
+    "t1": 214.906
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 215.076,
+    "t1": 216.937
+   }
+  ],
+  "text": "I lie down now, and I leave this whole year in Your hands. In Jesus' name, Amen.",
+  "t0": 211.984,
+  "t1": 216.937
+ },
+ {
+  "i": 34,
+  "sec": 8,
+  "screen": "PSALM 30:5",
+  "sents": [
+   {
+    "text": "\"For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning.\"",
+    "quote": true,
+    "t0": 217.257,
+    "t1": 225.166
+   }
+  ],
+  "text": "\"For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning.\"",
+  "t0": 217.257,
+  "t1": 225.166
+ },
+ {
+  "i": 35,
+  "sec": 8,
+  "screen": "TYPE: RESTORE",
+  "sents": [
+   {
+    "text": "If this year took something from you, type one word in the comments: Restore.",
+    "quote": false,
+    "t0": 225.486,
+    "t1": 229.706
+   },
+   {
+    "text": "Then lie down.",
+    "quote": false,
+    "t0": 230.036,
+    "t1": 231.406
+   },
+   {
+    "text": "Joy is coming in the morning.",
+    "quote": false,
+    "t0": 231.531,
+    "t1": 233.333
+   }
+  ],
+  "text": "If this year took something from you, type one word in the comments: Restore. Then lie down. Joy is coming in the morning.",
+  "t0": 225.486,
+  "t1": 233.333
+ }
+]

@@ -1,0 +1,808 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "NOTHING GOING RIGHT?",
+  "sents": [
+   {
+    "text": "You woke up, and before anything even happened, you already felt it.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 3.502
+   },
+   {
+    "text": "Nothing is going right.",
+    "quote": false,
+    "t0": 3.625,
+    "t1": 5.272
+   }
+  ],
+  "text": "You woke up, and before anything even happened, you already felt it. Nothing is going right.",
+  "t0": 0.0,
+  "t1": 5.272
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "ONE THING AFTER ANOTHER",
+  "sents": [
+   {
+    "text": "The car, the job, the phone call, the prayer that still has no answer.",
+    "quote": false,
+    "t0": 5.592,
+    "t1": 10.024
+   },
+   {
+    "text": "One thing after another.",
+    "quote": false,
+    "t0": 10.324,
+    "t1": 11.834
+   }
+  ],
+  "text": "The car, the job, the phone call, the prayer that still has no answer. One thing after another.",
+  "t0": 5.592,
+  "t1": 11.834
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "ROMANS 8:28",
+  "sents": [
+   {
+    "text": "\"And we know that all things work together for good to them that love God, to them who are the called according to his purpose.\"",
+    "quote": true,
+    "t0": 12.154,
+    "t1": 18.701
+   }
+  ],
+  "text": "\"And we know that all things work together for good to them that love God, to them who are the called according to his purpose.\"",
+  "t0": 12.154,
+  "t1": 18.701
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "NOT EVERY THING IS GOOD",
+  "sents": [
+   {
+    "text": "It does not say every thing is good.",
+    "quote": false,
+    "t0": 19.021,
+    "t1": 21.241
+   },
+   {
+    "text": "Some of it hurts.",
+    "quote": false,
+    "t0": 21.471,
+    "t1": 22.491
+   },
+   {
+    "text": "It says God works all of it together, for good, for the ones who love Him.",
+    "quote": false,
+    "t0": 22.706,
+    "t1": 27.566
+   }
+  ],
+  "text": "It does not say every thing is good. Some of it hurts. It says God works all of it together, for good, for the ones who love Him.",
+  "t0": 19.021,
+  "t1": 27.566
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "5 THINGS",
+  "sents": [
+   {
+    "text": "This morning we are going to take five things that feel like they are going wrong, and hand each one to the God who is working in them.",
+    "quote": false,
+    "t0": 28.066,
+    "t1": 34.991
+   }
+  ],
+  "text": "This morning we are going to take five things that feel like they are going wrong, and hand each one to the God who is working in them.",
+  "t0": 28.066,
+  "t1": 34.991
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "STAY WITH ME",
+  "sents": [
+   {
+    "text": "Give Him these next few minutes before you give the day anything.",
+    "quote": false,
+    "t0": 35.311,
+    "t1": 38.508
+   }
+  ],
+  "text": "Give Him these next few minutes before you give the day anything.",
+  "t0": 35.311,
+  "t1": 38.508
+ },
+ {
+  "i": 6,
+  "sec": 2,
+  "screen": "1: THE PLAN THAT FELL THROUGH",
+  "sents": [
+   {
+    "text": "The first is the plan that fell through.",
+    "quote": false,
+    "t0": 39.008,
+    "t1": 40.984
+   },
+   {
+    "text": "The door you were sure He would open, and it stayed shut.",
+    "quote": false,
+    "t0": 41.133,
+    "t1": 44.152
+   }
+  ],
+  "text": "The first is the plan that fell through. The door you were sure He would open, and it stayed shut.",
+  "t0": 39.008,
+  "t1": 44.152
+ },
+ {
+  "i": 7,
+  "sec": 2,
+  "screen": "HE DIRECTS YOUR STEPS",
+  "sents": [
+   {
+    "text": "You made the plan.",
+    "quote": false,
+    "t0": 44.472,
+    "t1": 45.624
+   },
+   {
+    "text": "He is still the One directing the steps.",
+    "quote": false,
+    "t0": 45.752,
+    "t1": 48.19
+   }
+  ],
+  "text": "You made the plan. He is still the One directing the steps.",
+  "t0": 44.472,
+  "t1": 48.19
+ },
+ {
+  "i": 8,
+  "sec": 2,
+  "screen": "PROVERBS 16:9",
+  "sents": [
+   {
+    "text": "\"A man's heart deviseth his way: but the LORD directeth his steps.\"",
+    "quote": true,
+    "t0": 48.51,
+    "t1": 52.529
+   }
+  ],
+  "text": "\"A man's heart deviseth his way: but the LORD directeth his steps.\"",
+  "t0": 48.51,
+  "t1": 52.529
+ },
+ {
+  "i": 9,
+  "sec": 2,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, I give You the plan that did not work.",
+    "quote": false,
+    "t0": 52.849,
+    "t1": 55.324
+   },
+   {
+    "text": "Direct my steps today, even when I cannot see where they go.",
+    "quote": false,
+    "t0": 55.454,
+    "t1": 58.194
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 58.384,
+    "t1": 60.004
+   }
+  ],
+  "text": "Lord, I give You the plan that did not work. Direct my steps today, even when I cannot see where they go. In Jesus' name, Amen.",
+  "t0": 52.849,
+  "t1": 60.004
+ },
+ {
+  "i": 10,
+  "sec": 3,
+  "screen": "2: THE ONE WHO HURT YOU",
+  "sents": [
+   {
+    "text": "The second is the person who hurt you.",
+    "quote": false,
+    "t0": 60.504,
+    "t1": 62.929
+   },
+   {
+    "text": "Joseph was sold by his own brothers, and lied about, and forgotten in a prison.",
+    "quote": false,
+    "t0": 63.019,
+    "t1": 67.762
+   }
+  ],
+  "text": "The second is the person who hurt you. Joseph was sold by his own brothers, and lied about, and forgotten in a prison.",
+  "t0": 60.504,
+  "t1": 67.762
+ },
+ {
+  "i": 11,
+  "sec": 3,
+  "screen": "GOD MEANT IT FOR GOOD",
+  "sents": [
+   {
+    "text": "Years later he looked at those same brothers and said this.",
+    "quote": false,
+    "t0": 68.082,
+    "t1": 71.573
+   }
+  ],
+  "text": "Years later he looked at those same brothers and said this.",
+  "t0": 68.082,
+  "t1": 71.573
+ },
+ {
+  "i": 12,
+  "sec": 3,
+  "screen": "GENESIS 50:20",
+  "sents": [
+   {
+    "text": "\"But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive.\"",
+    "quote": true,
+    "t0": 71.893,
+    "t1": 80.937
+   }
+  ],
+  "text": "\"But as for you, ye thought evil against me; but God meant it unto good, to bring to pass, as it is this day, to save much people alive.\"",
+  "t0": 71.893,
+  "t1": 80.937
+ },
+ {
+  "i": 13,
+  "sec": 3,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, You saw what they did to me.",
+    "quote": false,
+    "t0": 81.257,
+    "t1": 83.246
+   },
+   {
+    "text": "Take what was meant to break me, and use it for good.",
+    "quote": false,
+    "t0": 83.376,
+    "t1": 85.626
+   },
+   {
+    "text": "Heal what they wounded.",
+    "quote": false,
+    "t0": 85.916,
+    "t1": 86.746
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 86.956,
+    "t1": 88.701
+   }
+  ],
+  "text": "Father, You saw what they did to me. Take what was meant to break me, and use it for good. Heal what they wounded. In Jesus' name, Amen.",
+  "t0": 81.257,
+  "t1": 88.701
+ },
+ {
+  "i": 14,
+  "sec": 4,
+  "screen": "3: THE WAITING",
+  "sents": [
+   {
+    "text": "The third is the waiting.",
+    "quote": false,
+    "t0": 89.201,
+    "t1": 90.766
+   },
+   {
+    "text": "You have prayed the same prayer so long, you are tired of hearing yourself say it.",
+    "quote": false,
+    "t0": 90.996,
+    "t1": 95.731
+   }
+  ],
+  "text": "The third is the waiting. You have prayed the same prayer so long, you are tired of hearing yourself say it.",
+  "t0": 89.201,
+  "t1": 95.731
+ },
+ {
+  "i": 15,
+  "sec": 4,
+  "screen": "WAITING IS NOT WASTED",
+  "sents": [
+   {
+    "text": "Waiting on God is not wasted time.",
+    "quote": false,
+    "t0": 96.051,
+    "t1": 98.426
+   },
+   {
+    "text": "It is where He builds the strength you are going to need.",
+    "quote": false,
+    "t0": 98.621,
+    "t1": 101.492
+   }
+  ],
+  "text": "Waiting on God is not wasted time. It is where He builds the strength you are going to need.",
+  "t0": 96.051,
+  "t1": 101.492
+ },
+ {
+  "i": 16,
+  "sec": 4,
+  "screen": "ISAIAH 40:31",
+  "sents": [
+   {
+    "text": "\"But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.\"",
+    "quote": true,
+    "t0": 101.812,
+    "t1": 111.985
+   }
+  ],
+  "text": "\"But they that wait upon the LORD shall renew their strength; they shall mount up with wings as eagles; they shall run, and not be weary; and they shall walk, and not faint.\"",
+  "t0": 101.812,
+  "t1": 111.985
+ },
+ {
+  "i": 17,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, I am tired of waiting.",
+    "quote": false,
+    "t0": 112.305,
+    "t1": 114.01
+   },
+   {
+    "text": "Renew my strength this morning, and help me keep walking while You work.",
+    "quote": false,
+    "t0": 114.155,
+    "t1": 117.41
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 117.52,
+    "t1": 119.44
+   }
+  ],
+  "text": "Lord, I am tired of waiting. Renew my strength this morning, and help me keep walking while You work. In Jesus' name, Amen.",
+  "t0": 112.305,
+  "t1": 119.44
+ },
+ {
+  "i": 18,
+  "sec": 5,
+  "screen": "4: YOUR OWN MISTAKE",
+  "sents": [
+   {
+    "text": "The fourth is your own mistake.",
+    "quote": false,
+    "t0": 119.94,
+    "t1": 121.82
+   },
+   {
+    "text": "Not what someone else did.",
+    "quote": false,
+    "t0": 122.03,
+    "t1": 123.3
+   },
+   {
+    "text": "What you did, and you know it.",
+    "quote": false,
+    "t0": 123.48,
+    "t1": 125.667
+   }
+  ],
+  "text": "The fourth is your own mistake. Not what someone else did. What you did, and you know it.",
+  "t0": 119.94,
+  "t1": 125.667
+ },
+ {
+  "i": 19,
+  "sec": 5,
+  "screen": "NO CONDEMNATION",
+  "sents": [
+   {
+    "text": "If you belong to Jesus, that mistake does not get the last word over your life.",
+    "quote": false,
+    "t0": 125.987,
+    "t1": 130.432
+   }
+  ],
+  "text": "If you belong to Jesus, that mistake does not get the last word over your life.",
+  "t0": 125.987,
+  "t1": 130.432
+ },
+ {
+  "i": 20,
+  "sec": 5,
+  "screen": "ROMANS 8:1",
+  "sents": [
+   {
+    "text": "\"There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.\"",
+    "quote": true,
+    "t0": 130.752,
+    "t1": 138.317
+   }
+  ],
+  "text": "\"There is therefore now no condemnation to them which are in Christ Jesus, who walk not after the flesh, but after the Spirit.\"",
+  "t0": 130.752,
+  "t1": 138.317
+ },
+ {
+  "i": 21,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Jesus, I own what I did.",
+    "quote": false,
+    "t0": 138.637,
+    "t1": 140.454
+   },
+   {
+    "text": "Forgive me, and take even this, and work it for good in me.",
+    "quote": false,
+    "t0": 140.597,
+    "t1": 143.914
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 144.004,
+    "t1": 145.795
+   }
+  ],
+  "text": "Jesus, I own what I did. Forgive me, and take even this, and work it for good in me. In Jesus' name, Amen.",
+  "t0": 138.637,
+  "t1": 145.795
+ },
+ {
+  "i": 22,
+  "sec": 6,
+  "screen": "5: THE PAIN YOU CAN'T EXPLAIN",
+  "sents": [
+   {
+    "text": "The fifth is the pain you cannot explain.",
+    "quote": false,
+    "t0": 146.295,
+    "t1": 148.915
+   },
+   {
+    "text": "The loss, the diagnosis, the thing nobody can make sense of.",
+    "quote": false,
+    "t0": 149.095,
+    "t1": 152.829
+   }
+  ],
+  "text": "The fifth is the pain you cannot explain. The loss, the diagnosis, the thing nobody can make sense of.",
+  "t0": 146.295,
+  "t1": 152.829
+ },
+ {
+  "i": 23,
+  "sec": 6,
+  "screen": "NOT THE END",
+  "sents": [
+   {
+    "text": "You may not get the answer this side of heaven.",
+    "quote": false,
+    "t0": 153.149,
+    "t1": 155.243
+   },
+   {
+    "text": "But this pain is not the end of the story.",
+    "quote": false,
+    "t0": 155.393,
+    "t1": 157.91
+   }
+  ],
+  "text": "You may not get the answer this side of heaven. But this pain is not the end of the story.",
+  "t0": 153.149,
+  "t1": 157.91
+ },
+ {
+  "i": 24,
+  "sec": 6,
+  "screen": "ROMANS 8:18",
+  "sents": [
+   {
+    "text": "\"For I reckon that the sufferings of this present time are not worthy to be compared with the glory which shall be revealed in us.\"",
+    "quote": true,
+    "t0": 158.23,
+    "t1": 164.872
+   }
+  ],
+  "text": "\"For I reckon that the sufferings of this present time are not worthy to be compared with the glory which shall be revealed in us.\"",
+  "t0": 158.23,
+  "t1": 164.872
+ },
+ {
+  "i": 25,
+  "sec": 6,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, I do not understand this.",
+    "quote": false,
+    "t0": 165.192,
+    "t1": 167.066
+   },
+   {
+    "text": "But I trust You with what I cannot explain.",
+    "quote": false,
+    "t0": 167.176,
+    "t1": 169.496
+   },
+   {
+    "text": "Hold me in the middle of it.",
+    "quote": false,
+    "t0": 169.816,
+    "t1": 171.166
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 171.396,
+    "t1": 173.116
+   }
+  ],
+  "text": "Lord, I do not understand this. But I trust You with what I cannot explain. Hold me in the middle of it. In Jesus' name, Amen.",
+  "t0": 165.192,
+  "t1": 173.116
+ },
+ {
+  "i": 26,
+  "sec": 7,
+  "screen": "HOW YOU KNOW",
+  "sents": [
+   {
+    "text": "So how do you know He is really working it for good?",
+    "quote": false,
+    "t0": 173.616,
+    "t1": 176.362
+   },
+   {
+    "text": "Look at the cross.",
+    "quote": false,
+    "t0": 176.522,
+    "t1": 177.478
+   }
+  ],
+  "text": "So how do you know He is really working it for good? Look at the cross.",
+  "t0": 173.616,
+  "t1": 177.478
+ },
+ {
+  "i": 27,
+  "sec": 7,
+  "screen": "THE WORST DAY",
+  "sents": [
+   {
+    "text": "The worst day in history was the day they killed the Son of God.",
+    "quote": false,
+    "t0": 177.798,
+    "t1": 181.858
+   },
+   {
+    "text": "And God used that day to save everyone who would trust Him.",
+    "quote": false,
+    "t0": 182.028,
+    "t1": 185.219
+   }
+  ],
+  "text": "The worst day in history was the day they killed the Son of God. And God used that day to save everyone who would trust Him.",
+  "t0": 177.798,
+  "t1": 185.219
+ },
+ {
+  "i": 28,
+  "sec": 7,
+  "screen": "ROMANS 8:32",
+  "sents": [
+   {
+    "text": "\"He that spared not his own Son, but delivered him up for us all, how shall he not with him also freely give us all things?\"",
+    "quote": true,
+    "t0": 185.539,
+    "t1": 193.313
+   }
+  ],
+  "text": "\"He that spared not his own Son, but delivered him up for us all, how shall he not with him also freely give us all things?\"",
+  "t0": 185.539,
+  "t1": 193.313
+ },
+ {
+  "i": 29,
+  "sec": 7,
+  "screen": "HE ROSE",
+  "sents": [
+   {
+    "text": "Three days later, Jesus walked out of the grave.",
+    "quote": false,
+    "t0": 193.633,
+    "t1": 196.133
+   },
+   {
+    "text": "If you have never trusted Him, turn from your sin and trust Him this morning.",
+    "quote": false,
+    "t0": 196.263,
+    "t1": 200.527
+   }
+  ],
+  "text": "Three days later, Jesus walked out of the grave. If you have never trusted Him, turn from your sin and trust Him this morning.",
+  "t0": 193.633,
+  "t1": 200.527
+ },
+ {
+  "i": 30,
+  "sec": 7,
+  "screen": "ROMANS 8:31",
+  "sents": [
+   {
+    "text": "\"What shall we then say to these things? If God be for us, who can be against us?\"",
+    "quote": true,
+    "t0": 200.847,
+    "t1": 205.877
+   }
+  ],
+  "text": "\"What shall we then say to these things? If God be for us, who can be against us?\"",
+  "t0": 200.847,
+  "t1": 205.877
+ },
+ {
+  "i": 31,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Now, pray with me.",
+    "quote": false,
+    "t0": 206.377,
+    "t1": 207.743
+   }
+  ],
+  "text": "Now, pray with me.",
+  "t0": 206.377,
+  "t1": 207.743
+ },
+ {
+  "i": 32,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Father, it feels like nothing is going right.",
+    "quote": false,
+    "t0": 208.063,
+    "t1": 210.607
+   },
+   {
+    "text": "But I know You are still working, even in this.",
+    "quote": false,
+    "t0": 210.777,
+    "t1": 213.686
+   }
+  ],
+  "text": "Father, it feels like nothing is going right. But I know You are still working, even in this.",
+  "t0": 208.063,
+  "t1": 213.686
+ },
+ {
+  "i": 33,
+  "sec": 8,
+  "screen": "I GIVE IT TO YOU",
+  "sents": [
+   {
+    "text": "I give You the plan that fell through, the one who hurt me, the waiting, my own mistake, and the pain I cannot explain.",
+    "quote": false,
+    "t0": 214.006,
+    "t1": 220.807
+   }
+  ],
+  "text": "I give You the plan that fell through, the one who hurt me, the waiting, my own mistake, and the pain I cannot explain.",
+  "t0": 214.006,
+  "t1": 220.807
+ },
+ {
+  "i": 34,
+  "sec": 8,
+  "screen": "WORK IT FOR GOOD",
+  "sents": [
+   {
+    "text": "Work every bit of it together for good.",
+    "quote": false,
+    "t0": 221.127,
+    "t1": 223.129
+   },
+   {
+    "text": "Let me love You through this day, whatever it brings.",
+    "quote": false,
+    "t0": 223.307,
+    "t1": 226.58
+   }
+  ],
+  "text": "Work every bit of it together for good. Let me love You through this day, whatever it brings.",
+  "t0": 221.127,
+  "t1": 226.58
+ },
+ {
+  "i": 35,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Thank You, Jesus, for the cross, where You took the worst and made it good.",
+    "quote": false,
+    "t0": 226.9,
+    "t1": 230.607
+   },
+   {
+    "text": "I trust You with today.",
+    "quote": false,
+    "t0": 230.677,
+    "t1": 232.287
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 232.495,
+    "t1": 234.477
+   }
+  ],
+  "text": "Thank You, Jesus, for the cross, where You took the worst and made it good. I trust You with today. In Jesus' name, Amen.",
+  "t0": 226.9,
+  "t1": 234.477
+ },
+ {
+  "i": 36,
+  "sec": 8,
+  "screen": "PSALM 118:24",
+  "sents": [
+   {
+    "text": "\"This is the day which the LORD hath made; we will rejoice and be glad in it.\"",
+    "quote": true,
+    "t0": 234.797,
+    "t1": 239.352
+   }
+  ],
+  "text": "\"This is the day which the LORD hath made; we will rejoice and be glad in it.\"",
+  "t0": 234.797,
+  "t1": 239.352
+ },
+ {
+  "i": 37,
+  "sec": 8,
+  "screen": "TYPE: GOOD",
+  "sents": [
+   {
+    "text": "If you pressed play feeling like nothing is going right, type one word in the comments: Good.",
+    "quote": false,
+    "t0": 239.672,
+    "t1": 245.517
+   },
+   {
+    "text": "Because He is, and He is not done.",
+    "quote": false,
+    "t0": 245.702,
+    "t1": 248.384
+   }
+  ],
+  "text": "If you pressed play feeling like nothing is going right, type one word in the comments: Good. Because He is, and He is not done.",
+  "t0": 239.672,
+  "t1": 248.384
+ }
+]

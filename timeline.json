@@ -1,0 +1,386 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "WASTED THIS WHOLE YEAR?",
+  "sents": [
+   {
+    "text": "Feel like you wasted this whole year?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 2.087
+   }
+  ],
+  "text": "Feel like you wasted this whole year?",
+  "t0": 0.0,
+  "t1": 2.087
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "IT ATE IT ALL",
+  "sents": [
+   {
+    "text": "The time, the money, the people, the strength.",
+    "quote": false,
+    "t0": 2.587,
+    "t1": 5.359
+   },
+   {
+    "text": "It feels like something came through and ate it all.",
+    "quote": false,
+    "t0": 5.642,
+    "t1": 8.361
+   }
+  ],
+  "text": "The time, the money, the people, the strength. It feels like something came through and ate it all.",
+  "t0": 2.587,
+  "t1": 8.361
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "JOEL 2:25",
+  "sents": [
+   {
+    "text": "\"And I will restore to you the years that the locust hath eaten, the cankerworm, and the caterpiller, and the palmerworm, my great army which I sent among you.\"",
+    "quote": true,
+    "t0": 8.861,
+    "t1": 17.608
+   }
+  ],
+  "text": "\"And I will restore to you the years that the locust hath eaten, the cankerworm, and the caterpiller, and the palmerworm, my great army which I sent among you.\"",
+  "t0": 8.861,
+  "t1": 17.608
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "HE RESTORES",
+  "sents": [
+   {
+    "text": "God said that to people who had lost everything.",
+    "quote": false,
+    "t0": 18.108,
+    "t1": 20.657
+   },
+   {
+    "text": "He did not say He would forget the years.",
+    "quote": false,
+    "t0": 20.858,
+    "t1": 22.797
+   },
+   {
+    "text": "He said He would restore them.",
+    "quote": false,
+    "t0": 22.907,
+    "t1": 24.411
+   }
+  ],
+  "text": "God said that to people who had lost everything. He did not say He would forget the years. He said He would restore them.",
+  "t0": 18.108,
+  "t1": 24.411
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "THE TIME",
+  "sents": [
+   {
+    "text": "Maybe it is the time.",
+    "quote": false,
+    "t0": 24.911,
+    "t1": 26.106
+   },
+   {
+    "text": "The months you spent stuck, waiting, hurting, or just trying to get through the day.",
+    "quote": false,
+    "t0": 26.291,
+    "t1": 31.072
+   }
+  ],
+  "text": "Maybe it is the time. The months you spent stuck, waiting, hurting, or just trying to get through the day.",
+  "t0": 24.911,
+  "t1": 31.072
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "YOUR TIMES",
+  "sents": [
+   {
+    "text": "It feels like the clock beat you.",
+    "quote": false,
+    "t0": 31.572,
+    "t1": 33.437
+   },
+   {
+    "text": "But your time was never in the clock's hand.",
+    "quote": false,
+    "t0": 33.562,
+    "t1": 36.093
+   }
+  ],
+  "text": "It feels like the clock beat you. But your time was never in the clock's hand.",
+  "t0": 31.572,
+  "t1": 36.093
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "PSALM 31:15",
+  "sents": [
+   {
+    "text": "\"My times are in thy hand: deliver me from the hand of mine enemies, and from them that persecute me.\"",
+    "quote": true,
+    "t0": 36.593,
+    "t1": 43.144
+   }
+  ],
+  "text": "\"My times are in thy hand: deliver me from the hand of mine enemies, and from them that persecute me.\"",
+  "t0": 36.593,
+  "t1": 43.144
+ },
+ {
+  "i": 7,
+  "sec": 7,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, my times are in Your hand.",
+    "quote": false,
+    "t0": 43.644,
+    "t1": 45.729
+   },
+   {
+    "text": "Redeem the months I thought were wasted, and use every one of them.",
+    "quote": false,
+    "t0": 45.859,
+    "t1": 49.409
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 49.519,
+    "t1": 51.485
+   }
+  ],
+  "text": "Lord, my times are in Your hand. Redeem the months I thought were wasted, and use every one of them. In Jesus' name, Amen.",
+  "t0": 43.644,
+  "t1": 51.485
+ },
+ {
+  "i": 8,
+  "sec": 8,
+  "screen": "YOUR STRENGTH",
+  "sents": [
+   {
+    "text": "Maybe it is your strength.",
+    "quote": false,
+    "t0": 51.985,
+    "t1": 53.297
+   },
+   {
+    "text": "You started this year strong, and you are ending it worn out.",
+    "quote": false,
+    "t0": 53.485,
+    "t1": 57.033
+   }
+  ],
+  "text": "Maybe it is your strength. You started this year strong, and you are ending it worn out.",
+  "t0": 51.985,
+  "t1": 57.033
+ },
+ {
+  "i": 9,
+  "sec": 9,
+  "screen": "POWER TO THE FAINT",
+  "sents": [
+   {
+    "text": "He does not wait for you to be strong.",
+    "quote": false,
+    "t0": 57.533,
+    "t1": 59.53
+   },
+   {
+    "text": "He gives strength to the ones who have none left.",
+    "quote": false,
+    "t0": 59.678,
+    "t1": 62.35
+   }
+  ],
+  "text": "He does not wait for you to be strong. He gives strength to the ones who have none left.",
+  "t0": 57.533,
+  "t1": 62.35
+ },
+ {
+  "i": 10,
+  "sec": 10,
+  "screen": "ISAIAH 40:29",
+  "sents": [
+   {
+    "text": "\"He giveth power to the faint; and to them that have no might he increaseth strength.\"",
+    "quote": true,
+    "t0": 62.85,
+    "t1": 67.795
+   }
+  ],
+  "text": "\"He giveth power to the faint; and to them that have no might he increaseth strength.\"",
+  "t0": 62.85,
+  "t1": 67.795
+ },
+ {
+  "i": 11,
+  "sec": 11,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, I am faint tonight.",
+    "quote": false,
+    "t0": 68.295,
+    "t1": 69.648
+   },
+   {
+    "text": "I have no might left.",
+    "quote": false,
+    "t0": 69.878,
+    "t1": 71.128
+   },
+   {
+    "text": "Give me Your strength, and let me rest.",
+    "quote": false,
+    "t0": 71.32,
+    "t1": 73.478
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 73.628,
+    "t1": 75.478
+   }
+  ],
+  "text": "Lord, I am faint tonight. I have no might left. Give me Your strength, and let me rest. In Jesus' name, Amen.",
+  "t0": 68.295,
+  "t1": 75.478
+ },
+ {
+  "i": 12,
+  "sec": 12,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Now, pray with me.",
+    "quote": false,
+    "t0": 75.978,
+    "t1": 77.344
+   }
+  ],
+  "text": "Now, pray with me.",
+  "t0": 75.978,
+  "t1": 77.344
+ },
+ {
+  "i": 13,
+  "sec": 13,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Lord, this year took a lot from me.",
+    "quote": false,
+    "t0": 77.844,
+    "t1": 79.774
+   },
+   {
+    "text": "I bring You the time, the money, the people, my strength, and my fire.",
+    "quote": false,
+    "t0": 79.884,
+    "t1": 85.008
+   }
+  ],
+  "text": "Lord, this year took a lot from me. I bring You the time, the money, the people, my strength, and my fire.",
+  "t0": 77.844,
+  "t1": 85.008
+ },
+ {
+  "i": 14,
+  "sec": 14,
+  "screen": "RESTORE THE YEARS",
+  "sents": [
+   {
+    "text": "Restore the years the locust has eaten.",
+    "quote": false,
+    "t0": 85.508,
+    "t1": 87.771
+   },
+   {
+    "text": "Make something beautiful out of what I thought was wasted.",
+    "quote": false,
+    "t0": 87.981,
+    "t1": 90.926
+   }
+  ],
+  "text": "Restore the years the locust has eaten. Make something beautiful out of what I thought was wasted.",
+  "t0": 85.508,
+  "t1": 90.926
+ },
+ {
+  "i": 15,
+  "sec": 15,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "I lie down now, and I leave this whole year in Your hands.",
+    "quote": false,
+    "t0": 91.426,
+    "t1": 94.347
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 94.517,
+    "t1": 96.378
+   }
+  ],
+  "text": "I lie down now, and I leave this whole year in Your hands. In Jesus' name, Amen.",
+  "t0": 91.426,
+  "t1": 96.378
+ },
+ {
+  "i": 16,
+  "sec": 16,
+  "screen": "PSALM 30:5",
+  "sents": [
+   {
+    "text": "\"For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning.\"",
+    "quote": true,
+    "t0": 96.878,
+    "t1": 104.787
+   }
+  ],
+  "text": "\"For his anger endureth but a moment; in his favour is life: weeping may endure for a night, but joy cometh in the morning.\"",
+  "t0": 96.878,
+  "t1": 104.787
+ },
+ {
+  "i": 17,
+  "sec": 17,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full night prayer is on our channel.",
+    "quote": false,
+    "t0": 105.287,
+    "t1": 107.08
+   },
+   {
+    "text": "Pray it with us tonight.",
+    "quote": false,
+    "t0": 107.292,
+    "t1": 108.68
+   }
+  ],
+  "text": "The full night prayer is on our channel. Pray it with us tonight.",
+  "t0": 105.287,
+  "t1": 108.68
+ }
+]

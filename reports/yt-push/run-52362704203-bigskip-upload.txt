@@ -1,0 +1,11 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+[VOICE GATE] PASS When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11  PASS mean 4.184 min 3.834 flat 0.0407
+2026-12-29-jer2911-v5.json -> KVsB9n3FLtk uploaded; goes public 2026-12-29T11:00:00Z 
+[VOICE GATE] PASS Said Something You Regret? Morning Prayer to Guard Your Mout PASS mean 4.187 min 3.931 flat 0.0389
+2027-01-02-guard-ps1413-v3.json -> mHUGzePOAJk uploaded; goes public 2027-01-02T11:00:00Z 
+
+SUMMARY upload profile=bp done=2 failed=0 still queued=0
+=== profile bigskip ===
+profile: bigskip channel: Big Skip UCw_zfZtPSIg_LjQURb3o6MQ
+Nothing to upload.

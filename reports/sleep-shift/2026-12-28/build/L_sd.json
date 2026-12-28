@@ -1,0 +1,65 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "DOING THE MATH AGAIN?",
+  "text": "Doing the math in your head again tonight?",
+  "ids": [
+   "x02_00"
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "HE KNOWS THE NEED",
+  "text": "Your Father already knows every number on that list.",
+  "ids": [
+   "n11_00"
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "MATTHEW 6:33",
+  "text": "\"But seek ye first the kingdom of God, and his righteousness; and all these things shall be added unto you.\"",
+  "ids": [
+   "n12_00"
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "HE GIVES SLEEP",
+  "text": "Working yourself to the bone was never the way He meant to provide for you.",
+  "ids": [
+   "n15_00"
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "PSALM 127:2",
+  "text": "\"It is vain for you to rise up early, to sit up late, to eat the bread of sorrows: for so he giveth his beloved sleep.\"",
+  "ids": [
+   "n16_00"
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "text": "Father, I put You first tonight, before the bills. Add what this house needs, and give me rest. In Jesus' name, Amen.",
+  "ids": [
+   "n13_00"
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "text": "The full night prayer is on our channel. Pray it with us tonight.",
+  "ids": [
+   "x07_00"
+  ]
+ }
+]

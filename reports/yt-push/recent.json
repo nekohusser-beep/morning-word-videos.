@@ -1,6 +1,66 @@
 {
- "made_utc": "2026-12-28T02:39:56.468300Z",
+ "made_utc": "2026-12-28T20:17:46.379821Z",
  "videos": [
+  {
+   "id": "GX8Y2g4wvy4",
+   "title": "Why Did Peter Sink When He Was Walking on Water?",
+   "published_utc": "2026-12-28T19:30:19Z",
+   "publish_at_utc": null,
+   "privacy": "public",
+   "kind": "short",
+   "seconds": 40,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 16
+  },
+  {
+   "id": "mHUGzePOAJk",
+   "title": "Said Something You Regret? Morning Prayer to Guard Your Mouth | Psalm 141:3",
+   "published_utc": "2026-12-28T18:58:05Z",
+   "publish_at_utc": "2027-01-02T11:00:00Z",
+   "privacy": "private",
+   "kind": "long",
+   "seconds": 484,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 15
+  },
+  {
+   "id": "KVsB9n3FLtk",
+   "title": "When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer",
+   "published_utc": "2026-12-28T18:56:13Z",
+   "publish_at_utc": "2026-12-29T11:00:00Z",
+   "privacy": "private",
+   "kind": "long",
+   "seconds": 488,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 14
+  },
+  {
+   "id": "bDFAkHh-664",
+   "title": "Know You Were Wrong? Pray This Before You Say Sorry | Proverbs 28:13",
+   "published_utc": "2026-12-28T17:00:27Z",
+   "publish_at_utc": null,
+   "privacy": "public",
+   "kind": "short",
+   "seconds": 38,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 10
+  },
+  {
+   "id": "DDCJJ_f0LSI",
+   "title": "Can't Forgive Them? Morning Prayer for a Heart That Forgives | Ephesians 4:32",
+   "published_utc": "2026-12-28T11:00:14Z",
+   "publish_at_utc": null,
+   "privacy": "public",
+   "kind": "long",
+   "seconds": 305,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 15
+  },
   {
    "id": "uvyyNFyz3uo",
    "title": "Still Angry Tonight? Don't Sleep On It | Ephesians 4:26",
@@ -42,7 +102,7 @@
    "title": "Said Something You Regret? Morning Prayer to Guard Your Mouth | Psalm 141:3",
    "published_utc": "2026-12-27T11:00:15Z",
    "publish_at_utc": null,
-   "privacy": "public",
+   "privacy": "private",
    "kind": "long",
    "seconds": 486,
    "categoryId": "22",
@@ -122,18 +182,6 @@
    "tag_count": 10
   },
   {
-   "id": "DDCJJ_f0LSI",
-   "title": "Can't Forgive Them? Morning Prayer for a Heart That Forgives | Ephesians 4:32",
-   "published_utc": "2026-12-26T15:20:43Z",
-   "publish_at_utc": "2026-12-28T11:00:00Z",
-   "privacy": "private",
-   "kind": "long",
-   "seconds": 305,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 15
-  },
-  {
    "id": "4g1PlT5NKZI",
    "title": "Too Proud to Say Sorry? Prayer to Admit When You Are Wrong | Prayer for Humility | Proverbs 28:13",
    "published_utc": "2026-12-26T11:00:31Z",
@@ -161,7 +209,7 @@
    "id": "1J8aFRzDRJQ",
    "title": "When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer",
    "published_utc": "2026-12-26T03:02:27Z",
-   "publish_at_utc": "2026-12-29T11:00:00Z",
+   "publish_at_utc": null,
    "privacy": "private",
    "kind": "long",
    "seconds": 491,
@@ -297,42 +345,6 @@
    "privacy": "private",
    "kind": "short",
    "seconds": 42,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 10
-  },
-  {
-   "id": "bDFAkHh-664",
-   "title": "Know You Were Wrong? Pray This Before You Say Sorry | Proverbs 28:13",
-   "published_utc": "2026-12-25T22:01:27Z",
-   "publish_at_utc": "2026-12-28T17:00:00Z",
-   "privacy": "private",
-   "kind": "short",
-   "seconds": 38,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 10
-  },
-  {
-   "id": "_qs_DOjVyAE",
-   "title": "Don't Wait to Fix It With Your Family | Matthew 5:24",
-   "published_utc": "2026-12-25T20:00:38Z",
-   "publish_at_utc": null,
-   "privacy": "public",
-   "kind": "short",
-   "seconds": 37,
-   "categoryId": "22",
-   "language": "en-US",
-   "tag_count": 12
-  },
-  {
-   "id": "LRRBJoWEmqI",
-   "title": "Said It Again? Pray This Before You Speak | Psalm 141:3",
-   "published_utc": "2026-12-25T17:00:19Z",
-   "publish_at_utc": null,
-   "privacy": "private",
-   "kind": "short",
-   "seconds": 39,
    "categoryId": "22",
    "language": "en",
    "tag_count": 10

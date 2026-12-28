@@ -39,5 +39,10 @@
  "playlist_names": [
   "Morning Prayers | Start Your Day with God (KJV)"
  ],
- "voice_fix": "Release guard-ps1413 = the gated file with that one sentence cut out (about 2.2 s). Voice gate check.py PASS on the cut file (tmp-s1228-cutout).-v3"
+ "voice_fix": "Release guard-ps1413 = the gated file with that one sentence cut out (about 2.2 s). Voice gate check.py PASS on the cut file (tmp-s1228-cutout).-v3",
+ "result": {
+  "time_utc": "2026-12-28T18:56:35",
+  "video_id": "mHUGzePOAJk",
+  "result": "uploaded; goes public 2027-01-02T11:00:00Z"
+ }
 }

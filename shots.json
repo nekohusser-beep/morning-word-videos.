@@ -1,0 +1,214 @@
+{
+ "hook_cuts": [
+  3,
+  6
+ ],
+ "clips": {
+  "n_bed_lie2": "https://videos.pexels.com/video-files/6944069/6944069-hd_2048_1080_25fps.mp4",
+  "n_bed_his": "https://videos.pexels.com/video-files/5983688/5983688-hd_1920_1080_25fps.mp4",
+  "n_phone_bed1": "https://videos.pexels.com/video-files/8070886/8070886-hd_2048_1080_25fps.mp4",
+  "n_win_sad": "https://videos.pexels.com/video-files/6654157/6654157-hd_1920_1080_25fps.mp4",
+  "n_window_silh": "https://videos.pexels.com/video-files/8860242/8860242-hd_2048_1080_25fps.mp4",
+  "star_lake": "https://videos.pexels.com/video-files/3493603/3493603-hd_1920_1080_25fps.mp4",
+  "moon3": "https://videos.pexels.com/video-files/15432968/15432968-hd_1920_1080_30fps.mp4",
+  "n_candles": "https://videos.pexels.com/video-files/4707807/4707807-hd_2048_1080_30fps.mp4",
+  "n_stars3": "https://videos.pexels.com/video-files/14058189/14058189-hd_1920_1080_24fps.mp4",
+  "moon_tree2": "https://videos.pexels.com/video-files/11533576/11533576-hd_1920_1080_30fps.mp4",
+  "candle4": "https://videos.pexels.com/video-files/855262/855262-hd_1920_1080_25fps.mp4",
+  "d22_hug_mother": "https://videos.pexels.com/video-files/6296661/6296661-hd_1920_1080_25fps.mp4",
+  "d22_fam_hug": "https://videos.pexels.com/video-files/5616686/5616686-hd_1920_1080_25fps.mp4",
+  "desert_walkers": "https://videos.pexels.com/video-files/8470927/8470927-hd_1920_1080_30fps.mp4",
+  "desert_aerial": "https://videos.pexels.com/video-files/10471898/10471898-hd_1920_1080_30fps.mp4",
+  "desert_mtn": "https://videos.pexels.com/video-files/3059062/3059062-hd_1920_1080_24fps.mp4",
+  "desert_d1": "https://videos.pexels.com/video-files/7292176/7292176-hd_1920_1080_24fps.mp4",
+  "p_woman_pray": "https://videos.pexels.com/video-files/5366833/5366833-hd_1920_1080_25fps.mp4",
+  "candle5": "https://videos.pexels.com/video-files/5675905/5675905-hd_1920_1080_30fps.mp4",
+  "calc2": "https://videos.pexels.com/video-files/6964247/6964247-hd_1920_1080_25fps.mp4",
+  "cash1": "https://videos.pexels.com/video-files/5981723/5981723-hd_2048_1080_25fps.mp4",
+  "d22_man_paperwork": "https://videos.pexels.com/video-files/9464299/9464299-hd_2048_1080_30fps.mp4",
+  "countmoney": "https://videos.pexels.com/video-files/5466774/5466774-hd_1920_1080_25fps.mp4",
+  "bread2": "https://videos.pexels.com/video-files/3249450/3249450-hd_1920_1080_25fps.mp4",
+  "bib3": "https://videos.pexels.com/video-files/10490303/10490303-hd_1920_1080_30fps.mp4",
+  "kneel_pray2": "https://videos.pexels.com/video-files/8720438/8720438-hd_1920_1080_25fps.mp4",
+  "candle3": "https://videos.pexels.com/video-files/5767251/5767251-hd_1920_1080_30fps.mp4",
+  "d22_tired_office": "https://videos.pexels.com/video-files/7693409/7693409-hd_1920_1080_25fps.mp4",
+  "work_stress": "https://videos.pexels.com/video-files/7581377/7581377-hd_1920_1080_30fps.mp4",
+  "office_empty": "https://videos.pexels.com/video-files/8347237/8347237-hd_1920_1080_25fps.mp4",
+  "nw_getsleep": "https://videos.pexels.com/video-files/7556229/7556229-hd_1920_1080_25fps.mp4",
+  "wsleep1": "https://videos.pexels.com/video-files/6639660/6639660-hd_2048_1080_25fps.mp4",
+  "n_bed_his2": "https://videos.pexels.com/video-files/5983702/5983702-hd_1920_1080_25fps.mp4",
+  "d22_woman_hospbed": "https://videos.pexels.com/video-files/6130036/6130036-hd_1920_1080_30fps.mp4",
+  "d22_hosp_hall1": "https://videos.pexels.com/video-files/5203510/5203510-hd_1920_1080_30fps.mp4",
+  "p_mom_son_sleep": "https://videos.pexels.com/video-files/6210002/6210002-hd_1920_1080_25fps.mp4",
+  "moon7": "https://videos.pexels.com/video-files/3579494/3579494-hd_1920_1080_30fps.mp4",
+  "n_stars9": "https://videos.pexels.com/video-files/5338469/5338469-hd_1920_1080_30fps.mp4",
+  "nw_boysleep1": "https://videos.pexels.com/video-files/7413268/7413268-hd_1920_1080_25fps.mp4",
+  "nw_window_night": "https://videos.pexels.com/video-files/4029316/4029316-hd_1920_1080_30fps.mp4",
+  "n_chair_sad": "https://videos.pexels.com/video-files/7274826/7274826-hd_2048_1080_25fps.mp4",
+  "m_cry6": "https://videos.pexels.com/video-files/8626640/8626640-hd_1920_1080_25fps.mp4",
+  "n_win_beside": "https://videos.pexels.com/video-files/4360567/4360567-hd_1920_1080_24fps.mp4",
+  "rain_win1": "https://videos.pexels.com/video-files/5197762/5197762-hd_1920_1080_25fps.mp4",
+  "n_rain_slide": "https://videos.pexels.com/video-files/3130376/3130376-hd_1920_1080_24fps.mp4",
+  "w_church_cry2": "https://videos.pexels.com/video-files/6284280/6284280-hd_2048_1080_25fps.mp4",
+  "nx_prayclose": "https://videos.pexels.com/video-files/8720440/8720440-hd_1920_1080_25fps.mp4",
+  "walk_silh": "https://videos.pexels.com/video-files/4512217/4512217-hd_1920_1080_25fps.mp4",
+  "cross_b": "https://videos.pexels.com/video-files/17116294/17116294-hd_1920_1080_30fps.mp4",
+  "crucifix": "https://videos.pexels.com/video-files/7312220/7312220-hd_1920_1080_25fps.mp4",
+  "cave_out2": "https://videos.pexels.com/video-files/3064204/3064204-hd_1920_1080_24fps.mp4",
+  "cross_a": "https://videos.pexels.com/video-files/15631796/15631796-hd_1920_1080_30fps.mp4",
+  "m_rays7": "https://videos.pexels.com/video-files/3150369/3150369-hd_2048_1080_25fps.mp4",
+  "sunrise_tl4": "https://videos.pexels.com/video-files/5966258/5966258-hd_1920_1080_30fps.mp4",
+  "nw_rise": "https://videos.pexels.com/video-files/5639717/5639717-hd_2048_1080_25fps.mp4",
+  "pray_church": "https://videos.pexels.com/video-files/7219035/7219035-hd_1920_1080_25fps.mp4",
+  "nx_pray4": "https://videos.pexels.com/video-files/5206032/5206032-hd_1920_1080_25fps.mp4",
+  "n_candle_light": "https://videos.pexels.com/video-files/6547523/6547523-hd_1920_1080_30fps.mp4",
+  "lake_fog": "https://videos.pexels.com/video-files/6081600/6081600-hd_1920_1080_25fps.mp4",
+  "riv4": "https://videos.pexels.com/video-files/13978913/13978913-hd_1920_1080_24fps.mp4",
+  "bed_sleep": "https://videos.pexels.com/video-files/5983694/5983694-hd_1920_1080_25fps.mp4",
+  "moon8": "https://videos.pexels.com/video-files/11374206/11374206-hd_1920_1080_60fps.mp4",
+  "sun_tl3": "https://videos.pexels.com/video-files/4731823/4731823-hd_1920_1080_30fps.mp4",
+  "dirt_sunrise": "https://videos.pexels.com/video-files/18089239/18089239-hd_2048_1080_30fps.mp4",
+  "star_mtn": "https://videos.pexels.com/video-files/13423306/13423306-hd_1920_1080_24fps.mp4",
+  "m_sunrise_v": "https://videos.pexels.com/video-files/856033/856033-hd_1920_1080_30fps.mp4"
+ },
+ "lines": [
+  [
+   "n_bed_lie2",
+   "n_bed_his",
+   "n_phone_bed1"
+  ],
+  [
+   "n_win_sad",
+   "n_window_silh"
+  ],
+  [
+   "star_lake",
+   "moon3"
+  ],
+  [
+   "n_candles"
+  ],
+  [
+   "n_stars3",
+   "moon_tree2"
+  ],
+  [
+   "candle4"
+  ],
+  [
+   "d22_hug_mother",
+   "d22_fam_hug"
+  ],
+  [
+   "desert_walkers",
+   "desert_aerial"
+  ],
+  [
+   "desert_mtn",
+   "desert_d1"
+  ],
+  [
+   "p_woman_pray",
+   "candle5"
+  ],
+  [
+   "calc2",
+   "cash1",
+   "d22_man_paperwork"
+  ],
+  [
+   "countmoney"
+  ],
+  [
+   "bread2",
+   "bib3"
+  ],
+  [
+   "kneel_pray2",
+   "candle3"
+  ],
+  [
+   "d22_tired_office",
+   "work_stress"
+  ],
+  [
+   "office_empty"
+  ],
+  [
+   "nw_getsleep",
+   "wsleep1"
+  ],
+  [
+   "n_bed_his2"
+  ],
+  [
+   "d22_woman_hospbed",
+   "d22_hosp_hall1"
+  ],
+  [
+   "p_mom_son_sleep"
+  ],
+  [
+   "moon7",
+   "n_stars9"
+  ],
+  [
+   "nw_boysleep1",
+   "nw_window_night"
+  ],
+  [
+   "n_chair_sad",
+   "m_cry6"
+  ],
+  [
+   "n_win_beside"
+  ],
+  [
+   "rain_win1",
+   "n_rain_slide"
+  ],
+  [
+   "w_church_cry2",
+   "nx_prayclose"
+  ],
+  [
+   "walk_silh",
+   "cross_b"
+  ],
+  [
+   "crucifix",
+   "cave_out2"
+  ],
+  [
+   "cross_a",
+   "m_rays7"
+  ],
+  [
+   "sunrise_tl4",
+   "nw_rise"
+  ],
+  [
+   "pray_church"
+  ],
+  [
+   "nx_pray4",
+   "n_candle_light"
+  ],
+  [
+   "lake_fog",
+   "riv4"
+  ],
+  [
+   "bed_sleep",
+   "moon8"
+  ],
+  [
+   "sun_tl3",
+   "dirt_sunrise"
+  ],
+  [
+   "star_mtn",
+   "m_sunrise_v"
+  ]
+ ]
+}

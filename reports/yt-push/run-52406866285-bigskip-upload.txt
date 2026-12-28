@@ -1,0 +1,9 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+[VOICE GATE] PASS No Way Out? God Will Make a Way | Prayer for a Breakthrough  PASS mean 4.245 min 4.074 flat 0.039
+2027-01-03-mway-v8.json -> tnhB7QOhEOk uploaded; goes public 2027-01-03T17:00:00Z 
+
+SUMMARY upload profile=bp done=1 failed=0 still queued=0
+=== profile bigskip ===
+profile: bigskip channel: Big Skip UCw_zfZtPSIg_LjQURb3o6MQ
+Nothing to upload.

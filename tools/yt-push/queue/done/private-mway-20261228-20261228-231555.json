@@ -1,0 +1,25 @@
+{
+ "job": [
+  {
+   "video_id": "TIjXxGeUl0I",
+   "privacy": "private",
+   "note": "Neko Dec 28: spoken 'pray with you' line + old voice; replaced by mway-v8 (Jan 3 12 PM ET). 5 views."
+  }
+ ],
+ "results": [
+  {
+   "video_id": "TIjXxGeUl0I",
+   "mode": "apply",
+   "time_utc": "2026-12-28T23:15:47",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "No Way Out? God Will Make a Way | Prayer for a Breakthrough | Isaiah 43:19",
+   "rollback": "reports/yt-push/rollback/TIjXxGeUl0I-20261228-231548.json"
+  }
+ ]
+}

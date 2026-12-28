@@ -1,9 +1,9 @@
 {
- "private-pray-line-20261228.json": [
+ "private-mway-20261228.json": [
   {
-   "video_id": "1J8aFRzDRJQ",
+   "video_id": "TIjXxGeUl0I",
    "mode": "apply",
-   "time_utc": "2026-12-28T18:51:16",
+   "time_utc": "2026-12-28T23:15:47",
    "changed": [
     "privacy -> private, schedule cleared"
    ],
@@ -11,22 +11,8 @@
     "metadata already matches"
    ],
    "errors": [],
-   "live_title": "When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer",
-   "rollback": "reports/yt-push/rollback/1J8aFRzDRJQ-20261228-185117.json"
-  },
-  {
-   "video_id": "npOWUrXLcVY",
-   "mode": "apply",
-   "time_utc": "2026-12-28T18:51:24",
-   "changed": [
-    "privacy -> private, schedule cleared"
-   ],
-   "skipped": [
-    "metadata already matches"
-   ],
-   "errors": [],
-   "live_title": "Said Something You Regret? Morning Prayer to Guard Your Mouth | Psalm 141:3",
-   "rollback": "reports/yt-push/rollback/npOWUrXLcVY-20261228-185124.json"
+   "live_title": "No Way Out? God Will Make a Way | Prayer for a Breakthrough | Isaiah 43:19",
+   "rollback": "reports/yt-push/rollback/TIjXxGeUl0I-20261228-231548.json"
   }
  ]
 }

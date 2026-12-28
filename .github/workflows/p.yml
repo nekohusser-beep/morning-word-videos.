@@ -1,0 +1,15 @@
+name: s1228-parts
+on: {push: {branches: [tmp-s1228-parts]}}
+permissions: {contents: write}
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - run: |
+          RID=$(for p in 1 2; do gh api "repos/${{ github.repository }}/releases?per_page=100&page=$p" --jq '.[]|select(.tag_name=="mway-v8")|.id'; done | head -1)
+          AID=$(gh api "repos/${{ github.repository }}/releases/$RID/assets" --jq '.[]|select(.name|endswith("1080p.mp4"))|.id')
+          gh api -H "Accept: application/octet-stream" "repos/${{ github.repository }}/releases/assets/$AID" > out.mp4
+          mkdir up; sha256sum out.mp4 | cut -d' ' -f1 > up/sha.txt; split -b 90m -d -a 2 out.mp4 up/mway-v8_p; ls -la up
+          cd up; git init -q; git checkout -q -b up-v1228-mway-v8; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm parts
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" up-v1228-mway-v8

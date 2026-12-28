@@ -1,0 +1,1 @@
+FAIL out.mp4 FAIL mean 4.148 min 3.77 flat 0.0449; window 515.0s scores 3.77 (< 3.8)

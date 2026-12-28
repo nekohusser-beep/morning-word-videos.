@@ -1,0 +1,7 @@
+PASS 2 Minute Prayer Strong One phone.mp4 PASS mean 4.206 min 4.027 flat 0.0437
+FAIL Morning Long God Isnt Listening phone.mp4 FAIL mean 3.916 min 3.666 flat 0.0603; window 105.0s scores 3.666 (< 3.8); mean 3.916 (< 4.0); flatness 0.0603 (> 0.054, airy/robotic)
+FAIL Night Long Tired of Being the Strong One phone.mp4 FAIL mean 3.903 min 3.521 flat 0.0585; window 25.0s scores 3.521 (< 3.8); mean 3.903 (< 4.0); flatness 0.0585 (> 0.054, airy/robotic)
+PASS Short 1a Same Prayer All Year phone.mp4 PASS mean 4.234 min 4.136 flat 0.0471
+PASS Short 1b God Stopped Listening phone.mp4 PASS mean 4.156 min 4.05 flat 0.0462
+PASS Short 2a Everybody Leans on You phone.mp4 PASS mean 4.236 min 4.184 flat 0.0457
+PASS Short 2b Doing the Math Again phone.mp4 PASS mean 4.15 min 3.996 flat 0.0425

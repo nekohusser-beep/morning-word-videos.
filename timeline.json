@@ -1,0 +1,172 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "SAME PRAYER ALL YEAR?",
+  "sents": [
+   {
+    "text": "Been praying the same prayer all year?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 2.222
+   }
+  ],
+  "text": "Been praying the same prayer all year?",
+  "t0": 0.0,
+  "t1": 2.222
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "HEAVEN FEELS QUIET",
+  "sents": [
+   {
+    "text": "And this morning, heaven still feels quiet.",
+    "quote": false,
+    "t0": 2.722,
+    "t1": 5.193
+   },
+   {
+    "text": "You are starting to wonder if He even hears you.",
+    "quote": false,
+    "t0": 5.442,
+    "t1": 7.966
+   }
+  ],
+  "text": "And this morning, heaven still feels quiet. You are starting to wonder if He even hears you.",
+  "t0": 2.722,
+  "t1": 7.966
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "PSALM 13:1",
+  "sents": [
+   {
+    "text": "\"How long wilt thou forget me, O LORD? for ever? how long wilt thou hide thy face from me?\"",
+    "quote": true,
+    "t0": 8.466,
+    "t1": 13.55
+   }
+  ],
+  "text": "\"How long wilt thou forget me, O LORD? for ever? how long wilt thou hide thy face from me?\"",
+  "t0": 8.466,
+  "t1": 13.55
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "DAVID ASKED IT TOO",
+  "sents": [
+   {
+    "text": "That is in the Bible.",
+    "quote": false,
+    "t0": 14.05,
+    "t1": 15.604
+   },
+   {
+    "text": "David prayed it.",
+    "quote": false,
+    "t0": 15.814,
+    "t1": 16.844
+   },
+   {
+    "text": "God put your question in His own book, so you would know you are not the first to feel this.",
+    "quote": false,
+    "t0": 17.054,
+    "t1": 21.708
+   }
+  ],
+  "text": "That is in the Bible. David prayed it. God put your question in His own book, so you would know you are not the first to feel this.",
+  "t0": 14.05,
+  "t1": 21.708
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "KEEP ASKING",
+  "sents": [
+   {
+    "text": "Keep asking.",
+    "quote": false,
+    "t0": 22.208,
+    "t1": 22.944
+   },
+   {
+    "text": "Jesus told a story about a widow who would not stop knocking, so we would not give up.",
+    "quote": false,
+    "t0": 23.144,
+    "t1": 27.473
+   }
+  ],
+  "text": "Keep asking. Jesus told a story about a widow who would not stop knocking, so we would not give up.",
+  "t0": 22.208,
+  "t1": 27.473
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "LUKE 18:1",
+  "sents": [
+   {
+    "text": "\"And he spake a parable unto them to this end, that men ought always to pray, and not to faint;\"",
+    "quote": true,
+    "t0": 27.973,
+    "t1": 33.649
+   }
+  ],
+  "text": "\"And he spake a parable unto them to this end, that men ought always to pray, and not to faint;\"",
+  "t0": 27.973,
+  "t1": 33.649
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "Thank You, Jesus, that silence is not the end of the story.",
+    "quote": false,
+    "t0": 34.149,
+    "t1": 37.011
+   },
+   {
+    "text": "I trust You with this day.",
+    "quote": false,
+    "t0": 37.211,
+    "t1": 39.061
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 39.214,
+    "t1": 41.381
+   }
+  ],
+  "text": "Thank You, Jesus, that silence is not the end of the story. I trust You with this day. In Jesus' name, Amen.",
+  "t0": 34.149,
+  "t1": 41.381
+ },
+ {
+  "i": 7,
+  "sec": 7,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full morning prayer for when God feels silent is on our channel.",
+    "quote": false,
+    "t0": 41.881,
+    "t1": 45.557
+   },
+   {
+    "text": "Pray it with us.",
+    "quote": false,
+    "t0": 45.711,
+    "t1": 46.789
+   }
+  ],
+  "text": "The full morning prayer for when God feels silent is on our channel. Pray it with us.",
+  "t0": 41.881,
+  "t1": 46.789
+ }
+]

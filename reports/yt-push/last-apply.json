@@ -1,208 +1,32 @@
 {
- "no-pray-with-you-20261228.json": [
-  {
-   "video_id": "npOWUrXLcVY",
-   "mode": "apply",
-   "time_utc": "2026-12-28T18:03:12",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "Said Something You Regret? Morning Prayer to Guard Your Mouth | Psalm 141:3",
-   "rollback": "reports/yt-push/rollback/npOWUrXLcVY-20261228-180312.json"
-  },
+ "private-pray-line-20261228.json": [
   {
    "video_id": "1J8aFRzDRJQ",
    "mode": "apply",
-   "time_utc": "2026-12-28T18:03:21",
+   "time_utc": "2026-12-28T18:51:16",
    "changed": [
-    "description"
+    "privacy -> private, schedule cleared"
    ],
-   "skipped": [],
+   "skipped": [
+    "metadata already matches"
+   ],
    "errors": [],
    "live_title": "When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer",
-   "rollback": "reports/yt-push/rollback/1J8aFRzDRJQ-20261228-180321.json"
+   "rollback": "reports/yt-push/rollback/1J8aFRzDRJQ-20261228-185117.json"
   },
   {
-   "video_id": "TIjXxGeUl0I",
+   "video_id": "npOWUrXLcVY",
    "mode": "apply",
-   "time_utc": "2026-12-28T18:03:30",
+   "time_utc": "2026-12-28T18:51:24",
    "changed": [
-    "description"
+    "privacy -> private, schedule cleared"
    ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "No Way Out? God Will Make a Way | Prayer for a Breakthrough | Isaiah 43:19",
-   "rollback": "reports/yt-push/rollback/TIjXxGeUl0I-20261228-180330.json"
-  },
-  {
-   "video_id": "ohTnlynrLCI",
-   "mode": "apply",
-   "time_utc": "2026-12-28T18:03:40",
-   "changed": [
-    "description"
+   "skipped": [
+    "metadata already matches"
    ],
-   "skipped": [],
    "errors": [],
-   "live_title": "What to Pray When You Feel Lost | Psalm 119:105 KJV Prayer",
-   "rollback": "reports/yt-push/rollback/ohTnlynrLCI-20261228-180340.json"
-  },
-  {
-   "video_id": "wFHJ2jOcpaA",
-   "mode": "apply",
-   "time_utc": "2026-12-28T18:03:50",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "What to Pray When You Feel Alone | John 3:16 KJV Prayer",
-   "rollback": "reports/yt-push/rollback/wFHJ2jOcpaA-20261228-180350.json"
-  },
-  {
-   "video_id": "MHKaV2ibHu8",
-   "mode": "apply",
-   "time_utc": "2026-12-28T18:03:59",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "Running Dry? Before You Pick Up Your Phone, Pray This | Morning Prayer | Psalm 63:1 KJV",
-   "rollback": "reports/yt-push/rollback/MHKaV2ibHu8-20261228-180359.json"
-  },
-  {
-   "video_id": "t03xJrXvsa8",
-   "mode": "apply",
-   "time_utc": "2026-12-28T18:04:08",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "Worn Out? Before You Ask God for More, Pray This | Prayer of Thanksgiving | 1 Chronicles 16:24 KJV",
-   "rollback": "reports/yt-push/rollback/t03xJrXvsa8-20261228-180408.json"
-  },
-  {
-   "video_id": "REUV3RT5XdE",
-   "mode": "apply",
-   "time_utc": "2026-12-28T18:04:18",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "This Verse Is For The Thing You Stopped Praying About | Luke 1:37 KJV",
-   "rollback": "reports/yt-push/rollback/REUV3RT5XdE-20261228-180418.json"
-  },
-  {
-   "video_id": "-lMJauj7uFo",
-   "mode": "apply",
-   "time_utc": "2026-12-28T18:04:28",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "🙏✨ BREAKTHROUGH PRAYER FOR PEACE OVER WORRY ✨🙏 #motivation #jesus #christianshorts",
-   "rollback": "reports/yt-push/rollback/-lMJauj7uFo-20261228-180428.json"
-  },
-  {
-   "video_id": "LvimHluhJtQ",
-   "mode": "apply",
-   "time_utc": "2026-12-28T18:04:37",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "🙏 FINDING PEACE IN TROUBLED TIMES | A Message of Hope & Comfort 🙏",
-   "rollback": "reports/yt-push/rollback/LvimHluhJtQ-20261228-180437.json"
-  },
-  {
-   "video_id": "J-e0h8AdpiY",
-   "mode": "apply",
-   "time_utc": "2026-12-28T18:04:47",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "🔥 COURAGE TO SPEAK",
-   "rollback": "reports/yt-push/rollback/J-e0h8AdpiY-20261228-180447.json"
-  },
-  {
-   "video_id": "DfwszniysTE",
-   "mode": "apply",
-   "time_utc": "2026-12-28T18:04:56",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "🌟 Rising from the Pit: Joseph’s Betrayal and the Faithfulness of God",
-   "rollback": "reports/yt-push/rollback/DfwszniysTE-20261228-180456.json"
-  },
-  {
-   "video_id": "nmpb5KKNVxw",
-   "mode": "apply",
-   "time_utc": "2026-12-28T18:05:06",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "** 🌟Prayer for Strength and Guidance** 🌟   #motivation #graceandpeace #spiritualgrowth #prayer",
-   "rollback": "reports/yt-push/rollback/nmpb5KKNVxw-20261228-180506.json"
-  },
-  {
-   "video_id": "a8Ubnw-fhOQ",
-   "mode": "apply",
-   "time_utc": "2026-12-28T18:05:15",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "*\"🌟 Powerful Morning Prayers for Blessings & Breakthroughs 🙏",
-   "rollback": "reports/yt-push/rollback/a8Ubnw-fhOQ-20261228-180515.json"
-  },
-  {
-   "video_id": "DnpfVt_bR14",
-   "mode": "apply",
-   "time_utc": "2026-12-28T18:05:25",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "🙏 Continuing the Work of Jesus 🙏",
-   "rollback": "reports/yt-push/rollback/DnpfVt_bR14-20261228-180525.json"
-  },
-  {
-   "video_id": "XZtdkCAaJd4",
-   "mode": "apply",
-   "time_utc": "2026-12-28T18:05:34",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "Your Breakthrough is Here",
-   "rollback": "reports/yt-push/rollback/XZtdkCAaJd4-20261228-180535.json"
-  },
-  {
-   "video_id": "EIjr2zkFwLo",
-   "mode": "apply",
-   "time_utc": "2026-12-28T18:05:44",
-   "changed": [
-    "description"
-   ],
-   "skipped": [],
-   "errors": [],
-   "live_title": "**⭐ Welcome to the channel ⭐**",
-   "rollback": "reports/yt-push/rollback/EIjr2zkFwLo-20261228-180544.json"
+   "live_title": "Said Something You Regret? Morning Prayer to Guard Your Mouth | Psalm 141:3",
+   "rollback": "reports/yt-push/rollback/npOWUrXLcVY-20261228-185124.json"
   }
  ]
 }

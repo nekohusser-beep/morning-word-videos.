@@ -1,0 +1,58 @@
+[
+ {
+  "kind": "skip",
+  "text": "Hey, where is Dre? The route sheets are due in ten minutes, and his van is still sitting outside.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 0
+ },
+ {
+  "kind": "skip",
+  "text": "Dre, where are you right now? You were supposed to be here twenty minutes ago.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 1
+ },
+ {
+  "kind": "skip",
+  "text": "Yeah, you did tell me that, and I looked you right in the eye and told you no.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 3
+ },
+ {
+  "kind": "skip",
+  "text": "You know that counts as an unexcused no-show, right? I have to put a point on your record.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 5
+ },
+ {
+  "kind": "skip",
+  "text": "You have one, Dre, and it's the one I'm writing down right now.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 7
+ },
+ {
+  "kind": "skip",
+  "text": "They don't suspend anybody until they hit eight points.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 9
+ },
+ {
+  "kind": "skip",
+  "text": "Dre, do not even think about pulling that tomorrow.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 11
+ },
+ {
+  "kind": "skip",
+  "text": "Hey, where is Dre?",
+  "para_end": true,
+  "in_line": false,
+  "idx": 13
+ }
+]

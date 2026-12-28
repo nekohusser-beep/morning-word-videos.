@@ -23,8 +23,8 @@ jobs:
           AID=$(gh api "repos/${{ github.repository }}/releases/$RID/assets" --jq '.[]|select(.name|endswith("1080p.mp4"))|.id')
           gh api -H "Accept: application/octet-stream" "repos/${{ github.repository }}/releases/assets/$AID" > v.mp4
           A=${{ matrix.a }}; B=${{ matrix.b }}
-          ffmpeg -nostdin -v error -y -i v.mp4 -filter_complex "[0:v]trim=0:$A,setpts=PTS-STARTPTS[v0];[0:v]trim=start=$B,setpts=PTS-STARTPTS[v1];[v0][v1]concat=n=2:v=1:a=0[v];[0:a]atrim=0:$A,asetpts=PTS-STARTPTS[a0];[0:a]atrim=start=$B,asetpts=PTS-STARTPTS[a1];[a0][a1]acrossfade=d=0.08[a]" -map "[v]" -map "[a]" -c:v libx264 -preset slow -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart out.mp4
-          ffprobe -v error -show_entries format=duration -of csv=p=0 v.mp4 out.mp4 > o/${{ matrix.n }}_dur.txt
+          ffmpeg -nostdin -v error -y -i v.mp4 -filter_complex "[0:v]trim=0:$A,setpts=PTS-STARTPTS[v0];[0:v]trim=start=$B,setpts=PTS-STARTPTS[v1];[v0][v1]concat=n=2:v=1:a=0[v];[0:a]atrim=0:$A,asetpts=PTS-STARTPTS[a0];[0:a]atrim=start=$B,asetpts=PTS-STARTPTS[a1];[a0][a1]acrossfade=d=0.08[a]" -map "[v]" -map "[a]" -c:v libx264 -preset medium -crf 17 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart out.mp4
+          for f in v.mp4 out.mp4; do ffprobe -v error -show_entries format=duration -of csv=p=0 $f; done > o/${{ matrix.n }}_dur.txt
           python3 voice-gate/check.py out.mp4 > o/${{ matrix.n }}_gate.txt 2>&1 || true
           ffmpeg -nostdin -v error -ss $(python3 -c "print(max(0,$A-12))") -t 20 -i out.mp4 -ac 1 -ar 16000 a.wav
           python3 -c "

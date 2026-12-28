@@ -1,0 +1,9 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+[VOICE GATE] PASS Why Did Peter Sink When He Was Walking on Water? PASS mean 4.227 min 4.176 flat 0.038
+2026-12-28-peter-water-short.json -> GX8Y2g4wvy4 uploaded; goes public 2026-12-28T19:30:00Z 
+
+SUMMARY upload profile=bp done=1 failed=0 still queued=0
+=== profile bigskip ===
+profile: bigskip channel: Big Skip UCw_zfZtPSIg_LjQURb3o6MQ
+Nothing to upload.

@@ -1,0 +1,54 @@
+=== KEYWORDS: lost books of the bible ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+lost books of the bible                | 44 medium    |  392.3K |   26.9K |  20% |   0%
+lost books of the bible explained      | 43 medium    |  290.8K |   26.7K |  10% |  10%
+lost books of the bible audio          | 41 medium    |  426.6K |    8.3K |   0% |   0%
+lost books of the bible documentary    | 45 medium    |    1.3M |   32.5K |   0% |   0%
+lost books of the bible wendigoon      | 14 very low  |   39.3K |   20.7K |  50% |  40%
+lost books of the bible and the forgot | 21 low       |    6.3K |      2K |  10% |  60%
+lost books of the bible audiobook      | 41 medium    |  352.6K |    8.1K |   0% |   0%
+lost books of the bible gospel of thom | 38 low       |  330.8K |    5.1K |   0% |   0%
+lost books of the bible mary magdalene | 28 low       |  494.2K |    9.5K |   0% |   0%
+what are the lost books of the bible   | 43 medium    |  964.8K |   16.6K |   0% |   0%
+what are the missing books of the bibl | 43 medium    |  347.7K |   33.5K |  10% |   0%
+who removed books from the bible       | 37 low       |    122K |   12.4K |   0% |  20%
+MATCHING (25): lost books of the bible explained | lost books of the bible audio | lost books of the bible documentary | lost books of the bible wendigoon | lost books of the bible and the forgotten books of eden | lost books of the bible audiobook | lost books of the bible gospel of thomas | lost books of the bible mary magdalene | what are the lost books of the bible | all lost books of the bible | 14 lost books of the bible | 7 lost books of the bible | 12 lost books of the bible | the lost books of the bible and why they were removed | apostle gino jennings the lost books of the bible | lost books of bible audio | lost books of the ethiopian bible | every lost books of the bible | lost books from the bible | gino jennings lost books of the bible | lost books in the bible | the lost books of the bible | the lost books of the bible audio | all the lost books of the bible | the lost books of the ethiopian bible
+QUESTIONS (3): what are the lost books of the bible | what are the missing books of the bible | who removed books from the bible
+RELATED (10): missing books of the bible | missing books of the bible removed | i investigated the missing books of the bible | the removed books of the bible | missing books of the bible apocrypha | missing books of the bible audio | all missing books of the bible | missing books of the bible wes huff | the missing books of the bible | the missing books of the bible volume 1
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: book of jasher ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+book of jasher                         | 36 low       |  144.9K |    4.3K |  90% |   0%
+book of jasher part 2                  | 31 low       |  108.6K |    2.1K |  40% |   0%
+book of jasher explained               | 24 low       |   34.1K |    3.4K |  30% |  30%
+book of jasher part 3                  | 30 low       |   83.7K |    1.6K |  40% |   0%
+book of jasher movie                   | 28 low       |   68.6K |   33.2K |  40% |  30%
+book of jasher audiobook               | 31 low       |  178.6K |    4.2K |  40% |  10%
+book of jasher part 1                  | 32 low       |  178.6K |    4.2K |  50% |  10%
+book of jasher part 4                  | 29 low       |     67K |    1.4K |  50% |  30%
+book of jasher audio                   | 29 low       |  211.2K |    4.3K |  30% |  10%
+why was the book of jasher removed     | 20 low       |   10.3K |    1.9K |  30% |  50%
+what is the book of jasher             | 25 low       |   23.2K |      2K |  20% |  30%
+what is the book of jasher all about   | 23 low       |   20.8K |    3.1K |   0% |  40%
+MATCHING (78): book of jasher part 2 | book of jasher explained | book of jasher part 3 | book of jasher movie | book of jasher audiobook | book of jasher part 1 | book of jasher part 4 | book of jasher audio | book of jasher part 5 | book of jasher 1 | why was the book of jasher removed | what is the book of jasher | what is the book of jasher all about | who wrote the book of jasher | is the book of jasher authentic | the book of jasher examined | the book of jasher | the complete book of jasher | book of jasher audio bible | book of jasher animated | book of jasher ai | book of jasher alexander scourby | abraham book of jasher | ancient book of jasher | the book of jasher read by alexander scourby | jasher book of the bible part 2 | jasher book of the bible hindi | jasher book of the bible in telugu | jasher book of the bible part 3 | jasher book of the bible 5 | book of jasher 2 | book of jasher 6 | book of jasher christopher glyn | book of jasher cepher | book of jasher chapter 5 | book of jasher chapter 9 | book of jasher chapter 3 | book of jasher chapter 4 | book of jasher chapter 7 | the book of jasher chapter 1
+QUESTIONS (5): why was the book of jasher removed | what is the book of jasher | what is the book of jasher all about | who wrote the book of jasher | is the book of jasher authentic
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: missing books of the bible ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+missing books of the bible             | 46 medium    |  808.7K |   66.9K |  20% |   0%
+missing books of the bible audio       | 43 medium    |  633.8K |   12.3K |   0% |  10%
+missing books of the bible wes huff    | 39 low       |  914.5K |   35.9K |   0% |  10%
+missing books of the bible removed     | 39 low       |  227.5K |   18.9K |   0% |  10%
+missing books of the bible apocrypha   | 33 low       |  344.5K |     17K |   0% |   0%
+lost books of the bible                | 48 medium    |  177.6K |   27.9K |  40% |  20%
+lost books of the bible audiobook      | 41 medium    |  352.6K |    8.9K |   0% |   0%
+lost books of the bible explained      | 45 medium    |  629.9K |   19.9K |  10% |   0%
+lost books of the bible documentary    | 46 medium    |    1.1M |   76.2K |   0% |  10%
+what are the missing books of the bibl | 44 medium    |  347.7K |   33.8K |  10% |   0%
+how many books of the bible are missin | 43 medium    |  391.9K |   16.7K |  10% |  10%
+who removed books from the bible       | 38 low       |  223.3K |   13.3K |   0% |   0%
+MATCHING (12): missing books of the bible audio | missing books of the bible wes huff | missing books of the bible removed | missing books of the bible apocrypha | what are the missing books of the bible | how many books of the bible are missing | all missing books of the bible | the missing books of the bible volume 1 | i investigated the missing books of the bible | missing books from bible | missing books in bible | the missing books of the bible
+QUESTIONS (5): what are the missing books of the bible | how many books of the bible are missing | who removed books from the bible | what are the lost books of the bible | why were 14 books removed from the bible
+RELATED (18): lost books of the bible | lost books of the bible audiobook | lost books of the bible explained | lost books of the bible documentary | lost books of the bible audio | the lost books of the bible and why they were removed | 12 lost books of the bible | the removed books of the bible | books of the bible taken out | 14 lost books of the bible | all lost books of the bible | lost books of the ethiopian bible | every lost books of the bible | lost books of the bible gospel of thomas | lost books of the bible mary magdalene | the lost books of the bible | the lost books of the bible audio | lost books of the bible wendigoon
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

@@ -1,193 +1,202 @@
 {
  "geo": "US",
- "made_utc": "2026-12-27T17:08:11",
+ "made_utc": "2026-12-28T00:17:48",
  "items": [
   {
-   "query": "bruno fernandes",
-   "traffic": "200+",
-   "pubDate": "Sun, 27 Dec 2026 08:50:00 -0800",
-   "news": [
-    {
-     "title": "Bruno joins 350-club in Forest fixture",
-     "source": "Manchester United"
-    },
-    {
-     "title": "Ex-Chelsea defender: Chelsea should sign Bruno Fernandes if Man Utd are relegated",
-     "source": "\u61c2\u7403\u5e1d"
-    },
-    {
-     "title": "Bruno Fernandes to Chelsea if Man Utd are relegated, says Sinclair",
-     "source": "Tu Futbolero"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "titans vs raiders",
-   "traffic": "200+",
-   "pubDate": "Sun, 27 Dec 2026 08:50:00 -0800",
-   "news": [
-    {
-     "title": "Why Tony Pollard is a must-start in Week 16",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "How to Watch Titans vs. Raiders: TV Channel, Live Stream, Time",
-     "source": "Fox News"
-    },
-    {
-     "title": "Keys to the Game: Eliminating errors, controlling pace essential for Raiders to top Titans",
-     "source": "Raiders.com"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "chicago bears football",
+   "query": "pacers vs nuggets",
    "traffic": "2000+",
-   "pubDate": "Sun, 27 Dec 2026 08:40:00 -0800",
+   "pubDate": "Sun, 27 Dec 2026 16:00:00 -0800",
    "news": [
     {
-     "title": "Sources: Bears' Kyle Monangai avoided major injury on Zaire Franklin leg grab",
-     "source": "ESPN"
+     "title": "Nuggets host Pacers in first ABA-themed night",
+     "source": "NBA.com"
     },
     {
-     "title": "Bears Hope Kyle Monangai Returns For Playoff Push After MCL Sprain",
+     "title": "Indiana Pacers vs Denver Nuggets Prediction, Picks & Odds | NBA Sunday",
+     "source": "Sportsgambler"
+    },
+    {
+     "title": "Preview: Denver Nuggets welcome Indiana Pacers to the Mile High City",
+     "source": "Denver Stiffs"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "parker washington",
+   "traffic": "500+",
+   "pubDate": "Sun, 27 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "Parker Washington Receiving Yards Pick for Jaguars at Cowboys",
+     "source": "DraftKings Network"
+    },
+    {
+     "title": "Parker Washington (shoulder) logs full practice Wednesday",
+     "source": "FantasyPros"
+    },
+    {
+     "title": "Parker Washington Week 16 Outlook for Fantasy Football (2026)",
+     "source": "RotoBaller"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "caricom warning us cuba military",
+   "traffic": "200+",
+   "pubDate": "Sun, 27 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "Caribbean countries offer to mediate talks between Cuba and the US",
+     "source": "The Guardian"
+    },
+    {
+     "title": "Caribbean bloc offers to mediate, warns of \u2018serious impact\u2019 from possible US action in Cuba",
+     "source": "CNN"
+    },
+    {
+     "title": "US-Cuba Tensions: Regional Warning Issued Amid Military Moves",
+     "source": "Newsweek"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "new jumanji movie",
+   "traffic": "200+",
+   "pubDate": "Sun, 27 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "\u2018Jumanji\u2019 Devours Second-Best Franchise Opening With $56M as \u2018Doomsday\u2019 Hits $1.5B Globally",
+     "source": "The Hollywood Reporter"
+    },
+    {
+     "title": "Jumanji: Open World",
+     "source": "Plugged In"
+    },
+    {
+     "title": "Audiences Officially Deliver Their Verdict on Dwayne Johnson's New 126-Minute Action-Adventure Hit",
+     "source": "MovieWeb"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "bruins vs devils",
+   "traffic": "10000+",
+   "pubDate": "Sun, 27 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "Need to Know: Bruins at Devils",
+     "source": "NHL.com"
+    },
+    {
+     "title": "Bruins vs. Devils Score, Live Updates, Highlights From NHL Game",
      "source": "Yahoo Sports"
     },
     {
-     "title": "Packers LB Zaire Franklin says his family was threatened after play with Bears RB Kyle Monangai",
-     "source": "NBC News"
+     "title": "Boston Bruins vs New Jersey Devils Prediction, Picks & Odds | 27 Dec 2026",
+     "source": "Sportsgambler"
     }
    ],
    "hook": false
   },
   {
-   "query": "palantir ceo alex karp",
-   "traffic": "200+",
-   "pubDate": "Sun, 27 Dec 2026 08:40:00 -0800",
+   "query": "nfl mvp odds",
+   "traffic": "2000+",
+   "pubDate": "Sun, 27 Dec 2026 15:50:00 -0800",
    "news": [
     {
-     "title": "Palantir CEO Links AI Acceptance to Shared Wealth",
-     "source": "BeritaJejaring.co.id"
-    },
-    {
-     "title": "Billionaire Alex Karp Says Americans Are 'Not Into Five Trillionaires' While They Make No Money",
-     "source": "Benzinga"
-    },
-    {
-     "title": "Palantir's Karp Warns AI Wealth Is a Ticking Time Bomb for the U.S.",
-     "source": "BigGo Finance"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "vbl codes",
-   "traffic": "200+",
-   "pubDate": "Sun, 27 Dec 2026 08:40:00 -0800",
-   "news": [],
-   "hook": false
-  },
-  {
-   "query": "cardinals vs saints",
-   "traffic": "200+",
-   "pubDate": "Sun, 27 Dec 2026 08:40:00 -0800",
-   "news": [
-    {
-     "title": "Cardinals vs Saints Prediction, Picks & Odds: NFL Week 16 Today",
-     "source": "Covers.com"
-    },
-    {
-     "title": "How to Watch Cardinals vs. Saints: TV Channel, Live Stream, Time",
-     "source": "Fox News"
-    },
-    {
-     "title": "Our Defense vs. Their Offense: Arizona Cardinals",
-     "source": "Canal Street Chronicles"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "is tommy devito playing",
-   "traffic": "200+",
-   "pubDate": "Sun, 27 Dec 2026 08:40:00 -0800",
-   "news": [
-    {
-     "title": "Ex-Bills Reliable Contributor Onto Injured Reserve With Patriots",
+     "title": "Tracy Wolfson Celebrates Brock Purdy's Birthday Ahead Of 49ers vs. Chiefs",
      "source": "Yahoo Sports"
     },
     {
-     "title": "Inactives Analysis: Christian Gonzalez, Rhamondre Stevenson, Tommy DeVito active for Patriots vs. Jets",
-     "source": "Patriots.com"
+     "title": "NFL MVP odds: Joe Burrow\u2019s struggles make Brock Purdy even heavier favorite - The Athletic",
+     "source": "The New York Times"
     },
     {
-     "title": "Patriots injury report: TreVeyon Henderson ruled out, Christian Gonzalez questionable ahead of Jets game",
-     "source": "Boston.com"
+     "title": "With Patrick Mahomes struggling, Brock Purdy\u2019s MVP run could get added juice vs Chiefs",
+     "source": "New York Post"
     }
    ],
    "hook": false
   },
   {
-   "query": "chambersburg",
-   "traffic": "200+",
-   "pubDate": "Sun, 27 Dec 2026 08:40:00 -0800",
+   "query": "greta gerwig",
+   "traffic": "2000+",
+   "pubDate": "Sun, 27 Dec 2026 15:50:00 -0800",
    "news": [
     {
-     "title": "One dead following police pursuit crash in Chambersburg",
-     "source": "ABC27"
+     "title": "Watch the New Narnia: The Magician\u2019s Nephew Trailer",
+     "source": "Netflix"
     },
     {
-     "title": "Driver dies after fleeing state police in Chambersburg",
-     "source": "PennLive.com"
+     "title": "\u2018Meryl Is Playing Jesus Christ?\u2019: Liam Neeson Reacts to Being Replaced as Aslan in New \u2018Narnia\u2019 Movie",
+     "source": "National Catholic Register"
     },
     {
-     "title": "Man killed in fiery crash after fleeing from traffic stop: state police",
-     "source": "WHP Harrisburg"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "mark ingram",
-   "traffic": "200+",
-   "pubDate": "Sun, 27 Dec 2026 08:30:00 -0800",
-   "news": [
-    {
-     "title": "Paul Finebaum gives caller blunt answer when asked to apologize for Big Ten prediction",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Alabama Legend Hurls Accusations at Paul Finebaum Following Curt Cignetti Controversy",
-     "source": "Sports Illustrated"
-    },
-    {
-     "title": "Joel Klatt torches Paul Finebaum\u2019s Big Ten rant with brutal SEC playoff stat",
-     "source": "Awful Announcing"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "princess",
-   "traffic": "200+",
-   "pubDate": "Sun, 27 Dec 2026 08:30:00 -0800",
-   "news": [
-    {
-     "title": "Princess Cruises Sweeps 2026 With Major Awards and New AI Tools",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Princess Cruises wins multiple 2026 global awards for premium cruising",
-     "source": "Data Portuaria"
-    },
-    {
-     "title": "Princess Charlotte Wore a Burgundy Coat and Bow to the 2026 Royal Family Christmas Service",
-     "source": "ELLE"
+     "title": "How \u2018Narnia: The Magician\u2019s Nephew\u2019 reimagines a classic fantasy world",
+     "source": "Entertainment Weekly"
     }
    ],
    "hook": true
+  },
+  {
+   "query": "kenneth walker iii",
+   "traffic": "1000+",
+   "pubDate": "Sun, 27 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "Week 16 fantasy rankings: Kenneth Walker projects as fourth-best RB",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Kenneth Walker III Week 16 Outlook - 49ers at Chiefs",
+     "source": "FantasyPros"
+    },
+    {
+     "title": "Kenneth Walker Outranks Seth McGowan for Week 16",
+     "source": "Peradaban.id"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "colonel klink",
+   "traffic": "500+",
+   "pubDate": "Sun, 27 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "Werner Klemperer Had One Condition To Star On Hogan's Heroes",
+     "source": "TVLine"
+    },
+    {
+     "title": "Hogan's Heroes Star Werner Klemperer Was Stunned To Learn That The Show Was A Comedy",
+     "source": "TVLine"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "mvp race nfl",
+   "traffic": "1000+",
+   "pubDate": "Sun, 27 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "Examining Jaxon Smith-Njigba's MVP Chances: How Seahawks Star Could Actually Win",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "Should The Buckeyes Sweep the NFL Honors Awards?",
+     "source": "roundtable.io"
+    },
+    {
+     "title": "Robert Griffin III revealed what Seahawks\u2019 Jaxon Smith-Njigba just proved",
+     "source": "ClutchPoints"
+    }
+   ],
+   "hook": false
   }
  ]
 }

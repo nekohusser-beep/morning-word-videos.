@@ -1,0 +1,15 @@
+name: s1228-frames2
+on: {push: {branches: [tmp-s1228-frames2]}}
+permissions: {contents: write}
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true
+          mkdir out; cd out
+          curl -fsSL -o a.mp4 https://videos.pexels.com/video-files/7895836/7895836-hd_1920_1080_30fps.mp4
+          curl -fsSL -o b.mp4 https://videos.pexels.com/video-files/16381943/16381943-hd_1920_1080_24fps.mp4
+          for t in 1 3 5 7; do ffmpeg -v error -y -ss $t -i a.mp4 -frames:v 1 -q:v 2 a_$t.jpg; ffmpeg -v error -y -ss $t -i b.mp4 -frames:v 1 -q:v 2 b_$t.jpg; done
+          rm *.mp4; git init -q; git checkout -q -b tmp-s1228-frames2out; git add .; git -c user.name=bot -c user.email=noreply@github.com commit -qm f
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1228-frames2out

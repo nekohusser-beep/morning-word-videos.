@@ -37,7 +37,7 @@ M=[
 (8,"WHILE I WAIT","Speak to me while I wait. Let me hear You in Your Word today, even if the answer is not here yet."),
 (8,"PRAY WITH ME","Thank You, Jesus, that silence is not the end of the story. I trust You with this day."+IJ),
 (8,"PSALM 13:5",'"But I have trusted in thy mercy; my heart shall rejoice in thy salvation."'),
-(8,"TYPE: STILL ASKING","If you are still praying the same prayer this morning, type two words in the comments: Still asking. We will pray with you."),
+(8,"TYPE: HE HEARS ME","If you are still praying the same prayer this morning, type this in the comments: I know He hears me. We are claiming the answer, in Jesus' name."),
 ]
 N=[
 (0,"TIRED OF BEING STRONG?","Everybody leans on you. And tonight, you are the one who needs somebody to lean on."),

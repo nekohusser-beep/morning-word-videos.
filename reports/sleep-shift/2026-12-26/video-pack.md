@@ -109,7 +109,7 @@ night prayer for peace in the storm, prayer when life feels like a storm, prayer
 ```
 Pinned comment:
 ```
-Type one word: Calm. Then tell us which storm you are in tonight, and we will pray with you. Lord, speak peace over every home here tonight. In Jesus' name, Amen.
+Type one word: Calm. Lord, we are claiming Your peace over every home here tonight. In Jesus' name, Amen.
 ```
 Thumbnail: storm-thumbnail.jpg (STORM TONIGHT?), a frame from a clip inside the long, no captions.
 

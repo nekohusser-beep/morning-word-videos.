@@ -20,7 +20,7 @@ Feel like God isn't listening? You have prayed the same prayer all year, and thi
 
 Want to keep praying after this? 7 free printable prayer pages, one King James verse a day and room to write: https://ko-fi.com/s/134fb6008e
 
-Type two words in the comments: Still asking.
+Type this in the comments: I know He hears me.
 
 0:00 Feel like God isn't listening?
 0:23 5 things to do while God feels silent
@@ -43,7 +43,7 @@ prayer when you feel god is not listening, prayer when god is silent, morning pr
 ```
 Pinned comment:
 ```
-Type two words: Still asking. Then tell us the prayer you have been praying all year, and we will pray it with you. Lord, answer every person here in Your time. In Jesus' name, Amen.
+Type it: I know He hears me. Lord, we are claiming the answer to every prayer prayed here this morning. In Jesus' name, Amen.
 ```
 
 ## LONG 2 (night): Tired of Being the Strong One? (2 Corinthians 12:9)
@@ -84,7 +84,7 @@ night prayer for strength, night prayer when you are exhausted, tired of being t
 ```
 Pinned comment:
 ```
-Type one word: Carried. Then tell us who you are being strong for, and we will pray for you tonight. Lord, carry every strong one here. In Jesus' name, Amen.
+Type one word: Carried. Lord, carry every strong one here tonight, and give them rest. In Jesus' name, Amen.
 ```
 
 ---
@@ -150,7 +150,7 @@ Voice gate = tools/voice-gate/gate.py on voice.wav inside long-broll (PASS neede
 
 | Video | Length | Voice gate, finished file (check.py) | Words heard, large-v3 | Draft release |
 |---|---|---|---|---|
-| Feel Like God Isn't Listening? (morning long) | 3:49 | PASS 4.24 (worst 10 s 4.10) | 704 of 711 | silent-ps135-v2 |
+| Feel Like God Isn't Listening? (morning long) | 3:49 | PASS 4.24 (worst 10 s 4.10) | see v3 note | silent-ps135-v3 |
 | Tired of Being the Strong One? (night long) | 3:33 | PASS 4.24 (worst 3.89) | 648 of 650 | strong-2co129-v2 |
 | Short 1a Been praying the same prayer all year? | 48 s | PASS 4.25 (worst 4.17) | 148 of 150 | shorts1228-sa-v2 |
 | Short 1b Feel like God stopped listening? | 33 s | PASS 4.18 (worst 4.08) | 96 of 98 | shorts1228-sb-v2 |
@@ -164,6 +164,9 @@ Longs 1920x1080 from 1080p+ sources, crf 17. Shorts and the 2-minute Short 1080x
 
 Fixes made after looking: night long lost a family-hug shot with a Christmas tree behind it and a near-black moon shot; Short 2b and the 2-minute Short lost a near-black moon shot; Short 1a lost a street shot with a "Library" sign; Shorts 1a and 1b were re-voiced so they no longer say "The second is" / "The third is".
 
+## Fix after Neko's note (Dec 28, ~11:40 AM ET)
+Neko: no "we will pray with you", we are not praying with them. The morning long's last line was re-voiced and rebuilt as silent-ps135-v3: "If you are still praying the same prayer this morning, type this in the comments: I know He hears me. We are claiming the answer, in Jesus' name." (screen: TYPE: HE HEARS ME). Description and pinned comments in this pack, and the unposted Dec 26 and Dec 27 packs, no longer promise to pray with anyone. The night long and all Shorts never said it on screen or in the voice.
+
 ## Posting checklist (all 7, nothing done, waits on Glasser + your yes)
 | | Long 1 | Long 2 | Shorts 1a, 1b | Shorts 2a, 2b, 2-min |
 |---|---|---|---|---|
@@ -174,7 +177,7 @@ Fixes made after looking: night long lost a family-hug shot with a Christmas tre
 | Altered or synthetic content | Yes (AI voice) | Yes | Yes | Yes |
 | Made for kids | No | No | No | No |
 | Playlist | Morning Prayers \| Start Your Day with God (KJV) | Bible Verses for Sleep (where the night longs sit) | none | none |
-| Pinned comment | above | above | "Type Still asking, and send this to someone who is still waiting on God." | "Type Carried, and send this to the strong one in your family." |
+| Pinned comment | above | above | "Type I know He hears me, and send this to someone who is still waiting on God." | "Type Carried, and send this to the strong one in your family." |
 | Related video | none | Long 1 | Long 1 | Long 2 |
 | Description link to its long | n/a | n/a | goes in once Long 1 is live | goes in once Long 2 is live |
 | Voice gate check.py on the final file | at upload (yt-upload runs it) | same | same | same |

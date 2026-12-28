@@ -42,7 +42,7 @@ prayer when everything goes wrong, morning prayer when nothing is going right, g
 ```
 Pinned comment:
 ```
-Type one word: Good. Then tell us the one thing that is not going right this morning, and we will pray with you. Lord, work it all together for good for every person here. In Jesus' name, Amen.
+Type one word: Good. Lord, we are claiming it: work it all together for good for every person here. In Jesus' name, Amen.
 ```
 
 ## LONG 2 (night): Feel Like You Wasted This Year? (Joel 2:25)
@@ -82,7 +82,7 @@ prayer for the years the locust has eaten, god will restore the years the locust
 ```
 Pinned comment:
 ```
-Type one word: Restore. Then tell us what this year took from you, and we will pray with you tonight. Lord, restore the years for every person here. In Jesus' name, Amen.
+Type one word: Restore. Lord, we are claiming it: restore the years for every person here. In Jesus' name, Amen.
 ```
 
 ---

@@ -1,0 +1,28 @@
+name: s1228b-tts
+on: {push: {branches: [tmp-s1228b-tts]}}
+permissions: {contents: write}
+jobs:
+  tts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    strategy: {fail-fast: false, matrix: {k: [0,1]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true; pip install -q chatterbox-tts faster-whisper soundfile librosa
+      - run: python3 tts3.py ${{ matrix.k }} 2
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: "o${{ matrix.k }}", path: o/}
+  collect:
+    needs: tts
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with: {path: art}
+      - run: |
+          mkdir out; cp art/*/* out/ ; cd out; ls | wc -l
+          git init -q; git checkout -q -b tmp-s1228b-ttsout; git add .; git -c user.name=voice-bot -c user.email=noreply@github.com commit -qm tts
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1228b-ttsout

@@ -11,7 +11,7 @@ on:
         required: true
         default: dry
         type: choice
-        options: [check, dry, apply, verify, signin, recent, longs, inventory]
+        options: [check, dry, apply, verify, signin, recent, longs, descs, inventory]
 permissions:
   contents: write
 concurrency:

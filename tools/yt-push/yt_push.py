@@ -832,8 +832,9 @@ def mode_inventory():
     return 0
 
 
-def mode_longs():
-    """Read only: every public or scheduled long video (over 3 min) with its full description -> longs.json."""
+def mode_longs(min_secs=180, fname="longs.json"):
+    """Read only: every public or scheduled long video (over 3 min) with its full description -> longs.json.
+    mode descs: the same for every length (Shorts too) -> descs.json."""
     tok = get_token(allow_device=False)
     if not tok:
         return 2
@@ -864,13 +865,13 @@ def mode_longs():
             return 1
         for v in js.get("items", []):
             sn, stt, secs = v["snippet"], v["status"], _secs(v["contentDetails"].get("duration"))
-            if secs <= 180 or not (stt.get("privacyStatus") == "public" or stt.get("publishAt")):
+            if secs <= min_secs or not (stt.get("privacyStatus") == "public" or stt.get("publishAt")):
                 continue
             vids.append({"id": v["id"], "title": sn.get("title"), "seconds": secs, "privacy": stt.get("privacyStatus"),
                          "publish_at_utc": stt.get("publishAt"), "published_utc": sn.get("publishedAt"),
                          "views": int(v.get("statistics", {}).get("viewCount", 0)), "description": sn.get("description", "")})
     os.makedirs(REPORTS, exist_ok=True)
-    path = os.path.join(REPORTS, "longs.json")
+    path = os.path.join(REPORTS, fname)
     json.dump({"made_utc": dt.datetime.now(dt.timezone.utc).replace(tzinfo=None).isoformat() + "Z", "videos": vids},
               open(path, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     print("uploads:", len(ids), "long videos:", len(vids))
@@ -1180,7 +1181,7 @@ def mode_upload():
 
 def main():
     mode = (sys.argv[1] if len(sys.argv) > 1 else "dry").lower()
-    if mode not in ("check", "dry", "apply", "verify", "signin", "recent", "longs", "inventory", "upload"):
+    if mode not in ("check", "dry", "apply", "verify", "signin", "recent", "longs", "descs", "inventory", "upload"):
         print("mode must be check, dry, apply, verify, signin, recent, longs or upload")
         return 2
     print("profile:", PROFILE, "channel:", CHANNEL_NAME, CHANNEL_ID)
@@ -1192,6 +1193,8 @@ def main():
         return mode_inventory()
     if mode == "longs":
         return mode_longs()
+    if mode == "descs":
+        return mode_longs(0, "descs.json")
     if mode == "check":
         return mode_check()
     if mode == "signin":

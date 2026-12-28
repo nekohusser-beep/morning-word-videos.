@@ -9,8 +9,7 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - {r: jer2911-v4, n: jer2911-v5, a: "97.75", b: "100.0"}
-          - {r: guard-ps1413-v2, n: guard-ps1413-v3, a: "83.85", b: "86.05"}
+          - {r: mway-v5, n: mway-v6, a: "133.3", b: "140.2"}
     env: {GH_TOKEN: "${{ github.token }}"}
     steps:
       - uses: actions/checkout@v4
@@ -19,7 +18,7 @@ jobs:
       - run: |
           sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1; pip install -q faster-whisper soundfile torch torchaudio librosa praat-parselmouth scipy imageio-ffmpeg
           mkdir o
-          RID=$(for p in 1 2 3; do gh api "repos/${{ github.repository }}/releases?per_page=100&page=$p" --jq '.[]|select(.tag_name=="${{ matrix.r }}")|.id'; done | head -1)
+          RID=$(gh api "repos/${{ github.repository }}/releases/tags/${{ matrix.r }}" --jq .id)
           AID=$(gh api "repos/${{ github.repository }}/releases/$RID/assets" --jq '.[]|select(.name|endswith("1080p.mp4"))|.id')
           gh api -H "Accept: application/octet-stream" "repos/${{ github.repository }}/releases/assets/$AID" > v.mp4
           A=${{ matrix.a }}; B=${{ matrix.b }}

@@ -1,0 +1,75 @@
+=== LONG-VIDEO OUTLIERS: peter walks on water (searched: peter walks on water; peter walks on water saddleback; peter walks on water song; peter walks on water sermon) ===
+pool 65 long videos, 44 scored against their channel's median, 35 at 3x or more
+outlier (+ = under 28 days old, still climbing) | views | views/day | age d | min | subs | channel median | title [channel] link
+1788.9x  |    186K |    145 |  1278 |   4 |      - |    104 | Walk on waters  - The Chosen // Oceans by Hillsong [B3forJESUS] https://youtu.be/Cp7CBU44Bko
+1284.0x  |   56.5K |      8 |  6391 |   3 |      - |     44 | Audio Adrenaline - Walk On Water [MLove4Christ] https://youtu.be/Ya-r674mxbw
+1043.4x  |    2.9M |    941 |  3104 |   2 |      - |   2.8K | Peter Walks on Water [Saddleback Kids] https://youtu.be/oVy9HGr3Qig
+ 672.4x  |  154.7K |     36 |  4200 |   3 |      - |    230 | The Bible Series   Episode 7  Walking on Water [Happy Arava] https://youtu.be/zETPEbrrPyo
+ 650.4x  |    1.8M |    474 |  3835 |   6 |      - |   2.8K | Jesus Forgives Peter [Saddleback Kids] https://youtu.be/Ppb9bKX1r7k
+ 391.0x  |   17.6K |     10 |  1643 |   6 |      - |     45 | Oceans (Hillsong) with Peter Walked on The Water Clip (Son Of God) [elisaria berliana] https://youtu.be/-DxCPavb60I
+ 383.5x  |    1.1M |    309 |  3469 |   2 |      - |   2.8K | Jesus Calls Peter [Saddleback Kids] https://youtu.be/EhIwTU9RbxY
+ 286.6x  |  802.6K |    627 |  1278 |   2 |      - |   2.8K | Jesus Walks on Water | Stories of the Bible [Saddleback Kids] https://youtu.be/U69Ag6wEyB0
+ 282.0x  |  789.5K |    480 |  1643 |   4 |      - |   2.8K | Moses and the Red Sea | Stories of the Bible [Saddleback Kids] https://youtu.be/h5Sj-ZotsXw
+ 167.8x  |  469.9K |    367 |  1278 |   2 |      - |   2.8K | Peter Escapes from Prison | Slapstick Theater [Saddleback Kids] https://youtu.be/eoZXBKVCzBw
+ 154.7x  |   73.8K |    134 |   547 |   4 |      - |    477 | Lauren Daigle style "Walk on the Water | A Powerful Christian Worship Song (Lyrics video) [GOSPEL GLOW] https://youtu.be/siwhdTMBvbo
+ 146.1x  |   29.2K |      6 |  4565 |   2 |      - |    200 | Saint Peter walks on water with Jesus [Serar Matloob] https://youtu.be/H2XtWVH5ziY
+ 143.9x  |   86.8K |     52 |  1643 |  13 |      - |    603 | Peter Walked on Water... Until This Happened (Matthew 14 Explained) [Rethink with Jeff] https://youtu.be/0W9veazZC6I
+ 126.1x  |    883K |   5.3K |   167 |   3 |      - |     7K | Keep Your Eyes on Jesus | Jesus Walks on Water Hip Hop Song for Kids [Redefined TV Kids] https://youtu.be/GCWy67olKK0
+  91.0x  |    5.9K |      2 |  2374 |   1 |      - |     65 | Peter Walks on Water.  Matthew 14.  Kids Bible story [Trueway Kids] https://youtu.be/mu1eQ_5CLfw
+  89.1x  |    3.2K |     12 |   258 |   7 |      - |     36 | Faith vs Fear | Peter Walks on Water | Bible Story [Faith Tales Animation] https://youtu.be/jqAhYMeZNJg
+  61.3x  |  453.8K |    225 |  2008 |  10 |      - |   7.4K | Jesus Walks on Water || Miracles of Jesus || Bible Stories || 4K HD [Geethanjali Kids - Rhymes an] https://youtu.be/NZ3jqgIrRlc
+  54.9x  |  406.5K |   2.1K |   197 |   3 |      - |   7.4K | Walking on Water | Original Worship Song by Aneel Aranha [Aneel Aranha] https://youtu.be/8ZJdK_VRBTM
+  41.7x  |  116.8K |     37 |  3104 |   1 |      - |   2.8K | Bible Stories for Toddlers (Peter Walks On Water) [Saddleback Kids] https://youtu.be/DeciV3PQAOc
+  40.3x  |   16.2K |    118 |   136 |   4 |      - |    403 | Jesus Walks on Water | Inspirational Country Gospel Song | Keep Your Eyes on Jesus [Country Gospel Songs] https://youtu.be/90QrzEQpSXE
+SMALL-CHANNEL WINS (under 50K subs, 3x+): 0
+WINNER TITLE WORDS: water(30), jesus(18), peter(17), walks(17), bible(11), song(7), matthew(7), walk(5), walked(5), kids(5), walking(4), stories(4), story(4), chosen(2), oceans(2), hillsong(2), clip(2), worship(2), christian(2), keep(2)
+=== LONG-VIDEO OUTLIERS: jesus walks on water (searched: jesus walks on water; jesus walks on water the chosen; jesus walks on water song; jesus walks on water sermon) ===
+pool 69 long videos, 52 scored against their channel's median, 40 at 3x or more
+outlier (+ = under 28 days old, still climbing) | views | views/day | age d | min | subs | channel median | title [channel] link
+1788.9x  |    186K |    145 |  1278 |   4 |      - |    104 | Walk on waters  - The Chosen // Oceans by Hillsong [B3forJESUS] https://youtu.be/Cp7CBU44Bko
+ 672.4x  |  154.7K |     36 |  4200 |   3 |      - |    230 | The Bible Series   Episode 7  Walking on Water [Happy Arava] https://youtu.be/zETPEbrrPyo
+ 506.9x  |    7.1K |      5 |  1278 |  12 |      - |     14 | Jesus walks on water - Peter fusses at Him - The Chosen S3E8 Clip [Rick Perry] https://youtu.be/acNpLTE7PmY
+ 286.6x  |  802.6K |    627 |  1278 |   2 |      - |   2.8K | Jesus Walks on Water | Stories of the Bible [Saddleback Kids] https://youtu.be/U69Ag6wEyB0
+ 219.0x  |    1.3K |      2 |   547 |  10 |      - |      6 | The Chosen - Jesus Walks on Water [All About Jeus] https://youtu.be/K915Hf_K2dg
+ 200.8x  |   79.5K |    227 |   350 |   3 |      - |    396 | Why Jesus Walked on Water at 3 A.M. (The Detail Most Bible Studies Miss) [Solving God] https://youtu.be/IaSryV2fhwE
+ 154.7x  |   73.8K |    134 |   547 |   4 |      - |    477 | Lauren Daigle style "Walk on the Water | A Powerful Christian Worship Song (Lyrics video) [GOSPEL GLOW] https://youtu.be/siwhdTMBvbo
+ 146.1x  |   29.2K |      6 |  4565 |   2 |      - |    200 | Saint Peter walks on water with Jesus [Serar Matloob] https://youtu.be/H2XtWVH5ziY
+ 135.1x  |   41.3K |     10 |  3835 |   2 |      - |    306 | John 6: Jesus Walks On Water [Tim Steward] https://youtu.be/FEC7erj32z0
+ 126.1x  |    883K |   5.3K |   167 |   3 |      - |     7K | Keep Your Eyes on Jesus | Jesus Walks on Water Hip Hop Song for Kids [Redefined TV Kids] https://youtu.be/GCWy67olKK0
+ 123.4x  |   31.1K |     24 |  1278 |   2 |      - |    252 | The Chosen (Jesus walks on water and saves Peter) [The Berean] https://youtu.be/fwh_ZYF0N7w
+ 103.6x  |   91.2K |    166 |   547 |   4 |      - |    880 | Jesus Walks on Water | Matthew 14:22-33 | Lighthouse Kids Family | Christian Kids Music |  [Lighthouse Kids Family] https://youtu.be/Xf5BWJpEQVc
+  68.3x  |   61.6K |     30 |  2008 |   1 |      - |    902 | Jesus walks on water | Christian Songs For Kids [Christian Songs and Videos] https://youtu.be/hTv0jfMi7-U
+  61.3x  |  453.8K |    225 |  2008 |  10 |      - |   7.4K | Jesus Walks on Water || Miracles of Jesus || Bible Stories || 4K HD [Geethanjali Kids - Rhymes an] https://youtu.be/NZ3jqgIrRlc
+  54.9x  |  406.5K |   2.1K |   197 |   3 |      - |   7.4K | Walking on Water | Original Worship Song by Aneel Aranha [Aneel Aranha] https://youtu.be/8ZJdK_VRBTM
+  50.5x  |  469.6K |    857 |   547 |   4 |      - |   9.3K | Jesus Heals at the Pool of Bethesda | The Chosen | S2E4 [Jesus.net] https://youtu.be/5NNDViV6U28
+  47.9x+ |   44.7K |   1.8K |    24 |   1 |      - |    933 | "Atticus, you saw me walk on water" CLIP | The Chosen S6 E5 [I am He] https://youtu.be/nlbuAlthsV8
+  43.0x  |   13.6K |     14 |   913 |   7 |      - |    317 | Jesus Walks on Water (The Chosen) [Christus Ministries] https://youtu.be/WMrCSnnq7Sc
+  41.3x  |    3.5K |      6 |   547 |   5 |      - |     86 | JESUS walking on water and saving Simon │ THE CHOSEN (ft. Hillsong UNITED) OCEANS [MaderaArt Studios] https://youtu.be/VKJopBPpSMk
+  40.3x  |   16.2K |    118 |   136 |   4 |      - |    403 | Jesus Walks on Water | Inspirational Country Gospel Song | Keep Your Eyes on Jesus [Country Gospel Songs] https://youtu.be/90QrzEQpSXE
+SMALL-CHANNEL WINS (under 50K subs, 3x+): 0
+WINNER TITLE WORDS: water(37), jesus(33), walks(24), chosen(10), bible(10), song(9), matthew(8), kids(7), walk(5), walking(5), peter(5), clip(4), walked(4), christian(4), stories(3), oceans(2), hillsong(2), why(2), video(2), worship(2)
+=== LONG-VIDEO OUTLIERS: peter walked on water short (searched: peter walked on water short; peter walked on water) ===
+pool 31 long videos, 22 scored against their channel's median, 18 at 3x or more
+outlier (+ = under 28 days old, still climbing) | views | views/day | age d | min | subs | channel median | title [channel] link
+79791.6x  |  638.3K |    183 |  3469 |   4 |      - |      8 | Peter walks on water [ZoltanStudios] https://youtu.be/KdfbfmBvJdg
+1043.4x  |    2.9M |    941 |  3104 |   2 |      - |   2.8K | Peter Walks on Water [Saddleback Kids] https://youtu.be/oVy9HGr3Qig
+ 672.4x  |  154.7K |     36 |  4200 |   3 |      - |    230 | The Bible Series   Episode 7  Walking on Water [Happy Arava] https://youtu.be/zETPEbrrPyo
+ 200.8x  |   79.5K |    227 |   350 |   3 |      - |    396 | Why Jesus Walked on Water at 3 A.M. (The Detail Most Bible Studies Miss) [Solving God] https://youtu.be/IaSryV2fhwE
+ 146.1x  |   29.2K |      6 |  4565 |   2 |      - |    200 | Saint Peter walks on water with Jesus [Serar Matloob] https://youtu.be/H2XtWVH5ziY
+ 143.9x  |   86.8K |     52 |  1643 |  13 |      - |    603 | Peter Walked on Water... Until This Happened (Matthew 14 Explained) [Rethink with Jeff] https://youtu.be/0W9veazZC6I
+ 126.1x  |    883K |   5.3K |   167 |   3 |      - |     7K | Keep Your Eyes on Jesus | Jesus Walks on Water Hip Hop Song for Kids [Redefined TV Kids] https://youtu.be/GCWy67olKK0
+  89.1x  |    3.2K |     12 |   258 |   7 |      - |     36 | Faith vs Fear | Peter Walks on Water | Bible Story [Faith Tales Animation] https://youtu.be/jqAhYMeZNJg
+  54.9x  |  406.5K |   2.1K |   197 |   3 |      - |   7.4K | Walking on Water | Original Worship Song by Aneel Aranha [Aneel Aranha] https://youtu.be/8ZJdK_VRBTM
+  41.7x  |  116.8K |     37 |  3104 |   1 |      - |   2.8K | Bible Stories for Toddlers (Peter Walks On Water) [Saddleback Kids] https://youtu.be/DeciV3PQAOc
+  39.1x  |   74.3K |     21 |  3469 |   2 |      - |   1.9K | God's Story: Peter Walks on Water [Crossroads Kids' Club] https://youtu.be/HG6I4fkB6wE
+  35.3x  |    9.1M |     2K |  4565 |   2 |      - |   257K | Matthew 14 | Jesus Walking on Water: Wherefore Didst Thou Doubt? | The Bible [The Church of Jesus Christ o] https://youtu.be/2noonMEnSFg
+  20.3x  |    3.7M |   2.9K |  1278 |   9 |      - |   185K | Jesus Walks On Water and Saves Peter (Matthew 14) [The Chosen] https://youtu.be/O7WWi65gb14
+  14.8x  |  280.9K |    512 |   547 |   5 |      - |    19K | The King Of Kings (2025) - Jesus Walks On Water Scene | Movie Clip 4K [Angel Clips] https://youtu.be/oT48HhT0e0k
+  13.3x  |    180K |    140 |  1278 |   6 |      - |  13.5K | Teaching With The Chosen: Jesus and Peter Walk on Water, Matthew 14 [John Hilton III] https://youtu.be/xRlWFMXGw-s
+   7.7x  |  284.5K |    519 |   547 |  22 |      - |    37K | Why Jesus Walked on Water (It’s Not What You Think) | Ep. 28 (Matthew 14:22-36) [Every Word] https://youtu.be/uk5ItzK4vUM
+   4.8x  |    100K |    730 |   136 |  21 |      - |    21K | The REAL Reason Jesus Walked on Water [Discernment Made Clear] https://youtu.be/kUTEqidJUD0
+   3.5x  |    3.1K |      1 |  2008 |   4 |      - |    882 | Peter Walks On Water...and Slips | Matthew 14:22-36 [Timothy Yi] https://youtu.be/MOnL1qIfUnM
+   1.8x  |    3.8K |      6 |   547 |   6 |      - |     2K | The Chosen, Peter Walks On Water [Learn The Life of Jesus] https://youtu.be/CIBC7tAzPsA
+   1.2x  |      6K |     44 |   136 |  34 |      - |   5.1K | Walking on Water in Matthew 14: It Was Never Mainly About Peter's Doubt [Holy Word Explained] https://youtu.be/3R5Buy36OFw
+SMALL-CHANNEL WINS (under 50K subs, 3x+): 0
+WINNER TITLE WORDS: water(18), peter(10), walks(10), jesus(9), matthew(6), bible(5), walked(4), walking(3), why(2), song(2), story(2), episode(1), series(1), studies(1), detail(1), most(1), miss(1), saint(1), until(1), explained(1)

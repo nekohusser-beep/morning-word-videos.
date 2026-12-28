@@ -1,100 +1,86 @@
 [
  {
   "kind": "skip",
-  "text": "Hey, where is Dre? The route sheets are due in ten minutes, and his van is still sitting outside.",
+  "text": "Hey, where is Dre? His van is still sitting outside.",
   "para_end": true,
   "in_line": false,
   "idx": 0
  },
  {
   "kind": "skip",
-  "text": "Dre, where are you right now? You were supposed to be here twenty minutes ago.",
+  "text": "Dre, you were supposed to be here twenty minutes ago.",
   "para_end": true,
   "in_line": false,
   "idx": 1
  },
  {
   "kind": "dre",
-  "text": "I'm at home, man. I told you two weeks ago that I needed today off.",
+  "text": "I'm at home, man. I told you two weeks ago I needed today off.",
   "para_end": true,
   "in_line": false,
   "idx": 2
  },
  {
   "kind": "skip",
-  "text": "Yeah, you did tell me that, and I looked you right in the eye and told you no.",
+  "text": "And I looked you right in the eye and told you no.",
   "para_end": true,
   "in_line": false,
   "idx": 3
  },
  {
   "kind": "dre",
-  "text": "I hear you, Skip, but that wasn't me asking for permission. That was me giving you a polite heads-up.",
+  "text": "I hear you, Skip, but it wasn't a request. It was a heads-up.",
   "para_end": true,
   "in_line": false,
   "idx": 4
  },
  {
   "kind": "skip",
-  "text": "You know that counts as an unexcused no-show, right? I have to put a point on your record.",
+  "text": "That's a no-show, Dre. I have to put a point on your record.",
   "para_end": true,
   "in_line": false,
   "idx": 5
  },
  {
   "kind": "dre",
-  "text": "Hold on, how many attendance points do I even have right now?",
+  "text": "Hold on, how many points do I get before they suspend me?",
   "para_end": true,
   "in_line": false,
   "idx": 6
  },
  {
   "kind": "skip",
-  "text": "You have one, Dre, and it's the one I'm writing down right now.",
+  "text": "It takes eight points, and this is your first one.",
   "para_end": true,
   "in_line": false,
   "idx": 7
  },
  {
   "kind": "dre",
-  "text": "Okay, and how many points does it take before they actually suspend me?",
+  "text": "So you're telling me I still have seven left? Tomorrow is looking pretty open too.",
   "para_end": true,
   "in_line": false,
   "idx": 8
  },
  {
   "kind": "skip",
-  "text": "They don't suspend anybody until they hit eight points.",
+  "text": "Dre, do not even think about it.",
   "para_end": true,
   "in_line": false,
   "idx": 9
  },
  {
   "kind": "dre",
-  "text": "Wait, so you're telling me I still have seven points left? Honestly, tomorrow is starting to look pretty wide open too.",
+  "text": "Relax, Skip, I'll probably be there. It just depends on how I feel like spending my points.",
   "para_end": true,
   "in_line": false,
   "idx": 10
  },
  {
   "kind": "skip",
-  "text": "Dre, do not even think about pulling that tomorrow.",
-  "para_end": true,
-  "in_line": false,
-  "idx": 11
- },
- {
-  "kind": "dre",
-  "text": "Relax, Skip, I'll probably be there tomorrow. It really just depends on how much I feel like spending my points.",
-  "para_end": true,
-  "in_line": false,
-  "idx": 12
- },
- {
-  "kind": "skip",
   "text": "Hey, where is Dre?",
   "para_end": true,
   "in_line": false,
-  "idx": 13
+  "idx": 11
  }
 ]

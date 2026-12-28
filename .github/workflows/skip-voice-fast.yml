@@ -36,7 +36,7 @@ jobs:
           key: hf-voxcpm-v1
       - run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg libsndfile1 >/dev/null
-          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q torch==2.8.0 torchaudio==2.8.0 --index-url https://download.pytorch.org/whl/cpu
           pip install -q voxcpm soundfile numpy
           mkdir -p out
       - name: Split this voice's lines evenly (by position, not idx) and render this share

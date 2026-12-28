@@ -1,0 +1,144 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "TIRED OF BEING STRONG?",
+  "sents": [
+   {
+    "text": "Tired of being the one everybody leans on?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 2.137
+   }
+  ],
+  "text": "Tired of being the one everybody leans on?",
+  "t0": 0.0,
+  "t1": 2.137
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "NO ONE ASKS",
+  "sents": [
+   {
+    "text": "You hold it together for everyone.",
+    "quote": false,
+    "t0": 2.637,
+    "t1": 4.329
+   },
+   {
+    "text": "But nobody asks how you are holding up.",
+    "quote": false,
+    "t0": 4.617,
+    "t1": 6.797
+   }
+  ],
+  "text": "You hold it together for everyone. But nobody asks how you are holding up.",
+  "t0": 2.637,
+  "t1": 6.797
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "2 CORINTHIANS 12:9",
+  "sents": [
+   {
+    "text": "\"And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness.\"",
+    "quote": true,
+    "t0": 7.297,
+    "t1": 13.236
+   }
+  ],
+  "text": "\"And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness.\"",
+  "t0": 7.297,
+  "t1": 13.236
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "YOU CAN PUT IT DOWN",
+  "sents": [
+   {
+    "text": "You do not have to be the strong one tonight.",
+    "quote": false,
+    "t0": 13.736,
+    "t1": 16.084
+   },
+   {
+    "text": "His strength shows up best right where yours runs out.",
+    "quote": false,
+    "t0": 16.394,
+    "t1": 19.384
+   }
+  ],
+  "text": "You do not have to be the strong one tonight. His strength shows up best right where yours runs out.",
+  "t0": 13.736,
+  "t1": 19.384
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "I'M TIRED",
+  "sents": [
+   {
+    "text": "Lord, I am tired of being the strong one.",
+    "quote": false,
+    "t0": 19.884,
+    "t1": 22.562
+   },
+   {
+    "text": "I bring You my family, the bills, the work, the one I care for, and my own hurt.",
+    "quote": false,
+    "t0": 22.639,
+    "t1": 28.387
+   }
+  ],
+  "text": "Lord, I am tired of being the strong one. I bring You my family, the bills, the work, the one I care for, and my own hurt.",
+  "t0": 19.884,
+  "t1": 28.387
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "sents": [
+   {
+    "text": "I lie down now, and I let You hold it all until morning.",
+    "quote": false,
+    "t0": 28.887,
+    "t1": 31.913
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 32.087,
+    "t1": 33.82
+   }
+  ],
+  "text": "I lie down now, and I let You hold it all until morning. In Jesus' name, Amen.",
+  "t0": 28.887,
+  "t1": 33.82
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full night prayer for the strong one is on our channel.",
+    "quote": false,
+    "t0": 34.32,
+    "t1": 37.579
+   },
+   {
+    "text": "Pray it with us tonight.",
+    "quote": false,
+    "t0": 37.755,
+    "t1": 39.0
+   }
+  ],
+  "text": "The full night prayer for the strong one is on our channel. Pray it with us tonight.",
+  "t0": 34.32,
+  "t1": 39.0
+ }
+]

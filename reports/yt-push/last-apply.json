@@ -1,37 +1,16 @@
 {
- "lost-books-long-hold.json": [
+ "Aq6eUq2Clvs-daniel-fast-link.json": [
   {
-   "video_id": "Ar5T0pfubuY",
+   "video_id": "Aq6eUq2Clvs",
    "mode": "apply",
-   "time_utc": "2026-12-29T18:03:13",
+   "time_utc": "2026-12-29T23:15:43",
    "changed": [
-    "thumbnail"
+    "description"
    ],
-   "skipped": [
-    "metadata already matches",
-    "already private and unscheduled"
-   ],
-   "errors": [
-    "captions: 403 {'error': {'code': 403, 'message': 'Request had insufficient authentication scopes.', 'errors': [{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}], 'stat"
-   ],
-   "live_title": "Missing Books of the Bible: What Happened to Them?"
-  }
- ],
- "lost-books-long-v3-hold.json": [
-  {
-   "video_id": "v5WX4dmDkc0",
-   "mode": "apply",
-   "time_utc": "2026-12-29T18:03:18",
-   "changed": [
-    "privacy -> private, schedule cleared",
-    "thumbnail"
-   ],
-   "skipped": [
-    "metadata already matches"
-   ],
+   "skipped": [],
    "errors": [],
-   "live_title": "Missing Books of the Bible: What Happened to Them?",
-   "rollback": "reports/yt-push/rollback/v5WX4dmDkc0-20261229-180319.json"
+   "live_title": "Biblical Fasting Secrets for Spiritual Breakthrough",
+   "rollback": "reports/yt-push/rollback/Aq6eUq2Clvs-20261229-231543.json"
   }
  ]
 }

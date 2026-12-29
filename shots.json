@@ -9,11 +9,11 @@
   "star_lake": "https://videos.pexels.com/video-files/3493603/3493603-uhd_3840_2160_25fps.mp4",
   "moon3": "https://videos.pexels.com/video-files/15432968/15432968-uhd_3840_2160_30fps.mp4",
   "n_candles": "https://videos.pexels.com/video-files/4707807/4707807-uhd_4096_2160_30fps.mp4",
-  "n_chair_sad": "https://videos.pexels.com/video-files/7274826/7274826-uhd_4096_2160_25fps.mp4",
   "rays3": "https://videos.pexels.com/video-files/18499673/18499673-uhd_3840_2160_25fps.mp4",
   "moon7": "https://videos.pexels.com/video-files/3579494/3579494-uhd_3840_2160_30fps.mp4",
   "m_rays7": "https://videos.pexels.com/video-files/3150369/3150369-uhd_4096_2160_25fps.mp4",
-  "stream5": "https://videos.pexels.com/video-files/5301079/5301079-uhd_3840_2160_25fps.mp4",
+  "sun_mtn": "https://videos.pexels.com/video-files/3119307/3119307-uhd_3840_2160_30fps.mp4",
+  "dirt_sunrise": "https://videos.pexels.com/video-files/18089239/18089239-uhd_4096_2160_30fps.mp4",
   "knees_side": "https://videos.pexels.com/video-files/7218304/7218304-uhd_3840_2160_25fps.mp4",
   "kneel_bed": "https://videos.pexels.com/video-files/5206139/5206139-uhd_3840_2160_25fps.mp4",
   "star_mtn": "https://videos.pexels.com/video-files/13423306/13423306-uhd_3840_2160_24fps.mp4",
@@ -35,15 +35,15 @@
    "n_candles"
   ],
   [
-   "n_chair_sad",
    "rays3"
   ],
   [
-   "moon7"
+   "moon7",
+   "m_rays7"
   ],
   [
-   "m_rays7",
-   "stream5"
+   "sun_mtn",
+   "dirt_sunrise"
   ],
   [
    "knees_side",

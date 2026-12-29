@@ -1,0 +1,2 @@
+frames 878 at 30 fps = 29.267 s; darkest frame mean 35.1; cuts at frames [82, 200, 220, 310, 400, 466, 602, 692, 779]
+caption still on at 5,4,2,1 frames before each cut (white-pixel test, cream hoodie shots can read true from the fabric): [(82, [False, False, False, False]), (200, [False, False, False, False]), (220, [False, False, False, False]), (310, [False, False, False, False]), (400, [False, False, False, False]), (466, [False, False, False, False]), (602, [False, False, False, False]), (692, [True, False, False, False]), (779, [False, False, False, False])]

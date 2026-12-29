@@ -1,0 +1,21 @@
+{
+ "kind": {
+  "type": "choice",
+  "instructions": "What kind of YouTube comment is this on a Christian prayer channel?",
+  "criteria": {
+   "testimony": "Praise, amen, thanks, or a story of what God did",
+   "question": "Asks something about the video, the Bible, the verse or the channel (not about buying)",
+   "buyer": "Wants to buy or order a book, shirt or product, or asks for the price or where to get it",
+   "spam": "Money offers, scams, links, self-promotion, crypto, or bots",
+   "hostile": "Mocks, insults or attacks God, the Bible or Christians"
+  }
+ },
+ "reply": {
+  "type": "choice",
+  "instructions": "Should the channel owner personally reply?",
+  "criteria": {
+   "yes": null,
+   "no": null
+  }
+ }
+}

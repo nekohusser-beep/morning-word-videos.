@@ -1,0 +1,23 @@
+{
+ "job": {
+  "video_id": "b35s21lIikg",
+  "playlist_names": [
+   "Bible Verses for Sleep | KJV Scripture to Fall Asleep To"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "b35s21lIikg",
+   "mode": "apply",
+   "time_utc": "2026-12-24T02:43:37",
+   "changed": [
+    "playlist PLHiUbYqrFBJs"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Messed Up Today? Night Prayer After a Bad Day | Lamentations 3:22-23"
+  }
+ ]
+}

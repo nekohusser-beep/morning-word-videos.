@@ -1,0 +1,113 @@
+{
+ "hook_cuts": [
+  3
+ ],
+ "clips": {
+  "n_bed_lie2": "https://videos.pexels.com/video-files/6944069/6944069-uhd_4096_2160_25fps.mp4",
+  "n_bed_his": "https://videos.pexels.com/video-files/5983688/5983688-uhd_3840_2160_25fps.mp4",
+  "n_clock5": "https://videos.pexels.com/video-files/855782/855782-uhd_3840_2160_25fps.mp4",
+  "n_win_sad": "https://videos.pexels.com/video-files/6654157/6654157-uhd_3840_2160_25fps.mp4",
+  "m_fog_rural": "https://videos.pexels.com/video-files/18675170/18675170-uhd_3840_2160_30fps.mp4",
+  "sun_mtn": "https://videos.pexels.com/video-files/3119307/3119307-uhd_3840_2160_30fps.mp4",
+  "star_lake": "https://videos.pexels.com/video-files/3493603/3493603-uhd_3840_2160_25fps.mp4",
+  "m_rays7": "https://videos.pexels.com/video-files/3150369/3150369-uhd_4096_2160_25fps.mp4",
+  "m_lake_sunrise": "https://videos.pexels.com/video-files/20649226/20649226-uhd_3840_2160_30fps.mp4",
+  "nx_phonebed3": "https://videos.pexels.com/video-files/6943532/6943532-uhd_4096_2160_25fps.mp4",
+  "n_hallway": "https://videos.pexels.com/video-files/7578548/7578548-uhd_3840_2160_30fps.mp4",
+  "n_rain_slide": "https://videos.pexels.com/video-files/3130376/3130376-uhd_3840_2160_24fps.mp4",
+  "moon3": "https://videos.pexels.com/video-files/15432968/15432968-uhd_3840_2160_30fps.mp4",
+  "star4": "https://videos.pexels.com/video-files/3877749/3877749-uhd_3840_2160_30fps.mp4",
+  "praym_a": "https://videos.pexels.com/video-files/5206032/5206032-uhd_3840_2160_25fps.mp4",
+  "n_candles": "https://videos.pexels.com/video-files/4707807/4707807-uhd_4096_2160_30fps.mp4",
+  "nw_boysleep1": "https://videos.pexels.com/video-files/7413268/7413268-uhd_3840_2160_25fps.mp4",
+  "n_win_beside": "https://videos.pexels.com/video-files/4360567/4360567-uhd_3840_2160_24fps.mp4",
+  "m_mtn_sunrise": "https://videos.pexels.com/video-files/11362099/11362099-uhd_3840_2160_24fps.mp4",
+  "m_sea_clouds": "https://videos.pexels.com/video-files/855617/855617-uhd_3840_2160_25fps.mp4",
+  "stream5": "https://videos.pexels.com/video-files/5301079/5301079-uhd_3840_2160_25fps.mp4",
+  "wsleep1": "https://videos.pexels.com/video-files/6639660/6639660-uhd_4096_2160_25fps.mp4",
+  "pray_knees": "https://videos.pexels.com/video-files/7218304/7218304-uhd_3840_2160_25fps.mp4",
+  "kneel_bed": "https://videos.pexels.com/video-files/5206139/5206139-uhd_3840_2160_25fps.mp4",
+  "pray_church": "https://videos.pexels.com/video-files/7219035/7219035-uhd_3840_2160_25fps.mp4",
+  "moon7": "https://videos.pexels.com/video-files/3579494/3579494-uhd_3840_2160_30fps.mp4",
+  "mist_lake": "https://videos.pexels.com/video-files/2711140/2711140-uhd_3840_2160_24fps.mp4",
+  "m_mtn_person": "https://videos.pexels.com/video-files/4763912/4763912-uhd_3840_2160_24fps.mp4",
+  "star1": "https://videos.pexels.com/video-files/7534808/7534808-uhd_3840_2160_30fps.mp4",
+  "n_stars3": "https://videos.pexels.com/video-files/14058189/14058189-uhd_3840_2160_24fps.mp4",
+  "walk_sunrise": "https://videos.pexels.com/video-files/18089239/18089239-uhd_4096_2160_30fps.mp4",
+  "m_sr_tl4": "https://videos.pexels.com/video-files/8207246/8207246-uhd_3840_2160_30fps.mp4",
+  "star_mtn": "https://videos.pexels.com/video-files/13423306/13423306-uhd_3840_2160_24fps.mp4",
+  "rays3": "https://videos.pexels.com/video-files/18499673/18499673-uhd_3840_2160_25fps.mp4"
+ },
+ "lines": [
+  [
+   "n_bed_lie2",
+   "n_bed_his"
+  ],
+  [
+   "n_clock5",
+   "n_win_sad"
+  ],
+  [
+   "m_fog_rural",
+   "sun_mtn",
+   "star_lake"
+  ],
+  [
+   "m_rays7",
+   "m_lake_sunrise"
+  ],
+  [
+   "nx_phonebed3",
+   "n_hallway"
+  ],
+  [
+   "n_rain_slide"
+  ],
+  [
+   "moon3",
+   "star4"
+  ],
+  [
+   "praym_a",
+   "n_candles"
+  ],
+  [
+   "nw_boysleep1",
+   "n_win_beside"
+  ],
+  [
+   "m_mtn_sunrise"
+  ],
+  [
+   "m_sea_clouds",
+   "stream5"
+  ],
+  [
+   "wsleep1",
+   "pray_knees"
+  ],
+  [
+   "kneel_bed"
+  ],
+  [
+   "pray_church",
+   "moon7"
+  ],
+  [
+   "mist_lake",
+   "m_mtn_person"
+  ],
+  [
+   "star1",
+   "n_stars3"
+  ],
+  [
+   "walk_sunrise",
+   "m_sr_tl4"
+  ],
+  [
+   "star_mtn",
+   "rays3"
+  ]
+ ]
+}

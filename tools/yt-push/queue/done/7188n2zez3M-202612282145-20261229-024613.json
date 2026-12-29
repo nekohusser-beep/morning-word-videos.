@@ -1,0 +1,27 @@
+{
+ "job": {
+  "video_id": "7188n2zez3M",
+  "playlist_names": [
+   "Psalm 91 Protection | KJV Prayers and Verses",
+   "Bible Verses for Sleep | KJV Scripture to Fall Asleep To",
+   "Prayers for Worry and Anxiety | KJV Verses for Peace"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "7188n2zez3M",
+   "mode": "apply",
+   "time_utc": "2026-12-29T02:46:07",
+   "changed": [
+    "playlist PLFUwr_G3EjEI",
+    "playlist PLHiUbYqrFBJs",
+    "playlist PLfekl8f8NgP0"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Worried About Your Family Tonight? Night Prayer for Protection Over My Home | Psalm 91 Prayer"
+  }
+ ]
+}

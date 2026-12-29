@@ -1,0 +1,22 @@
+{
+ "job": {
+  "video_id": "Oo5ETAE92wg",
+  "privacy": "private"
+ },
+ "results": [
+  {
+   "video_id": "Oo5ETAE92wg",
+   "mode": "apply",
+   "time_utc": "2026-12-03T01:53:51",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Good Morning Bible Verse | Psalm 121:1-2 KJV",
+   "rollback": "reports/yt-push/rollback/Oo5ETAE92wg-20261203-015351.json"
+  }
+ ]
+}

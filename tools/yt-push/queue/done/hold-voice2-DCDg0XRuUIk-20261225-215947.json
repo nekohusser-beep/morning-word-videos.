@@ -1,0 +1,23 @@
+{
+ "job": {
+  "video_id": "DCDg0XRuUIk",
+  "privacy": "private",
+  "note": "Dec 25 2026: re-pull. The upload run re-scheduled this OLD robotic file instead of uploading the re-voiced one. Neko yes to pull (2:45 PM ET) stands."
+ },
+ "results": [
+  {
+   "video_id": "DCDg0XRuUIk",
+   "mode": "apply",
+   "time_utc": "2026-12-25T21:58:54",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Someone You Love Not Home Yet? Prayer for Their Safety | Psalm 121:8",
+   "rollback": "reports/yt-push/rollback/DCDg0XRuUIk-20261225-215854.json"
+  }
+ ]
+}

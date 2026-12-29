@@ -1,0 +1,9 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+[VOICE GATE] PASS Missing Books of the Bible: What Happened to Them? PASS mean 4.265 min 3.868 flat 0.0406
+2027-01-08-lost-books-long.json -> Ar5T0pfubuY uploaded; goes public 2027-01-08T17:00:00Z 
+
+SUMMARY upload profile=bp done=1 failed=0 still queued=0
+=== profile bigskip ===
+profile: bigskip channel: Big Skip UCw_zfZtPSIg_LjQURb3o6MQ
+Nothing to upload.

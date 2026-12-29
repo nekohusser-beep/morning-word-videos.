@@ -1,0 +1,17 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+[VOICE GATE] PASS Can't Forgive Them? Morning Prayer for a Heart That Forgives PASS mean 4.197 min 3.872 flat 0.0421
+2026-12-28-cant-forgive-them-long.json -> DDCJJ_f0LSI uploaded; goes public 2026-12-28T11:00:00Z 
+[VOICE GATE] PASS Can't Forgive Them? A Prayer to Forgive Someone Who Hurt You PASS mean 4.202 min 3.972 flat 0.0434
+2026-12-29-cant-forgive-them-short.json -> agatttTDtWY uploaded; goes public 2026-12-29T22:00:00Z 
+[VOICE GATE] PASS Can't Forgive Yourself? A Short Prayer to Forgive Yourself | PASS mean 4.143 min 4.019 flat 0.0447
+2026-12-30-forgive-yourself-short.json -> 9TXI-TvNh58 uploaded; goes public 2026-12-30T22:00:00Z 
+[VOICE GATE] PASS Missing Someone Tonight? Night Prayer for Comfort When You M PASS mean 4.184 min 3.87 flat 0.0398
+2027-01-01-missing-someone-long.json -> y23NDLKp4vM uploaded; goes public 2027-01-02T01:30:00Z 
+[VOICE GATE] PASS Missing Someone Tonight? A Prayer When You Lose a Loved One  PASS mean 4.192 min 4.041 flat 0.0385
+2027-01-03-missing-someone-short.json -> tGZqCbKySTU uploaded; goes public 2027-01-03T22:00:00Z 
+
+SUMMARY upload profile=bp done=5 failed=0 still queued=1
+=== profile bigskip ===
+profile: bigskip channel: Big Skip UCw_zfZtPSIg_LjQURb3o6MQ
+Nothing to upload.

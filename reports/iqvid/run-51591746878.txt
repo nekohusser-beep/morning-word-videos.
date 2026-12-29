@@ -1,0 +1,18 @@
+=== KEYWORDS: prayer for family restoration ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer for family restoration          | 40 medium    |  213.2K |      2K |  70% |  10%
+prayer for family restoration and prot | 36 low       |  358.8K |    4.5K |  30% |   0%
+prayer for broken family restoration   | 33 low       |   37.3K |    1.2K |  30% |  40%
+powerful prayer for family restoration | 36 low       |     60K |     435 |  50% |  40%
+prayer for family healing and restorat | 36 low       |    193K |    1.1K |  30% |  10%
+MATCHING (7): prayer for family restoration and protection | prayer for broken family restoration | powerful prayer for family restoration | prayer for family healing and restoration | prayer for restoration of marriage and family | prayer for my family restoration | prayer for restoration of family relationships
+QUESTIONS (0): 
+RELATED (3): prayer for problems in family | prayer for restoration of faith | prayers for family restoration
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer for restoration of broken relationships ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer for restoration of broken relat | 34 low       |   27.7K |    1.5K |  20% |  30%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (1): prayer for fixing a broken relationship
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

@@ -1,0 +1,45 @@
+=== KEYWORDS: jesus calms the storm ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+jesus calms the storm                  | 38 low       |  470.3K |    5.4K |  50% |  10%
+jesus calms the storm for kids         | 38 low       |  316.6K |    2.6K |  20% |   0%
+jesus calms the storm song             | 32 low       |    3.2K |     503 |  50% |  70%
+jesus calms the storm the chosen       | 31 low       |  501.7K |    8.2K |   0% |  10%
+jesus calms the storm getty            | 17 very low  |  100.1K |    2.2K |  30% |  40%
+jesus calms the storm saddleback       | 19 very low  |  122.3K |      2K |  10% |  20%
+jesus calms the storm superbook        | 30 low       |  876.5K |   37.1K |  10% |   0%
+jesus calms the storm bible story      | 37 low       |  316.6K |    2.5K |  20% |   0%
+jesus calms the storm sermon           | 29 low       |   59.5K |    3.7K |   0% |  20%
+how jesus calmed the storm             | 37 low       |  289.5K |    2.2K |   0% |   0%
+how to draw jesus calms the storm      | 22 low       |    2.7K |     179 |   0% |  70%
+when jesus calms the storm             | 37 low       |  338.3K |    2.7K |   0% |  10%
+MATCHING (106): jesus calms the storm for kids | jesus calms the storm song | jesus calms the storm the chosen | jesus calms the storm getty | jesus calms the storm saddleback | jesus calms the storm superbook | jesus calms the storm bible story | jesus calms the storm sermon | jesus calms the storm minno | jesus calms the storm story for kids | how to draw jesus calms the storm | jesus calms the storm tagalog | jesus calms the storm video | jesus calms the storm chosen | when jesus calms the storm | jesus calms the storm craft | jesus calms the storm animated bible story | jesus calms the storm activity | jesus calms the storm animation | jesus calms the storm action song | jesus calms the storm alive in jesus | jesus calms the storm ai | jesus calms the storm art | jesus calms the storm keith and kristyn getty | jesus calms a storm | jesus calms the storm beginners bible | jesus calms the storm bible project | jesus calms the storm bible story superbook | jesus calms the storm boswell | jesus calms the storm boat craft | jesus calms the storm bible story tagalog version | jesus calms the storm songs | jesus calms the storm cartoon | jesus calms the storm children's song | jesus calms the storm catholic | jesus calms the storm craft ideas | jesus christ calms the storm | jesus calms the storm daniel glick | jesus calms the storm dance | jesus calms the storm drawing
+QUESTIONS (3): how jesus calmed the storm | how to draw jesus calms the storm | when jesus calms the storm
+RELATED (6): only jesus can calm the storm | jesus calmed a storm gospel project | jesus calms the sea of galilee | jesus calm my storm | jesus calm the storm bible story tagalog | jesus calming the storm full video
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: jesus asleep in the boat ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+jesus asleep in the boat               | 29 low       |   12.1K |    1.3K |  20% |  50%
+jesus asleep in the boat during the st | 28 low       |   55.3K |    1.7K |   0% |  20%
+the chosen jesus asleep in the boat    | 25 low       |  310.9K |    6.6K |   0% |   0%
+MATCHING (3): jesus asleep in the boat during the storm | the chosen jesus asleep in the boat | jesus asleep on the boat
+QUESTIONS (0): 
+RELATED (1): jesus sleeping in the boat
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: peace be still ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+peace be still                         | 51 medium    |    2.4M |     30K |  90% |   0%
+peace be still hope darst              | 33 low       |  109.3K |   11.8K |  80% |  20%
+peace be still james cleveland         | 39 low       |    450K |    4.3K |  80% |  10%
+peace be still vanessa bell armstrong  | 27 low       |  131.8K |    1.1K |  90% |  40%
+peace be still lauren daigle           | 43 medium    |  973.7K |   13.3K |  70% |  40%
+peace be still kelontae gavin          | 29 low       |   68.5K |    8.9K |  70% |  30%
+peace be still lyrics                  | 44 medium    |  684.4K |   13.4K |  40% |  10%
+peace be still song                    | 43 medium    |    2.6M |   20.7K |   0% |   0%
+peace be still the belonging co        | 37 low       |   46.7K |   12.6K |  80% |  40%
+when he says peace be still            | 43 medium    |    1.3M |   19.4K |  10% |  10%
+when jesus said peace be still         | 41 medium    |  684.4K |   16.8K |   0% |   0%
+when he says peace be still they have  | 43 medium    |    2.5M |     26K |   0% |  10%
+MATCHING (220): peace be still hope darst | peace be still james cleveland | peace be still vanessa bell armstrong | peace be still lauren daigle | peace be still kelontae gavin | peace be still lyrics | peace be still song | peace be still the belonging co | peace be still karaoke | peace be still hymn | peace be still harmony | peace be still sermons | peace be still tutorial | peace be still live | peace be still hymnal | peace be still whenever the lord says peace | peace be still funeral | when he says peace be still | when jesus said peace be still | when he says peace be still they have to obey | when he says peace be still lyrics | peace be still hymnal song | peace be still alto | peace be still lyrics hymn | peace be still lds | peace be still dewey smith | the song peace be still | peace be still daigle | peace be still acapella | peace be still acoustic | peace be still and know that i am god | peace be still al denson | peace be still aaron shust | peace be still alto part | peace be still audrey holt | peace be still and silent night | peace be still aretha franklin | peace be still by hope darst | peace be still belonging co | peace be still by james cleveland
+QUESTIONS (4): when he says peace be still | when jesus said peace be still | when he says peace be still they have to obey | when he says peace be still lyrics
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

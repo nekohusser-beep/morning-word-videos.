@@ -1,0 +1,36 @@
+{
+ "job": {
+  "video_id": "eghUlPAhw7Q",
+  "tags": [
+   "psalm 55:22",
+   "psalm 55 22",
+   "psalm 55:22 kjv",
+   "cast thy burden upon the lord",
+   "cast your burden upon the lord and he shall sustain you",
+   "how to cast your burden upon the lord",
+   "prayer for burdens at night",
+   "night prayer before sleep",
+   "prayer before sleep at night",
+   "bible verses for sleep",
+   "bedtime prayer",
+   "night prayer",
+   "kjv bible verses",
+   "kjv",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "eghUlPAhw7Q",
+   "mode": "apply",
+   "time_utc": "2026-12-02T04:04:25",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer Before Sleep | Psalm 55:22 KJV",
+   "rollback": "reports/yt-push/rollback/eghUlPAhw7Q-20261202-040425.json"
+  }
+ ]
+}

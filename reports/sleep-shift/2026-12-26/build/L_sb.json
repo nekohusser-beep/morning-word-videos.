@@ -1,0 +1,56 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "SCARED OF WHAT MIGHT HAPPEN TODAY?",
+  "text": "Scared of what might happen today?",
+  "ids": [
+   "x02_00"
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "3: THE WHAT IFS",
+  "text": "The third thought is the what if. What if the test comes back bad. What if they let me go. What if it all falls apart.",
+  "ids": [
+   "m14_00"
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "IT HASN'T HAPPENED",
+  "text": "Most of what you are carrying this morning has not even happened.",
+  "ids": [
+   "m15_00"
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "MATTHEW 6:34",
+  "text": "\"Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof.\"",
+  "ids": [
+   "m16_00"
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "text": "Lord, give me today, and only today. I leave tomorrow in Your hands, because You are already there. In Jesus' name, Amen.",
+  "ids": [
+   "m17_00"
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "text": "The full morning prayer for perfect peace is on our channel. Pray it with us.",
+  "ids": [
+   "x01_00"
+  ]
+ }
+]

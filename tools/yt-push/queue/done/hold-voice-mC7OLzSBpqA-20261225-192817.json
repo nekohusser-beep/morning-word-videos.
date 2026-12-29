@@ -1,0 +1,23 @@
+{
+ "job": {
+  "video_id": "mC7OLzSBpqA",
+  "privacy": "private",
+  "note": "Dec 25 2026 voice fix: held back (robotic stretched voice). Re-voiced file replaces it; old schedule saved in rollback."
+ },
+ "results": [
+  {
+   "video_id": "mC7OLzSBpqA",
+   "mode": "apply",
+   "time_utc": "2026-12-25T19:27:47",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Messed Up Today? Pray This Before Bed | Lamentations 3:22-23",
+   "rollback": "reports/yt-push/rollback/mC7OLzSBpqA-20261225-192747.json"
+  }
+ ]
+}

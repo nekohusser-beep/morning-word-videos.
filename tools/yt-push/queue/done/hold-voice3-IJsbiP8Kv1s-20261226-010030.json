@@ -1,0 +1,23 @@
+{
+ "job": {
+  "video_id": "IJsbiP8Kv1s",
+  "privacy": "private",
+  "note": "Dec 25 2026 voice fix: public video fails the voice gate (robotic/airy). Neko Dec 25: \"Yes and set the others to private\". Re-voiced replacement uploads next; nothing deleted, rollback saved."
+ },
+ "results": [
+  {
+   "video_id": "IJsbiP8Kv1s",
+   "mode": "apply",
+   "time_utc": "2026-12-26T01:00:04",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Said Something You Regret? Morning Prayer to Guard Your Mouth | Psalm 141:3",
+   "rollback": "reports/yt-push/rollback/IJsbiP8Kv1s-20261226-010004.json"
+  }
+ ]
+}

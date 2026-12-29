@@ -1,0 +1,9 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+[VOICE GATE] PASS Messed Up Today? Night Prayer After a Bad Day | Lamentations PASS mean 4.178 min 3.812 flat 0.0408
+2026-12-30-messed-up-long.json -> DaR3rFQXzsM uploaded; goes public 2026-12-31T01:30:00Z 
+
+SUMMARY upload profile=bp done=1 failed=0 still queued=0
+=== profile bigskip ===
+profile: bigskip channel: Big Skip UCw_zfZtPSIg_LjQURb3o6MQ
+Nothing to upload.

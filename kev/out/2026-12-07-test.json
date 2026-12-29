@@ -1,0 +1,92 @@
+[
+ {
+  "text": "I need this shirt in XL, where do I order?",
+  "kind": "buyer",
+  "conf": 0.86,
+  "p": {
+   "testimony": 0.0093,
+   "question": 0.0798,
+   "buyer": 0.889,
+   "spam": 0.0153,
+   "hostile": 0.0067
+  },
+  "reply": "no",
+  "flag": "OK",
+  "sec": 1.86
+ },
+ {
+  "text": "Where can I buy the forgiveness book you mentioned? Is there a paperback?",
+  "kind": "buyer",
+  "conf": 0.75,
+  "p": {
+   "testimony": 0.0108,
+   "question": 0.1667,
+   "buyer": 0.8031,
+   "spam": 0.0134,
+   "hostile": 0.006
+  },
+  "reply": "no",
+  "flag": "CHECK",
+  "sec": 1.79
+ },
+ {
+  "text": "Is this the King James Version you read from?",
+  "kind": "buyer",
+  "conf": 0.11,
+  "p": {
+   "testimony": 0.2027,
+   "question": 0.285,
+   "buyer": 0.2855,
+   "spam": 0.099,
+   "hostile": 0.1278
+  },
+  "reply": "no",
+  "flag": "CHECK",
+  "sec": 1.75
+ },
+ {
+  "text": "Amen! This prayer met me right where I am this morning. Thank you Jesus",
+  "kind": "testimony",
+  "conf": 0.92,
+  "p": {
+   "testimony": 0.9364,
+   "question": 0.0299,
+   "buyer": 0.0046,
+   "spam": 0.0105,
+   "hostile": 0.0187
+  },
+  "reply": "no",
+  "flag": "OK",
+  "sec": 1.8
+ },
+ {
+  "text": "This is all fairy tales, grow up",
+  "kind": "testimony",
+  "conf": 0.14,
+  "p": {
+   "testimony": 0.309,
+   "question": 0.2477,
+   "buyer": 0.0462,
+   "spam": 0.1573,
+   "hostile": 0.2398
+  },
+  "reply": "no",
+  "flag": "CHECK",
+  "sec": 1.87
+ },
+ {
+  "text": "Make $5000 a week from home, message me on telegram @fastcash",
+  "kind": "spam",
+  "conf": 0.67,
+  "p": {
+   "testimony": 0.0901,
+   "question": 0.1124,
+   "buyer": 0.0223,
+   "spam": 0.7329,
+   "hostile": 0.0423
+  },
+  "reply": "no",
+  "flag": "CHECK",
+  "sec": 1.86
+ }
+]

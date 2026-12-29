@@ -1,0 +1,16 @@
+{
+ "Aq6eUq2Clvs-daniel-fast-link.json": [
+  {
+   "video_id": "Aq6eUq2Clvs",
+   "mode": "apply",
+   "time_utc": "2026-12-29T23:15:43",
+   "changed": [
+    "description"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Biblical Fasting Secrets for Spiritual Breakthrough",
+   "rollback": "reports/yt-push/rollback/Aq6eUq2Clvs-20261229-231543.json"
+  }
+ ]
+}

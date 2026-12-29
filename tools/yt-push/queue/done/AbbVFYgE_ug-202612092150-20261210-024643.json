@@ -1,0 +1,35 @@
+{
+ "job": {
+  "video_id": "AbbVFYgE_ug",
+  "tags": [
+   "psalm 116:7",
+   "psalm 116 7",
+   "return unto thy rest o my soul",
+   "return to your rest o my soul",
+   "psalm 116 kjv",
+   "night prayer before sleep",
+   "night prayer before sleep christian",
+   "night prayer",
+   "bedtime prayer",
+   "bible verses for sleep",
+   "sleep scriptures",
+   "kjv bible verses",
+   "kjv",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "AbbVFYgE_ug",
+   "mode": "apply",
+   "time_utc": "2026-12-10T02:46:15",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer Before Sleep | Psalm 116:7 KJV",
+   "rollback": "reports/yt-push/rollback/AbbVFYgE_ug-20261210-024615.json"
+  }
+ ]
+}

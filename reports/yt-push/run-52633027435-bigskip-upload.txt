@@ -1,0 +1,9 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+[VOICE GATE] PASS They Threw 3 Men in the Fire. Why Did the King See 4? cached: PASS mean 4.161 min 3.949 flat 0.0402
+2026-12-29-fourth-man-short.json -> ze9K9OL6Zq0 uploaded; goes public 2026-12-29T23:50:00Z 
+
+SUMMARY upload profile=bp done=1 failed=0 still queued=0
+=== profile bigskip ===
+profile: bigskip channel: Big Skip UCw_zfZtPSIg_LjQURb3o6MQ
+Nothing to upload.

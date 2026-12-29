@@ -1,0 +1,41 @@
+=== OUR CHANNEL AUDIT (public counts) ===
+Shorts: 86 posts, typical 64 views, best 1390 | 30 days before: 103 posts, typical 44, best 1371
+Long: 6 posts, typical 11 views, best 56 | 30 days before: 38 posts, typical 4, best 206
+
+Faith Shorts, last 90 days, by length (posts, typical views, share over 300):
+  17-30 s                     46 |   166 |  36%
+  31-60 s                    119 |    54 |  14%
+  2-3 min                      6 |    43 |   0%  (too few to trust)
+  0-16 s                       7 |    42 |  28%  (too few to trust)
+  61-120 s                    21 |    16 |   9%
+
+Faith Shorts, last 90 days, by time posted (ET) (posts, typical views, share over 300):
+  overnight                    4 |   208 |  25%  (too few to trust)
+  midday 10 AM-4 PM           15 |    92 |  33%
+  evening 4-11 PM             88 |    78 |  23%
+  morning 4-10 AM             92 |    31 |  11%
+
+Faith Shorts, last 90 days, by faith Shorts that day (posts, typical views, share over 300):
+  1 a day                      9 |   156 |  44%
+  3 a day                     36 |    91 |  19%
+  2 a day                     42 |    59 |  19%
+  4 a day+                   112 |    45 |  16%
+
+Faith Shorts, last 90 days, by title style (posts, typical views, share over 300):
+  verse reference first        9 |   179 |  33%
+  night / sleep prayer        59 |   150 |  30%
+  question                    15 |   111 |  26%
+  morning prayer / verse      52 |    51 |  15%
+  other                       64 |    28 |   7%
+
+Best:
+  1390 | 56s | Nov 27 07:30 PM | What Did Jesus Do in Hell for 3 Days? Psalm 16:10
+  1365 | 13s | Nov 08 06:01 PM | Psalm 145:9 KJV | The LORD Is Good to All #shorts
+  1167 | 29s | Nov 23 05:01 AM | Morning Prayer for Today | Philippians 4:13 KJV
+  1131 | 87s | Nov 15 03:11 PM | Will You Be Left Behind in the Rapture? He Was Warned
+  1053 | 30s | Nov 09 07:00 AM | What to Pray When You Feel Alone | John 3:16 KJV Prayer
+  1046 | 18s | Oct 21 12:31 PM | Bible Verse for When You're Running on Empty | Isaiah 40:31 KJV #Shorts
+  952 | 28s | Oct 18 09:01 PM | Psalm 91:1 KJV | Bible Verse for Sleep #Shorts
+  884 | 32s | Nov 21 07:30 PM | Night Prayer Before Sleep | Psalm 16:7 KJV
+
+ONE NEXT STEP: make the next faith Shorts 17-30 s long (typical 166 views, the best length with enough posts to trust).

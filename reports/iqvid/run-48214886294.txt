@@ -1,0 +1,155 @@
+=== KEYWORDS: psalm 23 ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+psalm 23                               | 51 medium    |    1.1M |   68.4K |  90% |  10%
+psalm 23 i am not alone                | 50 medium    |    1.3M |   73.3K |  80% |   0%
+psalm 23 song                          | 50 medium    |    1.9M |   85.4K |  20% |   0%
+psalm 23 phil wickham                  | 39 low       |  291.8K |   16.2K | 100% |   0%
+psalm 23 kjv                           | 36 low       |   27.4K |    5.5K |  80% |  30%
+psalm 23 prayer                        | 50 medium    |      1M |   37.4K |  60% |   0%
+psalm 23 for kids                      | 37 low       |   45.3K |     910 |  70% |  30%
+psalm 23 shane and shane               | 34 low       |  869.1K |    5.7K |  40% |  10%
+psalm 23 hebrew                        | 43 medium    |    232K |    4.9K |  70% |   0%
+psalm 23 song for kids                 | 42 medium    |  319.7K |   31.3K |  40% |   0%
+how to memorize psalm 23               | 26 low       |   11.6K |    1.3K |  30% |  50%
+how to pray psalm 23                   | 43 medium    |  384.6K |   28.5K |   0% |   0%
+what does psalm 23 mean                | 36 low       |  102.6K |    2.4K |  20% |  10%
+MATCHING (269): psalm 23 i am not alone | psalm 23 song | psalm 23 phil wickham | psalm 23 kjv | psalm 23 prayer | psalm 23 for kids | psalm 23 shane and shane | psalm 23 hebrew | psalm 23 song for kids | psalm 23 and 91 | how to memorize psalm 23 | how to pray psalm 23 | what does psalm 23 mean | what does psalm 23 really mean | what if psalm 23 was a song | what is psalm 23 was a song | what is psalm 23 | psalm 23 by peoples | psalm 23 verse 2 | words of psalm 23 | the meaning of psalm 23 | psalm 23 4 meaning | psalm 23 set to music | what does psalm 23 says | psalm 23 audio | psalm 23 audio bible | psalm 23 asl | psalm 23 all saints collective | psalm 23 acoustic | psalm 23 aramaic | psalm 23 audio bible nkjv | psalm 23 asmr | psalm 23 ariel gatoga | psalm 23 brooklyn tabernacle | psalm 23 bible study | psalm 23 blues | psalm 23 bible project | psalm 23 bobby mcferrin | psalm 23 by phil wickham | psalm 23 breakdown
+QUESTIONS (8): how to memorize psalm 23 | how to pray psalm 23 | what does psalm 23 mean | what does psalm 23 really mean | what if psalm 23 was a song | what is psalm 23 was a song | what is psalm 23 | what does psalm 23 says
+RELATED (3): the lord is my shepherd psalms 23 | the meaning of psalms 23 | the song psalms 23
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: psalm 23 kjv ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+psalm 23 kjv                           | 38 low       |   43.1K |    5.5K |  90% |  20%
+psalm 23 kjv audio                     | 35 low       |   71.9K |    5.6K |  60% |  20%
+psalm 23 kjv song                      | 31 low       |    2.3K |     184 |  70% |  60%
+psalm 23 kjv dramatized                | 24 low       |   27.2K |    5.5K |  30% |  40%
+psalm 23 kjv repeat                    | 34 low       |  640.5K |   10.8K |   0% |  10%
+psalm 23 kjv alexander scourby         | 25 low       |  271.9K |   10.9K |  10% |  20%
+psalm 23 kjv loop                      | 31 low       |     99K |    8.8K |  10% |  20%
+psalm 23 nkjv audio                    | 32 low       |   48.7K |    5.5K |  40% |   0%
+psalm 23 kjv audio bible               | 36 low       |   43.1K |    5.5K |  70% |  20%
+what does psalm 23 mean                | 36 low       |  134.4K |    2.6K |  10% |   0%
+what does psalm 23 really mean         | 36 low       |  102.6K |    3.3K |  10% |  10%
+MATCHING (11): psalm 23 kjv audio | psalm 23 kjv song | psalm 23 kjv dramatized | psalm 23 kjv repeat | psalm 23 kjv alexander scourby | psalm 23 kjv loop | psalm 23 kjv audio bible | psalm 91 and 23 kjv | psalm 23 91 and 121 kjv | psalm 23 prayer kjv | psalm 23 kjv read along
+QUESTIONS (2): what does psalm 23 mean | what does psalm 23 really mean
+RELATED (11): psalm 23 nkjv audio | psalms 23 kjv song | psalms 23 nkjv audio | psalms 23 kjv audio | psalm 23 king james version audio | psalms 23 kjv king james bible | psalm 23 king james version | psalm 23 24 25 | psalm 23 new king james version | psalm 23 song king james version | psalm 23 and 91 king james version
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: the lord is my shepherd ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+the lord is my shepherd                | 51 medium    |    1.7M |   37.1K |  70% |   0%
+the lord is my shepherd song           | 50 medium    |    5.3M |   89.5K |   0% |   0%
+the lord is my shepherd i shall not wa | 41 medium    |    1.8M |   62.7K |   0% |   0%
+the lord is my shepherd hymn           | 40 medium    |  611.6K |    6.1K |  20% |   0%
+the lord is my shepherd prayer         | 45 medium    |  468.7K |   11.5K |  50% |   0%
+the lord is my shepherd david          | 37 low       |   72.5K |    6.4K |  10% |   0%
+the lord is my shepherd he goes before | 50 medium    |    5.7M |  100.4K |   0% |   0%
+the lord is my shepherd rutter         | 31 low       |     54K |     317 |  90% |  10%
+the lord is my shepherd psalm 23       | 48 medium    |    5.3M |   78.2K |  60% |   0%
+the lord is my shepherd tabernacle cho | 34 low       |   90.5K |    1.5K |  20% |  20%
+how to play the lord is my shepherd on | 28 low       |    5.7K |     169 |   0% |  80%
+what does the lord is my shepherd i sh | 27 low       |  242.6K |    8.7K |   0% |   0%
+MATCHING (240): the lord is my shepherd song | the lord is my shepherd i shall not want | the lord is my shepherd hymn | the lord is my shepherd prayer | the lord is my shepherd david | the lord is my shepherd he goes before me | the lord is my shepherd rutter | the lord is my shepherd psalm 23 | the lord is my shepherd tabernacle choir | the lord is my shepherd i shall not want song | how to play the lord is my shepherd on piano | the lord is my shepherd whitney houston | the lord is my shepherd lyrics | the lord is my shepherd goodall | the lord is my shepherd keith green | will todd the lord is my shepherd | what does the lord is my shepherd i shall not want mean | the lord is my shepherd allen pote | the lord is my shepherd and i shall not want | the lord is my shepherd acapella | the lord is my shepherd alstott | the lord is my shepherd amapiano | the lord is my shepherd and he is everything i need | the lord is my shepherd austin blanchfill | the lord is my shepherd ava thorne | the lord is my shepherd adonai roi | the lord is my shepherd animated | the lord is my shepherd blakesley | the lord is my shepherd by whitney houston | the lord is my shepherd by keith green | the lord is my shepherd brooklyn tabernacle choir | the lord is my shepherd bible story | the lord is my shepherd bernie mac | the lord is my shepherd bible verse | the lord is my shepherd by cece winans | the lord is my shepherd bobby mcferrin | the lord is my shepherd ben burkholder | the lord is my shepherd cissy houston | the lord is my shepherd cece winans | the lord is my shepherd choir
+QUESTIONS (2): how to play the lord is my shepherd on piano | what does the lord is my shepherd i shall not want mean
+RELATED (2): the lord's my shepherd chant | the lord's my shepherd queen's funeral
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer for comfort and peace ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer for comfort and peace           | 44 medium    |  550.9K |   17.5K |  10% |   0%
+prayer for comfort and peace of mind   | 42 medium    |    931K |   21.5K |   0% |  10%
+pray for comfort and peace             | 44 medium    |    1.1M |     23K |  20% |   0%
+prayer for god's peace and comfort     | 43 medium    |    1.2M |   22.4K |   0% |   0%
+evening prayer for peace and spiritual | 41 medium    |  312.1K |   16.5K |   0% |  10%
+MATCHING (4): prayer for comfort and peace of mind | prayer for god's peace and comfort | evening prayer for peace and spiritual comfort | a prayer for peace and comfort
+QUESTIONS (0): 
+RELATED (2): pray for comfort and peace | prayers of comfort and peace
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: colossians 3:23 ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+colossians 3:23                        | 29 low       |    9.2K |     165 |  90% |  60%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: whatsoever ye do do it heartily ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+whatsoever ye do do it heartily        | 15 very low  |     211 |      94 |  50% |  90%
+whatever you do do it heartily         | 24 low       |     382 |     103 |  70% |  80%
+whatsoever he saith do it              | 20 low       |      1K |     463 |  80% |  80%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (2): whatever you do do it heartily | whatsoever he saith do it
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: morning prayer before work ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+morning prayer before work             | 42 medium    |  631.1K |    6.8K |  20% |   0%
+morning prayer before work catholic    | 42 medium    |  224.9K |   16.5K |   0% |  10%
+morning prayer before work tagalog     | 38 low       |  454.5K |    9.6K |   0% |   0%
+morning prayer before work in the offi | 36 low       |  430.8K |    1.4K |   0% |   0%
+morning prayer before work bisaya      | 34 low       |  227.3K |    6.6K |   0% |   0%
+morning prayer for workplace           | 34 low       |    117K |    1.4K |  10% |   0%
+opening prayer before work             | 38 low       |  267.1K |    1.4K |  10% |   0%
+morning prayer for work success        | 39 low       |    368K |    3.2K |  10% |   0%
+daily prayer before work               | 41 medium    |  631.1K |    9.8K |  20% |   0%
+opening prayer before workshop         | 34 low       |   97.5K |    2.8K |   0% |  40%
+MATCHING (20): morning prayer before work catholic | morning prayer before work tagalog | morning prayer before work in the office | morning prayer before work bisaya | short morning prayer before work | positive morning prayer before work | morning prayer before going to work | short prayer before work in the morning | good morning prayer before work | morning prayer before go to work | morning short prayer before work | morning prayer before you start your work day | prayer every morning before work | prayer before work in the morning | prayer before work in the morning tagalog | monday morning prayer before work | morning prayer before starting work | morning prayer before you start work | morning prayer before you start your work tagalog | morning prayer before you start your work
+QUESTIONS (0): 
+RELATED (12): morning prayer for workplace | opening prayer before work | morning prayer for work success | daily prayer before work | opening prayer before workshop | daily effective prayer morning prayer | morning prayer for work and family | morning prayer at work with colleagues | opening prayer for office work | morning prayer before training | powerful morning prayer for work success | opening prayer for work tagalog
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer before work ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer before work                     | 41 medium    |   63.9K |    1.4K |  70% |   0%
+prayer before workout                  | 34 low       |   92.2K |     755 |  10% |  20%
+prayer before work for nurses          | 20 low       |   19.7K |     464 |  30% |  30%
+prayer before work day                 | 42 medium    |   63.9K |    3.1K |  20% |   0%
+prayer before work catholic            | 35 low       |   64.4K |    8.4K |  10% |  10%
+prayer before work meeting             | 38 low       |  246.7K |      3K |   0% |  10%
+prayer before work orthodox            | 33 low       |   97.5K |    1.2K |  10% |  40%
+prayer before work joshua selman       | 38 low       |  187.6K |   11.8K |   0% |   0%
+prayer before work at night            | 42 medium    |    795K |   10.2K |   0% |   0%
+prayer before work st joseph           | 34 low       |  177.5K |      2K |  10% |  10%
+MATCHING (58): prayer before work for nurses | prayer before work day | prayer before work catholic | prayer before work meeting | prayer before work orthodox | prayer before work joshua selman | prayer before work at night | prayer before work st joseph | prayer before work for protection | prayer before work tagalog | prayer before starting work | prayer before going to work | prayer before starting to work | before going to work prayer | quick prayer before work | prayer for before work | short prayer before work in office | prayer before work in the morning | prayer before go to work | prayer before you start work | daily prayer before work | daily effective prayer before work | prayer before starting your day work | prayer before a work meeting | prayer before work bisaya | morning prayer before work catholic | prayer before going to work catholic | company prayer before work | prayer before start the work | prayer before first day of work | prayer morning before work | evening prayer before work | prayer every morning before work | prayer before going home from work | prayer for anxiety before work | god prayer before work | prayer before going to work malayalam | prayer before going into work | prayer before you go to work | prayer before start work
+QUESTIONS (0): 
+RELATED (62): prayer before workout | pray before starting work | pray before going to work | work prayer for the day | prayer before a sermon | prayer for going to work | prayer for work and employment | prayer for work anxiety | prayer for work and workplace | prayer for work and finances | prayer for work and money | prayer for after work | prayer for work permit approval | protection prayer for work and career | prayer for work blessings | prayer for work breakthrough | prayer for blood work | prayer for work catholic | prayers for difficult work situations | prayer for good work day | prayer for successful work day | prayer for my work day | prayer for work environment | prayer for work enemies | prayer for toxic work environment | prayer for hostile work environment | prayer for good working environment | prayer for finding work | prayer for finishing work | prayer for work guidance | prayer for good work | prayer for husband work | prayer for hard work | prayer for work interview | prayer for work meeting | prayer for work miracle | prayer for working mom | prayer for my work today | prayer for my work | prayer for morning work
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: psalm 107:29 ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+psalm 107:29                           | 15 very low  |     356 |      29 |  80% |  90%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: he maketh the storm a calm ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+he maketh the storm a calm             | 32 low       |     313 |       8 |  60% | 100%
+he calm the storm                      | 45 medium    |    225K |    1.1K | 100% |   0%
+calm in the storm christian song       | 45 medium    |  754.8K |     37K |  10% |  10%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (9): he calm the storm | calm in the storm christian song | calm in the storm | calm the storm for me | calm in the midst of the storm | calmer of the storm | calm in the storm mac lynch | calm the storm meditation | calm in the storm the wilds
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: night prayer today ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+night prayer today                     | 45 medium    |  475.6K |   24.9K |  10% |   0%
+night prayer today telugu              | 37 low       |      5K |    3.7K |   0% |  80%
+night prayer today live                | 45 medium    |    154K |   22.1K |   0% |   0%
+night prayer today odia                | 38 low       |  309.7K |    3.5K |   0% |  10%
+night prayer today tamil               | 39 low       |   82.9K |   21.5K |   0% |  20%
+night prayer today malayalam           | 36 low       |    3.6K |    5.3K |   0% |  70%
+evening prayer today                   | 46 medium    |  563.7K |   17.4K |  20% |   0%
+evening prayer today breviary          | 31 low       |   27.2K |     17K |   0% |  40%
+evening prayer today catholic          | 41 medium    |  358.1K |   10.6K |   0% |  20%
+compline night prayer today            | 27 low       |   85.8K |    1.6K |   0% |  20%
+why night prayer is important          | 38 low       |  233.5K |    4.6K |   0% |  10%
+MATCHING (55): night prayer today telugu | night prayer today live | night prayer today odia | night prayer today tamil | night prayer today malayalam | compline night prayer today | night prayer live today | god is love night prayer today | night prayer for today | today night prayer amrita masih | all night prayer today live | today night prayer ankur narula | all night prayer today | sister amrita night prayer today | ankit sajwan night prayer today | anglican compline night prayer today | ravi abraham night prayer today | all night prayer live today tamil | ankur narula live night prayer today | compline night prayer today bishop barron | night prayer catholic today | dunamis night prayer today | sister deepti night prayer today | divine mercy night prayer today | today night prayer pastor deepti | divine office night prayer today | catholic night prayer for today | good night prayer for today | divine office night prayer for today | grace oasis night prayer today | night prayer in hindi today | night prayer jesus in hindi today | night prayer liturgy of the hours today | today night prayer in tamil | today night prayer in telugu | today night prayer in hindi | night prayer in tamil live today | free indeed mid night prayer today | today night prayer jesus | night prayer live today telugu
+QUESTIONS (1): why night prayer is important
+RELATED (20): evening prayer today | evening prayer today breviary | evening prayer today catholic | morning and night prayer | night prayer night prayer | whole night prayer | night prayer with god | mystery of night prayers | night prayers catholic church | daily night prayer catholic | night prayer live stream | vespers evening prayer today english | evening prayer for today | evening prayer kreupasanam today | kreupasanam evening prayer today live | evening prayer malayalam today | night prayer monday | vespers evening prayer today sing the hours | vespers evening prayer today sda | night prayers live
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer for peace in the storm ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer for peace in the storm          | 41 medium    |    3.6K |    1.2K | 100% |  60%
+prayer for the storm                   | 42 medium    |   33.9K |   11.3K |  40% |  40%
+prayer to calm the storm               | 33 low       |   23.8K |   14.5K |  20% |  30%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (9): prayer for the storm | prayer to calm the storm | prayer for the storm to stop | pray in the storm | prayers for peace in the home | prayer for peace in mind | prayer for peace williams | prayer for peace in the home | prayer for peace in my house
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

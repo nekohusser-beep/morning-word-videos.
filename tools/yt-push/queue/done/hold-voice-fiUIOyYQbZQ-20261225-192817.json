@@ -1,0 +1,23 @@
+{
+ "job": {
+  "video_id": "fiUIOyYQbZQ",
+  "privacy": "private",
+  "note": "Dec 25 2026 voice fix: held back (robotic stretched voice). Re-voiced file replaces it; old schedule saved in rollback."
+ },
+ "results": [
+  {
+   "video_id": "fiUIOyYQbZQ",
+   "mode": "apply",
+   "time_utc": "2026-12-25T19:27:32",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Scared God Won't Take You Back? Watch What the Father Did | Luke 15:20",
+   "rollback": "reports/yt-push/rollback/fiUIOyYQbZQ-20261225-192733.json"
+  }
+ ]
+}

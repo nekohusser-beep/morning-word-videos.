@@ -1,0 +1,20 @@
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+
+9jxJYoSoKNo | Big Decision Today? Morning Prayer for Guidance | Psalm 32:8 KJV
+  tags: (4, 14)
+  APPLIED + verified: tags
+
+GORipL94L0E | Christian Hoodies for Men and Women | Faith Apparel and Christian Clothing
+  tags: (8, 13)
+  categoryId: ('27', '22')
+  APPLIED + verified: categoryId, tags
+
+Qa9xRFFIrDk | Night Prayer Before Sleep | Psalm 131:2 KJV
+  tags: (4, 13)
+  APPLIED + verified: tags
+
+QmoTggMyIqU | That's My Hoodie | Christian Hoodies, Faith Apparel and Christian Clothing
+  categoryId: ('27', '22')
+  APPLIED + verified: categoryId
+
+SUMMARY mode=apply jobs=4 failed=0

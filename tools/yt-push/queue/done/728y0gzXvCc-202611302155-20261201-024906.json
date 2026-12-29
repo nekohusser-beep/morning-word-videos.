@@ -1,0 +1,33 @@
+{
+ "job": {
+  "video_id": "728y0gzXvCc",
+  "tags": [
+   "psalm 90:14",
+   "psalm 90 14",
+   "psalm 90:14 kjv",
+   "o satisfy us early with thy mercy",
+   "rejoice and be glad all our days",
+   "good morning bible verse",
+   "good morning bible verses",
+   "morning bible verses and prayers",
+   "bible verse of the day",
+   "kjv bible verses",
+   "kjv",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "728y0gzXvCc",
+   "mode": "apply",
+   "time_utc": "2026-12-01T02:48:20",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Good Morning Bible Verse | Psalm 90:14 KJV",
+   "rollback": "reports/yt-push/rollback/728y0gzXvCc-20261201-024820.json"
+  }
+ ]
+}

@@ -1,0 +1,36 @@
+{
+ "job": {
+  "video_id": "JlU2k7adZ84",
+  "tags": [
+   "psalm 23:1",
+   "psalm 23 1",
+   "psalm 23:1 kjv",
+   "the lord is my shepherd",
+   "the lord is my shepherd i shall not want",
+   "the lord is my shepherd psalm 23",
+   "the lord is my shepherd prayer",
+   "prayer for provision",
+   "prayer for provision of needs",
+   "morning prayer for today",
+   "morning prayer",
+   "kjv bible verses",
+   "kjv",
+   "bible verse of the day",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "JlU2k7adZ84",
+   "mode": "apply",
+   "time_utc": "2026-12-04T02:48:51",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Worried There Won't Be Enough? Morning Prayer for Today | Psalm 23:1 KJV",
+   "rollback": "reports/yt-push/rollback/JlU2k7adZ84-20261204-024851.json"
+  }
+ ]
+}

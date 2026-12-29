@@ -1,0 +1,66 @@
+[
+{
+"name": "fxson0",
+"spk": "X",
+"text": "Now hold on. Son.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 3
+},
+{
+"name": "fxson1",
+"spk": "X",
+"text": "Easy now, easy... son.",
+"ref": "ref/voices/M1-gentle-pastor-male.mp3",
+"exag": 0.42,
+"takes": 3
+},
+{
+"name": "fxpastor0",
+"spk": "X",
+"text": "Oh, no. Pastor.",
+"ref": "ref/voices/F6-velvet-female-narrator.mp3",
+"exag": 0.48,
+"takes": 3
+},
+{
+"name": "fxpastor1",
+"spk": "X",
+"text": "Lord, help us... Pastor.",
+"ref": "ref/voices/F6-velvet-female-narrator.mp3",
+"exag": 0.48,
+"takes": 3
+},
+{
+"name": "fxruth0",
+"spk": "X",
+"text": "My name is... Ruth.",
+"ref": "ref/voices/F6-velvet-female-narrator.mp3",
+"exag": 0.48,
+"takes": 3
+},
+{
+"name": "fxruth1",
+"spk": "X",
+"text": "They call me, Ruth.",
+"ref": "ref/voices/F6-velvet-female-narrator.mp3",
+"exag": 0.48,
+"takes": 3
+},
+{
+"name": "fxthree0",
+"spk": "X",
+"text": "They get out at... three.",
+"ref": "ref/voices/F6-velvet-female-narrator.mp3",
+"exag": 0.48,
+"takes": 3
+},
+{
+"name": "fxthree1",
+"spk": "X",
+"text": "School lets out at, three.",
+"ref": "ref/voices/F6-velvet-female-narrator.mp3",
+"exag": 0.48,
+"takes": 3
+}
+]

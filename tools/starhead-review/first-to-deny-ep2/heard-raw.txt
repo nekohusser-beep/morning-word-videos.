@@ -1,0 +1,4 @@
+Whisper small.en (sherpa-onnx) on the audio of the FINISHED file FTD-EP2-end-beat-v1.mp4 (voice + bed, as mixed)
+whole file : You've been telling people for years you'd die for this. I want to see it. Who's first?
+0.30-4.45 s: You've been telling people for years you'd die for this. I want to see it.
+5.15-6.60 s: Who's first?

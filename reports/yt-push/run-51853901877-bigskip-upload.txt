@@ -1,0 +1,23 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+moved Scared God Won't Take You Back? Watch What the Fat 2026-12-26 17:00:00 -> 2026-12-25 23:00:00
+moved Messed Up Today? Pray This Before Bed | Lamentatio 2026-12-27 17:00:00 -> 2026-12-26 23:00:00
+moved Still Angry Tonight? Don't Sleep On It | Ephesians 2026-12-28 02:00:00 -> 2026-12-27 23:00:00
+moved Know You Were Wrong? Pray This Before You Say Sorr 2026-12-28 17:00:00 -> 2026-12-28 23:00:00
+moved Worried About Your Family Tonight? Prayer for Fami 2026-12-30 17:00:00 -> 2026-12-29 17:00:00
+moved Someone You Love Not Home Yet? Prayer for Their Sa 2026-12-31 02:00:00 -> 2026-12-29 23:00:00
+moved Don't Know Which Way to Go? Prayer for Divine Dire 2027-01-01 17:00:00 -> 2026-12-30 23:00:00
+moved Took the Wrong Road? A Prodigal Son's Prayer | Luk 2027-01-02 17:00:00 -> 2026-12-31 23:00:00
+2026-12-26-too-proud-short-b.json -> fiUIOyYQbZQ already on channel; scheduled 2026-12-25T23:00:00Z (200) 
+2026-12-27-messed-up-short-a.json -> mC7OLzSBpqA already on channel; scheduled 2026-12-26T23:00:00Z (200) 
+2026-12-28-messed-up-short-b.json -> I2pes0GxjdQ already on channel; scheduled 2026-12-27T23:00:00Z (200) 
+2026-12-28-too-proud-short-a.json -> pmNbJzK6jZo already on channel; scheduled 2026-12-28T23:00:00Z (200) 
+2026-12-30-covered-short-a.json -> F7JAMO3PFUo already on channel; scheduled 2026-12-29T17:00:00Z (200) 
+2026-12-30-covered-short-b.json -> DCDg0XRuUIk already on channel; scheduled 2026-12-29T23:00:00Z (200) 
+2027-01-01-direction-short-a.json -> YFc0nTPt_6g already on channel; scheduled 2026-12-30T23:00:00Z (200) 
+2027-01-02-direction-short-b.json -> 5nlp7KT9ksA already on channel; scheduled 2026-12-31T23:00:00Z (200) 
+
+SUMMARY upload profile=bp done=8 failed=0 still queued=0
+=== profile bigskip ===
+profile: bigskip channel: Big Skip UCw_zfZtPSIg_LjQURb3o6MQ
+Nothing to upload.

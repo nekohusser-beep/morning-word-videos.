@@ -1,0 +1,48 @@
+{
+ "title": "Said Something You Regret? Morning Prayer to Guard Your Mouth | Psalm 141:3",
+ "description": "Said something you can't take back? Before you speak today, pray this. This morning prayer asks God to stand guard at your mouth through five real moments: the sharp answer at home, the text you send too fast, the job that tests you, the cruel things you say to yourself, and the kind word you never said.\n\n\"Set a watch, O LORD, before my mouth; keep the door of my lips.\" Psalm 141:3\n\nType one word in the comments: the place your words get away from you most. Home. Work. Phone. Myself.\n\nLike, subscribe, and share this with someone who may need it today.\n\n0:00 You said it again\n0:23 Five moments\n1:24 Moment 1: home\n2:16 Moment 2: the phone\n2:59 Moment 3: work\n3:56 Three words to a storm\n4:28 Moment 4: the mirror\n5:31 Moment 5: the word you never said\n6:15 The most important words\n7:18 One last prayer\n7:45 The Lord bless thee\n\nScripture: Psalm 141:3, James 3:5, Matthew 12:34, Proverbs 15:1, James 1:19, Colossians 4:6, 1 Peter 2:23, Mark 4:39, Proverbs 18:21, Psalm 19:14, Lamentations 3:22-23, Ephesians 4:29, Romans 10:9, 1 John 1:9, Numbers 6:24-26\n\nNarration: AI-generated voice. The Word is real.\n\n#morningprayer #guardyourwords #psalm141",
+ "tags": [
+  "guard my mouth prayer",
+  "prayer to control your tongue",
+  "prayer before you speak",
+  "morning prayer",
+  "prayer to guard my tongue",
+  "morning prayer to start your day",
+  "christian morning prayer",
+  "power of the tongue",
+  "watch your words",
+  "prayer for self control",
+  "psalm 141:3",
+  "james 1:19",
+  "proverbs 15:1",
+  "daily prayer",
+  "blessed prayers"
+ ],
+ "category_id": "22",
+ "language": "en",
+ "made_for_kids": false,
+ "synthetic": true,
+ "publish_at_utc": "2027-01-02T11:00:00Z",
+ "iqvid_source": "IQ Vid runs 50631493696 (kw) + 50631498414 (shorts), Dec 20 2026",
+ "comment": "\"Let the words of my mouth, and the meditation of my heart, be acceptable in thy sight, O LORD, my strength, and my redeemer.\" Psalm 19:14\n\nType one word: where do your words get away from you most? Home, work, phone, or yourself. We will pray for everyone here. In Jesus' name, Amen.",
+ "video_parts": [
+  "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1228-guard-ps1413-v3/guard-ps1413-v3_p00",
+  "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1228-guard-ps1413-v3/guard-ps1413-v3_p01",
+  "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1228-guard-ps1413-v3/guard-ps1413-v3_p02",
+  "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1228-guard-ps1413-v3/guard-ps1413-v3_p03",
+  "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1228-guard-ps1413-v3/guard-ps1413-v3_p04",
+  "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1228-guard-ps1413-v3/guard-ps1413-v3_p05"
+ ],
+ "video_sha256": "1d372b03485c114d3eca5b7103b7536c6a76d076b914cc1995f9a1cdc2417d6a",
+ "neko_ok": "Neko Dec 28 2026 ~2 PM ET: 'Take it out of all of them. If any of them have that line, then take it out.' This replaces npOWUrXLcVY, whose voice said 'Somebody will read it and pray with/for you'. Old one set private, not deleted.",
+ "thumbnail_file": "tools/yt-push/thumbs/guard-my-mouth-thumbnail.jpg",
+ "playlist_names": [
+  "Morning Prayers | Start Your Day with God (KJV)"
+ ],
+ "voice_fix": "Release guard-ps1413 = the gated file with that one sentence cut out (about 2.2 s). Voice gate check.py PASS on the cut file (tmp-s1228-cutout).-v3",
+ "result": {
+  "time_utc": "2026-12-28T18:56:35",
+  "video_id": "mHUGzePOAJk",
+  "result": "uploaded; goes public 2027-01-02T11:00:00Z"
+ }
+}

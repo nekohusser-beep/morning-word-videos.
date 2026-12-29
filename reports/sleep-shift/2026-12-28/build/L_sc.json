@@ -1,0 +1,65 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "TIRED OF BEING STRONG?",
+  "text": "Tired of being the one everybody leans on?",
+  "ids": [
+   "x00_00"
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "NO ONE ASKS",
+  "text": "You hold it together for everyone. But nobody asks how you are holding up.",
+  "ids": [
+   "n01_00"
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "2 CORINTHIANS 12:9",
+  "text": "\"And he said unto me, My grace is sufficient for thee: for my strength is made perfect in weakness.\"",
+  "ids": [
+   "n02_00"
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "YOU CAN PUT IT DOWN",
+  "text": "You do not have to be the strong one tonight. His strength shows up best right where yours runs out.",
+  "ids": [
+   "n03_00"
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "I'M TIRED",
+  "text": "Lord, I am tired of being the strong one. I bring You my family, the bills, the work, the one I care for, and my own hurt.",
+  "ids": [
+   "n31_00"
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "text": "I lie down now, and I let You hold it all until morning. In Jesus' name, Amen.",
+  "ids": [
+   "n33_00"
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "text": "The full night prayer for the strong one is on our channel. Pray it with us tonight.",
+  "ids": [
+   "x01_00"
+  ]
+ }
+]

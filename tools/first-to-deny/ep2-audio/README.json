@@ -1,0 +1,35 @@
+{
+ "cal-open-lines.wav": {
+  "seconds": 7.69,
+  "sample_rate": 24000,
+  "text": "I don't believe a word of it. And I don't think you two do either. / On your knees. Both of you.",
+  "made_from": [
+   "e2c1_t2",
+   "1.6 s gap",
+   "e2c2_t0"
+  ]
+ },
+ "cal-rule-speech.wav": {
+  "seconds": 12.09,
+  "sample_rate": 24000,
+  "text": "This is how it goes. I've got one round. / The first one of you that says it out loud, says it isn't true, says you don't know Him, gets up and walks out that door. / The other one stays.",
+  "made_from": [
+   "e2c3a_t1",
+   "0.6 s gap",
+   "e2c3b_t1",
+   "0.9 s gap",
+   "e2c3c_t1"
+  ]
+ },
+ "cal-end-7s.wav": {
+  "seconds": 6.96,
+  "sample_rate": 24000,
+  "text": "You've been telling people for years you'd die for this. I want to see it. / Who's first?",
+  "made_from": [
+   "e2c4_t1 at 0.45 s",
+   "pause",
+   "Who's first? cut from carrier take e2c5c_t0, at 5.41 s"
+  ]
+ },
+ "_about": "First to Deny Ep 2, the Stranger (Cal). Chatterbox clone of ref/voices/ftd-cal2.wav, table-read run 46296135638, line file tools/first-to-deny/ftd-ep2-cal.json, takes on branches ftd-ep2c-0 to ftd-ep2c-5. Every pick heard word for word by Whisper small.en. cal-end-7s.wav drove the lip-synced shot in tools/starhead-review/first-to-deny-ep2/. The other two are ready for the next lip-sync run (still: tools/starhead-review/first-to-deny-ep2/input-still-shot24-4x5.jpg)."
+}

@@ -1,0 +1,44 @@
+{
+ "job": [
+  {
+   "video_id": "1J8aFRzDRJQ",
+   "privacy": "private",
+   "note": "Neko Dec 28: spoken 'pray for you' line; replaced by jer2911-v5 at the same slot."
+  },
+  {
+   "video_id": "npOWUrXLcVY",
+   "privacy": "private",
+   "note": "Neko Dec 28: spoken 'pray with you' line; replaced by guard-ps1413-v3 (Jan 2 6 AM ET). 1 view."
+  }
+ ],
+ "results": [
+  {
+   "video_id": "1J8aFRzDRJQ",
+   "mode": "apply",
+   "time_utc": "2026-12-28T18:51:16",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer",
+   "rollback": "reports/yt-push/rollback/1J8aFRzDRJQ-20261228-185117.json"
+  },
+  {
+   "video_id": "npOWUrXLcVY",
+   "mode": "apply",
+   "time_utc": "2026-12-28T18:51:24",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Said Something You Regret? Morning Prayer to Guard Your Mouth | Psalm 141:3",
+   "rollback": "reports/yt-push/rollback/npOWUrXLcVY-20261228-185124.json"
+  }
+ ]
+}

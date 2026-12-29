@@ -1,0 +1,23 @@
+{
+ "job": {
+  "video_id": "DCDg0XRuUIk",
+  "privacy": "private",
+  "note": "Dec 25 2026 voice fix: held back (robotic stretched voice). Re-voiced file replaces it; old schedule saved in rollback."
+ },
+ "results": [
+  {
+   "video_id": "DCDg0XRuUIk",
+   "mode": "apply",
+   "time_utc": "2026-12-25T19:26:39",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Someone You Love Not Home Yet? Prayer for Their Safety | Psalm 121:8",
+   "rollback": "reports/yt-push/rollback/DCDg0XRuUIk-20261225-192639.json"
+  }
+ ]
+}

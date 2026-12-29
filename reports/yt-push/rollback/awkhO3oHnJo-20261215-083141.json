@@ -1,0 +1,52 @@
+{
+ "video_id": "awkhO3oHnJo",
+ "saved_utc": "20261215-083141",
+ "snippet": {
+  "publishedAt": "2025-10-27T21:26:52Z",
+  "channelId": "UCaKI8Xsi-MHu78UnJTY1xpg",
+  "title": "Worship A Pathway To Hearing From  God",
+  "description": "",
+  "thumbnails": {
+   "default": {
+    "url": "https://i.ytimg.com/vi/awkhO3oHnJo/default.jpg",
+    "width": 120,
+    "height": 90
+   },
+   "medium": {
+    "url": "https://i.ytimg.com/vi/awkhO3oHnJo/mqdefault.jpg",
+    "width": 320,
+    "height": 180
+   },
+   "high": {
+    "url": "https://i.ytimg.com/vi/awkhO3oHnJo/hqdefault.jpg",
+    "width": 480,
+    "height": 360
+   },
+   "standard": {
+    "url": "https://i.ytimg.com/vi/awkhO3oHnJo/sddefault.jpg",
+    "width": 640,
+    "height": 480
+   },
+   "maxres": {
+    "url": "https://i.ytimg.com/vi/awkhO3oHnJo/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720
+   }
+  },
+  "channelTitle": "Blessed Prayers",
+  "categoryId": "27",
+  "liveBroadcastContent": "none",
+  "defaultLanguage": "en-US",
+  "localized": {
+   "title": "Worship A Pathway To Hearing From  God",
+   "description": ""
+  },
+  "defaultAudioLanguage": "en"
+ },
+ "localizations": {
+  "en-US": {
+   "title": "Worship A Pathway To Hearing From  God",
+   "description": ""
+  }
+ }
+}

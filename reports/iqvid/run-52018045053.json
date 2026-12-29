@@ -1,0 +1,82 @@
+{
+ "length": {
+  "31-60 s": {
+   "n": 119,
+   "typical": 54
+  },
+  "17-30 s": {
+   "n": 46,
+   "typical": 166.5
+  },
+  "61-120 s": {
+   "n": 21,
+   "typical": 16
+  },
+  "2-3 min": {
+   "n": 6,
+   "typical": 43.5
+  },
+  "0-16 s": {
+   "n": 7,
+   "typical": 42
+  }
+ },
+ "time posted (ET)": {
+  "morning 4-10 AM": {
+   "n": 92,
+   "typical": 31.0
+  },
+  "evening 4-11 PM": {
+   "n": 88,
+   "typical": 78.5
+  },
+  "midday 10 AM-4 PM": {
+   "n": 15,
+   "typical": 92
+  },
+  "overnight": {
+   "n": 4,
+   "typical": 208.5
+  }
+ },
+ "faith Shorts that day": {
+  "1 a day": {
+   "n": 9,
+   "typical": 156
+  },
+  "3 a day": {
+   "n": 36,
+   "typical": 91.5
+  },
+  "4 a day+": {
+   "n": 112,
+   "typical": 45.0
+  },
+  "2 a day": {
+   "n": 42,
+   "typical": 59.0
+  }
+ },
+ "title style": {
+  "morning prayer / verse": {
+   "n": 52,
+   "typical": 51.0
+  },
+  "night / sleep prayer": {
+   "n": 59,
+   "typical": 150
+  },
+  "other": {
+   "n": 64,
+   "typical": 28.5
+  },
+  "question": {
+   "n": 15,
+   "typical": 111
+  },
+  "verse reference first": {
+   "n": 9,
+   "typical": 179
+  }
+ }
+}

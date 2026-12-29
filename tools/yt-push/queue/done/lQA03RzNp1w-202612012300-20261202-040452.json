@@ -1,0 +1,36 @@
+{
+ "job": {
+  "video_id": "lQA03RzNp1w",
+  "tags": [
+   "psalm 62:1",
+   "psalm 62 1",
+   "psalm 62:1 kjv",
+   "truly my soul waiteth upon god",
+   "my soul waiteth upon god",
+   "from him cometh my salvation",
+   "my soul finds rest in god",
+   "night prayer before sleep",
+   "prayer before sleep at night",
+   "bible verses for sleep",
+   "bedtime prayer",
+   "night prayer",
+   "kjv bible verses",
+   "kjv",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "lQA03RzNp1w",
+   "mode": "apply",
+   "time_utc": "2026-12-02T04:04:34",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer Before Sleep | Psalm 62:1 KJV",
+   "rollback": "reports/yt-push/rollback/lQA03RzNp1w-20261202-040434.json"
+  }
+ ]
+}

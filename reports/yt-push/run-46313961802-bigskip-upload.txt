@@ -1,0 +1,13 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+moved Would You Deny Jesus to Live? Christian Drama Ep 1 2026-11-29 22:15:00 -> 2026-11-29 23:00:00
+2026-11-29-First-to-Deny-Ep1.json -> EJvk9aBMOTM uploaded; goes public 2026-11-29T23:00:00Z 
+2026-12-01-Rest-In-The-Word-2026-11-24.json -> ZWqFZQNzqWs uploaded; goes public 2026-12-01T02:30:00Z 
+2026-12-01-Blessed-Morning-2026-12-01.json -> 9Vsad6MC7Z4 uploaded; goes public 2026-12-01T10:00:00Z 
+2026-12-02-Rest-In-The-Word-2026-12-01.json -> 8km4TZ79c_o uploaded; goes public 2026-12-02T00:30:00Z 
+2026-12-02-Rest-In-The-Word-2026-11-27.json -> eghUlPAhw7Q uploaded; goes public 2026-12-02T02:30:00Z 
+
+SUMMARY upload profile=bp done=5 failed=0 still queued=3
+=== profile bigskip ===
+profile: bigskip channel: Big Skip UCw_zfZtPSIg_LjQURb3o6MQ
+Nothing to upload.

@@ -1,0 +1,20 @@
+{
+ "job": {
+  "video_id": "NlOwcdXTpAc",
+  "category_id": "22"
+ },
+ "results": [
+  {
+   "video_id": "NlOwcdXTpAc",
+   "mode": "apply",
+   "time_utc": "2026-12-10T02:46:24",
+   "changed": [
+    "categoryId"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Psalm 23 Verse by Verse (KJV) | A Quiet Prayer for Comfort and Peace",
+   "rollback": "reports/yt-push/rollback/NlOwcdXTpAc-20261210-024624.json"
+  }
+ ]
+}

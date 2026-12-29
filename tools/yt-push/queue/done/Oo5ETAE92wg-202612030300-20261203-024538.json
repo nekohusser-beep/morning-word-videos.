@@ -1,0 +1,35 @@
+{
+ "job": {
+  "video_id": "Oo5ETAE92wg",
+  "tags": [
+   "psalm 121:1-2",
+   "psalm 121 1-2",
+   "psalm 121",
+   "psalm 121 kjv",
+   "i will lift up mine eyes unto the hills",
+   "i will lift up mine eyes unto the hills from whence cometh my help",
+   "my help cometh from the lord",
+   "good morning bible verse",
+   "good morning bible verses",
+   "morning prayer for today",
+   "bible verse of the day",
+   "kjv bible verses",
+   "kjv",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "Oo5ETAE92wg",
+   "mode": "apply",
+   "time_utc": "2026-12-03T02:45:20",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Good Morning Bible Verse | Psalm 121:1-2 KJV",
+   "rollback": "reports/yt-push/rollback/Oo5ETAE92wg-20261203-024520.json"
+  }
+ ]
+}

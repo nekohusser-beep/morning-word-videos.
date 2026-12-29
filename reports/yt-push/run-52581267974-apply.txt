@@ -1,0 +1,9 @@
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+
+Ar5T0pfubuY | Missing Books of the Bible: What Happened to Them?
+  ERROR: captions: 403 {'error': {'code': 403, 'message': 'Request had insufficient authentication scopes.', 'errors': [{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}], 'stat
+
+v5WX4dmDkc0 | Missing Books of the Bible: What Happened to Them?
+  APPLIED + verified: private, no schedule
+
+SUMMARY mode=apply jobs=2 failed=1

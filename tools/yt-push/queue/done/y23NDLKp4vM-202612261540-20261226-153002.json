@@ -1,0 +1,25 @@
+{
+ "job": {
+  "video_id": "y23NDLKp4vM",
+  "thumbnail_file": "tools/yt-push/thumbs/missing-someone-night-thumbnail.jpg",
+  "playlist_names": [
+   "Bible Verses for Sleep | KJV Scripture to Fall Asleep To"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "y23NDLKp4vM",
+   "mode": "apply",
+   "time_utc": "2026-12-26T15:29:59",
+   "changed": [
+    "playlist PLHiUbYqrFBJs",
+    "thumbnail"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Missing Someone Tonight? Night Prayer for Comfort When You Miss a Loved One | Psalm 147:3"
+  }
+ ]
+}

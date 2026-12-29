@@ -1,0 +1,206 @@
+{
+ "geo": "US",
+ "made_utc": "2026-12-23T00:47:00",
+ "items": [
+  {
+   "query": "jumanji open world",
+   "traffic": "5000+",
+   "pubDate": "Tue, 22 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "'Jumanji' review: 'Open World' can't level up",
+     "source": "AP News"
+    },
+    {
+     "title": "Jumanji: Open World First Reviews: A Familiar Family-Friendly Adventure That Plays It A Little Too Safe",
+     "source": "Rotten Tomatoes"
+    },
+    {
+     "title": "Jumanji: Open World review \u2013 final time around the block for Dwayne Johnson\u2019s rumble in the jungle",
+     "source": "The Guardian"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "trae young",
+   "traffic": "200+",
+   "pubDate": "Tue, 22 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "Trae Young has struggled in the clutch. Should the Wizards change their late-game approach?",
+     "source": "Bullets Forever"
+    },
+    {
+     "title": "Trae Young has struggled in the clutch. Should the Wizards change their late-game approach?",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Wizards still seeking consistency after mistake-ridden loss to Nets",
+     "source": "The Washington Post"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "home alone streaming",
+   "traffic": "200+",
+   "pubDate": "Tue, 22 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "Home Alone is the No. 1 holiday movie ever on Disney+, Disney says",
+     "source": "IMDb"
+    },
+    {
+     "title": "From 'Home Alone' to 'Die Hard': The Holiday Movies Fans Are Streaming on Disney+ and Hulu",
+     "source": "The Walt Disney Company"
+    },
+    {
+     "title": "3 Best Movies To Watch On Disney+ This Weekend (#1 Is A $521 Million Retro-Futuristic Sci-Fi Epic)",
+     "source": "ScreenRant"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "apple hack",
+   "traffic": "200+",
+   "pubDate": "Tue, 22 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "Hackers extorting Apple, threaten mass leaks if they aren't paid",
+     "source": "AppleInsider"
+    },
+    {
+     "title": "SafePay Ransomware Gang claims Apple iCloud Servers Data Breach",
+     "source": "Cybersecurity Insiders"
+    },
+    {
+     "title": "Hackers threaten to leak confidential Apple documents in January",
+     "source": "The Apple Post"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "nba tonight",
+   "traffic": "10000+",
+   "pubDate": "Tue, 22 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "Visualizing the Game: LeBron James' historic Christmas Day numbers",
+     "source": "NBA.com"
+    },
+    {
+     "title": "LeBron James on facing son Bronny on Christmas: 'I'll probably take my Christmas gift back'",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "After an offseason breakup, could LeBron and the Lakers meet in the NBA Finals?",
+     "source": "NBC News"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "xavier basketball",
+   "traffic": "200+",
+   "pubDate": "Tue, 22 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "The Matchups: Xavier vs. Creighton",
+     "source": "247Sports"
+    },
+    {
+     "title": "Creighton vs Xavier Prediction, Odds, Time: NCAAB Picks for Tuesday, Dec. 22",
+     "source": "Action Network"
+    },
+    {
+     "title": "Xavier vs. Creighton: Preview, Matchups, Keys to the Game",
+     "source": "Yahoo Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "backrooms movie",
+   "traffic": "500+",
+   "pubDate": "Tue, 22 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "The Most Notable Movies of 2026: \u2018The Odyssey,\u2019 \u2018Backrooms\u2019 and More",
+     "source": "The New York Times"
+    },
+    {
+     "title": "The Best Films of 2026, According to Vogue",
+     "source": "Vogue"
+    },
+    {
+     "title": "The Best Movie Moments of 2026",
+     "source": "Gizmodo"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "christine baranski",
+   "traffic": "200+",
+   "pubDate": "Tue, 22 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "'Gilded Age': Christmas music video spotlights Christine Baranski",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Watch Gilded Age Stars Den\u00e9e Benton and Jordan Donica Sing 'O Holy Night' at Carnegie Hall",
+     "source": "Playbill"
+    },
+    {
+     "title": "Video: Christine Baranski Sing 'We Need A Little Christmas' In THE GILDED AGE Music Video",
+     "source": "BroadwayWorld"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "kings vs wild",
+   "traffic": "1000+",
+   "pubDate": "Tue, 22 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "Projected Lineup: Kings vs Wild",
+     "source": "NHL.com"
+    },
+    {
+     "title": "12/22 Preview - Forsberg Starts Final Game Before Break + Fiala Out, Perry In, Tonight's Mentality, Zuccarello Returns",
+     "source": "LA Kings Insider"
+    },
+    {
+     "title": "Los Angeles Kings vs Minnesota Wild Prediction, Picks & Odds | 22 Dec 2026",
+     "source": "Sportsgambler"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "flames vs stars",
+   "traffic": "1000+",
+   "pubDate": "Tue, 22 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "Flames at Stars projected lineups",
+     "source": "NHL.com"
+    },
+    {
+     "title": "Calgary Flames vs Dallas Stars Prediction, Picks & Odds | 22 Dec 2026",
+     "source": "Sportsgambler"
+    },
+    {
+     "title": "Dallas Stars take on Calgary Flames on FOX 4",
+     "source": "FOX 4 News Dallas-Fort Worth"
+    }
+   ],
+   "hook": false
+  }
+ ]
+}

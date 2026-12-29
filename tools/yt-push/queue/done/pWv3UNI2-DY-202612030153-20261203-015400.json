@@ -1,0 +1,22 @@
+{
+ "job": {
+  "video_id": "pWv3UNI2-DY",
+  "privacy": "private"
+ },
+ "results": [
+  {
+   "video_id": "pWv3UNI2-DY",
+   "mode": "apply",
+   "time_utc": "2026-12-03T01:53:55",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Night Prayer Today | Psalm 61:2 KJV",
+   "rollback": "reports/yt-push/rollback/pWv3UNI2-DY-20261203-015355.json"
+  }
+ ]
+}

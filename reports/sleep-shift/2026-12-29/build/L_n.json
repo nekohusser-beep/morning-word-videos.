@@ -1,0 +1,326 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "FEEL ALONE TONIGHT?",
+  "text": "The house is quiet. The phone is quiet. And tonight you feel more alone than you have in a long time.",
+  "ids": [
+   "n00_00"
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "NOBODY SEES IT",
+  "text": "You smile through the day, and nobody knows how lonely the nights are.",
+  "ids": [
+   "n01_00"
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "HEBREWS 13:5",
+  "text": "\"for he hath said, I will never leave thee, nor forsake thee.\"",
+  "ids": [
+   "n02_00"
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "NEVER MEANS NEVER",
+  "text": "Never means never. Not tonight, not in this room, not in this feeling.",
+  "ids": [
+   "n03_00"
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "5 LONELY PLACES",
+  "text": "So tonight we are going to name five lonely places, and remember that He is in every one of them.",
+  "ids": [
+   "n04_00"
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "BREATHE",
+  "text": "Let your shoulders drop. Breathe slow. Stay with me.",
+  "ids": [
+   "n05_00"
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 2,
+  "screen": "1: THE QUIET HOUSE",
+  "text": "The first is the quiet house. No one to talk to, no one to say good night to.",
+  "ids": [
+   "n06_00"
+  ]
+ },
+ {
+  "i": 7,
+  "sec": 2,
+  "screen": "YOU ARE SAFE",
+  "text": "You are not alone in that room. He is the One who keeps you safe tonight.",
+  "ids": [
+   "n07_00"
+  ]
+ },
+ {
+  "i": 8,
+  "sec": 2,
+  "screen": "PSALM 4:8",
+  "text": "\"I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.\"",
+  "ids": [
+   "n08_00"
+  ]
+ },
+ {
+  "i": 9,
+  "sec": 2,
+  "screen": "PRAY THIS",
+  "text": "Lord, fill this quiet house with Your peace. Let me lie down and sleep, safe with You. In Jesus' name, Amen.",
+  "ids": [
+   "n09_00"
+  ]
+ },
+ {
+  "i": 10,
+  "sec": 3,
+  "screen": "2: THE CROWD",
+  "text": "The second is the crowd. Surrounded by people all day, and still nobody really knows you.",
+  "ids": [
+   "n10_00"
+  ]
+ },
+ {
+  "i": 11,
+  "sec": 3,
+  "screen": "HE KNOWS YOU",
+  "text": "He knows every thought you never said out loud.",
+  "ids": [
+   "n11_00"
+  ]
+ },
+ {
+  "i": 12,
+  "sec": 3,
+  "screen": "PSALM 139:2",
+  "text": "\"Thou knowest my downsitting and mine uprising, thou understandest my thought afar off.\"",
+  "ids": [
+   "n12_00"
+  ]
+ },
+ {
+  "i": 13,
+  "sec": 3,
+  "screen": "PRAY THIS",
+  "text": "Father, when nobody understands me, You do. Thank You for knowing me all the way through. In Jesus' name, Amen.",
+  "ids": [
+   "n13_00"
+  ]
+ },
+ {
+  "i": 14,
+  "sec": 4,
+  "screen": "3: YOUR OWN FAMILY",
+  "text": "The third is your own family. The ones who should be close, and are not.",
+  "ids": [
+   "n14_00"
+  ]
+ },
+ {
+  "i": 15,
+  "sec": 4,
+  "screen": "HE TAKES YOU UP",
+  "text": "Even when family walks away, God does not.",
+  "ids": [
+   "n15_00"
+  ]
+ },
+ {
+  "i": 16,
+  "sec": 4,
+  "screen": "PSALM 27:10",
+  "text": "\"When my father and my mother forsake me, then the LORD will take me up.\"",
+  "ids": [
+   "n16_00"
+  ]
+ },
+ {
+  "i": 17,
+  "sec": 4,
+  "screen": "PRAY THIS",
+  "text": "Lord, take me up tonight. Be the Father who stays, and heal what is broken in my family. In Jesus' name, Amen.",
+  "ids": [
+   "n17_00"
+  ]
+ },
+ {
+  "i": 18,
+  "sec": 5,
+  "screen": "4: YOUR FAITH",
+  "text": "The fourth is your faith. Some nights even God feels far away.",
+  "ids": [
+   "n18_00"
+  ]
+ },
+ {
+  "i": 19,
+  "sec": 5,
+  "screen": "HE IS NEAR",
+  "text": "Feeling far is not the same as being far. He is closest to the broken.",
+  "ids": [
+   "n19_00"
+  ]
+ },
+ {
+  "i": 20,
+  "sec": 5,
+  "screen": "PSALM 34:18",
+  "text": "\"The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.\"",
+  "ids": [
+   "n20_00"
+  ]
+ },
+ {
+  "i": 21,
+  "sec": 5,
+  "screen": "PRAY THIS",
+  "text": "God, I cannot feel You tonight, but I trust that You are near. Hold my broken heart. In Jesus' name, Amen.",
+  "ids": [
+   "n21_00"
+  ]
+ },
+ {
+  "i": 22,
+  "sec": 6,
+  "screen": "5: THE DARK",
+  "text": "The fifth is the dark. Awake at three in the morning, alone with your thoughts.",
+  "ids": [
+   "n22_00"
+  ]
+ },
+ {
+  "i": 23,
+  "sec": 6,
+  "screen": "THE DARK ISN'T DARK TO HIM",
+  "text": "What feels dark to you is not dark to Him.",
+  "ids": [
+   "n23_00"
+  ]
+ },
+ {
+  "i": 24,
+  "sec": 6,
+  "screen": "PSALM 139:12",
+  "text": "\"Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.\"",
+  "ids": [
+   "n24_00"
+  ]
+ },
+ {
+  "i": 25,
+  "sec": 6,
+  "screen": "PRAY THIS",
+  "text": "Jesus, sit with me in the dark. Quiet my thoughts, and let me rest in You. In Jesus' name, Amen.",
+  "ids": [
+   "n25_00"
+  ]
+ },
+ {
+  "i": 26,
+  "sec": 7,
+  "screen": "HE WAS ALONE FOR YOU",
+  "text": "Here is why you are never alone. On the night before the cross, His friends ran away. On the cross, He cried out.",
+  "ids": [
+   "n26_00"
+  ]
+ },
+ {
+  "i": 27,
+  "sec": 7,
+  "screen": "MATTHEW 27:46",
+  "text": "\"My God, my God, why hast thou forsaken me?\"",
+  "ids": [
+   "n27_00"
+  ]
+ },
+ {
+  "i": 28,
+  "sec": 7,
+  "screen": "SO YOU NEVER WILL BE",
+  "text": "He was left alone, so you would never have to be. He died for your sin, and three days later He walked out of the grave.",
+  "ids": [
+   "n28_00"
+  ]
+ },
+ {
+  "i": 29,
+  "sec": 7,
+  "screen": "TRUST HIM TONIGHT",
+  "text": "If you have never trusted Him, turn from your sin and trust Jesus tonight. He will never leave you.",
+  "ids": [
+   "n29_00"
+  ]
+ },
+ {
+  "i": 30,
+  "sec": 8,
+  "screen": "PRAY THIS",
+  "text": "Now, pray this out loud.",
+  "ids": [
+   "n30_00"
+  ]
+ },
+ {
+  "i": 31,
+  "sec": 8,
+  "screen": "I FEEL ALONE",
+  "text": "Lord, I feel alone tonight. In this quiet house, in the crowd, in my family, in my faith, and in the dark.",
+  "ids": [
+   "n31_00"
+  ]
+ },
+ {
+  "i": 32,
+  "sec": 8,
+  "screen": "YOU ARE HERE",
+  "text": "But You are here. You never left me, and You never will.",
+  "ids": [
+   "n32_00"
+  ]
+ },
+ {
+  "i": 33,
+  "sec": 8,
+  "screen": "GOOD NIGHT",
+  "text": "I lie down now, and I rest, because I am not alone. In Jesus' name, Amen.",
+  "ids": [
+   "n33_00"
+  ]
+ },
+ {
+  "i": 34,
+  "sec": 8,
+  "screen": "MATTHEW 28:20",
+  "text": "\"and, lo, I am with you alway, even unto the end of the world.\"",
+  "ids": [
+   "n34_00"
+  ]
+ },
+ {
+  "i": 35,
+  "sec": 8,
+  "screen": "TYPE: NEVER ALONE",
+  "text": "If you feel alone tonight, type two words in the comments: Never alone. Like, subscribe, and share this with someone who may need it today.",
+  "ids": [
+   "n35_00"
+  ]
+ }
+]

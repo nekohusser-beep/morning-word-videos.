@@ -1,0 +1,21 @@
+{
+ "job": {
+  "video_id": "U-kC76eMLf4",
+  "category_id": "22",
+  "note": "Studio finish Dec 25 2026: prayer/verse Short, category 27 -> 22"
+ },
+ "results": [
+  {
+   "video_id": "U-kC76eMLf4",
+   "mode": "apply",
+   "time_utc": "2026-12-26T02:43:44",
+   "changed": [
+    "categoryId"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Can You See God? Is God Real? | John 20:29",
+   "rollback": "reports/yt-push/rollback/U-kC76eMLf4-20261226-024344.json"
+  }
+ ]
+}

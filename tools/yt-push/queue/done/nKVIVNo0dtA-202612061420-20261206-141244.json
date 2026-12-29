@@ -1,0 +1,33 @@
+{
+ "job": {
+  "video_id": "nKVIVNo0dtA",
+  "tags": [
+   "psalm 30:5",
+   "psalm 30 5",
+   "weeping may endure for a night",
+   "weeping may endure for a night but joy cometh in the morning",
+   "joy cometh in the morning",
+   "prayer after a rough night",
+   "morning prayer for today",
+   "good morning prayer for today",
+   "kjv bible verses",
+   "kjv",
+   "bible verse of the day",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "nKVIVNo0dtA",
+   "mode": "apply",
+   "time_utc": "2026-12-06T14:12:26",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Rough Night? Morning Prayer for Today | Psalm 30:5 KJV",
+   "rollback": "reports/yt-push/rollback/nKVIVNo0dtA-20261206-141226.json"
+  }
+ ]
+}

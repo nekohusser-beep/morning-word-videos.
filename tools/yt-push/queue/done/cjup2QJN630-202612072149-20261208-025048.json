@@ -1,0 +1,35 @@
+{
+ "job": {
+  "video_id": "cjup2QJN630",
+  "tags": [
+   "2 corinthians 5:17",
+   "2 corinthians 5 17",
+   "old things are passed away behold all things are become new",
+   "if any man be in christ he is a new creature",
+   "morning prayer for today",
+   "daily prayer for today",
+   "prayer to let go of the past",
+   "prayer to let go of past hurts",
+   "prayer to let go and move on",
+   "new creation in christ",
+   "bible verse of the day",
+   "kjv bible verses",
+   "kjv",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "cjup2QJN630",
+   "mode": "apply",
+   "time_utc": "2026-12-08T02:50:10",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Can't Let Go of Yesterday? Morning Prayer | 2 Corinthians 5:17 KJV",
+   "rollback": "reports/yt-push/rollback/cjup2QJN630-20261208-025010.json"
+  }
+ ]
+}

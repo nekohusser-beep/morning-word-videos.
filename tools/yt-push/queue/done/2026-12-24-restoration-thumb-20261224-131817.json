@@ -1,0 +1,21 @@
+{
+ "job": {
+  "video_id": "UiZl75olgPA",
+  "thumbnail_file": "tools/yt-push/thumbs/restoration-prayer-porch-thumb.jpg"
+ },
+ "results": [
+  {
+   "video_id": "UiZl75olgPA",
+   "mode": "apply",
+   "time_utc": "2026-12-24T13:18:14",
+   "changed": [
+    "thumbnail"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Pray This Before You Call | Prayer for Family Restoration"
+  }
+ ]
+}

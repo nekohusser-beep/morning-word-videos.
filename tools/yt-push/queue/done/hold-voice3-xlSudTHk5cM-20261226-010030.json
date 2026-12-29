@@ -1,0 +1,23 @@
+{
+ "job": {
+  "video_id": "xlSudTHk5cM",
+  "privacy": "private",
+  "note": "Dec 25 2026 voice fix: public video fails the voice gate (robotic/airy). Neko Dec 25: \"Yes and set the others to private\". Re-voiced replacement uploads next; nothing deleted, rollback saved."
+ },
+ "results": [
+  {
+   "video_id": "xlSudTHk5cM",
+   "mode": "apply",
+   "time_utc": "2026-12-26T01:00:23",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer",
+   "rollback": "reports/yt-push/rollback/xlSudTHk5cM-20261226-010023.json"
+  }
+ ]
+}

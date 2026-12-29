@@ -1,0 +1,206 @@
+{
+ "geo": "US",
+ "made_utc": "2026-12-27T00:03:34",
+ "items": [
+  {
+   "query": "deontay wilder",
+   "traffic": "1000+",
+   "pubDate": "Sat, 26 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "Former world champion says Deontay Wilder\u2019s team should be in jail for allowing him to fight",
+     "source": "Boxing News Online"
+    },
+    {
+     "title": "Does ex-heavyweight champ Deontay Wilder belong in Hall of Fame?",
+     "source": "The Ring"
+    },
+    {
+     "title": "The Wilder vs Lara Hall Of Fame Debate Is Not Even Close",
+     "source": "3Kings Boxing"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "best movies to stream right now",
+   "traffic": "1000+",
+   "pubDate": "Sat, 26 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "10 new and classic movies and TV shows to stream this holiday weekend",
+     "source": "The Boston Globe"
+    },
+    {
+     "title": "What To Watch This Weekend: New Shows And Movies To Stream On Netflix, Hulu, Prime Video, Apple TV And More",
+     "source": "Forbes"
+    },
+    {
+     "title": "Video Deck the screens: What to watch this Christmas weekend",
+     "source": "ABC News - Breaking News, Latest News and Videos"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "dax hill",
+   "traffic": "200+",
+   "pubDate": "Sat, 26 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "Bengals defensive back Dax Hill injured vs Colts in NFL Week 16",
+     "source": "Cincinnati Enquirer"
+    },
+    {
+     "title": "Dax Hill was benched against the Panthers. The Bengals are still going to need him",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Bengals DB Tacario Davis replaces Dax Hill vs Panthers in NFL Week 15",
+     "source": "Cincinnati Enquirer"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "zaire franklin kyle monangai",
+   "traffic": "2000+",
+   "pubDate": "Sat, 26 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
+     "source": "ESPN"
+    },
+    {
+     "title": "New Angle of Bears\u2019 Monangai Injury Damning for Packers\u2019 Franklin",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Bears call out Packers LB Zaire Franklin for 'dirty' play that injured RB Kyle Monangai",
+     "source": "NFL.com"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "dj turner ii",
+   "traffic": "200+",
+   "pubDate": "Sat, 26 Dec 2026 15:50:00 -0800",
+   "news": [
+    {
+     "title": "The Conversation | DJ Turner II's Single-Minded Snap: 'I Just Love Greatness'",
+     "source": "Cincinnati Bengals"
+    },
+    {
+     "title": "Bengals Captain DJ Turner II on Greatness, Leadership and Style",
+     "source": "BVM Sports"
+    },
+    {
+     "title": "How To Watch Bengals at Colts Week 16: TV, Streaming and Radio Information",
+     "source": "Cincinnati Bengals"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "minnesota vs ucf",
+   "traffic": "20000+",
+   "pubDate": "Sat, 26 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "Minnesota puts nine-game bowl unbeaten run on line in Cactus Bowl",
+     "source": "ESPN"
+    },
+    {
+     "title": "Live: Gophers look to keep P.J. Fleck\u2019s bowl streak intact vs. UCF in Cactus Bowl",
+     "source": "Star Tribune"
+    },
+    {
+     "title": "Cactus Bowl Preview: Minnesota vs. UCF - University of Minnesota Athletics",
+     "source": "University of Minnesota Athletics"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "colts backup qb",
+   "traffic": "1000+",
+   "pubDate": "Sat, 26 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "Colts get bad news on injury report for offensive line",
+     "source": "IndyStar"
+    },
+    {
+     "title": "Colts' Tanor Bortolini: Exits Week 16 game with injury",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "Licensable picture: Indianapolis Colts center Tanor Bortolini (60) is tended to by the training staff in the second quarter of the NFL Week 16 game",
+     "source": "Reuters Connect"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "new movies on netflix",
+   "traffic": "500+",
+   "pubDate": "Sat, 26 Dec 2026 15:40:00 -0800",
+   "news": [
+    {
+     "title": "New Releases on Netflix This Week and Top 10 Movies & Series: December 26, 2026",
+     "source": "What's on Netflix"
+    },
+    {
+     "title": "From NFL Christmas Gameday to The Trust : What to Watch on Netflix",
+     "source": "Netflix"
+    },
+    {
+     "title": "3 Netflix films to watch this weekend, including David Fincher and Quentin Tarantino\u2019s crime-comedy",
+     "source": "Yahoo"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "storm",
+   "traffic": "10000+",
+   "pubDate": "Sat, 26 Dec 2026 15:30:00 -0800",
+   "news": [
+    {
+     "title": "Potent nor\u2019easter threatens heavy rain, snow and wind across Northeast",
+     "source": "CNN"
+    },
+    {
+     "title": "Nor\u2019easter could disrupt travel as millions head home after Christmas",
+     "source": "NPR"
+    },
+    {
+     "title": "East Coast nor'easter could be a bomb cyclone with high winds, flooding",
+     "source": "The Weather Channel"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "best movies of 2026",
+   "traffic": "2000+",
+   "pubDate": "Sat, 26 Dec 2026 15:30:00 -0800",
+   "news": [
+    {
+     "title": "The 25 Most Notable Movies of 2026",
+     "source": "The New York Times"
+    },
+    {
+     "title": "The Guide #275: Don\u2019t listen to us \u2013 these are your favourite films, music and TV of 2026",
+     "source": "The Guardian"
+    },
+    {
+     "title": "The Original Was an Instant Classic. The Sequel Is a Sexist Mess.",
+     "source": "Slate"
+    }
+   ],
+   "hook": false
+  }
+ ]
+}

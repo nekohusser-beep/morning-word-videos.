@@ -1,0 +1,35 @@
+{
+ "job": {
+  "video_id": "z1l6h0g1IHw",
+  "tags": [
+   "psalm 91:1",
+   "psalm 91 1",
+   "he that dwelleth in the secret place of the most high",
+   "shadow of the almighty",
+   "psalm 91 kjv",
+   "night prayer before sleep",
+   "night prayer",
+   "bedtime prayer",
+   "bible verses for sleep",
+   "sleep scriptures",
+   "scripture for sleep",
+   "kjv bible verses",
+   "kjv",
+   "blessed prayers"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "z1l6h0g1IHw",
+   "mode": "apply",
+   "time_utc": "2026-12-05T02:49:10",
+   "changed": [
+    "tags"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer Today | Psalm 91:1 KJV",
+   "rollback": "reports/yt-push/rollback/z1l6h0g1IHw-20261205-024910.json"
+  }
+ ]
+}

@@ -1,0 +1,20 @@
+{
+ "job": {
+  "video_id": "NApjSJ7GnlY",
+  "title": "Do Not Fall Asleep Anxious. Night Prayer for Anxiety"
+ },
+ "results": [
+  {
+   "video_id": "NApjSJ7GnlY",
+   "mode": "apply",
+   "time_utc": "2026-12-10T10:57:24",
+   "changed": [
+    "title"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Night Prayer For Anxiety And Peace Before Bed | When Anxiety Won't Let Go (Philippians 4:6-7)",
+   "rollback": "reports/yt-push/rollback/NApjSJ7GnlY-20261210-105724.json"
+  }
+ ]
+}

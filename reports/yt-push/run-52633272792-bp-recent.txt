@@ -1,0 +1,33 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+ze9K9OL6Zq0 short private 2026-12-29T23:50:00Z cat 22 lang en tags 17 | They Threw 3 Men in the Fire. Why Did the King See 4?
+agatttTDtWY short public 2026-12-29T22:00:16Z cat 22 lang en tags 10 | Can't Forgive Them? A Prayer to Forgive Someone Who Hurt You | Luke 23:34
+v5WX4dmDkc0 long private 2026-12-29T18:02:01Z cat 22 lang en tags 18 | Missing Books of the Bible: What Happened to Them?
+hvFRMGBsqLM short public 2026-12-29T17:00:10Z cat 22 lang en tags 10 | Said It Again? Pray This Before You Speak | Psalm 141:3
+Ar5T0pfubuY long private 2026-12-29T13:04:00Z cat 22 lang en tags 18 | Missing Books of the Bible: What Happened to Them?
+KVsB9n3FLtk long public 2026-12-29T11:00:10Z cat 22 lang en tags 14 | When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer
+LUIDcYIucKU long public 2026-12-29T01:30:33Z cat 22 lang en tags 15 | Can't Sleep? Night Prayer for Anxiety Before Sleep | 1 Peter 5:7
+tnhB7QOhEOk long private 2027-01-03T17:00:00Z cat 22 lang en tags 15 | No Way Out? God Will Make a Way | Prayer for a Breakthrough | Isaiah 43:19
+GX8Y2g4wvy4 short public 2026-12-28T19:30:19Z cat 22 lang en tags 16 | Why Did Peter Sink When He Was Walking on Water?
+mHUGzePOAJk long private 2027-01-02T11:00:00Z cat 22 lang en tags 15 | Said Something You Regret? Morning Prayer to Guard Your Mouth | Psalm 141:3
+bDFAkHh-664 short public 2026-12-28T17:00:27Z cat 22 lang en tags 10 | Know You Were Wrong? Pray This Before You Say Sorry | Proverbs 28:13
+DDCJJ_f0LSI long public 2026-12-28T11:00:14Z cat 22 lang en tags 15 | Can't Forgive Them? Morning Prayer for a Heart That Forgives | Ephesians 4:32
+uvyyNFyz3uo short public 2026-12-28T02:00:17Z cat 22 lang en tags 10 | Still Angry Tonight? Don't Sleep On It | Ephesians 4:26
+nZBqUHGwMhw short public 2026-12-28T01:00:10Z cat 22 lang en tags 15 | Jesus Calms the Storm. But First He Was Asleep
+QZxjRwTcFEc short public 2026-12-27T17:00:12Z cat 22 lang en tags 10 | Messed Up Today? Pray This Before Bed | Lamentations 3:22-23
+npOWUrXLcVY long private 2026-12-27T11:00:15Z cat 22 lang en tags 15 | Said Something You Regret? Morning Prayer to Guard Your Mouth | Psalm 141:3
+u8J5swcuz2M short private 2027-01-04T22:00:00Z cat 22 lang en tags 10 | Will I See My Loved Ones in Heaven? A Prayer for Grief and Hope | 1 Thessalonians 4:13
+tGZqCbKySTU short private 2027-01-03T22:00:00Z cat 22 lang en tags 10 | Missing Someone Tonight? A Prayer When You Lose a Loved One | Psalm 147:3
+y23NDLKp4vM long private 2027-01-02T01:30:00Z cat 22 lang en tags 15 | Missing Someone Tonight? Night Prayer for Comfort When You Miss a Loved One | Psalm 147:3
+9TXI-TvNh58 short private 2026-12-30T22:00:00Z cat 22 lang en tags 10 | Can't Forgive Yourself? A Short Prayer to Forgive Yourself | Psalm 103:12
+IZA-WOjzlso short private 2026-12-31T17:00:00Z cat 22 lang en tags 10 | The Cruel Things You Say to Yourself | Pray This | Psalm 19:14
+DaR3rFQXzsM long private 2026-12-31T01:30:00Z cat 22 lang en tags 15 | Messed Up Today? Night Prayer After a Bad Day | Lamentations 3:22-23
+lBCDZVGulJw short private 2027-01-02T17:00:00Z cat 22 lang en tags 10 | Took the Wrong Road? A Prodigal Son's Prayer | Luke 15:20
+POT_3TbHX5Q short private 2027-01-01T17:00:00Z cat 22 lang en tags 10 | Don't Know Which Way to Go? Prayer for Divine Direction | Psalm 143:8
+efDUo0Nptvg short private 2026-12-31T02:00:00Z cat 22 lang en tags 10 | Someone You Love Not Home Yet? Prayer for Their Safety | Psalm 121:8
+CRyN3ma4w-o long private 2026-12-30T11:00:00Z cat 22 lang en tags 15 | Don't Know Which Way to Go? Morning Prayer for God's Guidance and Direction | Psalm 143:8
+7188n2zez3M long private 2026-12-30T01:30:00Z cat 22 lang en tags 16 | Worried About Your Family Tonight? Night Prayer for Protection Over My Home | Psalm 91 Prayer
+VqPu3VUgMzU short private 2026-12-30T17:00:00Z cat 22 lang en tags 10 | Worried About Your Family Tonight? Prayer for Family Protection | Psalm 91 Prayer
+playlists: 20
+listed 897 public 809 not public (left out) 88
+/usr/bin/python3: can't open file '/home/runner/work/morning-word-videos./morning-word-videos./tools/iqvid/plus.py': [Errno 2] No such file or directory

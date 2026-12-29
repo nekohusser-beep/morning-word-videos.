@@ -1,0 +1,25 @@
+{
+ "job": {
+  "video_id": "3aGbyBlb32g",
+  "thumbnail_file": "tools/yt-push/thumbs/3aGbyBlb32g.jpg",
+  "captions_file": "tools/yt-push/captions/3aGbyBlb32g.srt",
+  "captions_lang": "en"
+ },
+ "results": [
+  {
+   "video_id": "3aGbyBlb32g",
+   "mode": "apply",
+   "time_utc": "2026-11-28T16:53:43",
+   "changed": [
+    "thumbnail"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [
+    "captions: 403 {'error': {'code': 403, 'message': 'Request had insufficient authentication scopes.', 'errors': [{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}], 'stat"
+   ],
+   "live_title": "What Did Jesus Do in Hell for 3 Days? The Bible Answer"
+  }
+ ]
+}

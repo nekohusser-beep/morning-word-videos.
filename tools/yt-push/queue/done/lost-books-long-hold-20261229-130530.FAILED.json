@@ -1,0 +1,29 @@
+{
+ "job": {
+  "video_id": "Ar5T0pfubuY",
+  "privacy": "private",
+  "captions_file": "tools/yt-push/captions/lost-books-long.srt",
+  "captions_lang": "en",
+  "captions_name": "English",
+  "thumbnail_file": "tools/yt-push/thumbs/lost-books-long.jpg"
+ },
+ "results": [
+  {
+   "video_id": "Ar5T0pfubuY",
+   "mode": "apply",
+   "time_utc": "2026-12-29T13:05:17",
+   "changed": [
+    "privacy -> private, schedule cleared",
+    "thumbnail"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [
+    "captions: 403 {'error': {'code': 403, 'message': 'Request had insufficient authentication scopes.', 'errors': [{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}], 'stat"
+   ],
+   "live_title": "Missing Books of the Bible: What Happened to Them?",
+   "rollback": "reports/yt-push/rollback/Ar5T0pfubuY-20261229-130517.json"
+  }
+ ]
+}

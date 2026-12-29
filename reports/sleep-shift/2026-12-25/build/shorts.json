@@ -1,0 +1,302 @@
+{
+ "s1": [
+  {
+   "screen": "CAN'T FORGIVE THEM?",
+   "ids": [
+    "x00_00"
+   ],
+   "clips": [
+    "f_wipe_tears"
+   ],
+   "sec": 0
+  },
+  {
+   "screen": "IT STILL HURTS",
+   "ids": [
+    "m01_00"
+   ],
+   "clips": [
+    "m_cry2"
+   ],
+   "sec": 1
+  },
+  {
+   "screen": "LUKE 23:34",
+   "ids": [
+    "m09_00"
+   ],
+   "clips": [
+    "pray_church",
+    "m_sea_clouds"
+   ],
+   "sec": 2
+  },
+  {
+   "screen": "NOBODY APOLOGIZED",
+   "ids": [
+    "m10_00"
+   ],
+   "clips": [
+    "m_mtn_sunrise"
+   ],
+   "sec": 3
+  },
+  {
+   "screen": "PRAY WITH ME",
+   "ids": [
+    "m11_00"
+   ],
+   "clips": [
+    "pray_knees"
+   ],
+   "sec": 4
+  },
+  {
+   "screen": "PRAY WITH ME",
+   "ids": [
+    "m12_00",
+    "m12_01"
+   ],
+   "clips": [
+    "praym2",
+    "knees_side"
+   ],
+   "sec": 5
+  },
+  {
+   "screen": "FULL PRAYER ON OUR CHANNEL",
+   "ids": [
+    "x01_00"
+   ],
+   "clips": [
+    "walk_sunrise"
+   ],
+   "sec": 6
+  }
+ ],
+ "s2": [
+  {
+   "screen": "CAN'T FORGIVE YOURSELF?",
+   "ids": [
+    "x02_00"
+   ],
+   "clips": [
+    "mirror_tears"
+   ],
+   "sec": 0
+  },
+  {
+   "screen": "THE HARDEST ONE",
+   "ids": [
+    "m26_00"
+   ],
+   "clips": [
+    "mirror_look",
+    "w_anxious"
+   ],
+   "sec": 1
+  },
+  {
+   "screen": "1 JOHN 1:9",
+   "ids": [
+    "m27_00"
+   ],
+   "clips": [
+    "m_bible_read",
+    "bible_open2"
+   ],
+   "sec": 2
+  },
+  {
+   "screen": "PSALM 103:12",
+   "ids": [
+    "m28_00"
+   ],
+   "clips": [
+    "m_sea_mtn_sr"
+   ],
+   "sec": 3
+  },
+  {
+   "screen": "HE ALREADY LET IT GO",
+   "ids": [
+    "m29_00"
+   ],
+   "clips": [
+    "f_burn_paper"
+   ],
+   "sec": 4
+  },
+  {
+   "screen": "PRAY WITH ME",
+   "ids": [
+    "m30_00"
+   ],
+   "clips": [
+    "kneel_bed",
+    "pray_bible"
+   ],
+   "sec": 5
+  },
+  {
+   "screen": "FULL PRAYER ON OUR CHANNEL",
+   "ids": [
+    "x01_00"
+   ],
+   "clips": [
+    "m_lake_sunrise"
+   ],
+   "sec": 6
+  }
+ ],
+ "s3": [
+  {
+   "screen": "MISSING SOMEONE?",
+   "ids": [
+    "x03_00"
+   ],
+   "clips": [
+    "n_win_sad"
+   ],
+   "sec": 0
+  },
+  {
+   "screen": "THE EMPTY PLACE",
+   "ids": [
+    "n01_00"
+   ],
+   "clips": [
+    "nx_phonebed2"
+   ],
+   "sec": 1
+  },
+  {
+   "screen": "PSALM 147:3",
+   "ids": [
+    "n02_00"
+   ],
+   "clips": [
+    "star_lake"
+   ],
+   "sec": 2
+  },
+  {
+   "screen": "JOHN 11:35",
+   "ids": [
+    "n09_00"
+   ],
+   "clips": [
+    "g_cemetery_drone"
+   ],
+   "sec": 3
+  },
+  {
+   "screen": "HE CRIED TOO",
+   "ids": [
+    "n10_00"
+   ],
+   "clips": [
+    "n_win_beside"
+   ],
+   "sec": 4
+  },
+  {
+   "screen": "PRAY WITH ME",
+   "ids": [
+    "n11_00"
+   ],
+   "clips": [
+    "n_candles"
+   ],
+   "sec": 5
+  },
+  {
+   "screen": "PRAY WITH ME",
+   "ids": [
+    "n12_00"
+   ],
+   "clips": [
+    "n_elder_frame_cry",
+    "pray_group"
+   ],
+   "sec": 6
+  },
+  {
+   "screen": "FULL PRAYER ON OUR CHANNEL",
+   "ids": [
+    "x04_00"
+   ],
+   "clips": [
+    "n_stars3"
+   ],
+   "sec": 7
+  }
+ ],
+ "s4": [
+  {
+   "screen": "WILL I SEE THEM AGAIN?",
+   "ids": [
+    "x05_00"
+   ],
+   "clips": [
+    "g_elder_grief"
+   ],
+   "sec": 0
+  },
+  {
+   "screen": "1 THESSALONIANS 4:13-14",
+   "ids": [
+    "n27_00",
+    "n27_01"
+   ],
+   "clips": [
+    "g_album_cry",
+    "g_tin_photos"
+   ],
+   "sec": 1
+  },
+  {
+   "screen": "NOT WITHOUT HOPE",
+   "ids": [
+    "n28_00"
+   ],
+   "clips": [
+    "star4"
+   ],
+   "sec": 2
+  },
+  {
+   "screen": "WHY THERE IS HOPE",
+   "ids": [
+    "n29_00"
+   ],
+   "clips": [
+    "m_rays7",
+    "sun_mtn"
+   ],
+   "sec": 3
+  },
+  {
+   "screen": "REVELATION 21:4",
+   "ids": [
+    "n32_00",
+    "n32_01"
+   ],
+   "clips": [
+    "m_sea_clouds",
+    "star_mtn"
+   ],
+   "sec": 4
+  },
+  {
+   "screen": "FULL PRAYER ON OUR CHANNEL",
+   "ids": [
+    "x04_00"
+   ],
+   "clips": [
+    "moon7"
+   ],
+   "sec": 5
+  }
+ ]
+}

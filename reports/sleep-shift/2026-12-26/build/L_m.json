@@ -1,0 +1,335 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "MIND ALREADY RACING?",
+  "text": "Your eyes opened this morning and your mind was already running. Before your feet hit the floor, you were worried.",
+  "ids": [
+   "m00_00"
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "IT WON'T SLOW DOWN",
+  "text": "The bills. The people. The what ifs. It does not slow down, and you have not even had your coffee yet.",
+  "ids": [
+   "m01_00"
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "ISAIAH 26:3",
+  "text": "\"Thou wilt keep him in perfect peace, whose mind is stayed on thee: because he trusteth in thee.\"",
+  "ids": [
+   "m02_00"
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "PERFECT PEACE",
+  "text": "Not a little peace. Not peace once everything gets fixed. Perfect peace, for the mind that stays on Him.",
+  "ids": [
+   "m03_00"
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "5 THOUGHTS",
+  "text": "This morning we are going to take the five thoughts that race the hardest, and stay our minds on Him, one at a time.",
+  "ids": [
+   "m04_00"
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "STAY WITH ME",
+  "text": "Do not rush this. Give Him the next few minutes before you give the day anything.",
+  "ids": [
+   "m05_00"
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 2,
+  "screen": "1: THE MONEY",
+  "text": "The first thought is the money. What is due, what is short, and what happens if it does not come in.",
+  "ids": [
+   "m06_00"
+  ]
+ },
+ {
+  "i": 7,
+  "sec": 2,
+  "screen": "YOU DID THE MATH AGAIN",
+  "text": "You already did the math in your head three times this morning, and it came out the same every time.",
+  "ids": [
+   "m07_00"
+  ]
+ },
+ {
+  "i": 8,
+  "sec": 2,
+  "screen": "PHILIPPIANS 4:6",
+  "text": "\"Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God.\"",
+  "ids": [
+   "m08_00"
+  ]
+ },
+ {
+  "i": 9,
+  "sec": 2,
+  "screen": "PRAY WITH ME",
+  "text": "Lord, You know every bill on my table. I lay them down in front of You. Make a way where I cannot see one, and give me peace while I wait. In Jesus' name, Amen.",
+  "ids": [
+   "m09_00"
+  ]
+ },
+ {
+  "i": 10,
+  "sec": 3,
+  "screen": "2: THE PEOPLE",
+  "text": "The second thought is the people you love. The child who will not call back. The marriage that feels tired. The parent getting older.",
+  "ids": [
+   "m10_00"
+  ]
+ },
+ {
+  "i": 11,
+  "sec": 3,
+  "screen": "YOU CAN'T FIX THEM",
+  "text": "You lie there trying to fix people only God can fix.",
+  "ids": [
+   "m11_00"
+  ]
+ },
+ {
+  "i": 12,
+  "sec": 3,
+  "screen": "1 PETER 5:7",
+  "text": "\"Casting all your care upon him; for he careth for you.\"",
+  "ids": [
+   "m12_00"
+  ]
+ },
+ {
+  "i": 13,
+  "sec": 3,
+  "screen": "PRAY WITH ME",
+  "text": "Father, I name them before You right now. You love them more than I ever could. Watch over them today where I cannot reach. In Jesus' name, Amen.",
+  "ids": [
+   "m13_00"
+  ]
+ },
+ {
+  "i": 14,
+  "sec": 4,
+  "screen": "3: THE WHAT IFS",
+  "text": "The third thought is the what if. What if the test comes back bad. What if they let me go. What if it all falls apart.",
+  "ids": [
+   "m14_00"
+  ]
+ },
+ {
+  "i": 15,
+  "sec": 4,
+  "screen": "IT HASN'T HAPPENED",
+  "text": "Most of what you are carrying this morning has not even happened.",
+  "ids": [
+   "m15_00"
+  ]
+ },
+ {
+  "i": 16,
+  "sec": 4,
+  "screen": "MATTHEW 6:34",
+  "text": "\"Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof.\"",
+  "ids": [
+   "m16_00"
+  ]
+ },
+ {
+  "i": 17,
+  "sec": 4,
+  "screen": "PRAY WITH ME",
+  "text": "Lord, give me today, and only today. I leave tomorrow in Your hands, because You are already there. In Jesus' name, Amen.",
+  "ids": [
+   "m17_00"
+  ]
+ },
+ {
+  "i": 18,
+  "sec": 5,
+  "screen": "4: THE REPLAY",
+  "text": "The fourth thought is the replay. What you said yesterday. What you should have done. The same old mistake, playing again.",
+  "ids": [
+   "m18_00"
+  ]
+ },
+ {
+  "i": 19,
+  "sec": 5,
+  "screen": "TAKE IT CAPTIVE",
+  "text": "That thought does not get to drive your morning. The Word says you can take it captive.",
+  "ids": [
+   "m19_00"
+  ]
+ },
+ {
+  "i": 20,
+  "sec": 5,
+  "screen": "2 CORINTHIANS 10:5",
+  "text": "\"Casting down imaginations, and every high thing that exalteth itself against the knowledge of God, and bringing into captivity every thought to the obedience of Christ;\"",
+  "ids": [
+   "m20_00"
+  ]
+ },
+ {
+  "i": 21,
+  "sec": 5,
+  "screen": "PRAY WITH ME",
+  "text": "Jesus, I bring You every thought that accuses me. You already paid for what I keep replaying. Quiet that voice in me. In Jesus' name, Amen.",
+  "ids": [
+   "m21_00"
+  ]
+ },
+ {
+  "i": 22,
+  "sec": 6,
+  "screen": "5: I CAN'T DO THIS",
+  "text": "The fifth thought sits under all the others. I cannot do this. Not today. Not one more day.",
+  "ids": [
+   "m22_00"
+  ]
+ },
+ {
+  "i": 23,
+  "sec": 6,
+  "screen": "ON YOUR OWN, YOU CAN'T",
+  "text": "And the truth is, on your own, you cannot. That is why He never left you on your own.",
+  "ids": [
+   "m23_00"
+  ]
+ },
+ {
+  "i": 24,
+  "sec": 6,
+  "screen": "PSALM 94:19",
+  "text": "\"In the multitude of my thoughts within me thy comforts delight my soul.\"",
+  "ids": [
+   "m24_00"
+  ]
+ },
+ {
+  "i": 25,
+  "sec": 6,
+  "screen": "PRAY WITH ME",
+  "text": "Lord, in all of these thoughts, comfort me. Be my strength this morning, because I do not have enough of my own. In Jesus' name, Amen.",
+  "ids": [
+   "m25_00"
+  ]
+ },
+ {
+  "i": 26,
+  "sec": 7,
+  "screen": "WHERE PEACE COMES FROM",
+  "text": "Here is why you can have peace this morning, even if nothing changes by noon.",
+  "ids": [
+   "m26_00"
+  ]
+ },
+ {
+  "i": 27,
+  "sec": 7,
+  "screen": "HE PAID FOR IT",
+  "text": "Your peace was paid for. Jesus took the punishment our sin deserved, so we could be at peace with God.",
+  "ids": [
+   "m27_00"
+  ]
+ },
+ {
+  "i": 28,
+  "sec": 7,
+  "screen": "ISAIAH 53:5",
+  "text": "\"But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed.\"",
+  "ids": [
+   "m28_00"
+  ]
+ },
+ {
+  "i": 29,
+  "sec": 7,
+  "screen": "HE ROSE",
+  "text": "He died, and three days later He rose from the grave. If you have never trusted Him, turn from your sin and trust Jesus this morning.",
+  "ids": [
+   "m29_00"
+  ]
+ },
+ {
+  "i": 30,
+  "sec": 7,
+  "screen": "JOHN 14:27",
+  "text": "\"Peace I leave with you, my peace I give unto you: not as the world giveth, give I unto you. Let not your heart be troubled, neither let it be afraid.\"",
+  "ids": [
+   "m30_00"
+  ]
+ },
+ {
+  "i": 31,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "text": "Now, pray with me.",
+  "ids": [
+   "m31_00"
+  ]
+ },
+ {
+  "i": 32,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "text": "Father, my mind has been racing since I woke up. I stop right now, and I turn it toward You.",
+  "ids": [
+   "m32_00"
+  ]
+ },
+ {
+  "i": 33,
+  "sec": 8,
+  "screen": "I GIVE IT TO YOU",
+  "text": "I give You the money, the people I love, the what ifs, the replay, and the part of me that says I cannot do this.",
+  "ids": [
+   "m33_00"
+  ]
+ },
+ {
+  "i": 34,
+  "sec": 8,
+  "screen": "PERFECT PEACE",
+  "text": "Keep me in perfect peace today. When my mind starts running, bring it back to You. Every time.",
+  "ids": [
+   "m34_00"
+  ]
+ },
+ {
+  "i": 35,
+  "sec": 8,
+  "screen": "PRAY WITH ME",
+  "text": "Thank You, Jesus, for paying for my peace at the cross. I trust You with this whole day. In Jesus' name, Amen.",
+  "ids": [
+   "m35_00"
+  ]
+ },
+ {
+  "i": 36,
+  "sec": 8,
+  "screen": "TYPE: PEACE",
+  "text": "If your mind was racing when you pressed play, type one word in the comments: Peace. Then go stay your mind on Him today.",
+  "ids": [
+   "m36_00"
+  ]
+ }
+]

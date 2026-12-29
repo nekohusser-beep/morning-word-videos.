@@ -1,0 +1,23 @@
+{
+ "job": {
+  "video_id": "5nlp7KT9ksA",
+  "privacy": "private",
+  "note": "Dec 25 2026: re-pull. The upload run re-scheduled this OLD robotic file instead of uploading the re-voiced one. Neko yes to pull (2:45 PM ET) stands."
+ },
+ "results": [
+  {
+   "video_id": "5nlp7KT9ksA",
+   "mode": "apply",
+   "time_utc": "2026-12-25T21:58:46",
+   "changed": [
+    "privacy -> private, schedule cleared"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Took the Wrong Road? A Prodigal Son's Prayer | Luke 15:20",
+   "rollback": "reports/yt-push/rollback/5nlp7KT9ksA-20261225-215846.json"
+  }
+ ]
+}

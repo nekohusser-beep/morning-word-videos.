@@ -1,0 +1,21 @@
+name: tmp-s1229-nightcheck
+on: {push: {branches: [tmp-s1229-nightcheck]}}
+permissions: {contents: write}
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env: {GH_TOKEN: "${{ github.token }}"}
+    steps:
+      - run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1; pip install -q faster-whisper soundfile
+          AID=$(gh api "repos/${{ github.repository }}/releases/502440383/assets" --jq '.[]|select(.name|endswith("1080p.mp4"))|.id')
+          gh api -H "Accept: application/octet-stream" "repos/${{ github.repository }}/releases/assets/$AID" > v.mp4
+          ffmpeg -nostdin -v error -i v.mp4 -ac 1 -ar 16000 a.wav; mkdir o
+          python3 -c "
+          from faster_whisper import WhisperModel
+          m=WhisperModel('large-v3',compute_type='int8')
+          import soundfile as sf; a,_=sf.read('a.wav',dtype='float32'); s,_=m.transcribe(a,language='en',beam_size=5,condition_on_previous_text=False,vad_filter=True)
+          open('o/night.txt','w').write('\n'.join('%.1f %s'%(x.start,x.text.strip()) for x in s))"
+          cd o; git init -q; git checkout -q -b tmp-s1229-nightcheckout; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm a
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1229-nightcheckout

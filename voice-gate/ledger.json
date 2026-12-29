@@ -1,0 +1,483 @@
+{
+ "494f7544d5583586b6aac986a46caeb966d99589d6117d9e863b73bf12f05cf0": {
+  "pass": true,
+  "summary": "PASS mean 4.21 min 4.106 flat 0.0405",
+  "label": "Took the Wrong Road? A Prodigal Son's Prayer | Luke 15:20",
+  "mos_mean": 4.21,
+  "mos_min": 4.106,
+  "flat": 0.0405,
+  "time_utc": "2026-12-25T23:25:14Z"
+ },
+ "3db1d373b497cf20ba75a961c5ec7cedbad13966bc1236e302a9f50b3bfa15ae": {
+  "pass": true,
+  "summary": "PASS mean 4.178 min 3.812 flat 0.0408",
+  "label": "Messed Up Today? Night Prayer After a Bad Day | Lamentations 3:22-23",
+  "mos_mean": 4.178,
+  "mos_min": 3.812,
+  "flat": 0.0408,
+  "time_utc": "2026-12-26T01:36:34Z"
+ },
+ "ff8c0f8aad258360ad51d09dc309892a329e7821458af53e9ac62d9cd8f436ef": {
+  "pass": true,
+  "summary": "PASS mean 4.281 min 4.225 flat 0.0412",
+  "label": "Said It Again? Pray This Before You Speak | Psalm 141:3",
+  "mos_mean": 4.281,
+  "mos_min": 4.225,
+  "flat": 0.0412,
+  "time_utc": "2026-12-26T02:04:02Z"
+ },
+ "4b8945ddbb1ea8caeff4a02cf4e16ef3630f96582a7d85ede06826d011c2733b": {
+  "pass": true,
+  "summary": "PASS mean 4.241 min 4.047 flat 0.032",
+  "label": "The Cruel Things You Say to Yourself | Pray This | Psalm 19:14",
+  "mos_mean": 4.241,
+  "mos_min": 4.047,
+  "flat": 0.032,
+  "time_utc": "2026-12-26T02:04:12Z"
+ },
+ "dc6a7314682dc3c1dcf5ec96a80c24ad4b0eb0d7e6b8fb4e11cf885c1366fdda": {
+  "pass": true,
+  "summary": "PASS mean 4.194 min 3.876 flat 0.0394",
+  "label": "Said Something You Regret? Morning Prayer to Guard Your Mouth | Psalm 141:3",
+  "mos_mean": 4.194,
+  "mos_min": 3.876,
+  "flat": 0.0394,
+  "time_utc": "2026-12-26T03:00:06Z"
+ },
+ "6bf1b71814fa5922d40e70f9af4ba88703cf7cdbe16fe8a5a1acde4a0eeb935b": {
+  "pass": true,
+  "summary": "PASS mean 4.187 min 3.894 flat 0.0413",
+  "label": "When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer",
+  "mos_mean": 4.187,
+  "mos_min": 3.894,
+  "flat": 0.0413,
+  "time_utc": "2026-12-26T03:02:27Z"
+ },
+ "4fb443e1e67d4171bba413546d1d13e86a541fd3579ad8882c0396527fe2d9d0": {
+  "pass": true,
+  "summary": "PASS mean 4.196 min 3.801 flat 0.0414",
+  "label": "Can't Sleep? Night Prayer for Anxiety Before Sleep | 1 Peter 5:7",
+  "mos_mean": 4.196,
+  "mos_min": 3.801,
+  "flat": 0.0414,
+  "time_utc": "2026-12-26T04:08:25Z"
+ },
+ "cdf0fab72506c141b6a66dd53944e7542638b49df1abd171be2d20bdf336c1fb": {
+  "pass": true,
+  "summary": "PASS mean 4.171 min 4.091 flat 0.0402",
+  "label": "polycarp-short-2-one-sentence-v2.json",
+  "mos_mean": 4.171,
+  "mos_min": 4.091,
+  "flat": 0.0402,
+  "time_utc": "2026-12-26T14:54:58Z"
+ },
+ "f2b964d16d970cb8df15c93b19f20168e40a2db093c77e1c3eba05b4aed8df85": {
+  "pass": true,
+  "summary": "PASS mean 4.197 min 3.872 flat 0.0421",
+  "label": "Can't Forgive Them? Morning Prayer for a Heart That Forgives | Ephesians 4:32",
+  "mos_mean": 4.197,
+  "mos_min": 3.872,
+  "flat": 0.0421,
+  "time_utc": "2026-12-26T15:20:43Z"
+ },
+ "777231ed4f23dd7325fbb9554cf1e661a0fab0feb0bb0c33152a17cf93a98fe2": {
+  "pass": true,
+  "summary": "PASS mean 4.202 min 3.972 flat 0.0434",
+  "label": "Can't Forgive Them? A Prayer to Forgive Someone Who Hurt You | Luke 23:34",
+  "mos_mean": 4.202,
+  "mos_min": 3.972,
+  "flat": 0.0434,
+  "time_utc": "2026-12-26T15:20:56Z"
+ },
+ "de90d44f3121fde7b980858f458de44b8a18be4552d85afb7e645db393f9af1b": {
+  "pass": true,
+  "summary": "PASS mean 4.143 min 4.019 flat 0.0447",
+  "label": "Can't Forgive Yourself? A Short Prayer to Forgive Yourself | Psalm 103:12",
+  "mos_mean": 4.143,
+  "mos_min": 4.019,
+  "flat": 0.0447,
+  "time_utc": "2026-12-26T15:21:09Z"
+ },
+ "746aa4328c3e9ab73baa60fa4254de64121d51edfddda955b27a9b7d80c6b576": {
+  "pass": true,
+  "summary": "PASS mean 4.184 min 3.87 flat 0.0398",
+  "label": "Missing Someone Tonight? Night Prayer for Comfort When You Miss a Loved One | Ps",
+  "mos_mean": 4.184,
+  "mos_min": 3.87,
+  "flat": 0.0398,
+  "time_utc": "2026-12-26T15:22:02Z"
+ },
+ "dcd7d9ae2839e3e7cc5e2ba86a786c6f90e88a3705eec22e7a3daef2312545d6": {
+  "pass": true,
+  "summary": "PASS mean 4.192 min 4.041 flat 0.0385",
+  "label": "Missing Someone Tonight? A Prayer When You Lose a Loved One | Psalm 147:3",
+  "mos_mean": 4.192,
+  "mos_min": 4.041,
+  "flat": 0.0385,
+  "time_utc": "2026-12-26T15:22:17Z"
+ },
+ "4f62488d3b1e3536e627f767a2dc777961c850653758d6edd124be1806a05157": {
+  "pass": true,
+  "summary": "PASS mean 4.213 min 4.005 flat 0.0338",
+  "label": "Will I See My Loved Ones in Heaven? A Prayer for Grief and Hope | 1 Thessalonian",
+  "mos_mean": 4.213,
+  "mos_min": 4.005,
+  "flat": 0.0338,
+  "time_utc": "2026-12-26T15:27:04Z"
+ },
+ "e91c655c81d8c5529110d82f184f7a17eda3c45022a344b973596853f9e23f9f": {
+  "pass": true,
+  "summary": "PASS mean 4.186 min 3.884 flat 0.0392",
+  "label": "v.mp4",
+  "mos_mean": 4.186,
+  "mos_min": 3.884,
+  "flat": 0.0392,
+  "time_utc": "2026-12-26T14:52:13Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, newyear-deut318-v4)"
+ },
+ "57f58416db4730f53df2855df4d279fedada49776e5cb182e6c0533dd44bbcf7": {
+  "pass": false,
+  "summary": "FAIL mean 4.154 min 3.732 flat 0.0456; window 30.0s scores 3.732 (< 3.8)",
+  "label": "v.mp4",
+  "mos_mean": 4.154,
+  "mos_min": 3.732,
+  "flat": 0.0456,
+  "time_utc": "2026-12-26T14:50:43Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, peace-is263-v1)"
+ },
+ "e1b7d9778816f094bc9749b76f3df7c6bf358f84cf63342da07876df596ede71": {
+  "pass": false,
+  "summary": "FAIL mean 4.043 min 3.653 flat 0.0509; window 95.0s scores 3.653 (< 3.8)",
+  "label": "Mind-Racing-Morning-Prayer-phone.mp4",
+  "mos_mean": 4.043,
+  "mos_min": 3.653,
+  "flat": 0.0509,
+  "time_utc": "2026-12-26T14:51:04Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, phone)"
+ },
+ "420493f3717ec5e3e620ad91946445adebd28dffcbffe65da43a6b00a2723ab1": {
+  "pass": false,
+  "summary": "FAIL mean 4.053 min 3.633 flat 0.0442; window 270.0s scores 3.633 (< 3.8)",
+  "label": "Scared-of-2027-New-Year-Prayer-phone.mp4",
+  "mos_mean": 4.053,
+  "mos_min": 3.633,
+  "flat": 0.0442,
+  "time_utc": "2026-12-26T14:52:48Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, phone)"
+ },
+ "ab9e532cfe0f8268567d841714e1a8c0609d52d521a90f7baa5e0bd91f170615": {
+  "pass": false,
+  "summary": "FAIL mean 4.032 min 3.721 flat 0.055; window 30.0s scores 3.721 (< 3.8); flatness 0.055 (> 0.054, airy/robotic)",
+  "label": "Short-1a-Mind-Racing-phone.mp4",
+  "mos_mean": 4.032,
+  "mos_min": 3.721,
+  "flat": 0.055,
+  "time_utc": "2026-12-26T14:53:00Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, phone)"
+ },
+ "58142b3c1354cbe62ef55d25b6082d4234a93f3d7724d5a1b3016bf66c3e8904": {
+  "pass": false,
+  "summary": "FAIL mean 3.984 min 3.625 flat 0.0357; window 30.0s scores 3.625 (< 3.8); mean 3.984 (< 4.0)",
+  "label": "Short-1b-What-Ifs-phone.mp4",
+  "mos_mean": 3.984,
+  "mos_min": 3.625,
+  "flat": 0.0357,
+  "time_utc": "2026-12-26T14:53:10Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, phone)"
+ },
+ "e5aa1e9f9795f19021d1b47fa7fe1dd5377a43457a4ba2da8a9aaca851807bcf": {
+  "pass": false,
+  "summary": "FAIL mean 4.164 min 3.708 flat 0.0429; window 30.0s scores 3.708 (< 3.8)",
+  "label": "Short-2a-Storm-Outside-phone.mp4",
+  "mos_mean": 4.164,
+  "mos_min": 3.708,
+  "flat": 0.0429,
+  "time_utc": "2026-12-26T14:53:21Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, phone)"
+ },
+ "e85014406bd87b7b5df8a836d0c954152e3fa7d3ad15abc4ac3fa51a664a28e2": {
+  "pass": false,
+  "summary": "FAIL mean 3.986 min 3.818 flat 0.0504; mean 3.986 (< 4.0)",
+  "label": "Short-2b-Sinking-phone.mp4",
+  "mos_mean": 3.986,
+  "mos_min": 3.818,
+  "flat": 0.0504,
+  "time_utc": "2026-12-26T14:53:34Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, phone)"
+ },
+ "d6479aec024385f02b2fe592c679b35aee43d985932edf70ba1599c97a73c4f0": {
+  "pass": false,
+  "summary": "FAIL mean 4.047 min 3.734 flat 0.0463; window 215.0s scores 3.734 (< 3.8)",
+  "label": "Storm-Raging-Night-Prayer-phone.mp4",
+  "mos_mean": 4.047,
+  "mos_min": 3.734,
+  "flat": 0.0463,
+  "time_utc": "2026-12-26T14:54:26Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, phone)"
+ },
+ "5470da18f69ba8bc9349e7303956420cfb49a787a1638405afe09bc9ed986fd8": {
+  "pass": false,
+  "summary": "FAIL mean 4.147 min 3.885 flat 0.0543; flatness 0.0543 (> 0.054, airy/robotic)",
+  "label": "v.mp4",
+  "mos_mean": 4.147,
+  "mos_min": 3.885,
+  "flat": 0.0543,
+  "time_utc": "2026-12-26T14:50:50Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, shorts1226-pca-v1)"
+ },
+ "49b8de6ccdc0fc4406a8aa844617779b92f2186b52ed144ed26122626ab46bc0": {
+  "pass": true,
+  "summary": "PASS mean 4.105 min 3.801 flat 0.033",
+  "label": "v.mp4",
+  "mos_mean": 4.105,
+  "mos_min": 3.801,
+  "flat": 0.033,
+  "time_utc": "2026-12-26T14:50:35Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, shorts1226-pcb-v2)"
+ },
+ "7fe0b296d8cd136c142a39671ea1ba35338d224e0ce7c44dee4727b691eaa1cf": {
+  "pass": false,
+  "summary": "FAIL mean 4.225 min 3.787 flat 0.0404; window 30.0s scores 3.787 (< 3.8)",
+  "label": "v.mp4",
+  "mos_mean": 4.225,
+  "mos_min": 3.787,
+  "flat": 0.0404,
+  "time_utc": "2026-12-26T14:50:24Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, shorts1226-psc-v2)"
+ },
+ "18ade146558d0efaf684bec6d1b45d6ae00486457cb4d8ce6455d9ba93609a0b": {
+  "pass": true,
+  "summary": "PASS mean 4.088 min 3.908 flat 0.047",
+  "label": "v.mp4",
+  "mos_mean": 4.088,
+  "mos_min": 3.908,
+  "flat": 0.047,
+  "time_utc": "2026-12-26T14:50:22Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, shorts1226-psd-v3)"
+ },
+ "8945cc581b712ba38bc697ae8d8a982ed67e956e73552814cd3d71f2ab9dc025": {
+  "pass": true,
+  "summary": "PASS mean 4.161 min 3.891 flat 0.0415",
+  "label": "v.mp4",
+  "mos_mean": 4.161,
+  "mos_min": 3.891,
+  "flat": 0.0415,
+  "time_utc": "2026-12-26T14:51:07Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheckout, storm-ps10729-v2)"
+ },
+ "e15ed9251a31d3e857845e4b7c9d0d268a1bb7e07f65ea89e7e51edd03f9adaa": {
+  "pass": false,
+  "summary": "FAIL mean 4.132 min 3.763 flat 0.0457; window 30.0s scores 3.763 (< 3.8)",
+  "label": "v.mp4",
+  "mos_mean": 4.132,
+  "mos_min": 3.763,
+  "flat": 0.0457,
+  "time_utc": "2026-12-26T15:30:56Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheck2out, peace-is263-v2)"
+ },
+ "0fb3b293f5e5a3eed21c43f412b8c09379c2ae2d6331405ec4129e2878b17116": {
+  "pass": true,
+  "summary": "PASS mean 4.089 min 3.812 flat 0.0536",
+  "label": "v.mp4",
+  "mos_mean": 4.089,
+  "mos_min": 3.812,
+  "flat": 0.0536,
+  "time_utc": "2026-12-26T15:30:21Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheck2out, shorts1226-pca-v2)"
+ },
+ "5949aa7e6481b910235647e0635bac2f0df19fdff18a182d3068011f1771d6b7": {
+  "pass": true,
+  "summary": "PASS mean 4.198 min 3.815 flat 0.0403",
+  "label": "v.mp4",
+  "mos_mean": 4.198,
+  "mos_min": 3.815,
+  "flat": 0.0403,
+  "time_utc": "2026-12-26T15:30:11Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheck2out, shorts1226-psc-v3)"
+ },
+ "b47c875f4b803ab2f2e187be8a342fa36cc504f2bfed01f56d1b8fa0bf9d54b2": {
+  "pass": true,
+  "summary": "PASS mean 4.22 min 3.914 flat 0.0453",
+  "label": "v.mp4",
+  "mos_mean": 4.22,
+  "mos_min": 3.914,
+  "flat": 0.0453,
+  "time_utc": "2026-12-26T16:01:17Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheck3out, peace-is263-v3)"
+ },
+ "7494f99f5c90103085cb96536ac09fd67a80af2f877c8703f7bc681b6ae06bbf": {
+  "pass": true,
+  "summary": "PASS mean 4.089 min 3.812 flat 0.0536",
+  "label": "Short-1a-Mind-Racing-phone.mp4",
+  "mos_mean": 4.089,
+  "mos_min": 3.812,
+  "flat": 0.0536,
+  "time_utc": "2026-12-26T16:00:41Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheck3out, phone)"
+ },
+ "512bbd12137768f7669f86628c17b8284c49d6c085c4a368718c90cc805f18c1": {
+  "pass": true,
+  "summary": "PASS mean 4.105 min 3.801 flat 0.033",
+  "label": "Short-1b-What-Ifs-phone.mp4",
+  "mos_mean": 4.105,
+  "mos_min": 3.801,
+  "flat": 0.033,
+  "time_utc": "2026-12-26T16:00:50Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheck3out, phone)"
+ },
+ "333880dca8cd88d4cb21dc90244c635c32fded613a0ef07dca2c134637e05083": {
+  "pass": true,
+  "summary": "PASS mean 4.198 min 3.815 flat 0.0403",
+  "label": "Short-2a-Storm-Outside-phone.mp4",
+  "mos_mean": 4.198,
+  "mos_min": 3.815,
+  "flat": 0.0403,
+  "time_utc": "2026-12-26T16:00:59Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheck3out, phone)"
+ },
+ "b65a67e51e0ac1e06d85e50d1548c330033024b0ba311cd8971b41caebacba15": {
+  "pass": true,
+  "summary": "PASS mean 4.088 min 3.908 flat 0.047",
+  "label": "Short-2b-Sinking-phone.mp4",
+  "mos_mean": 4.088,
+  "mos_min": 3.908,
+  "flat": 0.047,
+  "time_utc": "2026-12-26T16:01:08Z",
+  "note": "Dec 26 sleep shift final check (tmp-s1226-finalcheck3out, phone)"
+ },
+ "3d489ae91d8b19fb2c9de5c8ddbefcabad6a0efaae4eb744ebca7dcd1b781bbe": {
+  "pass": false,
+  "summary": "FAIL mean 3.391 min 2.879 flat 0.039; window 10.0s scores 2.879 (< 3.8); mean 3.391 (< 4.0)",
+  "label": "Jesus-Was-Asleep_v2.mp4",
+  "mos_mean": 3.391,
+  "mos_min": 2.879,
+  "flat": 0.039,
+  "time_utc": "2026-12-26T19:27:33Z"
+ },
+ "a85b3996fbf6dadf573f0d456c5cf062ffcc0ca42116977d53c764387e36379c": {
+  "pass": true,
+  "summary": "PASS mean 4.211 min 4.098 flat 0.0361",
+  "label": "Jesus-Was-Asleep_v2.mp4",
+  "mos_mean": 4.211,
+  "mos_min": 4.098,
+  "flat": 0.0361,
+  "time_utc": "2026-12-26T19:28:53Z"
+ },
+ "57d2d97a7322ecbd1b6c9b3d8b8bade56f4b6b6e1e6073d8d29f90ebc829bef3": {
+  "pass": true,
+  "summary": "PASS mean 4.303 min 4.243 flat 0.0361",
+  "label": "Jesus-Was-Asleep_v2.mp4",
+  "mos_mean": 4.303,
+  "mos_min": 4.243,
+  "flat": 0.0361,
+  "time_utc": "2026-12-26T19:30:06Z"
+ },
+ "953cf3480f3d0f011d84d13690a071774104237a6c7210f6cba0895b8892651a": {
+  "pass": true,
+  "summary": "PASS mean 4.35 min 4.301 flat 0.0358",
+  "label": "Jesus-Was-Asleep_v2.mp4",
+  "mos_mean": 4.35,
+  "mos_min": 4.301,
+  "flat": 0.0358,
+  "time_utc": "2026-12-26T19:31:18Z"
+ },
+ "eb0296fc1b4833c1e20b6c16a52dc90ed7ccad7b153637222191c0a2c16fda0d": {
+  "pass": true,
+  "summary": "PASS mean 4.211 min 4.098 flat 0.0361",
+  "label": "Jesus-Was-Asleep_v2.mp4",
+  "mos_mean": 4.211,
+  "mos_min": 4.098,
+  "flat": 0.0361,
+  "time_utc": "2026-12-26T19:34:37Z"
+ },
+ "e79a64788512919050cf6426ed3b42bc84a5310f9540934d9b7aab993fea9f12": {
+  "pass": true,
+  "summary": "PASS mean 4.234 min 4.174 flat 0.0358",
+  "label": "Jesus-Was-Asleep_v3.mp4",
+  "mos_mean": 4.234,
+  "mos_min": 4.174,
+  "flat": 0.0358,
+  "time_utc": "2026-12-26T21:52:52Z"
+ },
+ "07c9d0b68fa127752a2c031dab24e43cf64498a359661c3747a27d36264eac0c": {
+  "pass": true,
+  "summary": "PASS mean 4.227 min 4.176 flat 0.038",
+  "label": "Why Did Peter Sink When He Was Walking on Water?",
+  "mos_mean": 4.227,
+  "mos_min": 4.176,
+  "flat": 0.038,
+  "time_utc": "2026-12-28T18:46:20Z"
+ },
+ "b33b830ed2d375e2686087db88c8d6a6f19b88e2cb38a6e97e08d08bb4a734f6": {
+  "pass": true,
+  "summary": "PASS mean 4.184 min 3.834 flat 0.0407",
+  "label": "When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer",
+  "mos_mean": 4.184,
+  "mos_min": 3.834,
+  "flat": 0.0407,
+  "time_utc": "2026-12-28T18:56:13Z"
+ },
+ "1d372b03485c114d3eca5b7103b7536c6a76d076b914cc1995f9a1cdc2417d6a": {
+  "pass": true,
+  "summary": "PASS mean 4.187 min 3.931 flat 0.0389",
+  "label": "Said Something You Regret? Morning Prayer to Guard Your Mouth | Psalm 141:3",
+  "mos_mean": 4.187,
+  "mos_min": 3.931,
+  "flat": 0.0389,
+  "time_utc": "2026-12-28T18:58:05Z"
+ },
+ "b5b70865010b4f4ff35a675a7437c46f3e6845530698adccf2aa3845957fcca2": {
+  "pass": true,
+  "summary": "PASS mean 4.127 min 3.945 flat 0.0423",
+  "label": "Fourth-Man-in-the-Fire_v5.mp4",
+  "mos_mean": 4.127,
+  "mos_min": 3.945,
+  "flat": 0.0423,
+  "time_utc": "2026-12-28T22:31:03Z"
+ },
+ "57fff8fadbfbfb89da4c591a4ca6ac112592dfa37f7e3b443241ca743f17e477": {
+  "pass": true,
+  "summary": "PASS mean 4.127 min 3.945 flat 0.0423",
+  "label": "Fourth-Man-in-the-Fire_v6.mp4",
+  "mos_mean": 4.127,
+  "mos_min": 3.945,
+  "flat": 0.0423,
+  "time_utc": "2026-12-28T22:49:38Z"
+ },
+ "0e7df7d9e35b42ce5c60380872a0913e6909c7375918c600d15d1ea968ee7dcc": {
+  "pass": true,
+  "summary": "PASS mean 4.245 min 4.074 flat 0.039",
+  "label": "No Way Out? God Will Make a Way | Prayer for a Breakthrough | Isaiah 43:19",
+  "mos_mean": 4.245,
+  "mos_min": 4.074,
+  "flat": 0.039,
+  "time_utc": "2026-12-28T23:20:44Z"
+ },
+ "e19e579a95b11d6a5e43f65942e52f624fc152d1f95493cdae48324aad430026": {
+  "pass": true,
+  "summary": "PASS mean 4.161 min 3.949 flat 0.0402",
+  "label": "Fourth-Man-in-the-Fire_v7.mp4",
+  "mos_mean": 4.161,
+  "mos_min": 3.949,
+  "flat": 0.0402,
+  "time_utc": "2026-12-29T00:57:37Z"
+ },
+ "7309dc887edcb740e3e63e2bfcf76bda1a66e96cadbe63202e88f0fe414920f3": {
+  "pass": true,
+  "summary": "PASS mean 4.161 min 3.949 flat 0.0402",
+  "label": "Fourth-Man-in-the-Fire_v8.mp4",
+  "mos_mean": 4.161,
+  "mos_min": 3.949,
+  "flat": 0.0402,
+  "time_utc": "2026-12-29T01:10:36Z"
+ },
+ "b6b751b1254317936ad5cba2fec95cc13f9d68299ff2377b6fb5838a6f109925": {
+  "pass": true,
+  "summary": "PASS mean 4.265 min 3.868 flat 0.0406",
+  "label": "Missing Books of the Bible: What Happened to Them?",
+  "mos_mean": 4.265,
+  "mos_min": 3.868,
+  "flat": 0.0406,
+  "time_utc": "2026-12-29T13:04:00Z"
+ }
+}

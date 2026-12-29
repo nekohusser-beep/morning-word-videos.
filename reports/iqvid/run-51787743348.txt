@@ -1,0 +1,59 @@
+=== KEYWORDS: night prayer for grief ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+night prayer for grief                 | 36 low       |     43K |    2.1K |  30% |  40%
+prayers for grief and comfort          | 27 low       |     20K |    2.1K |   0% |  40%
+night prayer for depression            | 36 low       |  150.8K |    2.2K |   0% |  10%
+prayers for grief and sadness          | 32 low       |   54.4K |    1.6K |   0% |  10%
+prayer for grief healing               | 31 low       |   20.7K |    1.9K |  20% |  30%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (25): prayers for grief and comfort | night prayer for depression | prayers for grief and sadness | prayer for grief healing | prayer for grief and comfort | prayer for death of a loved one | prayer for someone grieving | prayer for those grieving the loss of a loved one | prayer for healing after losing a loved one | christian prayer for death of a loved one | prayer for peaceful death of loved one | prayer for losing a loved one | prayer for the loss of a loved one | prayers for losing a loved one | prayers for grieving the loss of a loved one | prayers for departed souls | prayer for grief and loss | prayers for grief and loss | night prayer for broken heart | nightly prayer for healing | grieving prayer for comfort and strength | night prayer for forgiveness | prayer for grief and loneliness | night prayer for healing | night time prayers for healing
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer when you miss someone who died ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer when you miss someone who died  | 37 low       |  171.4K |    2.4K |   0% |   0%
+prayer when you miss someone           | 39 low       |  318.8K |    4.7K |  10% |  20%
+praying for lost loved ones            | 36 low       |  186.9K |     966 |   0% |  10%
+prayer for loved ones who passed away  | 38 low       |  182.4K |    1.5K |   0% |   0%
+prayer when someone passes away        | 37 low       |  176.9K |    1.3K |   0% |   0%
+what to do when you miss someone who p | 43 medium    |  816.2K |    7.3K |   0% |   0%
+what to do when you miss a loved one w | 43 medium    |  589.5K |    6.7K |   0% |   0%
+when you miss someone who passed away  | 42 medium    |  335.2K |    3.4K |   0% |  20%
+MATCHING (0): 
+QUESTIONS (4): what to do when you miss someone who passed away | what to do when you miss a loved one who passed away | when you miss someone who passed away | when a loved one passes away
+RELATED (10): prayer when you miss someone | praying for lost loved ones | prayer for loved ones who passed away | prayer when someone passes away | prayer for someone who passed away | praying for dead loved ones | prayers for death of a loved one | prayer for our loved ones who passed away | prayers for loved ones who passed away | prayers for those who have lost loved ones
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer for grieving heart ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer for grieving heart              | 31 low       |   13.4K |     662 |  30% |  40%
+prayer for grieving family             | 30 low       |   11.8K |    2.8K |  20% |  30%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (8): prayer for grieving family | prayer for those mourning the loss of a loved one | prayer for healing after losing a loved one | prayer for loss of loved one | prayers for grieving the loss of a loved one | prayer for the loss of a loved one | prayer for grieving mother | prayer for grief and loss
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: night prayer for comfort ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+night prayer for comfort               | 44 medium    |  814.5K |   29.9K |   0% |  20%
+powerful night prayer for peace & comf | 42 medium    |  749.9K |   31.3K |   0% |  20%
+night time prayers for healing         | 41 medium    |  270.8K |   13.9K |   0% |   0%
+night prayer for sleeping              | 44 medium    |  741.3K |   18.3K |   0% |   0%
+night prayers for healing              | 41 medium    |  293.6K |   25.1K |   0% |  10%
+MATCHING (1): powerful night prayer for peace & comfort
+QUESTIONS (0): 
+RELATED (28): night time prayers for healing | night prayer for sleeping | night prayers for healing | prayer for sleep at night | night prayer for depression | night prayer for good sleep | night prayer for stress | night prayer for christian | night prayer for deliverance | night prayer for the sick | night prayer for protection and healing | prayer for sleep at night catholic | night time prayers catholic | night prayer for today | night prayer for healing | prayer for can't sleep | prayer for sleeping well | prayer for night before sleep | nighttime prayers for protection | night time prayers for sleep | nighttime prayers for healing | night prayer for peaceful sleep | night prayer for couples | night prayer for sleeping and protection | prayers for good night sleep | night prayers of protection | prayer for night protection | night prayer for healing and protection
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: psalm 147:3 ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+psalm 147:3                            | 26 low       |    1.7K |     649 | 100% |  90%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer for someone missing a loved one ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer for someone missing a loved one | 33 low       |   21.9K |     504 |  10% |  30%
+prayer for someone who lost a loved on | 37 low       |  176.9K |    1.1K |   0% |  10%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (9): prayer for someone who lost a loved one | prayer for losing a loved one | prayer when you lose a loved one | prayer for lost loved ones | prayer for the loss of a loved one | prayer for missing someone you love | prayer for a lost loved one | prayer for a dead loved one | prayer when you miss someone
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

@@ -1,0 +1,41 @@
+{
+ "hook_cuts": [],
+ "clips": {
+  "bible_read4": "https://videos.pexels.com/video-files/4329192/4329192-hd_1920_1080_30fps.mp4",
+  "cal_wall": "https://videos.pexels.com/video-files/4378032/4378032-hd_1920_1080_25fps.mp4",
+  "door_lock_woman": "https://videos.pexels.com/video-files/8293019/8293019-hd_1920_1080_30fps.mp4",
+  "fw1": "https://videos.pexels.com/video-files/6057470/6057470-hd_1920_1080_25fps.mp4",
+  "fw3": "https://videos.pexels.com/video-files/1721264/1721264-hd_1920_1080_25fps.mp4",
+  "man_text_bed": "https://videos.pexels.com/video-files/7343023/7343023-hd_2048_1080_25fps.mp4",
+  "phone4": "https://videos.pexels.com/video-files/8060389/8060389-hd_2048_1080_25fps.mp4",
+  "riv3": "https://videos.pexels.com/video-files/16110091/16110091-hd_1920_1080_60fps.mp4",
+  "sun_tl3": "https://videos.pexels.com/video-files/4731823/4731823-hd_1920_1080_30fps.mp4",
+  "sunrise_clouds_hills": "https://videos.pexels.com/video-files/12220519/12220519-hd_1920_1080_24fps.mp4"
+ },
+ "lines": [
+  [
+   "cal_wall@0.2",
+   "fw1@0.2"
+  ],
+  [
+   "man_text_bed@0.2",
+   "phone4@0.2"
+  ],
+  [
+   "sunrise_clouds_hills@0.2",
+   "riv3@0.2"
+  ],
+  [
+   "fw3@0.2"
+  ],
+  [
+   "door_lock_woman@0.5"
+  ],
+  [
+   "sun_tl3@0.2"
+  ],
+  [
+   "bible_read4@0.2"
+  ]
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "file": "FTD-EP2-end-beat-v1.mp4",
+ "method": "mean absolute frame-to-frame change inside the mouth box (x 380-590, y 980-1100 of 1080x1920), 3-frame average, against the voice-only level per frame; positive lag = picture late",
+ "frames": 210,
+ "fps": 30.0,
+ "corr_by_lag_frames": {
+  "-6": 0.43,
+  "-5": 0.486,
+  "-4": 0.562,
+  "-3": 0.622,
+  "-2": 0.664,
+  "-1": 0.672,
+  "0": 0.651,
+  "1": 0.587,
+  "2": 0.505,
+  "3": 0.438,
+  "4": 0.391,
+  "5": 0.362,
+  "6": 0.324
+ },
+ "best_lag_frames": -1,
+ "best_lag_ms": -33,
+ "corr_at_0": 0.651,
+ "mouth_motion_while_speaking": 6.36,
+ "mouth_motion_in_the_pause_4.3_to_5.3s": 1.39,
+ "mouth_motion_after_the_last_word_6.3_to_7.0s": 1.17,
+ "raw_clip_before_the_series_look": {
+  "corr_at_0": 0.6,
+  "best": "0.637 at -2 frames of 24 (picture 83 ms early)",
+  "speech": 7.9,
+  "silence": 2.1
+ }
+}

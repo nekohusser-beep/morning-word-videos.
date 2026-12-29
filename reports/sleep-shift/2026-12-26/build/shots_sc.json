@@ -1,0 +1,50 @@
+{
+"hook_cuts": [
+2,
+4
+],
+"clips": {
+"n_rain_slide": "https://videos.pexels.com/video-files/3130376/3130376-uhd_3840_2160_24fps.mp4",
+"s_trees_sway2": "https://videos.pexels.com/video-files/3864103/3864103-uhd_3840_2160_25fps.mp4",
+"n_win_sad": "https://videos.pexels.com/video-files/6654157/6654157-uhd_3840_2160_25fps.mp4",
+"n_bed_lie2": "https://videos.pexels.com/video-files/6944069/6944069-uhd_4096_2160_25fps.mp4",
+"n_bed_his": "https://videos.pexels.com/video-files/5983688/5983688-uhd_3840_2160_25fps.mp4",
+"s_storm_clouds_sea": "https://videos.pexels.com/video-files/4961105/4961105-uhd_3840_2160_30fps.mp4",
+"s_misty_boat": "https://videos.pexels.com/video-files/6004643/6004643-uhd_3840_2160_24fps.mp4",
+"m_street_city2": "https://videos.pexels.com/video-files/19022311/19022311-uhd_3840_2160_60fps.mp4",
+"m_lighthouse_arc": "https://videos.pexels.com/video-files/5208606/5208606-uhd_3840_2160_30fps.mp4",
+"star_mtn": "https://videos.pexels.com/video-files/13423306/13423306-uhd_3840_2160_24fps.mp4",
+"n_candles": "https://videos.pexels.com/video-files/4707807/4707807-uhd_4096_2160_30fps.mp4",
+"praym2": "https://videos.pexels.com/video-files/7110221/7110221-uhd_3840_2160_24fps.mp4",
+"moon8": "https://videos.pexels.com/video-files/11374206/11374206-uhd_2560_1440_60fps.mp4"
+},
+"lines": [
+[
+"n_rain_slide",
+"s_trees_sway2",
+"n_win_sad"
+],
+[
+"n_bed_lie2",
+"n_bed_his"
+],
+[
+"s_storm_clouds_sea",
+"s_misty_boat"
+],
+[
+"m_street_city2"
+],
+[
+"m_lighthouse_arc",
+"star_mtn"
+],
+[
+"n_candles",
+"praym2"
+],
+[
+"moon8"
+]
+]
+}

@@ -1,0 +1,74 @@
+[
+ {
+  "name": "e2c1",
+  "spk": "C",
+  "text": "I don't believe a word of it. And I don't think you two do either.",
+  "ref": "ref/voices/ftd-cal2.wav",
+  "exag": 0.55,
+  "takes": 3
+ },
+ {
+  "name": "e2c2",
+  "spk": "C",
+  "text": "On your knees. Both of you.",
+  "ref": "ref/voices/ftd-cal2.wav",
+  "exag": 0.7,
+  "takes": 2
+ },
+ {
+  "name": "e2c3",
+  "spk": "C",
+  "text": "This is how it goes. I've got one round. The first one of you that says it out loud, says it isn't true, says you don't know Him, gets up and walks out that door. The other one stays.",
+  "ref": "ref/voices/ftd-cal2.wav",
+  "exag": 0.5,
+  "takes": 2
+ },
+ {
+  "name": "e2c3a",
+  "spk": "C",
+  "text": "This is how it goes. I've got one round.",
+  "ref": "ref/voices/ftd-cal2.wav",
+  "exag": 0.5,
+  "takes": 3
+ },
+ {
+  "name": "e2c3b",
+  "spk": "C",
+  "text": "The first one of you that says it out loud, says it isn't true, says you don't know Him, gets up and walks out that door.",
+  "ref": "ref/voices/ftd-cal2.wav",
+  "exag": 0.5,
+  "takes": 3
+ },
+ {
+  "name": "e2c3c",
+  "spk": "C",
+  "text": "The other one stays.",
+  "ref": "ref/voices/ftd-cal2.wav",
+  "exag": 0.5,
+  "takes": 3
+ },
+ {
+  "name": "e2c4",
+  "spk": "C",
+  "text": "You've been telling people for years you'd die for this. I want to see it.",
+  "ref": "ref/voices/ftd-cal2.wav",
+  "exag": 0.55,
+  "takes": 3
+ },
+ {
+  "name": "e2c5",
+  "spk": "C",
+  "text": "Who's first?",
+  "ref": "ref/voices/ftd-cal2.wav",
+  "exag": 0.5,
+  "takes": 4
+ },
+ {
+  "name": "e2c5c",
+  "spk": "C",
+  "text": "I want to see it. Who's first?",
+  "ref": "ref/voices/ftd-cal2.wav",
+  "exag": 0.5,
+  "takes": 3
+ }
+]

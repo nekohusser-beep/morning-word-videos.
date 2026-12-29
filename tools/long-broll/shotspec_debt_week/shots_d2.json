@@ -1,0 +1,47 @@
+{
+ "hook_cuts": [],
+ "clips": {
+  "bible_read1": "https://videos.pexels.com/video-files/9589427/9589427-hd_2048_1080_25fps.mp4",
+  "boy_run_dad": "https://videos.pexels.com/video-files/4297476/4297476-hd_1920_1080_25fps.mp4",
+  "clock4": "https://videos.pexels.com/video-files/7033607/7033607-hd_1920_1080_25fps.mp4",
+  "coffee_hold": "https://videos.pexels.com/video-files/7986492/7986492-hd_1920_1080_25fps.mp4",
+  "dad_cheer": "https://videos.pexels.com/video-files/7123890/7123890-hd_2048_1080_30fps.mp4",
+  "elder_window": "https://videos.pexels.com/video-files/7522206/7522206-hd_1920_1080_25fps.mp4",
+  "field1": "https://videos.pexels.com/video-files/4523455/4523455-hd_1920_1080_24fps.mp4",
+  "hug_boy_dad": "https://videos.pexels.com/video-files/4297476/4297476-hd_1920_1080_25fps.mp4",
+  "man_time": "https://videos.pexels.com/video-files/6944077/6944077-hd_2048_1080_25fps.mp4",
+  "oldman_face": "https://videos.pexels.com/video-files/9644240/9644240-hd_1920_1080_25fps.mp4",
+  "rays1": "https://videos.pexels.com/video-files/4402585/4402585-hd_1920_1080_30fps.mp4",
+  "sun_mtn": "https://videos.pexels.com/video-files/3119307/3119307-hd_1920_1080_30fps.mp4"
+ },
+ "lines": [
+  [
+   "dad_cheer@0.2",
+   "field1@0.3"
+  ],
+  [
+   "boy_run_dad@0.2"
+  ],
+  [
+   "oldman_face@0.2",
+   "coffee_hold@0.2"
+  ],
+  [
+   "elder_window@0.2"
+  ],
+  [
+   "man_time@0.2",
+   "clock4@0.2"
+  ],
+  [
+   "sun_mtn@0.2",
+   "rays1@0.2"
+  ],
+  [
+   "hug_boy_dad@0.3"
+  ],
+  [
+   "bible_read1@0.2"
+  ]
+ ]
+}

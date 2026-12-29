@@ -1,0 +1,43 @@
+{
+ "hook_cuts": [],
+ "clips": {
+  "bib1": "https://videos.pexels.com/video-files/7219773/7219773-hd_1920_1080_25fps.mp4",
+  "candle5": "https://videos.pexels.com/video-files/5675905/5675905-hd_1920_1080_30fps.mp4",
+  "cpl_argue1": "https://videos.pexels.com/video-files/8135467/8135467-hd_1920_1080_25fps.mp4",
+  "fam_xmas1": "https://videos.pexels.com/video-files/6185028/6185028-hd_2048_1080_25fps.mp4",
+  "gift_ribbon": "https://videos.pexels.com/video-files/5802446/5802446-hd_1920_1080_30fps.mp4",
+  "nativity": "https://videos.pexels.com/video-files/3321566/3321566-hd_1920_1080_25fps.mp4",
+  "snow_night": "https://videos.pexels.com/video-files/6527468/6527468-hd_1920_1080_25fps.mp4",
+  "star4": "https://videos.pexels.com/video-files/3877749/3877749-hd_1920_1080_30fps.mp4",
+  "star_mtn": "https://videos.pexels.com/video-files/13423306/13423306-hd_1920_1080_24fps.mp4",
+  "table_fam": "https://videos.pexels.com/video-files/3198216/3198216-hd_1920_1080_25fps.mp4",
+  "xtree_presents": "https://videos.pexels.com/video-files/19403780/19403780-hd_1920_1080_30fps.mp4"
+ },
+ "lines": [
+  [
+   "xtree_presents@0.2",
+   "fam_xmas1@0.2"
+  ],
+  [
+   "cpl_argue1@0.2",
+   "table_fam@0.2"
+  ],
+  [
+   "star4@0.2",
+   "star_mtn@0.2"
+  ],
+  [
+   "nativity@0.2"
+  ],
+  [
+   "candle5@0.2"
+  ],
+  [
+   "gift_ribbon@0.2",
+   "snow_night@0.2"
+  ],
+  [
+   "bib1@0.2"
+  ]
+ ]
+}

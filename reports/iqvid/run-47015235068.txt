@@ -1,0 +1,76 @@
+=== KEYWORDS: morning prayer ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+morning prayer                         | 58 medium    |   58.5K |  273.7K | 100% |   0%
+morning prayer for kids                | 43 medium    |  191.5K |    2.6K |  60% |   0%
+morning prayer for today               | 51 medium    |   98.7K |    208K |  40% |   0%
+morning prayer islam                   | 44 medium    |    6.2M |   51.2K |   0% |   0%
+morning prayer meditation              | 44 medium    |  490.6K |   13.8K |  20% |   0%
+morning prayer orthodox                | 39 low       |  104.5K |      1K |  80% |  10%
+morning prayer songs                   | 51 medium    |      2M |   96.7K |  30% |   0%
+morning prayer to start your day       | 52 medium    |  109.3K |   45.8K |  70% |  30%
+morning prayers catholic               | 49 medium    |   15.5K |   40.2K |  50% |  30%
+how to morning prayer                  | 47 medium    |    1.3M |  108.7K |   0% |  10%
+how to morning prayer islam            | 43 medium    |    4.2M |   26.7K |   0% |   0%
+how to pray morning prayer in islam    | 42 medium    |    2.7M |   30.3K |   0% |   0%
+MATCHING (279): morning prayer for kids | morning prayer for today | morning prayer islam | morning prayer meditation | morning prayer orthodox | morning prayer songs | morning prayer to start your day | morning prayer music | morning prayer gratitude | morning prayer catholic december 2026 | how to morning prayer | how to morning prayer islam | how to pray morning prayer in islam | how to do morning prayer | how to start morning prayer | why morning prayer is important | what is morning prayer | importance of morning prayer | word of god morning prayer | morning prayer wt bigelow | this is morning prayer | god is love morning prayer | god is good morning prayer | i declare morning prayer | lord jesus morning prayer | the morning prayer for today | to day morning prayer | a daily morning prayer | first thing in the morning prayer | do not worry morning prayer | morning prayer and worship | morning prayer affirmation | morning prayer and meditation | morning prayer and devotion | morning prayer apostle joshua selman | morning prayer anxiety | morning prayer and declaration | morning prayer and motivation | morning prayer and worship to start your day with the holy spirit | morning prayer and scripture
+QUESTIONS (8): how to morning prayer | how to morning prayer islam | how to pray morning prayer in islam | how to do morning prayer | how to start morning prayer | why morning prayer is important | why morning prayers with pope leo xiv are changing lives forever | what is morning prayer
+RELATED (7): morning prayers catholic | morning prayers morning prayers | morning prayers holy spirit | morning pray with god | daily prayer with god | prayer to thank jesus christ | morning pray quran
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: morning prayer for anxiety ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+morning prayer for anxiety             | 42 medium    |    152K |    3.5K |  40% |  10%
+morning prayer for anxiety and depress | 38 low       |     96K |    3.1K |  10% |   0%
+morning prayer for anxiety and fear    | 37 low       |  138.8K |    2.6K |  10% |  20%
+daily prayer for anxiety               | 40 medium    |  256.1K |    4.1K |   0% |  10%
+morning prayer meditation for anxiety  | 43 medium    |  715.9K |    8.3K |  30% |   0%
+morning prayer for worry               | 44 medium    |     96K |    9.9K |  60% |  20%
+morning prayer for stress and anxiety  | 38 low       |  155.9K |    3.4K |   0% |  10%
+morning prayer for overthinking and an | 38 low       |  119.2K |    4.8K |   0% |  10%
+morning prayer against anxiety         | 43 medium    |  144.3K |    7.3K |  20% |  10%
+MATCHING (7): morning prayer for anxiety and depression | morning prayer for anxiety and fear | morning prayer meditation for anxiety | morning prayer for stress and anxiety | morning prayer for overthinking and anxiety | morning prayer against anxiety | morning prayer to calm anxiety
+QUESTIONS (0): 
+RELATED (13): daily prayer for anxiety | morning prayer for worry | daily effective prayer for anxiety | prayer for worry and anxiety | prayer for anxiety and worry | prayer for stress and worry | prayer for anxiety and healing | prayer to help anxiety | prayer for anxiety relief | prayer to ease anxiety and worry | prayer for overthinking and anxiety | morning prayers for anxiety and fear | morning prayer for stress
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: morning prayer when worried ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+morning prayer when worried            | 40 medium    |  103.6K |    4.5K |   0% |   0%
+morning prayer for worry               | 44 medium    |  102.2K |   12.2K |  60% |  20%
+morning prayer for fear                | 46 medium    |   93.8K |   17.7K |  80% |   0%
+morning prayer for calmness            | 41 medium    |   78.6K |     11K |   0% |  10%
+morning prayers for anxiety and fear   | 38 low       |   84.4K |    5.2K |   0% |  20%
+morning prayer worry                   | 52 medium    |   96.2K |   13.9K |  80% |  10%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (30): morning prayer for worry | morning prayer for fear | morning prayer for calmness | morning prayers for anxiety and fear | morning prayer worry | prayer when anxious and worried | prayers for worry and anxiety | prayer when waking up | prayer when you are worried | prayers to stop worrying | prayer for worry and fear | prayer for worry and stress | prayer when feeling discouraged | prayer when i wake up | prayer when feeling down | prayer for worry and anxiety | prayer when losing faith | prayers for stress and worry | prayer for stop worrying | morning prayer today stop worrying and trust god | morning prayer against anxiety | morning prayer to overcome fear | prayers for worry and fear | morning prayer when you wake up | morning prayer for courage | morning prayer for stress | morning prayer for god's guidance | morning prayer for guidance | morning prayer for anxiety | prayer about worry and stress
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: morning prayer before work ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+morning prayer before work             | 42 medium    |  850.8K |   14.9K |  20% |  10%
+morning prayer before work catholic    | 43 medium    |  540.7K |   16.6K |   0% |   0%
+morning prayer before work tagalog     | 35 low       |  168.6K |    3.2K |   0% |   0%
+morning prayer before work in the offi | 36 low       |    182K |    2.1K |   0% |  10%
+morning prayer before work bisaya      | 32 low       |  106.5K |    1.2K |   0% |   0%
+morning prayer for workplace           | 34 low       |  430.1K |    1.4K |  10% |   0%
+opening prayer before work             | 38 low       |  265.5K |    3.2K |  10% |  10%
+morning prayer for work success        | 38 low       |  430.1K |    1.8K |  10% |   0%
+daily prayer before work               | 41 medium    |    566K |    9.8K |  20% |  10%
+MATCHING (20): morning prayer before work catholic | morning prayer before work tagalog | morning prayer before work in the office | morning prayer before work bisaya | short morning prayer before work | positive morning prayer before work | morning prayer before going to work | short prayer before work in the morning | good morning prayer before work | morning prayer before go to work | morning short prayer before work | morning prayer before you start your work day | prayer every morning before work | prayer before work in the morning | prayer before work in the morning tagalog | monday morning prayer before work | morning prayer before starting work | morning prayer before you start work | morning prayer before you start your work tagalog | morning prayer before you start your work
+QUESTIONS (0): 
+RELATED (12): morning prayer for workplace | opening prayer before work | morning prayer for work success | daily prayer before work | opening prayer before workshop | daily effective prayer morning prayer | morning prayer for work and family | morning prayer at work with colleagues | opening prayer for office work | morning prayer before training | powerful morning prayer for work success | opening prayer for work tagalog
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: morning prayer for strength ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+morning prayer for strength            | 42 medium    |  102.4K |    9.3K |  50% |  30%
+morning prayer for strength and healin | 42 medium    |  413.9K |   17.8K |  20% |  10%
+morning prayer for strength wisdom and | 36 low       |   83.2K |    8.7K |   0% |  20%
+morning prayer for strength and energy | 35 low       |   83.2K |    6.4K |   0% |  20%
+morning prayer for strength and wisdom | 42 medium    |    103K |   16.1K |  30% |   0%
+morning prayer for strength and courag | 34 low       |   94.4K |    1.6K |  10% |  20%
+morning prayer for strength and peace  | 44 medium    |  108.1K |     10K |  30% |   0%
+morning prayer for strength wisdom and | 40 medium    |   47.2K |   15.1K |  10% |  40%
+morning prayer for strength and guidan | 38 low       |  108.1K |    7.7K |  30% |  20%
+how to start morning prayer            | 46 medium    |      2M |   33.3K |   0% |   0%
+MATCHING (26): morning prayer for strength and healing | morning prayer for strength wisdom and direction | morning prayer for strength and energy | morning prayer for strength and wisdom | morning prayer for strength and courage | morning prayer for strength and peace | morning prayer for strength wisdom and inner peace today | morning prayer for strength and guidance | morning prayer for strength and protection | morning prayer for strength in hard times | morning prayer for encouragement and strength | powerful morning prayer for strength and protection | powerful morning prayer for strength against spiritual attacks | morning prayer for breakthrough and strength | start your day with god morning prayer for strength and breakthrough | morning prayer for courage and strength | morning prayer for guidance peace and daily strength | psalm 58 morning prayer for strength when god is our defender | morning prayer for faith and strength | morning prayer for forgiveness and strength | morning prayer for peace strength and trust in god | a morning prayer for god's guidance and strength | morning prayer to receive strength healing and success | morning prayer for hope and strength | short morning prayer for strength | powerful morning prayer for strength and protection start your day
+QUESTIONS (1): how to start morning prayer
+RELATED (8): god prayer for strength | lord prayer for strength | a daily prayer for strength | prayer for strength today | daily prayer for strength | daily prayer for strength and guidance | daily prayer for strength guidance and protection | daily prayer for god's strength grace and protection
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

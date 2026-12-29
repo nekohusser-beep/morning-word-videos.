@@ -1,0 +1,202 @@
+{
+ "geo": "US",
+ "made_utc": "2026-12-24T00:49:27",
+ "items": [
+  {
+   "query": "jason momoa",
+   "traffic": "2000+",
+   "pubDate": "Wed, 23 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "Adria Arjona and Jason Momoa Show Their Wild Couple Shoe Style at the \u2018SNL\u2019 After Party",
+     "source": "WWD"
+    },
+    {
+     "title": "Jason Momoa and Adria Arjona's Couple Shoe Style [PHOTOS]",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Momoa and Arjona Coordinate Bold Shoe Styles in New York",
+     "source": "cwibc.co.id"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "the night before",
+   "traffic": "500+",
+   "pubDate": "Wed, 23 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "Texans vs. Eagles Injury Report",
+     "source": "Philadelphia Eagles"
+    },
+    {
+     "title": "Houston Texans at Philadelphia Eagles on Thursday Night Football: How to Watch, Listen, & Live Stream",
+     "source": "Houston Texans"
+    },
+    {
+     "title": "Houston Texans at Philadelphia Eagles: The Chronicle's sports staff makes its Christmas Eve picks",
+     "source": "Yahoo Sports"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "zooey deschanel",
+   "traffic": "500+",
+   "pubDate": "Wed, 23 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "Video: ELF Clip Has Will Ferrell, Zooey Deschanel Sing Duet",
+     "source": "BroadwayWorld"
+    },
+    {
+     "title": "Andy Richter reveals why one of his favorite \u2018Elf\u2019 scenes could have been creepy",
+     "source": "Entertainment Weekly"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "kai trump",
+   "traffic": "200+",
+   "pubDate": "Wed, 23 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "Kai Trump Shares Rare Tiger Woods Photos in Emotional Family Tribute",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Tiger Woods Shares Rare Personal Message as Vanessa Trump Celebrates 49th Birthday",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "Kai Trump Celebrates Mom Vanessa\u2019s 49th Birthday After Cancer: \u2018This Year Hasn\u2019t Been the Easiest\u2019",
+     "source": "AOL.com"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "nba league pass",
+   "traffic": "200+",
+   "pubDate": "Wed, 23 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "Utah Jazz vs Los Angeles Lakers Dec 10, 2026 Game Summary",
+     "source": "NBA.com"
+    },
+    {
+     "title": "Minnesota Timberwolves vs Sacramento Kings Dec 10, 2026 Game Summary",
+     "source": "NBA.com"
+    },
+    {
+     "title": "Indiana Pacers vs Washington Wizards Dec 10, 2026 Game Summary",
+     "source": "NBA.com"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "magic",
+   "traffic": "200+",
+   "pubDate": "Wed, 23 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "Hornets 107-96 76ers (Dec 21, 2026) Final Score",
+     "source": "ESPN"
+    },
+    {
+     "title": "Heat 128-122 Bulls (Dec 21, 2026) Final Score",
+     "source": "ESPN"
+    },
+    {
+     "title": "Grizzlies 102-90 Pelicans (Dec 21, 2026) Final Score",
+     "source": "ESPN"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "nvidia news",
+   "traffic": "200+",
+   "pubDate": "Wed, 23 Dec 2026 16:30:00 -0800",
+   "news": [
+    {
+     "title": "Inside Elon Musk\u2019s Relationship With Jensen Huang",
+     "source": "The New York Times"
+    },
+    {
+     "title": "SpaceX's Reported $250 Billion Nvidia Chip Buying Plan Includes Discounts And Priority Access",
+     "source": "Forbes"
+    },
+    {
+     "title": "SpaceX-Nvidia deal signals AI power consolidation, risks: Big Technology's Kantrowitz",
+     "source": "CNBC"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "bruce willis",
+   "traffic": "5000+",
+   "pubDate": "Wed, 23 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "My husband Bruce Willis has FTD. We don't know who else does | Opinion",
+     "source": "USA Today"
+    },
+    {
+     "title": "Bruce Willis\u2019 wife says he can no longer say Die Hard line synonymous with \u2018holiday joy\u2019",
+     "source": "The Independent"
+    },
+    {
+     "title": "Bruce Willis\u2019 Family Reportedly Bracing For A \u2018Difficult Christmas\u2019 As His Ability To Communicate Declines Further",
+     "source": "Yahoo"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "white christmas",
+   "traffic": "5000+",
+   "pubDate": "Wed, 23 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "White Christmas forecast hinges on a holiday week storm",
+     "source": "The Weather Channel"
+    },
+    {
+     "title": "White or Green Christmas? See what the snow forecast map shows",
+     "source": "USA Today"
+    },
+    {
+     "title": "Exclusive FOX Weather White Christmas forecast: Which regions have the best odds of snow?",
+     "source": "FOX Weather"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "grayson allen",
+   "traffic": "500+",
+   "pubDate": "Wed, 23 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "Hornets Postgame | Grayson Allen - 12/16/26 | Charlotte Hornets",
+     "source": "NBA.com"
+    },
+    {
+     "title": "Grayson Allen Injury: Exits to locker room",
+     "source": "RotoWire"
+    },
+    {
+     "title": "What happened to Grayson Allen? Live injury updates for Hornets at Magic on Wednesday 12/23/26",
+     "source": "DraftKings Network"
+    }
+   ],
+   "hook": false
+  }
+ ]
+}

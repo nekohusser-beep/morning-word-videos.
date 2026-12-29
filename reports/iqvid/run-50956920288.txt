@@ -1,0 +1,82 @@
+=== KEYWORDS: judges 2:10 ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+judges 2:10                            | 27 low       |      2K |      84 |  70% |  80%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: drifting from god ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+drifting from god                      | 42 medium    |    155K |    2.8K |  40% |  10%
+drifting from god sermon               | 32 low       |   36.6K |    1.9K |  10% |  20%
+drifting away from god song            | 36 low       |    8.2K |      4K |  10% |  50%
+i'm drifting from god                  | 33 low       |     16K |    1.9K |   0% |  50%
+drifting godot                         | 19 very low  |   28.1K |     502 |  30% |  30%
+signs of drifting from god             | 34 low       |     582 |     645 |  80% |  90%
+the danger of drifting from god        | 31 low       |     10K |    1.5K |   0% |  50%
+drifting away from god                 | 41 medium    |  146.7K |    3.4K |  30% |  20%
+how to stop drifting from god          | 38 low       |    169K |    2.7K |   0% |  20%
+how to stop drifting away from god     | 36 low       |    155K |    2.8K |   0% |  30%
+why am i drifting away from god        | 38 low       |    155K |    3.2K |   0% |  20%
+MATCHING (10): drifting from god sermon | drifting away from god song | i'm drifting from god | signs of drifting from god | the danger of drifting from god | drifting away from god | how to stop drifting from god | how to stop drifting away from god | why am i drifting away from god | i'm drifting away from god
+QUESTIONS (4): how to stop drifting from god | how to stop drifting away from god | why am i drifting away from god | when god feels far away
+RELATED (1): drifting godot
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer when you feel far from god ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer when you feel far from god      | 33 low       |     605 |    1.6K |  50% |  80%
+prayer when you feel distant from god  | 33 low       |   73.1K |    1.3K |  20% |  20%
+what to do when you feel far from god  | 36 low       |   44.3K |    1.3K |   0% |  10%
+when you feel far from god             | 38 low       |    106K |    1.7K |  20% |  20%
+MATCHING (0): 
+QUESTIONS (2): what to do when you feel far from god | when you feel far from god
+RELATED (2): prayer when you feel distant from god | verses to read when you feel far from god
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: night prayer ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+night prayer                           | 51 medium    |   22.8K |   30.2K |  80% |  10%
+night prayer before going to bed catho | 41 medium    |  895.2K |   11.6K |   0% |   0%
+night prayer for kids                  | 39 low       |   45.8K |    6.4K |  40% |  20%
+night prayers catholic                 | 47 medium    |  460.4K |     13K |  60% |  20%
+night prayers before going to bed      | 44 medium    |  119.2K |   28.3K |   0% |  10%
+night prayer islam                     | 42 medium    |    2.9M |     20K |   0% |   0%
+night prayer before bed                | 44 medium    |  358.3K |   21.4K |  10% |   0%
+night prayer for healing               | 45 medium    |  216.4K |   21.7K |  40% |   0%
+night prayer grace for purpose         | 43 medium    |    2.9M |   24.3K |   0% |   0%
+night prayer today                     | 44 medium    |   56.3K |   24.5K |   0% |  20%
+how to night prayer                    | 47 medium    |   16.7K |   39.3K |   0% |  20%
+how to pray night prayer in islam      | 40 medium    |    1.5M |   18.7K |   0% |   0%
+how to pray night prayer               | 48 medium    |    1.1M |   28.8K |  40% |   0%
+MATCHING (254): night prayer before going to bed catholic | night prayer for kids | night prayer islam | night prayer before bed | night prayer for healing | night prayer grace for purpose | night prayer today | night prayer for protection | night prayer grace oasis | night prayer no ads | night prayer for peaceful sleep | how to night prayer | how to pray night prayer in islam | how to pray night prayer | how to do night prayer islam | why night prayer is important | what is night prayer in islam | whole night prayer | god is love night prayer | benefits of night prayer | importance of night prayer | a night prayer before bed | night prayer night prayer | night prayer for god | night prayer at 3am | night prayer for today | night prayer of jesus | command the night prayer | pray with us night prayer | daily night prayer catholic | night prayer and meditation | night prayer asmr | night prayer anxiety | night prayer and worship | night prayer all night | night prayer ascension | night prayer audio | night prayer affirmations | night prayer amharic | night prayer against enemies
+QUESTIONS (7): how to night prayer | how to pray night prayer in islam | how to pray night prayer | how to do night prayer islam | why night prayer is important | what time prayer | what is night prayer in islam
+RELATED (16): night prayers catholic | night prayers before going to bed | god is greater night prayers | night time prayers catholic | can't sleep prayer | evening prayer engelbert humperdinck | evening prayer english | evening prayer elvis presley | evening prayer episcopal | evening prayer quran | night powerful prayers | evening prayer vespers for today | evening prayer violin | evening prayer video | evening prayer yeshu masih | night prayers
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: another generation which knew not the lord ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+another generation which knew not the  | 27 low       |     593 |       8 |  10% | 100%
+why is god so different in the old and | 34 low       |   56.1K |    2.2K |  20% |  40%
+when god is changing you               | 43 medium    |     17K |    6.3K |  20% |  40%
+when you find out god is real          | 52 medium    |  426.3K |  219.1K |  10% |   0%
+MATCHING (0): 
+QUESTIONS (9): why is god so different in the old and new testament | when god is changing you | when you find out god is real | what about those that never hear the gospel | why is god different in the old and new testament | why do we preach the gospel | why should we preach the gospel | when you compare it to god | why we need to preach the gospel
+RELATED (15): if there were no god acapella | it is good to know jesus | o give thanks to the lord for he is good byzantine | our is god is greater | god is not the author of confusion | if a man be in christ he is a new creation | and the glory of the lord messiah | the god who never changes | god is greater than religion | gospel song if god is for me | the lord our god is ever faithful never changing through the ages | and we know god is the greatest power | gospel song what if god is unhappy with our praise | our god never changes | if god be for us who can be against us gold city
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: coming back to god ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+coming back to god                     | 40 medium    |  202.4K |    7.2K |  20% |  10%
+coming back to god after falling away  | 37 low       |  152.1K |    1.8K |   0% |  20%
+coming back to god after backsliding   | 27 low       |  208.5K |      2K |   0% |  20%
+coming back to god after sin           | 39 low       |  154.5K |    3.8K |   0% |  20%
+coming back to god sermon              | 38 low       |  263.1K |    2.1K |   0% |   0%
+coming back to god podcast             | 52 medium    |   98.1K |    1.3M |   0% |  10%
+coming back to god joshua selman       | 42 medium    |   20.2K |  134.7K |   0% |  30%
+come back to god song                  | 41 medium    |  168.2K |     30K |  10% |  20%
+come back to god pope shenouda         | 14 very low  |   42.8K |     194 |  40% |  30%
+come back to god lisa whittle          |  7 very low  |     255 |      11 |  70% | 100%
+how come back to allah                 | 40 medium    |  230.1K |    2.8K |  10% |  10%
+how to come back to god after falling  | 40 medium    |  237.9K |    4.7K |   0% |   0%
+how to come back to god                | 42 medium    |  333.5K |    6.2K |   0% |   0%
+MATCHING (19): coming back to god after falling away | coming back to god after backsliding | coming back to god after sin | coming back to god sermon | coming back to god podcast | coming back to god joshua selman | is god coming back to earth | god coming back to earth | god coming back to earth 2026 | signs god is coming back to earth | finally coming back to god | prayer for coming back to god | god coming back to life | sermon on coming back to god | preaching about coming back to god | read choi coming back to god | worship songs about coming back to god | christian song about coming back to god | when is god coming back to the earth
+QUESTIONS (17): how come back to allah | how to come back to god after falling away | how to come back to god | how to come back to god after sinning | how to go back to god joshua selman | how can i come back to god | how to come back to allah after falling away | how to come back to allah after committing a sin | how to come back to allah bangla | how to come back to the lord | is godzilla coming back to fortnite | is god coming back to earth | is godzilla coming back to kaiju universe | can i come back to god after falling away | can apostates come back to god | can a reprobate come back to god | when is god coming back to the earth
+RELATED (78): come back to god song | come back to god pope shenouda | come back to god lisa whittle | going back to god after backsliding | going back to god apostle joshua selman | coming back to allah after falling away | come home to god amaarae | get back to applecore god of war | going back to alfheim god of war | going back to allah after sin | come back to allah bangla | come back to allah bayan | come back to allah before it's too late | back to god by reba mcentire | back to god by reba mcentire and lauren daigle | go back to god ccf | come back to allah channel | america come back to god church | come back to allah youth club | back to god conventional church | back to god's country 1919 | back to god's country 1953 | back to god choir | back to god crusade | back to god christian church | come back to allah dr israr ahmed | go back to god paul de vera | come back to allah emotional | come back to allah emotional bayan | come back to allah edit | come back home to god ekolu | back to god evangelical fellowship | come back for god | come back gods fight back | come back to allah hamza yusuf | come back to allah mohamed hoblos | come back quickly to the lord hymn | go back to witch's house god of war | come back home to god | come back home to god karaoke
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

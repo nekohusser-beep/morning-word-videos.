@@ -1,0 +1,93 @@
+=== KEYWORDS: romans 8:28 prayer ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+romans 8:28 prayer                     | 35 low       |     10K |   41.2K |  70% |  50%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: morning prayer when nothing is going right ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+morning prayer when nothing is going r | 44 medium    |    1.6M |   18.5K |   0% |   0%
+morning prayer when you wake up        | 47 medium    |    1.1M |   38.3K |   0% |   0%
+morning prayer for forgiveness         | 41 medium    |   59.8K |   19.5K |  60% |  10%
+morning prayer for worry               | 43 medium    |   97.5K |    3.3K |  60% |  10%
+what to do when nothing is going right | 36 low       |      8K |    2.3K |  10% |  50%
+MATCHING (0): 
+QUESTIONS (1): what to do when nothing is going right
+RELATED (6): morning prayer when you wake up | morning prayer for forgiveness | morning prayer for worry | prayer when things are not going well | morning prayer daily effective | morning prayer letting go
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: god is working all things together for good ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+god is working all things together for | 35 low       |   24.5K |   41.4K |  20% |  30%
+god works all things together for good | 37 low       |   11.9K |      2K |  20% |  40%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (4): god works all things together for good | god is working all things for my good | god works all things together for my good | god makes all things work together for our good
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer when everything goes wrong ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer when everything goes wrong      | 42 medium    |    1.9M |   10.9K |   0% |   0%
+pray when everything goes wrong        | 43 medium    |   64.7K |    7.2K |  30% |  30%
+prayer for when everything is going wr | 41 medium    |  783.6K |    8.9K |   0% |  10%
+how to pray when everything is going w | 36 low       |   14.7K |      7K |   0% |  30%
+MATCHING (0): 
+QUESTIONS (1): how to pray when everything is going wrong
+RELATED (3): pray when everything goes wrong | prayer for when everything is going wrong | pray pray when things go wrong
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: morning prayer for hope ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+morning prayer for hope                | 43 medium    |    587K |   18.2K |  30% |  10%
+morning prayer for hope and strength   | 40 medium    |  109.6K |   12.7K |  10% |   0%
+daily prayer for hope                  | 43 medium    |  691.2K |   17.4K |   0% |   0%
+morning prayer for sadness             | 35 low       |   92.2K |    1.8K |   0% |   0%
+MATCHING (2): morning prayer for hope and strength | morning prayer for hope and faith
+QUESTIONS (0): 
+RELATED (10): daily prayer for hope | morning prayer for sadness | morning prayer for depression | morning prayer for grief | morning prayer for the sick | prayer for hope and healing | prayers for hope in difficult times | catholic prayer for hope | morning prayer of healing | morning prayer for forgiveness
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: night prayer for restoration ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+night prayer for restoration           | 37 low       |   11.2K |    2.6K |  60% |  40%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (8): prayer for sleep and rest | night prayer by grace for purpose | night prayer for forgiveness | prayers for restoration and healing | prayer for restoration and breakthrough | prayers for restoration and recovery | night prayers for healing | night prayer for blessing
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: joel 2:25 prayer ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+joel 2:25 prayer                       | 30 low       |    8.1K |    1.1K |  70% |  50%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer for the years the locust has eaten ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer for the years the locust has ea | 22 low       |   25.5K |     10K |   0% |  50%
+pray for the locust                    | 25 low       |    6.2K |      35 |  90% |  60%
+what did the bible say about the last  | 39 low       |  253.6K |   11.4K |   0% |  30%
+MATCHING (0): 
+QUESTIONS (1): what did the bible say about the last days
+RELATED (14): pray for the locust | god restores the years the locusts have eaten | god will restore the years the locusts have eaten | praying for the dead bible verse | praying for the youth scriptures | praying for the sick scriptures | prayers against death and sickness | prayer for the loss of a pet | prayers for the faithful departed | praying for the lost | prayers of the faithful | prayers in times of distress | day of the locusts | john kilpatrick once saved always saved
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer when you feel you wasted your life ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer when you feel you wasted your l | 38 low       |   23.1K |   24.3K |   0% |  50%
+prayer when you feel alone             | 39 low       |   69.6K |    4.2K |  30% |  20%
+a prayer when you feel hopeless        | 34 low       |   39.1K |      3K |  30% |  30%
+prayer when feeling lonely             | 34 low       |   46.2K |    1.4K |   0% |  40%
+when things get worse after praying    | 27 low       |   17.1K |    4.1K |   0% |  40%
+what to do when you wasted your day    | 41 medium    |  245.1K |    9.9K |   0% |   0%
+what happens when you pray for someone | 38 low       |     36K |    1.6K |   0% |  10%
+MATCHING (0): 
+QUESTIONS (5): when things get worse after praying | what to do when you wasted your day | what happens when you pray for someone | when you pray for someone | when you feel like not praying
+RELATED (7): prayer when you feel alone | a prayer when you feel hopeless | prayer when feeling lonely | prayer when you feel lonely | prayer when you feel down | pray for your life | praying for those who hurt you
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: night prayer for what you lost ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+night prayer for what you lost         | 45 medium    |    1.5M |   22.8K |   0% |   0%
+prayer for the night sleep             | 50 medium    |    2.2M |   25.7K |  70% |   0%
+night prayer for broken heart          | 40 medium    |   60.4K |    1.8K |  40% |  40%
+night prayer for forgiveness           | 41 medium    |  278.2K |    3.3K |  50% |  20%
+night prayer for god                   | 48 medium    |  183.1K |   16.3K |  50% |   0%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (28): prayer for the night sleep | night prayer for broken heart | night prayer for forgiveness | night prayer for god | prayers for the recently departed | prayer for those in need | prayer for lost soul | prayer for sleep at night | prayers for the departed loved ones | night prayer for love relationship | prayer for a passed loved one | prayer for lost baby | night prayer for the sick | prayer for deliverance for a loved one | prayer for lost causes | prayer for lost hope | prayer for those who cannot sleep | night prayer daily effective prayer | prayers when going to sleep | night time prayers for healing | night prayer for today | prayers for the night time | night prayer for tonight | nightly prayer for healing | night prayer to jesus christ | prayer for a lost soul | night prayer for relationship | night prayer for sleeping
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

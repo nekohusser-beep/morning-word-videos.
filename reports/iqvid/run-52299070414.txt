@@ -1,0 +1,87 @@
+=== KEYWORDS: prayer when god is silent ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer when god is silent              | 44 medium    |   75.4K |   22.1K |  30% |   0%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (1): prayer for asking god for something
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: morning prayer when god feels silent ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+morning prayer when god feels silent   | 44 medium    |   75.4K |   19.4K |   0% |  10%
+morning prayer from god                | 53 medium    |  887.7K |     39K |  80% |  20%
+why is god silent to my prayers        | 33 low       |   32.1K |    4.1K |  10% |  40%
+MATCHING (0): 
+QUESTIONS (1): why is god silent to my prayers
+RELATED (7): morning prayer from god | prayers for god's help and guidance | prayer when you are worried | prayer when you feel distant from god | prayer when you need help from god | morning prayer when you wake up | morning prayer seek god first
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: praying the same prayer ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+praying the same prayer                | 40 medium    |    3.9K |    3.2K |  50% |  70%
+pray the scripture                     | 47 medium    |  229.4K |    6.6K |  60% |  10%
+prayer chronixx                        | 34 low       |    108K |   13.5K |  70% |  20%
+pray the rosary better                 | 41 medium    |  464.4K |   13.2K |  10% |   0%
+how praying the rosary changed my life | 34 low       |   36.4K |    3.3K |  20% |  30%
+how pray to god                        | 45 medium    |  441.4K |   10.8K |  10% |   0%
+why should we pray the rosary          | 37 low       |  155.9K |      3K |   0% |   0%
+MATCHING (0): 
+QUESTIONS (8): how praying the rosary changed my life | how pray to god | why should we pray the rosary | why we pray the rosary | how do you pray the rosary | is praying the rosary idolatry | is praying the rosary biblical | does god hear the prayers of sinners
+RELATED (33): pray the scripture | prayer chronixx | pray the rosary better | should we pray to jesus | not being able to pray | should we pray to the holy spirit | pray always pray the holy spirit pleads | prayer on the c | can't sleep prayer | prayer for the truth | benefits of praying the entire rosary | praying the prayer of faith | praying specific prayers | praying the psalms daily | praying the prayer of jabez | pray the rosary ascension | prayer for my problems | prayer for a companion | pray to pray | praying sessions | prayers sunday | praying for sunday service | pray in the morning | prayer i | prayer chronixx lyrics | praying the scriptures a powerful way to pray | prayer r | prayer sinner | pray to win prayers | pray the psalms daily | praying the word of god | prayer x lyrics | pray times
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer when you feel god is not listening ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer when you feel god is not listen | 43 medium    |  561.9K |   25.8K |   0% |  10%
+when you think god is not listening to | 38 low       |  104.3K |    3.1K |   0% |  10%
+pray when you feel like worrying       | 39 low       |  757.6K |   10.4K |   0% |   0%
+prayer when you are afraid             | 39 low       |  132.9K |    5.9K |   0% |   0%
+prayer when feeling down               | 39 low       |   99.4K |    2.5K |  20% |   0%
+what to do when you feel god is not an | 35 low       |     35K |    2.1K |   0% |  20%
+when you feel god is not answering you | 35 low       |     35K |    1.9K |   0% |  30%
+MATCHING (0): 
+QUESTIONS (4): when you think god is not listening to your prayers | what to do when you feel god is not answering your prayers | when you feel god is not answering your prayers | when you feel god is not listening
+RELATED (9): pray when you feel like worrying | prayer when you are afraid | prayer when feeling down | prayer when feeling discouraged | prayer for feeling defeated | prayer when you feel distant from god | god is not listening to my prayers | prayer for when you're scared | i feel like god is not hearing my prayers
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: psalm 13 prayer ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+psalm 13 prayer                        | 35 low       |   34.2K |    2.6K |  50% |  50%
+psalm 140 prayer                       | 35 low       |   54.6K |    7.4K |  50% |  30%
+psalms 13                              | 36 low       |   70.1K |    3.2K |  10% |   0%
+how long psalm 13                      | 44 medium    |   70.1K |      4K | 100% |  10%
+how long oh lord psalm 13              | 37 low       |   63.3K |      4K |  10% |  20%
+MATCHING (0): 
+QUESTIONS (2): how long psalm 13 | how long oh lord psalm 13
+RELATED (13): psalm 140 prayer | psalms 13 | psalm 13 bible study | psalm powerful prayers | psalm 13 sovereign grace | psalm 13 explained | psalm 139 prayer | psalm. 13 | psalm 13 regen harmony | psalm 13 anglican chant | psalm 13 worship initiative | psalm 13 psalms project | psalms 139 nlt
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: unanswered prayer morning prayer ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+unanswered prayer morning prayer       | 35 low       |     703 |    2.3K |  20% |  70%
+morning prayer of jesus                | 47 medium    |    2.7M |     37K |   0% |   0%
+morning prayer of god                  | 52 medium    |    1.4M |   41.4K |  60% |  10%
+morning prayer of praise and worship t | 41 medium    |   50.9K |   22.9K |   0% |  30%
+morning prayer of praise               | 46 medium    |  230.3K |   16.1K |  50% |  10%
+prayer for unanswered prayers          | 35 low       |   16.9K |      5K |  70% |  30%
+why prayers go unanswered              | 32 low       |    8.9K |    1.7K |  50% |  60%
+MATCHING (0): 
+QUESTIONS (1): why prayers go unanswered
+RELATED (21): morning prayer of jesus | morning prayer of god | morning prayer of praise and worship to god | morning prayer of praise | prayer for unanswered prayers | morning prayers morning prayers | prayers not being answered | morning prayer for guidance | morning prayer by grace for purpose | morning prayer of worship | morning prayers to god | morning prayer for christian | prayers not working | morning prayers from the bible | christian prayer morning prayer | prayer of morning blessings | unanswered prayers with lyrics | unanswered prayers official music video | unanswered prayer | unanswered prayer song | morning prayer of today
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer while waiting on god ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer while waiting on god            | 39 low       |     38K |    3.2K |  10% |  30%
+prayer for waiting on god's timing     | 40 medium    |  204.1K |     14K |  10% |   0%
+prayers for waiting on god             | 40 medium    |  114.6K |   14.6K |   0% |  30%
+prayers for the presence of god        | 45 medium    |  167.1K |   23.7K |  50% |  20%
+praying for god's direction            | 36 low       |   88.5K |    5.2K |   0% |  20%
+how to pray for god                    | 43 medium    |    317K |    8.1K |  10% |   0%
+why pray to god                        | 47 medium    |  431.6K |    5.7K |  60% |   0%
+how to pray for god to answer your pra | 40 medium    |  207.8K |      7K |  10% |   0%
+MATCHING (0): 
+QUESTIONS (7): how to pray for god | why pray to god | how to pray for god to answer your prayers | how to pray for god to answer immediately | when you pray when you pray | does prayer change god's mind | what to do while waiting on god
+RELATED (15): prayer for waiting on god's timing | prayers for waiting on god | prayers for the presence of god | praying for god's direction | prayer for losing faith in god | prayer for god's timing | prayers for god to intervene | prayer for more of god | prayer for power of god | praying for blessings from god | praying for the presence of god | praying for god's guidance | prayer to bless god | prayers for god's presence | praying for a god
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: habakkuk 2:3 prayer ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+habakkuk 2:3 prayer                    | 27 low       |      2K |    9.4K |  60% |  70%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

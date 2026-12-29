@@ -1,0 +1,4 @@
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+2026-11-29-psalm91-morning-long.json -> ZeuTbHVg0Tw uploaded; goes public 2026-11-29T10:30:00Z 
+
+SUMMARY upload profile=bp done=1 failed=0 still queued=0

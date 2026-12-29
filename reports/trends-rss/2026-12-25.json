@@ -1,0 +1,206 @@
+{
+ "geo": "US",
+ "made_utc": "2026-12-26T00:35:49",
+ "items": [
+  {
+   "query": "mr irrelevant",
+   "traffic": "10000+",
+   "pubDate": "Fri, 25 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "\u2018Mr. Irrelevant\u2019 Review: The Last One Picked",
+     "source": "The New York Times"
+    },
+    {
+     "title": "'Mr. Irrelevant': John Tuggle's story delivers as a Giants tear-jerker",
+     "source": "ESPN"
+    },
+    {
+     "title": "What to watch: 'Mr. Irrelevant,' 'The Debut' top stellar week for new films",
+     "source": "The Mercury News"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "kirby smart georgia qb plans",
+   "traffic": "200+",
+   "pubDate": "Fri, 25 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "Ryan Puglisi or the Transfer Portal? Kirby Smart will have a Big Decision to Make for Georgia Football",
+     "source": "Sports Illustrated"
+    },
+    {
+     "title": "Georgia QB recruiting target entering transfer portal",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "Georgia Bulldogs\u2019 QB Has Transfer Decision Looming",
+     "source": "Heavy.com"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "bomb cyclone",
+   "traffic": "200+",
+   "pubDate": "Fri, 25 Dec 2026 16:20:00 -0800",
+   "news": [
+    {
+     "title": "\u2018Nasty Nor\u2019easter\u2019 may become a bomb cyclone, delivering a second jolt to Northeast after Christmas storm",
+     "source": "AccuWeather"
+    },
+    {
+     "title": "Super El Ni\u00f1o-fueled nor'easter expected to slam millions along the East Coast as 2026 comes to a close",
+     "source": "FOX Weather"
+    },
+    {
+     "title": "Next storm system looks to bring more rain, winds to New England on Monday",
+     "source": "The Boston Globe"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "thunder vs timberwolves",
+   "traffic": "10000+",
+   "pubDate": "Fri, 25 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "Game Preview #32: Wolves vs Thunder Discussion Thread",
+     "source": "Canis Hoopus"
+    },
+    {
+     "title": "Thunder vs Timberwolves Prediction, Top Picks & Best Bet: NBA Christmas Day",
+     "source": "Covers.com"
+    },
+    {
+     "title": "OKC Thunder vs. Minnesota Timberwolves Live NBA Updates, Scores and Highlights",
+     "source": "Bleacher Report"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "why is the moon so big tonight",
+   "traffic": "1000+",
+   "pubDate": "Fri, 25 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "Watch the last supermoon of the year in AP photos",
+     "source": "AP News"
+    },
+    {
+     "title": "December supermoon is the closest full moon of 2026",
+     "source": "WRAL"
+    },
+    {
+     "title": "Supermoon and Christmas Eve: photos of the day \u2013 Thursday",
+     "source": "The Guardian"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "anfernee simons",
+   "traffic": "200+",
+   "pubDate": "Fri, 25 Dec 2026 16:10:00 -0800",
+   "news": [
+    {
+     "title": "Sixers' Nick Nurse addresses Tyrese Maxey-Anfernee Simons lineups",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "76ers are refusing to scrap a backcourt experiment that is not working",
+     "source": "The Sixer Sense"
+    },
+    {
+     "title": "Sixers mailbag: Why Tyrese Maxey and Anfernee Simons play together so often",
+     "source": "PhillyVoice"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "khalil shakir",
+   "traffic": "20000+",
+   "pubDate": "Fri, 25 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "Buffalo Bills kicker Tyler Bass\u2019 39-yard field goal attempt misses wide to the right",
+     "source": "NFL.com"
+    },
+    {
+     "title": "Kirk Cousins shoulders blame for interception on Vikings' final offensive play",
+     "source": "ESPN"
+    },
+    {
+     "title": "Week 15 Observations: Still the Same",
+     "source": "Daily Norseman"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "glen powell",
+   "traffic": "1000+",
+   "pubDate": "Fri, 25 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "Glen Powell Suits Up As New Captain America For Post-Avengers: Secret Wars MCU Reboot In New Marvel Art",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Hulu Officially Renews Chad Powers For Third And Final Season",
+     "source": "TVLine"
+    },
+    {
+     "title": "Disney+ renews Glen Powell\u2019s comedy Chad Powers for a final season",
+     "source": "Sortir \u00e0 Paris"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "jean smart",
+   "traffic": "1000+",
+   "pubDate": "Fri, 25 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "Inside the real-life love stories behind \u2018Designing Women\u2019",
+     "source": "Entertainment Weekly"
+    },
+    {
+     "title": "\u2018The Family Stone\u2019 Sequel Wraps Production: \u201cA Most Deeply Meaningful Experience\u201d",
+     "source": "Deadline"
+    },
+    {
+     "title": "I Can\u2019t Stop Thinking About Diane Keaton After BTS Photos From The Family Stone Sequel Drop",
+     "source": "Cinemablend"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "kobe bryant",
+   "traffic": "500+",
+   "pubDate": "Fri, 25 Dec 2026 16:00:00 -0800",
+   "news": [
+    {
+     "title": "Mavericks 117-111 Kings (Dec 23, 2026) Game Recap",
+     "source": "ESPN"
+    },
+    {
+     "title": "Cooper Flagg Makes NBA History Matching Kobe Bryant's Ultra-Rare Stat Before Christmas",
+     "source": "Bleacher Report"
+    },
+    {
+     "title": "Mavericks vs Kings Final Score: Dallas wins in Sacramento, 117-111",
+     "source": "Mavs Moneyball"
+    }
+   ],
+   "hook": true
+  }
+ ]
+}

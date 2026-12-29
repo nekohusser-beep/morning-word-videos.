@@ -1,0 +1,206 @@
+{
+ "geo": "US",
+ "made_utc": "2026-12-01T09:37:52",
+ "items": [
+  {
+   "query": "beach hazards statement",
+   "traffic": "100+",
+   "pubDate": "Tue, 1 Dec 2026 00:50:00 -0800",
+   "news": [
+    {
+     "title": "High Surf & Flooding Through Wednesday, Dec. 2",
+     "source": "County of San Mateo, CA"
+    },
+    {
+     "title": "Orange County Coast and San Diego County Coastal Areas under a high surf advisory Tuesday and Wednesday",
+     "source": "Orange County Register"
+    },
+    {
+     "title": "Beach hazards statement issued by the NWS until Wednesday night",
+     "source": "Sacramento Bee"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "fundraiser",
+   "traffic": "500+",
+   "pubDate": "Tue, 1 Dec 2026 00:40:00 -0800",
+   "news": [
+    {
+     "title": "Grand Rapids Pride Center stays open after raising $130,000 in emergency fundraiser",
+     "source": "WZZM13.com"
+    },
+    {
+     "title": "\u2018Community took care of community\u2019: Grand Rapids Pride Center announces it will remain open",
+     "source": "WOODTV.com"
+    },
+    {
+     "title": "Grand Rapids Pride Center stays open, exec. director says $130,000 raised in emergency fundraiser",
+     "source": "NewsBreak: Local News & Alerts"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "el nino",
+   "traffic": "2000+",
+   "pubDate": "Tue, 1 Dec 2026 00:40:00 -0800",
+   "news": [
+    {
+     "title": "Strongest El Ni\u00f1o on record may be building, but Northwest snow outlook remains unclear",
+     "source": "KING5.com"
+    },
+    {
+     "title": "Super El Ni\u00f1o is getting stronger. Here's how it will affect global regions",
+     "source": "KSL"
+    },
+    {
+     "title": "WA meteorologist travels to the heart of where El Ni\u00f1o occurs",
+     "source": "The Seattle Times"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "qatar airways",
+   "traffic": "100+",
+   "pubDate": "Tue, 1 Dec 2026 00:30:00 -0800",
+   "news": [
+    {
+     "title": "Qatar Airways Black Friday Sale Ends Nov. 29 With Up to 25% Off",
+     "source": "https://deeparrival.com/"
+    },
+    {
+     "title": "Qatar Airways Launches Cyber Sale With Up to 25% Off US Flights",
+     "source": "Rus Tourism News"
+    },
+    {
+     "title": "[Expired] Qatar Airways Black Friday Sale: Up to 25% off Flights From the U.S. [Book by November 29]",
+     "source": "Upgraded Points"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "christina ricci",
+   "traffic": "200+",
+   "pubDate": "Tue, 1 Dec 2026 00:20:00 -0800",
+   "news": [
+    {
+     "title": "Christina Ricci files for restraining order against ex-husband, claims their son is \u2018scared\u2019 of his father",
+     "source": "Page Six"
+    },
+    {
+     "title": "Christina Ricci Files Request for Restraining Order Against Ex-Husband James Heerdegen: Report",
+     "source": "People.com"
+    },
+    {
+     "title": "Christina Ricci files for restraining order against ex-husband, cites son's fear",
+     "source": "USA Today"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "delimitation bill",
+   "traffic": "200+",
+   "pubDate": "Tue, 1 Dec 2026 00:10:00 -0800",
+   "news": [
+    {
+     "title": "India's Modi pushes parliament expansion, women's quota to counter opposition",
+     "source": "Yahoo"
+    },
+    {
+     "title": "A bigger Parliament, redrawn voting boundaries: What Modi\u2019s plan could mean for India",
+     "source": "Union-Bulletin"
+    },
+    {
+     "title": "A bigger Parliament, redrawn voting boundaries: What Modi\u2019s plan could mean for India",
+     "source": "chronicleonline.com"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "concerts",
+   "traffic": "200+",
+   "pubDate": "Tue, 1 Dec 2026 00:10:00 -0800",
+   "news": [
+    {
+     "title": "Harry Styles fan injured after falling from balcony at concert",
+     "source": "BBC"
+    },
+    {
+     "title": "Harry Styles fan hospitalised after horror fall at Melbourne concert",
+     "source": "7NEWS"
+    },
+    {
+     "title": "Harry Styles fan taken to hospital after fall from balcony at Melbourne concert",
+     "source": "The Guardian"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "tyrese haliburton",
+   "traffic": "100+",
+   "pubDate": "Tue, 1 Dec 2026 00:00:00 -0800",
+   "news": [
+    {
+     "title": "Tyrese Haliburton set to return on Tuesday against Cavaliers",
+     "source": "NBA.com"
+    },
+    {
+     "title": "Pacers' Haliburton (hamstring) set to return after 16-game absence",
+     "source": "ESPN"
+    },
+    {
+     "title": "Tyrese Haliburton's Return to Pacers Revealed in New Injury Update Rumors",
+     "source": "Bleacher Report"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "sacramento weather",
+   "traffic": "100+",
+   "pubDate": "Mon, 30 Nov 2026 23:50:00 -0800",
+   "news": [
+    {
+     "title": "Sacramento Forecast Brings Strong Winds and Midweek Sunshine",
+     "source": "cwibc.co.id"
+    },
+    {
+     "title": "Wind advisory affecting Delta Tuesday and Wednesday \u2013 wind gusts reaching 45 mph",
+     "source": "The Mercury News"
+    },
+    {
+     "title": "Wind advisory affecting Southern California Tuesday",
+     "source": "Merced Sun-Star"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "las vegas weather",
+   "traffic": "200+",
+   "pubDate": "Mon, 30 Nov 2026 23:40:00 -0800",
+   "news": [
+    {
+     "title": "Soaking storm to hit Las Vegas: Up to 2.3 inches of rain, flash flood risk and mountain snow",
+     "source": "Las Vegas Sun"
+    },
+    {
+     "title": "Flood watch issued as heavy rain heads for Las Vegas",
+     "source": "Las Vegas Review-Journal"
+    },
+    {
+     "title": "Heavy rain, thunderstorms expected in Las Vegas",
+     "source": "KLAS 8 News Now"
+    }
+   ],
+   "hook": true
+  }
+ ]
+}

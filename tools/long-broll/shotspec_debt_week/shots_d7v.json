@@ -1,0 +1,39 @@
+{
+ "hook_cuts": [],
+ "clips": {
+  "bibr1": "https://videos.pexels.com/video-files/5199729/5199729-hd_1920_1080_25fps.mp4",
+  "clouds_gold": "https://videos.pexels.com/video-files/6989014/6989014-hd_1920_1080_25fps.mp4",
+  "dad_embrace": "https://videos.pexels.com/video-files/4297545/4297545-hd_1920_1080_25fps.mp4",
+  "desert_dawn": "https://videos.pexels.com/video-files/12901553/12901553-hd_1920_1080_24fps.mp4",
+  "man_text1": "https://videos.pexels.com/video-files/9898442/9898442-hd_2048_1080_25fps.mp4",
+  "star1": "https://videos.pexels.com/video-files/7534808/7534808-hd_1920_1080_30fps.mp4",
+  "star_lake": "https://videos.pexels.com/video-files/3493603/3493603-hd_1920_1080_25fps.mp4",
+  "sun_horizon": "https://videos.pexels.com/video-files/3391236/3391236-hd_1920_1080_30fps.mp4",
+  "sunrise_tl6": "https://videos.pexels.com/video-files/5148147/5148147-hd_1920_1080_30fps.mp4",
+  "type_phone3": "https://videos.pexels.com/video-files/9902439/9902439-hd_2048_1080_25fps.mp4"
+ },
+ "lines": [
+  [
+   "man_text1@0.2",
+   "type_phone3@0.2"
+  ],
+  [
+   "star1@0.2",
+   "desert_dawn@0.2"
+  ],
+  [
+   "star_lake@0.2",
+   "clouds_gold@0.2",
+   "sun_horizon@0.3"
+  ],
+  [
+   "dad_embrace@0.2"
+  ],
+  [
+   "sunrise_tl6@0.2"
+  ],
+  [
+   "bibr1@0.2"
+  ]
+ ]
+}

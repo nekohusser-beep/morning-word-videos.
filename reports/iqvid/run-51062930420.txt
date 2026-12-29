@@ -1,0 +1,53 @@
+=== KEYWORDS: god is not done with you morning prayer ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+god is not done with you morning praye | 39 low       |     141 |   48.5K |  60% |  80%
+god is with you prayer                 | 53 medium    |    132K |     88K |  70% |  20%
+god is not done                        | 50 medium    |  716.6K |   70.1K |  80% |   0%
+why god is not answering your prayers  | 40 medium    |   59.8K |      9K |  10% |  20%
+when god is against you                | 44 medium    |   21.9K |    9.1K |  50% |  30%
+why god doesn't listen to my prayers   | 36 low       |  158.9K |    4.7K |   0% |  20%
+MATCHING (0): 
+QUESTIONS (3): why god is not answering your prayers | when god is against you | why god doesn't listen to my prayers
+RELATED (5): god is with you prayer | god is not done | god not done with me | god is good prayer | god not done with you
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: morning prayer when you feel like giving up ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+morning prayer when you feel like givi | 39 low       |   22.2K |    3.9K |  20% |  10%
+prayer when you feel like giving up    | 38 low       |   22.3K |      2K |  60% |  30%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (2): prayer when you feel like giving up | prayers when you feel like giving up
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: god is not done with you ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+god is not done with you               | 48 medium    |  288.3K |   63.6K | 100% |  10%
+god's not done with you                | 48 medium    |  696.5K |   65.8K |  80% |   0%
+god's not done with you yet            | 40 medium    |  696.5K |   51.1K |   0% |  10%
+god's not done with you lyrics         | 44 medium    |  478.7K |   17.2K |  50% |  10%
+god's not done with you yet alex warre | 44 medium    |    2.6M |  242.8K |   0% |   0%
+god's not done with you tauren wells l | 36 low       |  233.2K |   15.1K |  50% |  30%
+god's not done with you karaoke        | 37 low       |   46.2K |     15K |  40% |  30%
+god's not done with you instrumental   | 35 low       |   16.1K |   14.4K |  30% |  40%
+god's not done with you piano          | 37 low       |   39.5K |   15.9K |  50% |  30%
+god's not done with you yet lyrics     | 41 medium    |  503.4K |   55.2K |   0% |  10%
+how to play god's not done with you on | 31 low       |     18K |   14.2K |   0% |  40%
+MATCHING (9): god is not done with you lyrics | god is not done with you tauren wells lyrics | god has not done with you | god not done with you lyrics in spanish | god is not done | god is not done with me he's just getting started | god you're not done with me yet | god you are not done with me yet | god is not done with you tauren wells
+QUESTIONS (1): how to play god's not done with you on piano
+RELATED (61): god's not done with you | god's not done with you yet | god's not done with you lyrics | god's not done with you yet alex warren | god's not done with you tauren wells lyrics | god's not done with you karaoke | god's not done with you instrumental | god's not done with you piano | god's not done with you yet lyrics | god's not done with you (single version) tauren wells | god's not done with you 1 hour | god is not finished with you yet | god is not finished with you | god is not through with you yet | god is not through with you | god's not done with you yet jelly roll | marvin sapp god is not finished with you | god's not done with you acoustic | tauren wells god's not done with you acoustic | god's not through with you mike and kelly bowling | god's not done with you by tauren wells | god's not done with you blessed 7 | god's not done with you cover | god's not done with you metal cover | god's not done with you dance | god's not through with you yet detty sisters | god's not done with you yet elevation worship | god's not done with you español | tauren wells god's not done with you español | god's not done with you sub español | god's not through with you steven furtick | god's not done with you heavy version | god's not done with me yet jelly roll | god's not done with you karaoke lower key | god's not through with you yet karaoke | god's not done with you live | god's not done with you lyrics tauren wells | god's not done with you lyrics karaoke | god's not done with you lamboginny | tauren wells god's not done with you live
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: philippians 1:6 prayer ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+philippians 1:6 prayer                 | 28 low       |     585 |   47.8K |  70% |  70%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: morning prayer to not give up ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+morning prayer to not give up          | 44 medium    |  571.8K |   18.6K |   0% |   0%
+morning prayer do not give up god is f | 37 low       |   15.3K |    5.7K |  40% |  40%
+prayer to not give up                  | 38 low       |  116.7K |    2.5K |  10% |   0%
+MATCHING (1): morning prayer do not give up god is faithful
+QUESTIONS (0): 
+RELATED (1): prayer to not give up
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

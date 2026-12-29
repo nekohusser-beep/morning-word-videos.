@@ -1,0 +1,4 @@
+b1@skb.png|A woman stands facing the camera and talks to it with a curious, playful expression, eyebrows raised, small head tilts, her mouth moves as she speaks. Static camera, soft studio light, plain gray background. Her shirt stays still and unchanged.
+b2@skb.png|A woman glances down toward her hands below the frame for a moment, then looks back up at the camera and gives a big satisfied smile. Static camera, soft studio light, plain gray background. Her shirt stays still and unchanged.
+c1@skc.png|A woman stands facing the camera and talks to it with a confident, warm smile, a small shrug of her shoulders, her mouth moves as she speaks. Static camera, soft studio light, plain gray background. Her hoodie stays still and unchanged.
+c2@skc.png|A woman faces the camera, laughs softly and smiles wide, a small playful nod. Static camera, soft studio light, plain gray background. Her hoodie stays still and unchanged.

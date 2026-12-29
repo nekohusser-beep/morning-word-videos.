@@ -1,0 +1,9 @@
+{
+ "ref": "tools/skip-voice/ep2b/build/breakroom.jpg",
+ "seeds": [
+  11
+ ],
+ "edits": {
+  "a_rule2": "Keep the same flat cartoon style, thick black outlines and white round faces. Do not touch either face: the seated man keeps his black goatee, his black hair cap with the fade, his eyes and every mark on his face exactly as drawn. Keep both men in the same positions and clothes. Remove all the food, the paper bag, the sandwich, the cup and the chicken leg from the table. The seated man on the right now holds a brown clipboard on the table with one hand and points at the standing man with the other hand. No text anywhere."
+ }
+}

@@ -1,0 +1,52 @@
+{
+ "video_id": "nU75zDOb-Oc",
+ "saved_utc": "20261215-083054",
+ "snippet": {
+  "publishedAt": "2025-10-27T23:23:59Z",
+  "channelId": "UCaKI8Xsi-MHu78UnJTY1xpg",
+  "title": "Powerful Prayer You Must Watch",
+  "description": "",
+  "thumbnails": {
+   "default": {
+    "url": "https://i.ytimg.com/vi/nU75zDOb-Oc/default.jpg",
+    "width": 120,
+    "height": 90
+   },
+   "medium": {
+    "url": "https://i.ytimg.com/vi/nU75zDOb-Oc/mqdefault.jpg",
+    "width": 320,
+    "height": 180
+   },
+   "high": {
+    "url": "https://i.ytimg.com/vi/nU75zDOb-Oc/hqdefault.jpg",
+    "width": 480,
+    "height": 360
+   },
+   "standard": {
+    "url": "https://i.ytimg.com/vi/nU75zDOb-Oc/sddefault.jpg",
+    "width": 640,
+    "height": 480
+   },
+   "maxres": {
+    "url": "https://i.ytimg.com/vi/nU75zDOb-Oc/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720
+   }
+  },
+  "channelTitle": "Blessed Prayers",
+  "categoryId": "27",
+  "liveBroadcastContent": "none",
+  "defaultLanguage": "en-US",
+  "localized": {
+   "title": "Powerful Prayer You Must Watch",
+   "description": ""
+  },
+  "defaultAudioLanguage": "en"
+ },
+ "localizations": {
+  "en-US": {
+   "title": "Powerful Prayer You Must Watch",
+   "description": ""
+  }
+ }
+}

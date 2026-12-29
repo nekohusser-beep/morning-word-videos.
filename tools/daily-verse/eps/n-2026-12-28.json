@@ -1,0 +1,40 @@
+{
+ "style": "winners",
+ "ref": "Matthew 11:28",
+ "kjv": "Come unto me, all ye that labour and are heavy laden, and I will give you rest.",
+ "title": "Worn Out? Night Prayer for Rest | Matthew 11:28 KJV",
+ "date": "2026-12-28",
+ "brand": "REST IN THE WORD",
+ "label": "For when you're carrying too much",
+ "speed": 0.9,
+ "audio_bible": "https://www.youtube.com/watch?v=BFwsZGyPw70",
+ "audio_range": "1–31",
+ "lines": [
+  {
+   "k": "hook",
+   "say": "Worn out from carrying everybody?",
+   "big": "Worn out from carrying everybody?"
+  },
+  {
+   "k": "verse",
+   "say": "Come unto me, all ye that labour and are heavy laden, and I will give you rest.",
+   "big": "Come unto me, all ye that labour and are heavy laden, and I will give you rest."
+  },
+  {
+   "k": "ref",
+   "say": "Matthew eleven, verse twenty eight.",
+   "big": "Matthew 11:28"
+  },
+  {
+   "k": "prayer",
+   "say": "Jesus, you said come, so I'm coming. I'm tired in a way sleep doesn't fix. Take the weight off my shoulders tonight, the job and the kids and the worry about next month. Let me rest in you, and get up with something left to give. In Jesus' name, amen.",
+   "big": "Jesus, you said come, so I'm coming. I'm tired in a way sleep doesn't fix. Take the weight off my shoulders tonight, the job and the kids and the worry about next month. Let me rest in you, and get up with something left to give. In Jesus' name, amen."
+  },
+  {
+   "k": "cta",
+   "say": "Rest well tonight. Type amen, and send this to someone who can't sleep.",
+   "big": "Rest well tonight.",
+   "small": "Type amen, and send this to someone who can't sleep"
+  }
+ ]
+}

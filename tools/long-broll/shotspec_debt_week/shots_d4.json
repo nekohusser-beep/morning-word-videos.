@@ -1,0 +1,43 @@
+{
+ "hook_cuts": [],
+ "clips": {
+  "bibr3": "https://videos.pexels.com/video-files/5199732/5199732-hd_1920_1080_25fps.mp4",
+  "bibr4": "https://videos.pexels.com/video-files/5199830/5199830-hd_1920_1080_25fps.mp4",
+  "countmoney": "https://videos.pexels.com/video-files/5466774/5466774-hd_1920_1080_25fps.mp4",
+  "door_openclose": "https://videos.pexels.com/video-files/2108274/2108274-hd_1920_1080_25fps.mp4",
+  "hands_up": "https://videos.pexels.com/video-files/19087710/19087710-hd_1920_1080_60fps.mp4",
+  "kneel_bed": "https://videos.pexels.com/video-files/5206139/5206139-hd_1920_1080_25fps.mp4",
+  "man_paperwork": "https://videos.pexels.com/video-files/9464299/9464299-hd_2048_1080_30fps.mp4",
+  "pray_bible": "https://videos.pexels.com/video-files/9589518/9589518-hd_2048_1080_25fps.mp4",
+  "praym2": "https://videos.pexels.com/video-files/7110221/7110221-hd_1920_1080_24fps.mp4",
+  "sandtimer2": "https://videos.pexels.com/video-files/1188938/1188938-hd_1920_1080_30fps.mp4"
+ },
+ "lines": [
+  [
+   "praym2@0.2",
+   "kneel_bed@0.2"
+  ],
+  [
+   "pray_bible@0.2"
+  ],
+  [
+   "bibr4@0.2"
+  ],
+  [
+   "man_paperwork@0.2",
+   "countmoney@0.2"
+  ],
+  [
+   "sandtimer2@0.2"
+  ],
+  [
+   "hands_up@0.2"
+  ],
+  [
+   "door_openclose@0.2"
+  ],
+  [
+   "bibr3@0.2"
+  ]
+ ]
+}

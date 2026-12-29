@@ -1,0 +1,67 @@
+=== KEYWORDS: prayer journal 2027 ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer journal 2027                    | 29 low       |    4.9K |    1.3K |  10% | 100%
+prayer journal                         | 39 low       |    3.7K |     328 |  70% |  90%
+prayer journal sections                | 23 low       |    8.5K |     159 |  10% |  50%
+prayer journal for women               | 32 low       |   15.5K |     553 |  10% |  40%
+what is prayer journaling              | 33 low       |   72.9K |    3.5K |   0% |   0%
+what to write in a prayer journal      | 28 low       |   45.1K |    3.3K |   0% |  20%
+what is a prayer journal               | 33 low       |     30K |    3.5K |   0% |  10%
+MATCHING (0): 
+QUESTIONS (6): what is prayer journaling | what to write in a prayer journal | what is a prayer journal | when you pray god answers | when you pray bible study | how to have a prayer journal
+RELATED (11): prayer journal | prayer journal sections | prayer journal for women | prayer journal travelers notebook | prayer journal flip through | prayer journal with me | prayer journaling for beginners | prayer journal for men | prayer journal for kids | prayer journal for beginners | prayer journaling ideas
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: how to start a prayer journal ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+how to start a prayer journal          | 36 low       |   64.7K |    3.2K |  60% |  20%
+how to start a prayer journal for begi | 32 low       |   64.7K |    3.2K |  10% |  20%
+how to start a prayer journal kimberly | 12 very low  |   25.8K |      5K |   0% |  30%
+how to make a prayer journal           | 33 low       |   66.1K |    3.2K |  20% |  10%
+prayer journal setup                   | 23 low       |   24.8K |    3.1K |  10% |  50%
+how to make a prayer journal on canva  | 16 very low  |    3.3K |      83 |  30% |  60%
+how to make a digital prayer journal   | 21 low       |   10.1K |     173 |  10% |  50%
+how to make a prayer list              | 34 low       |     19K |     303 |  10% |  30%
+how to make a prayer request list      | 29 low       |   21.3K |    1.8K |   0% |  30%
+how to make your own prayer journal    | 27 low       |   27.6K |     264 |   0% |  20%
+MATCHING (2): how to start a prayer journal for beginners | how to start a prayer journal kimberly elise
+QUESTIONS (9): how to start a prayer journal for beginners | how to start a prayer journal kimberly elise | how to make a prayer journal | how to make a prayer journal on canva | how to make a digital prayer journal | how to make a prayer list | how to make a prayer request list | how to make your own prayer journal | how to prayer journal catholic
+RELATED (1): prayer journal setup
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: new year prayer ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+new year prayer                        | 44 medium    |   85.3K |     11K |  70% |  20%
+new year prayer 2026                   | 43 medium    |   25.3K |     26K |  40% |  30%
+new year's prayer jeff buckley         | 19 very low  |   25.1K |      94 |  50% |  40%
+new year prayer song                   | 42 medium    |  141.8K |   11.5K |  20% |  10%
+new year's prayer jeff buckley lyrics  | 12 very low  |    4.6K |      29 |  10% |  60%
+new year's prayer jeff buckley cover   | 13 very low  |   10.8K |      82 |  10% |  50%
+new year's prayer jeff buckley live    | 12 very low  |   12.5K |      26 |   0% |  40%
+new year prayer in gujarati            | 39 low       |   21.5K |    6.2K |  10% |  40%
+new year prayer malayalam              | 33 low       |    9.3K |     990 |  10% |  60%
+new year prayer song 2026              | 47 medium    |  391.8K |  298.9K |  20% |  10%
+MATCHING (16): new year prayer 2026 | new year prayer song | new year prayer in gujarati | new year prayer malayalam | new year prayer song 2026 | best christian new year prayer & worship songs 2026 | prayer for new year birthday | prayer for new year 2026 | prayer for new year | prayer for new year 2027 | islamic new year prayer | jewish new year prayer | new year morning prayer | muslim new year prayer | morning prayer new year 2026 | new school year prayer
+QUESTIONS (0): 
+RELATED (18): new year's prayer jeff buckley | new year's prayer jeff buckley lyrics | new year's prayer jeff buckley cover | new year's prayer jeff buckley live | new year blessings | our catholic prayers | the divine office morning prayer | catholic prayers for july | 9 days rosary prayer for the dead | 4th day divine mercy novena | new year's prayer by jeff buckley | new year's eve prayer jeff buckley | new year's blessings dance of prayer | new year's prayer jeff buckley español | new year's eve prayer | jeff buckley new year's prayer live | jeff buckley new year's prayer poem | new year blessing song
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: bible habit new year ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+bible habit new year                   | 39 low       |      3K |   12.7K |  20% |  60%
+bible happiness                        | 38 low       |   85.5K |    4.3K |  30% |  30%
+bible habits                           | 45 medium    |  244.7K |   18.7K |  30% |  10%
+bible nation                           | 48 medium    |    1.1M |  137.1K |  30% |  20%
+bible trivia creation                  | 24 low       |    4.1K |    1.4K |  50% |  60%
+how is bible organized                 | 33 low       |     10K |    2.8K |  50% |  50%
+how bible came into existence          | 42 medium    |    617K |    5.5K |   0% |   0%
+who wrote the bible and why            | 42 medium    |    459K |   10.5K |  10% |  10%
+MATCHING (0): 
+QUESTIONS (8): how is bible organized | how bible came into existence | who wrote the bible and why | what does the bible say about wealth | what does the bible say about celebrating christmas | who came up with the bible | what does the bible say about happiness | what the bible says about happiness
+RELATED (22): bible happiness | bible habits | bible nation | bible trivia creation | the bible and wealth | bible q and a | bible locations in real life | us in the bible | bible in a year 50 | bible in a year christian | bible comes to life | bible in a year 84 | bible abundance | bible in the year | bible trivia youth | bible in a year 53 | bible adventure a happy sunday | bible in a year 56 | bible world church | bible quiz new testament | bible verse faith hope and love | bible in a year 256
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: 31 days of prayer ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+31 days of prayer                      | 47 medium    |    1.7K |  117.9K |  70% |  70%
+31 days of prayer for my future husban | 12 very low  |    1.7K |     566 |   0% |  80%
+MATCHING (1): 31 days of prayer for my future husband
+QUESTIONS (0): 
+RELATED (2): 30 days of prayer | 3 days of prayer and fasting
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

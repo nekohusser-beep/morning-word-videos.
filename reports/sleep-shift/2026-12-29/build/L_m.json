@@ -1,0 +1,335 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "OUT OF CONTROL?",
+  "text": "You woke up and it already feels out of control. The bills, the people, the news, your own body.",
+  "ids": [
+   "m00_00"
+  ]
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "YOU CAN'T FIX IT ALL",
+  "text": "You have tried to hold every piece together, and your hands are tired.",
+  "ids": [
+   "m01_00"
+  ]
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "PSALM 46:10",
+  "text": "\"Be still, and know that I am God: I will be exalted among the heathen, I will be exalted in the earth.\"",
+  "ids": [
+   "m02_00"
+  ]
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "HE IS GOD. YOU ARE NOT.",
+  "text": "Be still does not mean give up. It means stop trying to be God, and let Him be God.",
+  "ids": [
+   "m03_00"
+  ]
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "5 THINGS",
+  "text": "This morning, here are five things you cannot control, and a prayer to hand each one to Him.",
+  "ids": [
+   "m04_00"
+  ]
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "STAY WITH ME",
+  "text": "Give Him these next few minutes before the day takes them.",
+  "ids": [
+   "m05_00"
+  ]
+ },
+ {
+  "i": 6,
+  "sec": 2,
+  "screen": "1: YESTERDAY",
+  "text": "The first is yesterday. You keep replaying what you said, what you did, what you should have done.",
+  "ids": [
+   "m06_00"
+  ]
+ },
+ {
+  "i": 7,
+  "sec": 2,
+  "screen": "YOU CAN'T REWIND IT",
+  "text": "You cannot go back and change one minute of it. But He can redeem every minute of it.",
+  "ids": [
+   "m07_00"
+  ]
+ },
+ {
+  "i": 8,
+  "sec": 2,
+  "screen": "ISAIAH 43:18",
+  "text": "\"Remember ye not the former things, neither consider the things of old.\"",
+  "ids": [
+   "m08_00"
+  ]
+ },
+ {
+  "i": 9,
+  "sec": 2,
+  "screen": "PRAY THIS",
+  "text": "Lord, I give You yesterday. I cannot change it. Redeem it, and let me walk forward today. In Jesus' name, Amen.",
+  "ids": [
+   "m09_00"
+  ]
+ },
+ {
+  "i": 10,
+  "sec": 3,
+  "screen": "2: OTHER PEOPLE",
+  "text": "The second is other people. You cannot make them change, call back, or treat you right.",
+  "ids": [
+   "m10_00"
+  ]
+ },
+ {
+  "i": 11,
+  "sec": 3,
+  "screen": "YOUR PART",
+  "text": "Your part is how you treat them. Their part belongs to God.",
+  "ids": [
+   "m11_00"
+  ]
+ },
+ {
+  "i": 12,
+  "sec": 3,
+  "screen": "ROMANS 12:18",
+  "text": "\"If it be possible, as much as lieth in you, live peaceably with all men.\"",
+  "ids": [
+   "m12_00"
+  ]
+ },
+ {
+  "i": 13,
+  "sec": 3,
+  "screen": "PRAY THIS",
+  "text": "Father, I cannot change the people around me. Change me, and deal with them in Your way. In Jesus' name, Amen.",
+  "ids": [
+   "m13_00"
+  ]
+ },
+ {
+  "i": 14,
+  "sec": 4,
+  "screen": "3: TOMORROW",
+  "text": "The third is tomorrow. You are already worried about a day that has not even come yet.",
+  "ids": [
+   "m14_00"
+  ]
+ },
+ {
+  "i": 15,
+  "sec": 4,
+  "screen": "TODAY IS ENOUGH",
+  "text": "Jesus said to carry today, and leave tomorrow with Him.",
+  "ids": [
+   "m15_00"
+  ]
+ },
+ {
+  "i": 16,
+  "sec": 4,
+  "screen": "MATTHEW 6:34",
+  "text": "\"Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof.\"",
+  "ids": [
+   "m16_00"
+  ]
+ },
+ {
+  "i": 17,
+  "sec": 4,
+  "screen": "PRAY THIS",
+  "text": "Lord, I leave tomorrow in Your hands. Give me just enough strength for today. In Jesus' name, Amen.",
+  "ids": [
+   "m17_00"
+  ]
+ },
+ {
+  "i": 18,
+  "sec": 5,
+  "screen": "4: YOUR BODY",
+  "text": "The fourth is your body. The test results, the pain, the getting older. Some of it you cannot fix.",
+  "ids": [
+   "m18_00"
+  ]
+ },
+ {
+  "i": 19,
+  "sec": 5,
+  "screen": "HE IS YOUR STRENGTH",
+  "text": "When your strength gives out, His does not.",
+  "ids": [
+   "m19_00"
+  ]
+ },
+ {
+  "i": 20,
+  "sec": 5,
+  "screen": "PSALM 73:26",
+  "text": "\"My flesh and my heart faileth: but God is the strength of my heart, and my portion for ever.\"",
+  "ids": [
+   "m20_00"
+  ]
+ },
+ {
+  "i": 21,
+  "sec": 5,
+  "screen": "PRAY THIS",
+  "text": "God, when my body fails me, be the strength of my heart. I trust You with my health. In Jesus' name, Amen.",
+  "ids": [
+   "m21_00"
+  ]
+ },
+ {
+  "i": 22,
+  "sec": 6,
+  "screen": "5: THE OUTCOME",
+  "text": "The fifth is the outcome. You can plan it all and work hard, and still not decide how it ends.",
+  "ids": [
+   "m22_00"
+  ]
+ },
+ {
+  "i": 23,
+  "sec": 6,
+  "screen": "HE DIRECTS YOUR STEPS",
+  "text": "Make the plan, then let Him steer it.",
+  "ids": [
+   "m23_00"
+  ]
+ },
+ {
+  "i": 24,
+  "sec": 6,
+  "screen": "PROVERBS 16:9",
+  "text": "\"A man's heart deviseth his way: but the LORD directeth his steps.\"",
+  "ids": [
+   "m24_00"
+  ]
+ },
+ {
+  "i": 25,
+  "sec": 6,
+  "screen": "PRAY THIS",
+  "text": "Lord, here are my plans. Direct my steps today, even where I cannot see the end. In Jesus' name, Amen.",
+  "ids": [
+   "m25_00"
+  ]
+ },
+ {
+  "i": 26,
+  "sec": 7,
+  "screen": "PEACE, BE STILL",
+  "text": "Here is why you can let go. One night the disciples were in a storm, sure they would drown, and Jesus was asleep in the boat.",
+  "ids": [
+   "m26_00"
+  ]
+ },
+ {
+  "i": 27,
+  "sec": 7,
+  "screen": "THE WIND OBEYED",
+  "text": "He stood up and spoke to the storm, and it stopped.",
+  "ids": [
+   "m27_00"
+  ]
+ },
+ {
+  "i": 28,
+  "sec": 7,
+  "screen": "MARK 4:39",
+  "text": "\"And he arose, and rebuked the wind, and said unto the sea, Peace, be still. And the wind ceased, and there was a great calm.\"",
+  "ids": [
+   "m28_00"
+  ]
+ },
+ {
+  "i": 29,
+  "sec": 7,
+  "screen": "HE CHOSE THE CROSS",
+  "text": "The One who controls the wind chose the cross for you. He died for your sin and rose again, and nothing about your day is out of His control.",
+  "ids": [
+   "m29_00"
+  ]
+ },
+ {
+  "i": 30,
+  "sec": 7,
+  "screen": "TRUST HIM TODAY",
+  "text": "If you have never trusted Him, turn from your sin and trust Jesus this morning.",
+  "ids": [
+   "m30_00"
+  ]
+ },
+ {
+  "i": 31,
+  "sec": 8,
+  "screen": "PRAY THIS",
+  "text": "Now, pray this out loud.",
+  "ids": [
+   "m31_00"
+  ]
+ },
+ {
+  "i": 32,
+  "sec": 8,
+  "screen": "I LET GO",
+  "text": "Father, I let go of yesterday, other people, tomorrow, my body, and how it all turns out.",
+  "ids": [
+   "m32_00"
+  ]
+ },
+ {
+  "i": 33,
+  "sec": 8,
+  "screen": "YOU ARE GOD",
+  "text": "I cannot control any of it, and I do not have to. You are God, and I am Yours.",
+  "ids": [
+   "m33_00"
+  ]
+ },
+ {
+  "i": 34,
+  "sec": 8,
+  "screen": "BE STILL",
+  "text": "Quiet my heart this morning. Let me be still and know that You are God. In Jesus' name, Amen.",
+  "ids": [
+   "m34_00"
+  ]
+ },
+ {
+  "i": 35,
+  "sec": 8,
+  "screen": "PSALM 46:1",
+  "text": "\"God is our refuge and strength, a very present help in trouble.\"",
+  "ids": [
+   "m35_00"
+  ]
+ },
+ {
+  "i": 36,
+  "sec": 8,
+  "screen": "TYPE: GOD IS IN CONTROL",
+  "text": "If you are letting go of something this morning, type this in the comments: God is in control. Like, subscribe, and share this with someone who may need it today.",
+  "ids": [
+   "m36_00"
+  ]
+ }
+]

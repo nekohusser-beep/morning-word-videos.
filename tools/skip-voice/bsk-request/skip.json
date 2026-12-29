@@ -1,0 +1,51 @@
+[
+ {
+  "kind": "skip",
+  "text": "Hey, where is Dre? His van is still sitting outside.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 0
+ },
+ {
+  "kind": "skip",
+  "text": "Dre, you were supposed to be here twenty minutes ago.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 1
+ },
+ {
+  "kind": "skip",
+  "text": "And I looked you right in the eye and told you no.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 3
+ },
+ {
+  "kind": "skip",
+  "text": "That's a no-show, Dre. I have to put a point on your record.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 5
+ },
+ {
+  "kind": "skip",
+  "text": "It takes eight points, and this is your first one.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 7
+ },
+ {
+  "kind": "skip",
+  "text": "Dre, do not even think about it.",
+  "para_end": true,
+  "in_line": false,
+  "idx": 9
+ },
+ {
+  "kind": "skip",
+  "text": "Hey, where is Dre?",
+  "para_end": true,
+  "in_line": false,
+  "idx": 11
+ }
+]

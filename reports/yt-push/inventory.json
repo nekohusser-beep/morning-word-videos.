@@ -1,13 +1,23 @@
 {
-"made_utc": "2026-12-29T17:31:07.505740Z",
+"made_utc": "2026-12-29T23:05:28.200684Z",
 "videos": [
+{
+"id": "agatttTDtWY",
+"title": "Can't Forgive Them? A Prayer to Forgive Someone Who Hurt You | Luke 23:34",
+"published_utc": "2026-12-29T22:00:16Z",
+"seconds": 37,
+"tag_count": 10,
+"views": 8,
+"likes": 0,
+"comments": 0
+},
 {
 "id": "hvFRMGBsqLM",
 "title": "Said It Again? Pray This Before You Speak | Psalm 141:3",
 "published_utc": "2026-12-29T17:00:10Z",
 "seconds": 30,
 "tag_count": 10,
-"views": 6,
+"views": 44,
 "likes": 0,
 "comments": 0
 },
@@ -37,8 +47,8 @@
 "published_utc": "2026-12-28T19:30:19Z",
 "seconds": 40,
 "tag_count": 16,
-"views": 1348,
-"likes": 170,
+"views": 1468,
+"likes": 186,
 "comments": 5
 },
 {
@@ -47,7 +57,7 @@
 "published_utc": "2026-12-28T17:00:27Z",
 "seconds": 38,
 "tag_count": 10,
-"views": 102,
+"views": 104,
 "likes": 4,
 "comments": 1
 },
@@ -77,8 +87,8 @@
 "published_utc": "2026-12-28T01:00:10Z",
 "seconds": 34,
 "tag_count": 15,
-"views": 1172,
-"likes": 45,
+"views": 1186,
+"likes": 46,
 "comments": 5
 },
 {
@@ -147,7 +157,7 @@
 "published_utc": "2026-12-24T22:00:31Z",
 "seconds": 68,
 "tag_count": 13,
-"views": 15,
+"views": 16,
 "likes": 1,
 "comments": 1
 },
@@ -160,16 +170,6 @@
 "views": 15,
 "likes": 2,
 "comments": 2
-},
-{
-"id": "nEgcwuMP8FQ",
-"title": "Holidays Feel Heavy? Morning Prayer for Joy | Luke 2:10-11 KJV",
-"published_utc": "2026-12-23T10:00:06Z",
-"seconds": 49,
-"tag_count": 16,
-"views": 15,
-"likes": 3,
-"comments": 0
 },
 {
 "id": "nEgcwuMP8FQ",
@@ -257,7 +257,7 @@
 "published_utc": "2026-12-20T15:19:01Z",
 "seconds": 62,
 "tag_count": 18,
-"views": 489,
+"views": 500,
 "likes": 9,
 "comments": 1
 },
@@ -562,23 +562,23 @@
 "comments": 1
 },
 {
-"id": "HXPV-l07w0Y",
-"title": "Mind Racing Already? Morning Prayer for Anxiety | Isaiah 26:3 KJV",
-"published_utc": "2026-12-12T10:00:18Z",
-"seconds": 31,
-"tag_count": 12,
-"views": 72,
-"likes": 9,
+"id": "9jxJYoSoKNo",
+"title": "Big Decision Today? Morning Prayer for Guidance | Psalm 32:8 KJV",
+"published_utc": "2026-12-13T10:00:38Z",
+"seconds": 28,
+"tag_count": 14,
+"views": 191,
+"likes": 38,
 "comments": 1
 },
 {
-"id": "fMqavgx5mL0",
-"title": "Let Your Shirt Preach | Christian Clothing, Christian Hoodies & Faith Apparel",
-"published_utc": "2026-12-12T09:05:34Z",
-"seconds": 16,
-"tag_count": 12,
-"views": 79,
-"likes": 1,
+"id": "XDIFKFq6B3s",
+"title": "Night Prayer Today | Psalm 127:2 KJV",
+"published_utc": "2026-12-13T00:30:03Z",
+"seconds": 38,
+"tag_count": 13,
+"views": 54,
+"likes": 5,
 "comments": 1
 },
 {
@@ -1427,7 +1427,7 @@
 "published_utc": "2026-11-13T23:00:06Z",
 "seconds": 520,
 "tag_count": 23,
-"views": 52,
+"views": 53,
 "likes": 1,
 "comments": 1
 },
@@ -1487,7 +1487,7 @@
 "published_utc": "2026-11-13T16:30:14Z",
 "seconds": 39,
 "tag_count": 12,
-"views": 393,
+"views": 396,
 "likes": 5,
 "comments": 1
 },
@@ -1500,26 +1500,6 @@
 "views": 2,
 "likes": 0,
 "comments": 1
-},
-{
-"id": "CoIxJ9VdGds",
-"title": "David and Goliath for Kids 🪨 Bible Story Cartoon #shorts",
-"published_utc": "2026-11-13T03:46:13Z",
-"seconds": 67,
-"tag_count": 8,
-"views": 8,
-"likes": 1,
-"comments": 0
-},
-{
-"id": "KUfeV_N6YJE",
-"title": "David and Goliath Animated Bible Story for Kids | The Boy Who Beat a Giant (Quiz)",
-"published_utc": "2026-11-13T02:41:51Z",
-"seconds": 387,
-"tag_count": 11,
-"views": 8,
-"likes": 1,
-"comments": 0
 },
 {
 "id": "NApjSJ7GnlY",
@@ -1542,6 +1522,16 @@
 "comments": 1
 },
 {
+"id": "KUfeV_N6YJE",
+"title": "David and Goliath Animated Bible Story for Kids | The Boy Who Beat a Giant (Quiz)",
+"published_utc": "2026-11-13T02:41:51Z",
+"seconds": 387,
+"tag_count": 11,
+"views": 8,
+"likes": 1,
+"comments": 0
+},
+{
 "id": "9GP_x0myPE8",
 "title": "Can't Turn Your Mind Off? Night Prayer Before Bed",
 "published_utc": "2026-11-13T01:30:05Z",
@@ -1550,6 +1540,16 @@
 "views": 10,
 "likes": 0,
 "comments": 1
+},
+{
+"id": "KAsDHSAsmDI",
+"title": "Sleep Scriptures For Protection Over Your House | Psalm 91 KJV",
+"published_utc": "2026-11-13T00:31:03Z",
+"seconds": 47,
+"tag_count": 16,
+"views": 90,
+"likes": 4,
+"comments": 8
 },
 {
 "id": "IZCvVXhvNbs",
@@ -2452,26 +2452,6 @@
 "comments": 0
 },
 {
-"id": "IZPj9Mbru6c",
-"title": "Bible Verse for When You Are Mourning | Psalm 30:11-12 KJV",
-"published_utc": "2026-10-27T11:00:05Z",
-"seconds": 47,
-"tag_count": 14,
-"views": 29,
-"likes": 4,
-"comments": 0
-},
-{
-"id": "KmjwU_8IWDE",
-"title": "Bible Verse for When You Feel Alone | God Is There | Psalm 139:7-10 KJV",
-"published_utc": "2026-10-27T01:02:01Z",
-"seconds": 55,
-"tag_count": 14,
-"views": 43,
-"likes": 8,
-"comments": 0
-},
-{
 "id": "NmTy5ahdn-A",
 "title": "Before You Quit on Yourself, Pray This | Psalm 51:10-12 KJV",
 "published_utc": "2026-10-30T11:00:12Z",
@@ -2519,6 +2499,26 @@
 "tag_count": 14,
 "views": 41,
 "likes": 2,
+"comments": 0
+},
+{
+"id": "AXP_5Ih4d9w",
+"title": "Bible Verse About Love | What Love Looks Like | 1 Corinthians 13:4-7 KJV",
+"published_utc": "2026-10-25T21:01:17Z",
+"seconds": 41,
+"tag_count": 14,
+"views": 47,
+"likes": 6,
+"comments": 0
+},
+{
+"id": "rp1AOJU-LY8",
+"title": "Bible Verse for a Broken Heart | Psalm 34:17-19 KJV",
+"published_utc": "2026-10-25T11:01:47Z",
+"seconds": 51,
+"tag_count": 14,
+"views": 33,
+"likes": 3,
 "comments": 0
 },
 {
@@ -3947,7 +3947,7 @@
 "published_utc": "2025-10-25T12:01:15Z",
 "seconds": 157,
 "tag_count": 14,
-"views": 644,
+"views": 645,
 "likes": 47,
 "comments": 10
 },
@@ -7622,14 +7622,14 @@
 "comments": 1
 },
 {
-"id": "qwzaMBLRYVY",
-"title": "🕊️God, Thank You for Your Peace🕊️",
-"published_utc": "2025-02-10T07:10:46Z",
-"seconds": 65,
+"id": "iOPeFSkqYnY",
+"title": "🕊️ prayer for  peace ✌️",
+"published_utc": "2025-02-10T07:12:12Z",
+"seconds": 79,
 "tag_count": 3,
-"views": 23,
-"likes": 14,
-"comments": 3
+"views": 18,
+"likes": 5,
+"comments": 1
 },
 {
 "id": "tivsQOLMTR8",

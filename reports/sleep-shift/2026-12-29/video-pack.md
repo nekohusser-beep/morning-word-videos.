@@ -53,7 +53,7 @@ IQ Vid (run 52524012123): "night prayer when you feel alone" medium 44, 12.7K vi
 
 Title:
 ```
-Feel Alone Tonight? Night Prayer When You Feel Alone, God Will Never Leave You | Hebrews 13:5
+Feel Alone Tonight? Night Prayer for Loneliness, God Will Never Leave You | Hebrews 13:5
 ```
 Description:
 ```
@@ -127,7 +127,7 @@ worried about tomorrow prayer, prayer for not worrying, prayers about worry and 
 Feel Alone Tonight? He Will Never Leave You | Hebrews 13:5
 ```
 ```
-Feel alone tonight? Never means never. On the cross Jesus was left alone, so you would never have to be. The full night prayer is on our channel: "Feel Alone Tonight? Night Prayer When You Feel Alone, God Will Never Leave You | Hebrews 13:5".
+Feel alone tonight? Never means never. On the cross Jesus was left alone, so you would never have to be. The full night prayer is on our channel: "Feel Alone Tonight? Night Prayer for Loneliness, God Will Never Leave You | Hebrews 13:5".
 
 "for he hath said, I will never leave thee, nor forsake thee." Hebrews 13:5
 #shorts #prayer #nightprayer
@@ -140,7 +140,7 @@ feel alone tonight, prayer when you feel alone, god will never leave you, i will
 Can't Sleep at Night? Prayer When You're Alone With Your Thoughts | Psalm 139:12
 ```
 ```
-Awake at three in the morning, alone with your thoughts again? What feels dark to you is not dark to Him, and He knows every thought you never said out loud. The full night prayer is on our channel: "Feel Alone Tonight? Night Prayer When You Feel Alone, God Will Never Leave You | Hebrews 13:5".
+Awake at three in the morning, alone with your thoughts again? What feels dark to you is not dark to Him, and He knows every thought you never said out loud. The full night prayer is on our channel: "Feel Alone Tonight? Night Prayer for Loneliness, God Will Never Leave You | Hebrews 13:5".
 
 "Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee." Psalm 139:12
 #shorts #prayer #psalm139
@@ -183,3 +183,8 @@ Fixes made after looking: Bible-with-pine-and-lights shot out (Christmas look), 
 | Voice gate check.py on the final file | at upload (yt-upload runs it) | same | same | same |
 
 Scheduling note: Short 1b (Matthew 6:34) should sit at least 3 days from the Dec 26 "Mind Racing" pack. Long 2 shares the loneliness topic with our live wFHJ2jOcpaA, so the Related video link sends viewers between them.
+
+## Glasser (Lumi, Dec 29 9:04 AM ET, run b5ca2cdd, Serpstat US, charged $0.0015 under the standing $0.03/day rule)
+- prayer for loneliness 880/mo (difficulty 20) is the biggest measured phrase, so the night long title now says "Night Prayer for Loneliness" (all mentions updated, 3 places).
+- be still and know that i am god prayer 110/mo (difficulty 3) already leads Short 1a and sits in the morning long title.
+- forgiving parents who hurt you 10/mo; the other 7 phrases had no Serpstat row. No other title changes.

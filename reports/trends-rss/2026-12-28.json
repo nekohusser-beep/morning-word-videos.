@@ -1,182 +1,203 @@
 {
  "geo": "US",
- "made_utc": "2026-12-28T21:11:48",
+ "made_utc": "2026-12-29T03:14:26",
  "items": [
   {
-   "query": "julia garner",
-   "traffic": "200+",
-   "pubDate": "Mon, 28 Dec 2026 12:50:00 -0800",
+   "query": "charles barkley",
+   "traffic": "500+",
+   "pubDate": "Mon, 28 Dec 2026 19:00:00 -0800",
    "news": [
     {
-     "title": "Julia Garner and Mark Foster\u2019s Romance Through the Years",
+     "title": "How the (NFL) Grinch stole the NBA\u2019s Christmas - The Athletic",
+     "source": "The New York Times"
+    },
+    {
+     "title": "The NBA will never be able to take back Christmas from the NFL, but here are three ways Adam Silver can try",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "\u201cI\u2019m So Mad at Y\u2019all\u201d: Charles Barkley Blasts NFL\u2019s \u201cGreedy Pigs\u201d Over Christmas Day Competition With NBA",
+     "source": "Yahoo Sports"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "devin booker",
+   "traffic": "500+",
+   "pubDate": "Mon, 28 Dec 2026 19:00:00 -0800",
+   "news": [
+    {
+     "title": "Cooper Flagg Makes NBA History in Mavs' Win vs. Devin Booker's Suns, Box Score Stats & Highlights",
+     "source": "Bleacher Report"
+    },
+    {
+     "title": "Mavericks 117-109 Suns (Dec 26, 2026) Game Recap",
+     "source": "ESPN"
+    },
+    {
+     "title": "\"Don't do what we did to the last one\" - Gilbert Arenas warns against putting too much pressure on Cooper Flagg",
+     "source": "Yahoo Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "super bowl 2027",
+   "traffic": "2000+",
+   "pubDate": "Mon, 28 Dec 2026 18:50:00 -0800",
+   "news": [
+    {
+     "title": "FAA Issues Special Flight Procedures for Super Bowl LXI",
+     "source": "General Aviation News"
+    },
+    {
+     "title": "FAA Sets Ramp Reservations at 14 Southern California Airports for Super Bowl LXI, Feb. 10\u201315",
+     "source": "Avi-Go"
+    },
+    {
+     "title": "FAA Issues Super Bowl Air Traffic Guidance",
+     "source": "Aviation International News"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "sione vaki",
+   "traffic": "1000+",
+   "pubDate": "Mon, 28 Dec 2026 18:50:00 -0800",
+   "news": [
+    {
+     "title": "Javonte Williams held in check in Week 16 loss to Jaguars",
+     "source": "FantasyPros"
+    },
+    {
+     "title": "Javonte Williams Flirts with 1,000-yard threshold in Week 16",
+     "source": "Fantasy Footballers Podcast"
+    },
+    {
+     "title": "Cowboys' Javonte Williams Hits 1,000 Yards, Then Slips Back To 999",
+     "source": "NewsBreak: Local News & Alerts"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "lake tahoe",
+   "traffic": "5000+",
+   "pubDate": "Mon, 28 Dec 2026 18:50:00 -0800",
+   "news": [
+    {
+     "title": "Winter Storm Watches: Up to 11 Feet of Snow and 100 MPH Gusts Starting Tuesday",
+     "source": "Autoblog"
+    },
+    {
+     "title": "Bus, train trips to Lake Tahoe area canceled due to snowstorm concern, Amtrak says",
+     "source": "San Francisco Chronicle"
+    },
+    {
+     "title": "Sierra storm could bring 'largest snowfall forecasts of the 21st century'",
+     "source": "SFGATE"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "buffalo bills tight end signing",
+   "traffic": "200+",
+   "pubDate": "Mon, 28 Dec 2026 18:50:00 -0800",
+   "news": [
+    {
+     "title": "Bills sign a familiar face in TE Zach Davidson to the active roster",
+     "source": "Buffalo Bills"
+    },
+    {
+     "title": "Bills sign familiar tight end to roster before Dolphins rematch",
+     "source": "Buffalo News"
+    },
+    {
+     "title": "Bills sign familiar tight end to active roster ahead of game vs. Dolphins",
+     "source": "Buffalo Rumblings"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "lions halftime show today",
+   "traffic": "1000+",
+   "pubDate": "Mon, 28 Dec 2026 18:40:00 -0800",
+   "news": [
+    {
+     "title": "Diehard Lions fan gets the halftime show for 'Monday Night Football'",
+     "source": "The Detroit News"
+    },
+    {
+     "title": "Detroit Lions tap young actor, singer for \u2018Monday Night Football\u2019 halftime show",
+     "source": "MLive.com"
+    },
+    {
+     "title": "'Off Campus' Star Antonio Cipriano to Perform at Monday Night Football Halftime Show, Cassadee Pope to Sing National Anthem",
+     "source": "Just Jared"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "super bowl halftime show 2027",
+   "traffic": "200+",
+   "pubDate": "Mon, 28 Dec 2026 18:40:00 -0800",
+   "news": [
+    {
+     "title": "Jay-Z's Super Bowl Halftime Show Casting Reveals Strict Requirements for Performers",
+     "source": "TMZ"
+    },
+    {
+     "title": "You'll Need to Be 5-Foot-9 to Dance With These Two",
+     "source": "Newser"
+    },
+    {
+     "title": "Jay-Z\u2019s Super Bowl halftime show seeks field performers at $18.47 an hour",
      "source": "Yahoo"
     }
    ],
    "hook": false
   },
   {
-   "query": "porto fc",
-   "traffic": "200+",
-   "pubDate": "Mon, 28 Dec 2026 12:50:00 -0800",
+   "query": "timberwolves vs nuggets",
+   "traffic": "10000+",
+   "pubDate": "Mon, 28 Dec 2026 18:30:00 -0800",
    "news": [
     {
-     "title": "Why Premier League teams want Samu Aghehowa, Porto\u2019s chance-magnet striker",
-     "source": "The New York Times"
+     "title": "Game Preview #34: Wolves at Nuggets Discussion Thread",
+     "source": "Canis Hoopus"
     },
     {
-     "title": "Tottenham to accelerate move for \u20ac100m-rated star as De Zerbi weighs up SEVEN striker targets",
-     "source": "TEAMtalk"
-    },
-    {
-     "title": "Tottenham 'accelerate' to sign chosen top striker target in January with verdict reached on joining",
-     "source": "Football365"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "karl-anthony towns victor wembanyama defense",
-   "traffic": "200+",
-   "pubDate": "Mon, 28 Dec 2026 12:40:00 -0800",
-   "news": [
-    {
-     "title": "Ex-Spurs star calls out Knicks' Karl-Anthony Towns for 'incredibly reckless' closeouts on Victor Wembanyama",
-     "source": "Fox News"
-    },
-    {
-     "title": "Spurs\u2019 Sean Elliott doesn\u2019t hold back in rant on Karl-Anthony Towns\u2019 Wemby closeouts",
+     "title": "LaMelo Ball vs. Jamal Murray: Tired Legs And Big Questions As Timberwolves Visit Nuggets",
      "source": "Yahoo Sports"
     },
     {
-     "title": "\u2018That\u2019s a dirty play\u2019: Charles Barkley calls out Knicks\u2019 KAT for dangerous play on Wemby",
-     "source": "NJ.com"
+     "title": "Denver Nuggets Injury Report: Every Status vs. Minnesota Timberwolves",
+     "source": "Sports Illustrated"
     }
    ],
    "hook": false
   },
   {
-   "query": "homelessness",
-   "traffic": "200+",
-   "pubDate": "Mon, 28 Dec 2026 12:40:00 -0800",
-   "news": [
-    {
-     "title": "Trump Asks Supreme Court to Allow Changes to Homelessness Program",
-     "source": "The New York Times"
-    },
-    {
-     "title": "Trump administration asks Supreme Court to intervene in homelessness funding dispute",
-     "source": "SCOTUSblog"
-    },
-    {
-     "title": "Trump administration asks Supreme Court to lift block on homelessness program overhaul",
-     "source": "The Hill"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "bears path to top seed",
-   "traffic": "2000+",
-   "pubDate": "Mon, 28 Dec 2026 12:40:00 -0800",
-   "news": [
-    {
-     "title": "Chicago Bears playoff update: Clinching scenarios, how they can win the top seed",
-     "source": "NBC 5 Chicago"
-    },
-    {
-     "title": "Bears still have path to the No. 1 seed in the NFC playoffs",
-     "source": "Bears Wire"
-    },
-    {
-     "title": "Chicago Bears' No. 1 Seed Chances Get Lifeline Thanks to 49ers' Week 16 Result",
-     "source": "Yahoo Sports"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "kate middleton red manicure christmas",
-   "traffic": "2000+",
-   "pubDate": "Mon, 28 Dec 2026 12:20:00 -0800",
-   "news": [
-    {
-     "title": "Did Kate Middleton Break Royal Protocol with Surprise Beauty Move on Christmas?",
-     "source": "People.com"
-    },
-    {
-     "title": "Princess Kate Goes Viral After Breach of Protol and Remarks During Christmas Day Appearance",
-     "source": "Showbiz Cheat Sheet"
-    },
-    {
-     "title": "Princess Kate flouts age-old royal rule in rare rebellious moment",
-     "source": "HELLO!"
-    }
-   ],
-   "hook": true
-  },
-  {
-   "query": "is amon ra st brown playing tonight",
+   "query": "nfc east",
    "traffic": "5000+",
-   "pubDate": "Mon, 28 Dec 2026 12:20:00 -0800",
+   "pubDate": "Mon, 28 Dec 2026 18:30:00 -0800",
    "news": [
     {
-     "title": "Schefty: St. Brown (ribs) \u2018planning to play\u2019",
-     "source": "NBC Sports"
-    },
-    {
-     "title": "Amon-Ra St. Brown Doing All He Can To Play Monday Night vs. The Giants, Per Jay Glazer",
-     "source": "FOX Sports"
-    },
-    {
-     "title": "Is Amon-Ra St. Brown playing today? Latest updates on Lions WR",
-     "source": "USA Today"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "kent state vs kentucky",
-   "traffic": "500+",
-   "pubDate": "Mon, 28 Dec 2026 12:20:00 -0800",
-   "news": [
-    {
-     "title": "No. 6 LSU Defeats Alcorn State, 125-37, In Final Non-Conference Contest",
-     "source": "LSUsports.net"
-    },
-    {
-     "title": "No. 6 LSU women's basketball beats Alcorn State 125-37",
-     "source": "WBRZ"
-    },
-    {
-     "title": "LSU 125-37 Alcorn State (Dec 27, 2026) Game Recap",
+     "title": "Commanders turn to another ex-49er to aid hurting WR corps, sign Jauan Jennings",
      "source": "ESPN"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "rieger lorenz",
-   "traffic": "1000+",
-   "pubDate": "Mon, 28 Dec 2026 12:10:00 -0800",
-   "news": [],
-   "hook": false
-  },
-  {
-   "query": "gta patch",
-   "traffic": "2000+",
-   "pubDate": "Mon, 28 Dec 2026 12:00:00 -0800",
-   "news": [
-    {
-     "title": "\u2018GTA 6\u2019 Is About To Patch A Widespread Player Complaint",
-     "source": "Forbes"
     },
     {
-     "title": "Rockstar Quietly Adds GTA 6 Vignette Filter Option But There\u2019s a Catch",
-     "source": "VICE"
+     "title": "Commanders to sign Jauan Jennings to practice squad amid NFC East race, per report",
+     "source": "CBS Sports"
     },
     {
-     "title": "Take-Two Stock (TTWO) Slips amid Reports of a GTA VI Fix",
-     "source": "TipRanks"
+     "title": "Jauan Jennings agrees to sign with Commanders practice squad",
+     "source": "NBC Sports"
     }
    ],
    "hook": false

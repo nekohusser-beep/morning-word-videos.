@@ -1,0 +1,758 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "FEEL ALONE TONIGHT?",
+  "sents": [
+   {
+    "text": "The house is quiet.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 0.983
+   },
+   {
+    "text": "The phone is quiet.",
+    "quote": false,
+    "t0": 1.173,
+    "t1": 2.203
+   },
+   {
+    "text": "And tonight you feel more alone than you have in a long time.",
+    "quote": false,
+    "t0": 2.313,
+    "t1": 5.507
+   }
+  ],
+  "text": "The house is quiet. The phone is quiet. And tonight you feel more alone than you have in a long time.",
+  "t0": 0.0,
+  "t1": 5.507
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "NOBODY SEES IT",
+  "sents": [
+   {
+    "text": "You smile through the day, and nobody knows how lonely the nights are.",
+    "quote": false,
+    "t0": 5.827,
+    "t1": 9.443
+   }
+  ],
+  "text": "You smile through the day, and nobody knows how lonely the nights are.",
+  "t0": 5.827,
+  "t1": 9.443
+ },
+ {
+  "i": 2,
+  "sec": 0,
+  "screen": "HEBREWS 13:5",
+  "sents": [
+   {
+    "text": "\"for he hath said, I will never leave thee, nor forsake thee.\"",
+    "quote": true,
+    "t0": 9.763,
+    "t1": 13.629
+   }
+  ],
+  "text": "\"for he hath said, I will never leave thee, nor forsake thee.\"",
+  "t0": 9.763,
+  "t1": 13.629
+ },
+ {
+  "i": 3,
+  "sec": 0,
+  "screen": "NEVER MEANS NEVER",
+  "sents": [
+   {
+    "text": "Never means never.",
+    "quote": false,
+    "t0": 13.949,
+    "t1": 14.864
+   },
+   {
+    "text": "Not tonight, not in this room, not in this feeling.",
+    "quote": false,
+    "t0": 15.079,
+    "t1": 17.761
+   }
+  ],
+  "text": "Never means never. Not tonight, not in this room, not in this feeling.",
+  "t0": 13.949,
+  "t1": 17.761
+ },
+ {
+  "i": 4,
+  "sec": 1,
+  "screen": "5 LONELY PLACES",
+  "sents": [
+   {
+    "text": "So tonight we are going to name five lonely places, and remember that He is in every one of them.",
+    "quote": false,
+    "t0": 18.261,
+    "t1": 24.463
+   }
+  ],
+  "text": "So tonight we are going to name five lonely places, and remember that He is in every one of them.",
+  "t0": 18.261,
+  "t1": 24.463
+ },
+ {
+  "i": 5,
+  "sec": 1,
+  "screen": "BREATHE",
+  "sents": [
+   {
+    "text": "Let your shoulders drop.",
+    "quote": false,
+    "t0": 24.783,
+    "t1": 26.058
+   },
+   {
+    "text": "Breathe slow.",
+    "quote": false,
+    "t0": 26.253,
+    "t1": 27.338
+   },
+   {
+    "text": "Stay with me.",
+    "quote": false,
+    "t0": 27.573,
+    "t1": 28.586
+   }
+  ],
+  "text": "Let your shoulders drop. Breathe slow. Stay with me.",
+  "t0": 24.783,
+  "t1": 28.586
+ },
+ {
+  "i": 6,
+  "sec": 2,
+  "screen": "1: THE QUIET HOUSE",
+  "sents": [
+   {
+    "text": "The first is the quiet house.",
+    "quote": false,
+    "t0": 29.086,
+    "t1": 30.718
+   },
+   {
+    "text": "No one to talk to, no one to say good night to.",
+    "quote": false,
+    "t0": 30.908,
+    "t1": 33.681
+   }
+  ],
+  "text": "The first is the quiet house. No one to talk to, no one to say good night to.",
+  "t0": 29.086,
+  "t1": 33.681
+ },
+ {
+  "i": 7,
+  "sec": 2,
+  "screen": "YOU ARE SAFE",
+  "sents": [
+   {
+    "text": "You are not alone in that room.",
+    "quote": false,
+    "t0": 34.001,
+    "t1": 35.55
+   },
+   {
+    "text": "He is the One who keeps you safe tonight.",
+    "quote": false,
+    "t0": 35.756,
+    "t1": 37.89
+   }
+  ],
+  "text": "You are not alone in that room. He is the One who keeps you safe tonight.",
+  "t0": 34.001,
+  "t1": 37.89
+ },
+ {
+  "i": 8,
+  "sec": 2,
+  "screen": "PSALM 4:8",
+  "sents": [
+   {
+    "text": "\"I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.\"",
+    "quote": true,
+    "t0": 38.21,
+    "t1": 44.117
+   }
+  ],
+  "text": "\"I will both lay me down in peace, and sleep: for thou, LORD, only makest me dwell in safety.\"",
+  "t0": 38.21,
+  "t1": 44.117
+ },
+ {
+  "i": 9,
+  "sec": 2,
+  "screen": "PRAY THIS",
+  "sents": [
+   {
+    "text": "Lord, fill this quiet house with Your peace.",
+    "quote": false,
+    "t0": 44.437,
+    "t1": 46.96
+   },
+   {
+    "text": "Let me lie down and sleep, safe with You.",
+    "quote": false,
+    "t0": 47.09,
+    "t1": 49.56
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 49.67,
+    "t1": 51.57
+   }
+  ],
+  "text": "Lord, fill this quiet house with Your peace. Let me lie down and sleep, safe with You. In Jesus' name, Amen.",
+  "t0": 44.437,
+  "t1": 51.57
+ },
+ {
+  "i": 10,
+  "sec": 3,
+  "screen": "2: THE CROWD",
+  "sents": [
+   {
+    "text": "The second is the crowd.",
+    "quote": false,
+    "t0": 52.07,
+    "t1": 53.52
+   },
+   {
+    "text": "Surrounded by people all day, and still nobody really knows you.",
+    "quote": false,
+    "t0": 53.675,
+    "t1": 57.159
+   }
+  ],
+  "text": "The second is the crowd. Surrounded by people all day, and still nobody really knows you.",
+  "t0": 52.07,
+  "t1": 57.159
+ },
+ {
+  "i": 11,
+  "sec": 3,
+  "screen": "HE KNOWS YOU",
+  "sents": [
+   {
+    "text": "He knows every thought you never said out loud.",
+    "quote": false,
+    "t0": 57.479,
+    "t1": 59.994
+   }
+  ],
+  "text": "He knows every thought you never said out loud.",
+  "t0": 57.479,
+  "t1": 59.994
+ },
+ {
+  "i": 12,
+  "sec": 3,
+  "screen": "PSALM 139:2",
+  "sents": [
+   {
+    "text": "\"Thou knowest my downsitting and mine uprising, thou understandest my thought afar off.\"",
+    "quote": true,
+    "t0": 60.314,
+    "t1": 65.6
+   }
+  ],
+  "text": "\"Thou knowest my downsitting and mine uprising, thou understandest my thought afar off.\"",
+  "t0": 60.314,
+  "t1": 65.6
+ },
+ {
+  "i": 13,
+  "sec": 3,
+  "screen": "PRAY THIS",
+  "sents": [
+   {
+    "text": "Father, when nobody understands me, You do.",
+    "quote": false,
+    "t0": 65.92,
+    "t1": 68.385
+   },
+   {
+    "text": "Thank You for knowing me all the way through.",
+    "quote": false,
+    "t0": 68.555,
+    "t1": 70.595
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 70.905,
+    "t1": 72.625
+   }
+  ],
+  "text": "Father, when nobody understands me, You do. Thank You for knowing me all the way through. In Jesus' name, Amen.",
+  "t0": 65.92,
+  "t1": 72.625
+ },
+ {
+  "i": 14,
+  "sec": 4,
+  "screen": "3: YOUR OWN FAMILY",
+  "sents": [
+   {
+    "text": "The third is your own family.",
+    "quote": false,
+    "t0": 73.125,
+    "t1": 74.875
+   },
+   {
+    "text": "The ones who should be close, and are not.",
+    "quote": false,
+    "t0": 75.01,
+    "t1": 77.392
+   }
+  ],
+  "text": "The third is your own family. The ones who should be close, and are not.",
+  "t0": 73.125,
+  "t1": 77.392
+ },
+ {
+  "i": 15,
+  "sec": 4,
+  "screen": "HE TAKES YOU UP",
+  "sents": [
+   {
+    "text": "Even when family walks away, God does not.",
+    "quote": false,
+    "t0": 77.712,
+    "t1": 80.747
+   }
+  ],
+  "text": "Even when family walks away, God does not.",
+  "t0": 77.712,
+  "t1": 80.747
+ },
+ {
+  "i": 16,
+  "sec": 4,
+  "screen": "PSALM 27:10",
+  "sents": [
+   {
+    "text": "\"When my father and my mother forsake me, then the LORD will take me up.\"",
+    "quote": true,
+    "t0": 81.067,
+    "t1": 85.554
+   }
+  ],
+  "text": "\"When my father and my mother forsake me, then the LORD will take me up.\"",
+  "t0": 81.067,
+  "t1": 85.554
+ },
+ {
+  "i": 17,
+  "sec": 4,
+  "screen": "PRAY THIS",
+  "sents": [
+   {
+    "text": "Lord, take me up tonight.",
+    "quote": false,
+    "t0": 85.874,
+    "t1": 87.246
+   },
+   {
+    "text": "Be the Father who stays, and heal what is broken in my family.",
+    "quote": false,
+    "t0": 87.536,
+    "t1": 91.126
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 91.309,
+    "t1": 93.126
+   }
+  ],
+  "text": "Lord, take me up tonight. Be the Father who stays, and heal what is broken in my family. In Jesus' name, Amen.",
+  "t0": 85.874,
+  "t1": 93.126
+ },
+ {
+  "i": 18,
+  "sec": 5,
+  "screen": "4: YOUR FAITH",
+  "sents": [
+   {
+    "text": "The fourth is your faith.",
+    "quote": false,
+    "t0": 93.626,
+    "t1": 95.226
+   },
+   {
+    "text": "Some nights even God feels far away.",
+    "quote": false,
+    "t0": 95.316,
+    "t1": 97.425
+   }
+  ],
+  "text": "The fourth is your faith. Some nights even God feels far away.",
+  "t0": 93.626,
+  "t1": 97.425
+ },
+ {
+  "i": 19,
+  "sec": 5,
+  "screen": "HE IS NEAR",
+  "sents": [
+   {
+    "text": "Feeling far is not the same as being far.",
+    "quote": false,
+    "t0": 97.745,
+    "t1": 100.136
+   },
+   {
+    "text": "He is closest to the broken.",
+    "quote": false,
+    "t0": 100.4,
+    "t1": 102.08
+   }
+  ],
+  "text": "Feeling far is not the same as being far. He is closest to the broken.",
+  "t0": 97.745,
+  "t1": 102.08
+ },
+ {
+  "i": 20,
+  "sec": 5,
+  "screen": "PSALM 34:18",
+  "sents": [
+   {
+    "text": "\"The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.\"",
+    "quote": true,
+    "t0": 102.4,
+    "t1": 108.42
+   }
+  ],
+  "text": "\"The LORD is nigh unto them that are of a broken heart; and saveth such as be of a contrite spirit.\"",
+  "t0": 102.4,
+  "t1": 108.42
+ },
+ {
+  "i": 21,
+  "sec": 5,
+  "screen": "PRAY THIS",
+  "sents": [
+   {
+    "text": "God, I cannot feel You tonight, but I trust that You are near.",
+    "quote": false,
+    "t0": 108.74,
+    "t1": 112.131
+   },
+   {
+    "text": "Hold my broken heart.",
+    "quote": false,
+    "t0": 112.381,
+    "t1": 113.731
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 113.861,
+    "t1": 115.515
+   }
+  ],
+  "text": "God, I cannot feel You tonight, but I trust that You are near. Hold my broken heart. In Jesus' name, Amen.",
+  "t0": 108.74,
+  "t1": 115.515
+ },
+ {
+  "i": 22,
+  "sec": 6,
+  "screen": "5: THE DARK",
+  "sents": [
+   {
+    "text": "The fifth is the dark.",
+    "quote": false,
+    "t0": 116.015,
+    "t1": 117.447
+   },
+   {
+    "text": "Awake at three in the morning, alone with your thoughts.",
+    "quote": false,
+    "t0": 117.65,
+    "t1": 120.627
+   }
+  ],
+  "text": "The fifth is the dark. Awake at three in the morning, alone with your thoughts.",
+  "t0": 116.015,
+  "t1": 120.627
+ },
+ {
+  "i": 23,
+  "sec": 6,
+  "screen": "THE DARK ISN'T DARK TO HIM",
+  "sents": [
+   {
+    "text": "What feels dark to you is not dark to Him.",
+    "quote": false,
+    "t0": 120.947,
+    "t1": 123.594
+   }
+  ],
+  "text": "What feels dark to you is not dark to Him.",
+  "t0": 120.947,
+  "t1": 123.594
+ },
+ {
+  "i": 24,
+  "sec": 6,
+  "screen": "PSALM 139:12",
+  "sents": [
+   {
+    "text": "\"Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.\"",
+    "quote": true,
+    "t0": 123.914,
+    "t1": 131.949
+   }
+  ],
+  "text": "\"Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.\"",
+  "t0": 123.914,
+  "t1": 131.949
+ },
+ {
+  "i": 25,
+  "sec": 6,
+  "screen": "PRAY THIS",
+  "sents": [
+   {
+    "text": "Jesus, sit with me in the dark.",
+    "quote": false,
+    "t0": 132.269,
+    "t1": 134.198
+   },
+   {
+    "text": "Quiet my thoughts, and let me rest in You.",
+    "quote": false,
+    "t0": 134.394,
+    "t1": 136.668
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 136.834,
+    "t1": 138.547
+   }
+  ],
+  "text": "Jesus, sit with me in the dark. Quiet my thoughts, and let me rest in You. In Jesus' name, Amen.",
+  "t0": 132.269,
+  "t1": 138.547
+ },
+ {
+  "i": 26,
+  "sec": 7,
+  "screen": "HE WAS ALONE FOR YOU",
+  "sents": [
+   {
+    "text": "Here is why you are never alone.",
+    "quote": false,
+    "t0": 139.047,
+    "t1": 141.009
+   },
+   {
+    "text": "On the night before the cross, His friends ran away.",
+    "quote": false,
+    "t0": 141.152,
+    "t1": 144.259
+   },
+   {
+    "text": "On the cross, He cried out.",
+    "quote": false,
+    "t0": 144.469,
+    "t1": 146.434
+   }
+  ],
+  "text": "Here is why you are never alone. On the night before the cross, His friends ran away. On the cross, He cried out.",
+  "t0": 139.047,
+  "t1": 146.434
+ },
+ {
+  "i": 27,
+  "sec": 7,
+  "screen": "MATTHEW 27:46",
+  "sents": [
+   {
+    "text": "\"My God, my God, why hast thou forsaken me?\"",
+    "quote": true,
+    "t0": 146.754,
+    "t1": 150.272
+   }
+  ],
+  "text": "\"My God, my God, why hast thou forsaken me?\"",
+  "t0": 146.754,
+  "t1": 150.272
+ },
+ {
+  "i": 28,
+  "sec": 7,
+  "screen": "SO YOU NEVER WILL BE",
+  "sents": [
+   {
+    "text": "He was left alone, so you would never have to be.",
+    "quote": false,
+    "t0": 150.592,
+    "t1": 153.544
+   },
+   {
+    "text": "He died for your sin, and three days later He walked out of the grave.",
+    "quote": false,
+    "t0": 153.654,
+    "t1": 158.044
+   }
+  ],
+  "text": "He was left alone, so you would never have to be. He died for your sin, and three days later He walked out of the grave.",
+  "t0": 150.592,
+  "t1": 158.044
+ },
+ {
+  "i": 29,
+  "sec": 7,
+  "screen": "TRUST HIM TONIGHT",
+  "sents": [
+   {
+    "text": "If you have never trusted Him, turn from your sin and trust Jesus tonight.",
+    "quote": false,
+    "t0": 158.364,
+    "t1": 163.136
+   },
+   {
+    "text": "He will never leave you.",
+    "quote": false,
+    "t0": 163.446,
+    "t1": 164.864
+   }
+  ],
+  "text": "If you have never trusted Him, turn from your sin and trust Jesus tonight. He will never leave you.",
+  "t0": 158.364,
+  "t1": 164.864
+ },
+ {
+  "i": 30,
+  "sec": 8,
+  "screen": "PRAY THIS",
+  "sents": [
+   {
+    "text": "Now, pray this out loud.",
+    "quote": false,
+    "t0": 165.364,
+    "t1": 167.225
+   }
+  ],
+  "text": "Now, pray this out loud.",
+  "t0": 165.364,
+  "t1": 167.225
+ },
+ {
+  "i": 31,
+  "sec": 8,
+  "screen": "I FEEL ALONE",
+  "sents": [
+   {
+    "text": "Lord, I feel alone tonight.",
+    "quote": false,
+    "t0": 167.545,
+    "t1": 170.055
+   },
+   {
+    "text": "In this quiet house, in the crowd, in my family, in my faith, and in the dark.",
+    "quote": false,
+    "t0": 170.055,
+    "t1": 176.061
+   }
+  ],
+  "text": "Lord, I feel alone tonight. In this quiet house, in the crowd, in my family, in my faith, and in the dark.",
+  "t0": 167.545,
+  "t1": 176.061
+ },
+ {
+  "i": 32,
+  "sec": 8,
+  "screen": "YOU ARE HERE",
+  "sents": [
+   {
+    "text": "But You are here.",
+    "quote": false,
+    "t0": 176.381,
+    "t1": 177.35
+   },
+   {
+    "text": "You never left me, and You never will.",
+    "quote": false,
+    "t0": 177.56,
+    "t1": 179.691
+   }
+  ],
+  "text": "But You are here. You never left me, and You never will.",
+  "t0": 176.381,
+  "t1": 179.691
+ },
+ {
+  "i": 33,
+  "sec": 8,
+  "screen": "GOOD NIGHT",
+  "sents": [
+   {
+    "text": "I lie down now, and I rest, because I am not alone.",
+    "quote": false,
+    "t0": 180.011,
+    "t1": 182.923
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 183.113,
+    "t1": 184.833
+   }
+  ],
+  "text": "I lie down now, and I rest, because I am not alone. In Jesus' name, Amen.",
+  "t0": 180.011,
+  "t1": 184.833
+ },
+ {
+  "i": 34,
+  "sec": 8,
+  "screen": "MATTHEW 28:20",
+  "sents": [
+   {
+    "text": "\"and, lo, I am with you alway, even unto the end of the world.\"",
+    "quote": true,
+    "t0": 185.153,
+    "t1": 189.383
+   }
+  ],
+  "text": "\"and, lo, I am with you alway, even unto the end of the world.\"",
+  "t0": 185.153,
+  "t1": 189.383
+ },
+ {
+  "i": 35,
+  "sec": 8,
+  "screen": "TYPE: NEVER ALONE",
+  "sents": [
+   {
+    "text": "If you feel alone tonight, type two words in the comments: Never alone.",
+    "quote": false,
+    "t0": 189.703,
+    "t1": 193.842
+   },
+   {
+    "text": "Like, subscribe, and share this with someone who may need it today.",
+    "quote": false,
+    "t0": 194.112,
+    "t1": 197.96
+   }
+  ],
+  "text": "If you feel alone tonight, type two words in the comments: Never alone. Like, subscribe, and share this with someone who may need it today.",
+  "t0": 189.703,
+  "t1": 197.96
+ }
+]

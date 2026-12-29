@@ -5,3 +5,5 @@ Ar5T0pfubuY | Missing Books of the Bible: What Happened to Them?
 
 v5WX4dmDkc0 | Missing Books of the Bible: What Happened to Them?
   APPLIED + verified: private, no schedule
+
+SUMMARY mode=apply jobs=2 failed=1

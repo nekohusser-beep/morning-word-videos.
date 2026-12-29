@@ -36,7 +36,6 @@
   "m_coffee_man": "https://videos.pexels.com/video-files/8164292/8164292-hd_2048_1080_25fps.mp4",
   "m_bible_read": "https://videos.pexels.com/video-files/5199730/5199730-hd_1920_1080_25fps.mp4",
   "sunrise_tl3": "https://videos.pexels.com/video-files/5847298/5847298-hd_1920_1080_30fps.mp4",
-  "m_fog_sunrise": "https://videos.pexels.com/video-files/5941278/5941278-hd_1920_1080_30fps.mp4",
   "w_kneel": "https://videos.pexels.com/video-files/8468930/8468930-hd_1920_1080_25fps.mp4",
   "kneel_pray2": "https://videos.pexels.com/video-files/8720438/8720438-hd_1920_1080_25fps.mp4",
   "d22_doc4": "https://videos.pexels.com/video-files/6129936/6129936-hd_1920_1080_30fps.mp4",
@@ -72,8 +71,8 @@
   "bible_open2": "https://videos.pexels.com/video-files/5206024/5206024-hd_1920_1080_25fps.mp4",
   "sunrise_tl4": "https://videos.pexels.com/video-files/5966258/5966258-hd_1920_1080_30fps.mp4",
   "clouds_gold": "https://videos.pexels.com/video-files/6989014/6989014-hd_1920_1080_25fps.mp4",
-  "m_street_walk2": "https://videos.pexels.com/video-files/5514352/5514352-hd_1920_1080_24fps.mp4",
-  "m_crosswalk": "https://videos.pexels.com/video-files/2836274/2836274-hd_1920_1080_24fps.mp4"
+  "m_crosswalk": "https://videos.pexels.com/video-files/2836274/2836274-hd_1920_1080_24fps.mp4",
+  "sun_tl3": "https://videos.pexels.com/video-files/4731823/4731823-hd_1920_1080_30fps.mp4"
  },
  "lines": [
   [
@@ -140,8 +139,7 @@
   ],
   [
    "m_bible_read",
-   "sunrise_tl3",
-   "m_fog_sunrise"
+   "sunrise_tl3"
   ],
   [
    "w_kneel",
@@ -217,8 +215,8 @@
    "clouds_gold"
   ],
   [
-   "m_street_walk2",
-   "m_crosswalk"
+   "m_crosswalk",
+   "sun_tl3"
   ]
  ]
 }

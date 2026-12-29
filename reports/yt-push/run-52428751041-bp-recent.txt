@@ -29,3 +29,5 @@ CRyN3ma4w-o long private 2026-12-30T11:00:00Z cat 22 lang en tags 15 | Don't Kno
 7188n2zez3M long private 2026-12-30T01:30:00Z cat 22 lang en tags 16 | Worried About Your Family Tonight? Night Prayer for Protection Over My Home | Psalm 91 Prayer
 VqPu3VUgMzU short private 2026-12-30T17:00:00Z cat 22 lang en tags 10 | Worried About Your Family Tonight? Prayer for Family Protection | Psalm 91 Prayer
 playlists: 20
+listed 894 public 808 not public (left out) 86
+/usr/bin/python3: can't open file '/home/runner/work/morning-word-videos./morning-word-videos./tools/iqvid/plus.py': [Errno 2] No such file or directory

@@ -36,5 +36,10 @@
   "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1229-restore-jl225-v2/restore-jl225-v2_p01",
   "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1229-restore-jl225-v2/restore-jl225-v2_p02"
  ],
- "video_sha256": "f4a732b52c83d4e1d3051b5019a82679d4b1ca52d1dae4bb76b2d8f3b888d97b"
+ "video_sha256": "f4a732b52c83d4e1d3051b5019a82679d4b1ca52d1dae4bb76b2d8f3b888d97b",
+ "result": {
+  "time_utc": "2026-12-29T23:56:21",
+  "video_id": "S2vrpp5QhnM",
+  "result": "uploaded; goes public 2026-12-30T03:00:00Z"
+ }
 }

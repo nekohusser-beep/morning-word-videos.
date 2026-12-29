@@ -36,5 +36,10 @@
   "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1229-silent-ps135-v3/silent-ps135-v3_p01",
   "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1229-silent-ps135-v3/silent-ps135-v3_p02"
  ],
- "video_sha256": "d0a5a41043119af9e5bec898bfe7f181762c96de3c6fc36577ea4b05ce99ff63"
+ "video_sha256": "d0a5a41043119af9e5bec898bfe7f181762c96de3c6fc36577ea4b05ce99ff63",
+ "result": {
+  "time_utc": "2026-12-29T23:57:12",
+  "video_id": "pkm7IyW4xsY",
+  "result": "uploaded; goes public 2026-12-31T11:00:00Z"
+ }
 }

@@ -488,5 +488,50 @@
   "mos_min": 4.053,
   "flat": 0.0425,
   "time_utc": "2026-12-29T18:02:01Z"
+ },
+ "f4a732b52c83d4e1d3051b5019a82679d4b1ca52d1dae4bb76b2d8f3b888d97b": {
+  "pass": true,
+  "summary": "PASS mean 4.225 min 4.081 flat 0.0416",
+  "label": "Feel Like You Wasted This Year? Night Prayer for the Years the Locust Has Eaten ",
+  "mos_mean": 4.225,
+  "mos_min": 4.081,
+  "flat": 0.0416,
+  "time_utc": "2026-12-29T23:57:07Z"
+ },
+ "d0a5a41043119af9e5bec898bfe7f181762c96de3c6fc36577ea4b05ce99ff63": {
+  "pass": true,
+  "summary": "PASS mean 4.231 min 4.1 flat 0.0428",
+  "label": "Feel Like God Isn't Listening? Morning Prayer When God Is Silent | Psalm 13:5",
+  "mos_mean": 4.231,
+  "mos_min": 4.1,
+  "flat": 0.0428,
+  "time_utc": "2026-12-29T23:57:48Z"
+ },
+ "22fc8f93cab65a653f1258e86830b82b5b6d18efad80d662f0dd3ac644ffdde8": {
+  "pass": true,
+  "summary": "PASS mean 4.216 min 3.937 flat 0.0325",
+  "label": "Crying Over What You Lost This Year? A Night Prayer for Grief | Psalm 34:18",
+  "mos_mean": 4.216,
+  "mos_min": 3.937,
+  "flat": 0.0325,
+  "time_utc": "2026-12-29T23:58:04Z"
+ },
+ "23ec4400067d63a051b6ed398e78e633f5c758bb8d6fdec5c12beaeb29e0a006": {
+  "pass": true,
+  "summary": "PASS mean 4.281 min 4.204 flat 0.0402",
+  "label": "Feel Like You Wasted This Whole Year? A Prayer to Restore What Was Lost | Joel 2",
+  "mos_mean": 4.281,
+  "mos_min": 4.204,
+  "flat": 0.0402,
+  "time_utc": "2026-12-29T23:58:17Z"
+ },
+ "e9f63c79c7873be3ca0a4147c203198f6beca25b7353a40e67602d64abb4b116": {
+  "pass": true,
+  "summary": "PASS mean 4.243 min 3.925 flat 0.0399",
+  "label": "Nothing Going Right? Morning Prayer When Everything Goes Wrong | Romans 8:28",
+  "mos_mean": 4.243,
+  "mos_min": 3.925,
+  "flat": 0.0399,
+  "time_utc": "2026-12-29T23:58:59Z"
  }
 }

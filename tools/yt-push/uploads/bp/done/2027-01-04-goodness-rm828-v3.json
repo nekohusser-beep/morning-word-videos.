@@ -36,5 +36,10 @@
   "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1229-goodness-rm828-v3/goodness-rm828-v3_p01",
   "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1229-goodness-rm828-v3/goodness-rm828-v3_p02"
  ],
- "video_sha256": "e9f63c79c7873be3ca0a4147c203198f6beca25b7353a40e67602d64abb4b116"
+ "video_sha256": "e9f63c79c7873be3ca0a4147c203198f6beca25b7353a40e67602d64abb4b116",
+ "result": {
+  "time_utc": "2026-12-29T23:58:22",
+  "video_id": "5qC8sOZHmEM",
+  "result": "uploaded; goes public 2027-01-04T11:00:00Z"
+ }
 }

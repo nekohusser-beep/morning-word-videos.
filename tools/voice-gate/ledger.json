@@ -470,5 +470,14 @@
   "mos_min": 3.949,
   "flat": 0.0402,
   "time_utc": "2026-12-29T01:10:36Z"
+ },
+ "b6b751b1254317936ad5cba2fec95cc13f9d68299ff2377b6fb5838a6f109925": {
+  "pass": true,
+  "summary": "PASS mean 4.265 min 3.868 flat 0.0406",
+  "label": "Missing Books of the Bible: What Happened to Them?",
+  "mos_mean": 4.265,
+  "mos_min": 3.868,
+  "flat": 0.0406,
+  "time_utc": "2026-12-29T13:04:00Z"
  }
 }

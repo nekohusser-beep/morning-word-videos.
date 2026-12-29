@@ -29,5 +29,10 @@
  "made_for_kids": false,
  "synthetic": true,
  "video_sha256": "b6b751b1254317936ad5cba2fec95cc13f9d68299ff2377b6fb5838a6f109925",
- "neko_ok": "NOT YET. Uploaded private only (Neko Dec 29 2026 7:00 AM ET: 'Only after you follow sop'). Schedule gets cleared right after upload; public only on his yes to this exact file."
+ "neko_ok": "NOT YET. Uploaded private only (Neko Dec 29 2026 7:00 AM ET: 'Only after you follow sop'). Schedule gets cleared right after upload; public only on his yes to this exact file.",
+ "result": {
+  "time_utc": "2026-12-29T13:02:34",
+  "video_id": "Ar5T0pfubuY",
+  "result": "uploaded; goes public 2027-01-08T17:00:00Z"
+ }
 }

@@ -1,0 +1,20 @@
+name: s1229-frames
+on: {push: {branches: [tmp-s1229-frames]}}
+permissions: {contents: write}
+jobs:
+  f:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1 || true
+          mkdir out
+          while read n u; do
+            d=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$u" 2>/dev/null); d=${d%.*}; [ -z "$d" ] && d=10
+            for p in 15 50 85; do t=$((d*p/100)); ffmpeg -nostdin -v error -y -ss $t -i "$u" -frames:v 1 -vf scale=320:-2 /tmp/${n}_$p.jpg; done
+            ffmpeg -nostdin -v error -y -i /tmp/${n}_15.jpg -i /tmp/${n}_50.jpg -i /tmp/${n}_85.jpg -filter_complex "[0][1][2]hstack=3,drawtext=text='$n':x=6:y=6:fontsize=22:fontcolor=yellow:box=1:boxcolor=black@0.7" out/$n.jpg || echo FAIL $n
+          done < cliplist.txt
+          cd out; ls | wc -l
+          git init -q; git checkout -q -b tmp-s1229-framesout; git add .; git -c user.name=bot -c user.email=noreply@github.com commit -qm f
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1229-framesout

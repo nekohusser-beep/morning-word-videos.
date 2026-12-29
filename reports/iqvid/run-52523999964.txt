@@ -1,0 +1,50 @@
+=== KEYWORDS: morning prayer when everything feels out of control ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+morning prayer when everything feels o | 34 low       |   15.5K |     14K |  10% |  30%
+prayer for when everything is going wr | 41 medium    |  484.1K |    8.3K |  10% |  20%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (4): prayer for when everything is going wrong | prayer when everything seems to be going wrong | prayer when feeling down | prayer for when things are going wrong
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: be still and know that i am god prayer ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+be still and know that i am god prayer | 44 medium    |  498.8K |   15.1K |   0% |   0%
+be still and know that i am god breath | 33 low       |    1.6K |     231 |  40% |  60%
+MATCHING (1): be still and know that i am god breath prayer
+QUESTIONS (0): 
+RELATED (3): be still and know that i am god chant | be still and know that i am god grace for purpose | be still and know that i am god
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer to trust god when life is out of control ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer to trust god when life is out o | 43 medium    |  532.6K |   10.1K |  10% |  20%
+prayer to trust god in difficult times | 44 medium    |  823.2K |   13.6K |   0% |   0%
+how to trust god during difficult time | 42 medium    |  455.9K |    8.1K |   0% |   0%
+how to trust god when everything is go | 42 medium    |  360.5K |    6.3K |   0% |  10%
+MATCHING (0): 
+QUESTIONS (2): how to trust god during difficult times | how to trust god when everything is going wrong
+RELATED (3): prayer to trust god in difficult times | trusting god during difficult times | prayer to trust god
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: morning prayer to trust god ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+morning prayer to trust god            | 50 medium    |    198K |   54.6K |  60% |   0%
+morning prayer trust god completely an | 46 medium    |  492.7K |   33.8K |  10% |  10%
+morning prayer for god's guidance      | 42 medium    |  383.5K |   13.9K |  10% |  10%
+prayer to trust god                    | 49 medium    |  233.2K |    8.9K |  70% |   0%
+MATCHING (3): morning prayer trust god completely and watch him move | morning prayer trust god | trust god morning prayer
+QUESTIONS (0): 
+RELATED (9): morning prayer for god's guidance | prayer to trust god | prayer to trust god in difficult times | prayer to trust god completely | morning prayer to the lord | prayers to trust god | morning prayer to god | morning prayer for god | morning prayer for guidance
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: psalm 46:10 prayer ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+psalm 46:10 prayer                     | 29 low       |    7.1K |     477 |  50% |  80%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer for letting go and letting god ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer for letting go and letting god  | 42 medium    |  211.1K |    4.8K |  30% |  10%
+MATCHING (1): prayer of letting go and letting god
+QUESTIONS (0): 
+RELATED (1): prayer to let go and let god
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

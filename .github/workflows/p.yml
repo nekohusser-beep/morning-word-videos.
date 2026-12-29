@@ -1,0 +1,16 @@
+name: tmp-s1229-phonecheck
+on: {push: {branches: [tmp-s1229-phonecheck]}}
+permissions: {contents: write}
+jobs:
+  a:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: |
+          sudo apt-get install -y -qq ffmpeg >/dev/null 2>&1; pip install -q faster-whisper soundfile torch torchaudio librosa praat-parselmouth scipy imageio-ffmpeg
+          mkdir o; python3 voice-gate/check.py phone/*.mp4 > o/phone_gate.txt 2>&1 || true
+          cd o; git init -q; git checkout -q -b tmp-s1229-phonecheckout; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm a
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-s1229-phonecheckout

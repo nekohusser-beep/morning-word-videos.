@@ -19,18 +19,3 @@ jobs:
           PY
       - run: |
           mkdir o; cp heard.txt o/; cd o; git init -q; git checkout -q -b tmp-rot1229out; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm h; git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" tmp-rot1229out
-  parts:
-    runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        tag: [restore-jl225-v2, silent-ps135-v3, goodness-rm828-v3, strong-2co129-v2, peace-is263-v3, storm-ps10729-v2, stillness-ps4610-v2, alone-heb135-v2, shorts1229-sa-v2, shorts1229-sb-v1, shorts1229-sc-v3, shorts1229-sd-v2]
-    env: {GH_TOKEN: "${{ github.token }}", T: "${{ matrix.tag }}"}
-    steps:
-      - run: |
-          RID=$(for p in 1 2; do gh api "repos/${{ github.repository }}/releases?per_page=100&page=$p" --jq ".[]|select(.tag_name==\"$T\")|.id"; done | head -1)
-          AID=$(gh api "repos/${{ github.repository }}/releases/$RID/assets" --jq '.[]|select(.name|endswith("1080p.mp4"))|.id')
-          gh api -H "Accept: application/octet-stream" "repos/${{ github.repository }}/releases/assets/$AID" > out.mp4
-          mkdir up; sha256sum out.mp4 | cut -d' ' -f1 > up/sha.txt; split -b 90m -d -a 2 out.mp4 up/${T}_p; ls -la up
-          cd up; git init -q; git checkout -q -b up-v1229-$T; git add .; git -c user.name=b -c user.email=noreply@github.com commit -qm parts
-          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" up-v1229-$T

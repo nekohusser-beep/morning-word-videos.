@@ -1,0 +1,65 @@
+=== KEYWORDS: worried about tomorrow prayer ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+worried about tomorrow prayer          | 41 medium    |   47.6K |    6.7K |  30% |  40%
+prayer for not worrying                | 39 low       |  166.5K |    4.9K |   0% |   0%
+prayer when anxious and worried        | 37 low       |  271.3K |    3.4K |   0% |   0%
+worried prayer                         | 37 low       |   82.4K |    2.6K |   0% |   0%
+prayers about worry and fear           | 38 low       |  307.8K |    4.3K |   0% |   0%
+why doesn't god intervene to prevent e | 12 very low  |   40.8K |    1.1K |  10% |  50%
+how to stop worrying about tomorrow    | 36 low       |     19K |    7.7K |  10% |  30%
+when am worried about tomorrow i won't | 37 low       |   14.6M |  301.8K |   0% |   0%
+MATCHING (0): 
+QUESTIONS (4): why doesn't god intervene to prevent evil | how to stop worrying about tomorrow | when am worried about tomorrow i won't be overwhelmed | when i am worried about tomorrow
+RELATED (21): prayer for not worrying | prayer when anxious and worried | worried prayer | prayers about worry and fear | prayer for worrying about the future | prayer when in trouble | prayer about worry and stress | prayer for those who passed away | prayer when things are not going well | prayer when things are falling apart | prayer to cancel the plans of the enemy | do not worry morning prayer | prayer for a worried heart | prayer when you are worried | do not worry about tomorrow for tomorrow will worry about itself | bible verse don't worry about tomorrow | prayer in times of worry | do not worry about tomorrow bible verse | worry ends when faith begins | worried about tomorrow | worried about tomorrow maverick city
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer when you cant sleep at night ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer when you cant sleep at night    | 44 medium    |  790.5K |   26.8K |   0% |  10%
+prayer when you can't sleep at night   | 44 medium    |  947.5K |   29.5K |   0% |   0%
+MATCHING (0): 
+QUESTIONS (0): 
+RELATED (2): prayer when you can't sleep at night | pray to sleep at night
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: prayer for anxiety at night ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+prayer for anxiety at night            | 42 medium    |  296.9K |      5K |  10% |   0%
+prayer for anxiety and sleep           | 45 medium    |  624.6K |    8.6K |  40% |   0%
+prayer to help anxiety                 | 39 low       |  219.7K |    5.7K |   0% |   0%
+prayer for anxiety sleep               | 45 medium    |  753.3K |   17.6K |  30% |   0%
+MATCHING (1): night prayer for anxiety
+QUESTIONS (0): 
+RELATED (16): prayer for anxiety and sleep | prayer to help anxiety | prayer for anxiety sleep | prayer for uneasy feeling | prayer for nervousness and anxiety | prayers for anxiety while sleeping | prayer for sleep and anxiety | prayer when feeling anxious | prayer for anxiety before bed | nighttime prayer for anxiety | prayer for panic attack and anxiety | prayer against panic attacks | prayer for anxiety and fear | prayer for anxiety before sleep | prayer for anxiety and fear sleep | prayer for calming anxiety
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: how to forgive a parent who never apologized ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+how to forgive a parent who never apol | 31 low       |   49.6K |    1.2K |   0% |  40%
+how to forgive someone who never apolo | 29 low       |  203.7K |    3.6K |  10% |  10%
+how to forgive your parents for their  | 31 low       |     27K |     463 |   0% |  30%
+how to forgive your parents for hurtin | 31 low       |   27.9K |    3.8K |   0% |  30%
+MATCHING (0): 
+QUESTIONS (4): how to forgive someone who never apologized | how to forgive your parents for their mistakes | how to forgive your parents for hurting you | how to forgive someone who doesn't apologize
+RELATED (1): parents who never apologize
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: forgiving parents who hurt you ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+forgiving parents who hurt you         | 26 low       |   16.6K |     391 |   0% |  30%
+forgiving people who hurt you          | 34 low       |  285.8K |    3.9K |   0% |  10%
+forgive people who hurt you islam      | 28 low       |   62.2K |     660 |   0% |  20%
+how to forgive people who hurt you     | 40 medium    |  408.5K |    7.5K |   0% |   0%
+MATCHING (0): 
+QUESTIONS (1): how to forgive people who hurt you
+RELATED (2): forgiving people who hurt you | forgive people who hurt you islam
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: christian book on forgiving parents ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+christian book on forgiving parents    | 22 low       |   26.3K |    1.3K |   0% |  30%
+christian how to forgive yourself      | 38 low       |  172.1K |    1.7K |   0% |  10%
+forgiving yourself as a christian      | 33 low       |   60.2K |    1.4K |   0% |  20%
+christian teaching on forgiveness      | 39 low       |  347.5K |    6.6K |   0% |   0%
+how to forgive yourself as a christian | 38 low       |  187.4K |    1.6K |   0% |  20%
+why you should forgive your parents    | 30 low       |      6K |     148 |  10% |  70%
+what does the bible say about forgivin | 33 low       |   33.2K |    2.5K |  10% |  20%
+MATCHING (0): 
+QUESTIONS (3): how to forgive yourself as a christian | why you should forgive your parents | what does the bible say about forgiving yourself
+RELATED (5): christian how to forgive yourself | forgiving yourself as a christian | christian teaching on forgiveness | forgiveness story in the bible | forgiving my mother
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

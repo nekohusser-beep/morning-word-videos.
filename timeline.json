@@ -1,0 +1,178 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "STILL WAITING ON SORRY?",
+  "sents": [
+   {
+    "text": "There's a name in your head right now.",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 1.98
+   },
+   {
+    "text": "A parent who hurt you, and never once said sorry.",
+    "quote": false,
+    "t0": 2.16,
+    "t1": 5.555
+   }
+  ],
+  "text": "There's a name in your head right now. A parent who hurt you, and never once said sorry.",
+  "t0": 0.0,
+  "t1": 5.555
+ },
+ {
+  "i": 1,
+  "sec": 0,
+  "screen": "AT THE DOOR",
+  "sents": [
+   {
+    "text": "And you are still standing at the door, waiting for an apology that may never come.",
+    "quote": false,
+    "t0": 5.875,
+    "t1": 10.136
+   }
+  ],
+  "text": "And you are still standing at the door, waiting for an apology that may never come.",
+  "t0": 5.875,
+  "t1": 10.136
+ },
+ {
+  "i": 2,
+  "sec": 1,
+  "screen": "YOU CAN'T COLLECT IT",
+  "sents": [
+   {
+    "text": "Here is the hard truth.",
+    "quote": false,
+    "t0": 10.636,
+    "t1": 11.939
+   },
+   {
+    "text": "A parent cannot pay back a childhood.",
+    "quote": false,
+    "t0": 12.229,
+    "t1": 14.619
+   },
+   {
+    "text": "You cannot collect this debt.",
+    "quote": false,
+    "t0": 14.869,
+    "t1": 16.705
+   }
+  ],
+  "text": "Here is the hard truth. A parent cannot pay back a childhood. You cannot collect this debt.",
+  "t0": 10.636,
+  "t1": 16.705
+ },
+ {
+  "i": 3,
+  "sec": 2,
+  "screen": "THE SERVANT",
+  "sents": [
+   {
+    "text": "Jesus told about a servant who owed a debt he could never pay.",
+    "quote": false,
+    "t0": 17.205,
+    "t1": 20.223
+   },
+   {
+    "text": "And his master let it go.",
+    "quote": false,
+    "t0": 20.393,
+    "t1": 21.812
+   }
+  ],
+  "text": "Jesus told about a servant who owed a debt he could never pay. And his master let it go.",
+  "t0": 17.205,
+  "t1": 21.812
+ },
+ {
+  "i": 4,
+  "sec": 2,
+  "screen": "MATTHEW 18:27",
+  "sents": [
+   {
+    "text": "\"Then the lord of that servant was moved with compassion, and loosed him, and forgave him the debt.\"",
+    "quote": true,
+    "t0": 22.132,
+    "t1": 27.565
+   }
+  ],
+  "text": "\"Then the lord of that servant was moved with compassion, and loosed him, and forgave him the debt.\"",
+  "t0": 22.132,
+  "t1": 27.565
+ },
+ {
+  "i": 5,
+  "sec": 3,
+  "screen": "NOT THE SAME AS ACCESS",
+  "sents": [
+   {
+    "text": "Forgiving them is not the same as giving them access.",
+    "quote": false,
+    "t0": 28.065,
+    "t1": 30.776
+   },
+   {
+    "text": "It is letting go of the debt, so it stops holding you.",
+    "quote": false,
+    "t0": 31.147,
+    "t1": 34.169
+   }
+  ],
+  "text": "Forgiving them is not the same as giving them access. It is letting go of the debt, so it stops holding you.",
+  "t0": 28.065,
+  "t1": 34.169
+ },
+ {
+  "i": 6,
+  "sec": 4,
+  "screen": "PRAY THIS",
+  "sents": [
+   {
+    "text": "Lord, I release what they never paid.",
+    "quote": false,
+    "t0": 34.669,
+    "t1": 36.4
+   },
+   {
+    "text": "Heal what they never said sorry for.",
+    "quote": false,
+    "t0": 36.76,
+    "t1": 38.39
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 38.579,
+    "t1": 40.44
+   }
+  ],
+  "text": "Lord, I release what they never paid. Heal what they never said sorry for. In Jesus' name, Amen.",
+  "t0": 34.669,
+  "t1": 40.44
+ },
+ {
+  "i": 7,
+  "sec": 5,
+  "screen": "THE DEBT YOU'RE STILL COLLECTING",
+  "sents": [
+   {
+    "text": "The book is The Debt You're Still Collecting, from Kingdom Impact Shop.",
+    "quote": false,
+    "t0": 40.94,
+    "t1": 45.153
+   },
+   {
+    "text": "The link is in the description.",
+    "quote": false,
+    "t0": 45.3,
+    "t1": 46.783
+   }
+  ],
+  "text": "The book is The Debt You're Still Collecting, from Kingdom Impact Shop. The link is in the description.",
+  "t0": 40.94,
+  "t1": 46.783
+ }
+]

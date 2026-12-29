@@ -1,0 +1,28 @@
+name: voices-v2b
+on:
+  push:
+    branches: ['kve-14']
+permissions:
+  contents: write
+env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
+jobs:
+  qwen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {who: W, ins: "A Black American woman about 28 with a bright, warm, expressive voice, highly amused, smiling wide as she talks to her best friend on the phone. Clear words, playful and natural, close to the microphone."}
+          - {who: M, ins: "A Black American man about 45 with a deep, full, warm voice, talking to himself in his truck, worn out and fed up. Clear strong words, natural and real, close to the microphone."}
+          - {who: T, ins: "An American mother about 38 with a warm full voice, exasperated and at the end of her rope but still loving. Clear words, natural and real, close to the microphone."}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg sox libsndfile1 >/dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts soundfile numpy
+      - env: {WHO: "${{ matrix.who }}", INSTRUCT: "${{ matrix.ins }}"}
+        run: python tools/qwen.py && tar cf q2_${{ matrix.who }}.tar out && gh release upload four-shorts-1228 q2_${{ matrix.who }}.tar --clobber

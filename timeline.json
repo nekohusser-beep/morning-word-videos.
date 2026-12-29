@@ -1,0 +1,132 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "WORRIED ABOUT TOMORROW?",
+  "sents": [
+   {
+    "text": "Already worried about tomorrow, and today just started?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 2.847
+   }
+  ],
+  "text": "Already worried about tomorrow, and today just started?",
+  "t0": 0.0,
+  "t1": 2.847
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "TODAY IS ENOUGH",
+  "sents": [
+   {
+    "text": "Jesus said to carry today, and leave tomorrow with Him.",
+    "quote": false,
+    "t0": 3.347,
+    "t1": 6.323
+   }
+  ],
+  "text": "Jesus said to carry today, and leave tomorrow with Him.",
+  "t0": 3.347,
+  "t1": 6.323
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "MATTHEW 6:34",
+  "sents": [
+   {
+    "text": "\"Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof.\"",
+    "quote": true,
+    "t0": 6.823,
+    "t1": 14.238
+   }
+  ],
+  "text": "\"Take therefore no thought for the morrow: for the morrow shall take thought for the things of itself. Sufficient unto the day is the evil thereof.\"",
+  "t0": 6.823,
+  "t1": 14.238
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "PRAY THIS",
+  "sents": [
+   {
+    "text": "Lord, I leave tomorrow in Your hands.",
+    "quote": false,
+    "t0": 14.738,
+    "t1": 16.588
+   },
+   {
+    "text": "Give me just enough strength for today.",
+    "quote": false,
+    "t0": 16.778,
+    "t1": 18.508
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 18.638,
+    "t1": 20.452
+   }
+  ],
+  "text": "Lord, I leave tomorrow in Your hands. Give me just enough strength for today. In Jesus' name, Amen.",
+  "t0": 14.738,
+  "t1": 20.452
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "YOU ARE GOD",
+  "sents": [
+   {
+    "text": "I cannot control any of it, and I do not have to.",
+    "quote": false,
+    "t0": 20.952,
+    "t1": 23.48
+   },
+   {
+    "text": "You are God, and I am Yours.",
+    "quote": false,
+    "t0": 23.652,
+    "t1": 26.09
+   }
+  ],
+  "text": "I cannot control any of it, and I do not have to. You are God, and I am Yours.",
+  "t0": 20.952,
+  "t1": 26.09
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "PSALM 46:1",
+  "sents": [
+   {
+    "text": "\"God is our refuge and strength, a very present help in trouble.\"",
+    "quote": true,
+    "t0": 26.59,
+    "t1": 30.407
+   }
+  ],
+  "text": "\"God is our refuge and strength, a very present help in trouble.\"",
+  "t0": 26.59,
+  "t1": 30.407
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full morning prayer to trust God when life is out of control is on our channel.",
+    "quote": false,
+    "t0": 30.907,
+    "t1": 35.574
+   }
+  ],
+  "text": "The full morning prayer to trust God when life is out of control is on our channel.",
+  "t0": 30.907,
+  "t1": 35.574
+ }
+]

@@ -1,0 +1,38 @@
+name: voices-v2
+on:
+  push:
+    branches: ['kve-12']
+permissions:
+  contents: write
+env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
+jobs:
+  edge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: pip install -q edge-tts && python tools/edge.py && ls out | wc -l && tar cf edge.tar out && gh release upload four-shorts-1228 edge.tar --clobber
+  qwen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {who: W, ins: "A fun young Black American woman about 28, laughing so hard she can barely talk while reading a joke on her phone. Bright, playful, real laughter in the voice, natural and casual, like talking to a friend. Not a narrator."}
+          - {who: M, ins: "A tired Black American working man about 45, stuck in traffic after a long shift. Low, rough, warm natural voice, groaning and fed up, sighing. Real everyday speech. Not a narrator."}
+          - {who: T, ins: "A worn out American mother about 38 in a noisy kitchen. Exhausted, exasperated, half laughing, half about to cry, natural everyday speech. Not a narrator."}
+          - {who: G, ins: "A loving Southern Black grandmother about 72, softly praying over a newborn baby in her arms. Warm, rich, gentle, tender, full of faith, slow and heartfelt, natural breaths."}
+          - {who: C, ins: "A polished, classy saleswoman about 58 in an old luxury store. Smooth, confident, warm, a little proud of what she is selling, natural conversation. Clear American English."}
+          - {who: B, ins: "A sincere Black American man about 35 talking to a saleswoman. Smooth deep warm voice, calm and sure of himself, natural conversation. Not a narrator."}
+          - {who: A, ins: "A mighty angel speaking to a frightened old man. Deep, rich, strong yet gentle male voice, calm authority, unhurried and clear, full of kindness. American English, natural breaths."}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg sox libsndfile1 >/dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts soundfile numpy
+      - env: {WHO: "${{ matrix.who }}", INSTRUCT: "${{ matrix.ins }}"}
+        run: python tools/qwen.py && tar cf q_${{ matrix.who }}.tar out && gh release upload four-shorts-1228 q_${{ matrix.who }}.tar --clobber

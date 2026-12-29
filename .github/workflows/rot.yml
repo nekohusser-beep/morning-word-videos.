@@ -16,7 +16,7 @@ jobs:
           m=WhisperModel("medium.en",device="cpu",compute_type="int8")
           o=""
           for p in sorted(glob.glob("tests/rot/t_*.mp3")):
-              s,_=m.transcribe(p); o+=p.split("/")[-1]+" | "+" ".join(x.text.strip() for x in s)+"\n"
+              s,_=m.transcribe(p,condition_on_previous_text=False,vad_filter=True); o+=p.split("/")[-1]+" | "+" ".join(x.text.strip() for x in s)+"\n"
           open("heard.txt","w").write(o); print(o)
           PY
       - run: |

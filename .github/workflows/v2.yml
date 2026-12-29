@@ -1,0 +1,29 @@
+name: narrators-v2
+on:
+  push:
+    branches: ['kve-13']
+permissions:
+  contents: write
+env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
+jobs:
+  qwen:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {who: N1, ins: "A Black American storyteller in his fifties with a deep, rich, velvety baritone and a slight natural rasp. He leans in close to the microphone like he is telling you a secret, warm and intimate, with real breaths, emotion, and changes of pace. Unforgettable film narrator, never flat, never an announcer."}
+          - {who: N2, ins: "An older Southern Black man about 65 telling a story on his front porch at night. Gravelly, warm, wise, a little smile in his voice, musical Southern rhythm, natural pauses and breaths, full of feeling. A real person, never an announcer."}
+          - {who: N3, ins: "A young Black American man about 32, a spoken word poet. Smooth, low, expressive and suspenseful, clear words, alive and conversational, rises and falls with the story, real breaths. Never flat, never an announcer."}
+          - {who: N4, ins: "A Black American woman in her forties with a low, smoky, soulful alto. She tells the story like a mother and a poet, warm, dramatic and tender, clear words, real breaths, rich emotion. Never flat, never an announcer."}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg sox libsndfile1 >/dev/null
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
+          pip install -q qwen-tts soundfile numpy
+      - env: {WHO: "${{ matrix.who }}", INSTRUCT: "${{ matrix.ins }}"}
+        run: python tools/qwen_n.py && tar cf n_${{ matrix.who }}.tar out && gh release upload four-shorts-1228 n_${{ matrix.who }}.tar --clobber

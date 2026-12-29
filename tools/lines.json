@@ -1,0 +1,418 @@
+[
+{
+"n": "sarcasm",
+"v": "N",
+"p": [
+[
+"s01",
+"What if something is listening that cannot take a joke?"
+],
+[
+"s02",
+"A woman laughs at her phone and says,"
+]
+],
+"i": 0,
+"text": "What if something is listening that cannot take a joke? A woman laughs at her phone and says,"
+},
+{
+"n": "sarcasm",
+"v": "W",
+"p": [
+[
+"s02",
+"I'm dead. I am literally dead."
+]
+],
+"i": 1,
+"text": "I'm dead. I am literally dead."
+},
+{
+"n": "sarcasm",
+"v": "N",
+"p": [
+[
+"s03",
+"She was only kidding, but the little dark thing behind her couch does not understand jokes."
+],
+[
+"s04",
+"It heard her say the word dead, and it wrote that word down in its book."
+],
+[
+"s05",
+"A man stuck in traffic says,"
+]
+],
+"i": 2,
+"text": "She was only kidding, but the little dark thing behind her couch does not understand jokes. It heard her say the word dead, and it wrote that word down in its book. A man stuck in traffic says,"
+},
+{
+"n": "sarcasm",
+"v": "M",
+"p": [
+[
+"s05",
+"This job is killing me."
+]
+],
+"i": 3,
+"text": "This job is killing me."
+},
+{
+"n": "sarcasm",
+"v": "N",
+"p": [
+[
+"s06",
+"The dark thing writes that down too."
+],
+[
+"s07",
+"A tired mother says,"
+]
+],
+"i": 4,
+"text": "The dark thing writes that down too. A tired mother says,"
+},
+{
+"n": "sarcasm",
+"v": "T",
+"p": [
+[
+"s07",
+"These kids are driving me crazy."
+]
+],
+"i": 5,
+"text": "These kids are driving me crazy."
+},
+{
+"n": "sarcasm",
+"v": "N",
+"p": [
+[
+"s08",
+"Be honest, because you probably said one of those things this week."
+],
+[
+"s09",
+"Now, the Bible never says that a little dark thing is hiding behind your couch and taking notes, but it does say this about your words."
+],
+[
+"s10",
+"Death and life are in the power of the tongue: and they that love it shall eat the fruit thereof."
+],
+[
+"s12",
+"And Jesus said that every idle word that men shall speak,"
+],
+[
+"s13",
+"they shall give account thereof in the day of judgment."
+],
+[
+"s14",
+"So listen to a grandmother who is holding a new baby."
+]
+],
+"i": 6,
+"text": "Be honest, because you probably said one of those things this week. Now, the Bible never says that a little dark thing is hiding behind your couch and taking notes, but it does say this about your words. Death and life are in the power of the tongue: and they that love it shall eat the fruit thereof. And Jesus said that every idle word that men shall speak, they shall give account thereof in the day of judgment. So listen to a grandmother who is holding a new baby."
+},
+{
+"n": "sarcasm",
+"v": "G",
+"p": [
+[
+"s15",
+"Lord, bless this child, and keep him all his days."
+]
+],
+"i": 7,
+"text": "Lord, bless this child, and keep him all his days."
+},
+{
+"n": "sarcasm",
+"v": "N",
+"p": [
+[
+"s16",
+"That is a mouth doing what God built it to do."
+],
+[
+"s17",
+"Your words are seeds, so plant good ones today."
+],
+[
+"s18",
+"Type amen, and send this to a friend who needs to hear it."
+]
+],
+"i": 8,
+"text": "That is a mouth doing what God built it to do. Your words are seeds, so plant good ones today. Type amen, and send this to a friend who needs to hear it."
+},
+{
+"n": "wife",
+"v": "N",
+"p": [
+[
+"w01",
+"He walked into a store that sells wives."
+],
+[
+"w02",
+"Every wife stood in her own glass case,"
+],
+[
+"w03",
+"and every case had a price tag hanging on the door."
+],
+[
+"w04",
+"The clerk walked him down the row and said,"
+]
+],
+"i": 9,
+"text": "He walked into a store that sells wives. Every wife stood in her own glass case, and every case had a price tag hanging on the door. The clerk walked him down the row and said,"
+},
+{
+"n": "wife",
+"v": "C",
+"p": [
+[
+"w04",
+"This one cooks just like your grandmother."
+],
+[
+"w05",
+"This one has not missed a day at the gym in six years."
+],
+[
+"w06",
+"And this one runs her own company."
+]
+],
+"i": 10,
+"text": "This one cooks just like your grandmother. This one has not missed a day at the gym in six years. And this one runs her own company."
+},
+{
+"n": "wife",
+"v": "N",
+"p": [
+[
+"w07",
+"But he shook his head and said,"
+]
+],
+"i": 11,
+"text": "But he shook his head and said,"
+},
+{
+"n": "wife",
+"v": "B",
+"p": [
+[
+"w08",
+"I want one who has all of it, and she has to love God."
+]
+],
+"i": 12,
+"text": "I want one who has all of it, and she has to love God."
+},
+{
+"n": "wife",
+"v": "N",
+"p": [
+[
+"w09",
+"The clerk set her tablet down and looked at him for a second."
+]
+],
+"i": 13,
+"text": "The clerk set her tablet down and looked at him for a second."
+},
+{
+"n": "wife",
+"v": "C",
+"p": [
+[
+"w10",
+"Sir, we do not carry her here, and nobody else does either."
+]
+],
+"i": 14,
+"text": "Sir, we do not carry her here, and nobody else does either."
+},
+{
+"n": "wife",
+"v": "N",
+"p": [
+[
+"w11",
+"The Bible asked about that woman a long time ago."
+],
+[
+"w12",
+"Who can find a virtuous woman? for her price is far above rubies."
+],
+[
+"w13",
+"You cannot buy a woman like her, and here is why."
+],
+[
+"w14",
+"A prudent wife is from the LORD."
+],
+[
+"w15",
+"Now be honest, brother. You walked in with a long list for her,"
+],
+[
+"w16",
+"so what is on the list for you?"
+],
+[
+"w17",
+"Husbands, love your wives, even as Christ also loved the church,"
+],
+[
+"w18",
+"and gave himself for it."
+],
+[
+"w19",
+"So stop shopping and start praying,"
+],
+[
+"w20",
+"and become the husband that a woman like her is asking God for."
+],
+[
+"w21",
+"Type amen, and send this to a friend who is still looking."
+]
+],
+"i": 15,
+"text": "The Bible asked about that woman a long time ago. Who can find a virtuous woman? for her price is far above rubies. You cannot buy a woman like her, and here is why. A prudent wife is from the Lord. Now be honest, brother. You walked in with a long list for her, so what is on the list for you? Husbands, love your wives, even as Christ also loved the church, and gave himself for it. So stop shopping and start praying, and become the husband that a woman like her is asking God for. Type amen, and send this to a friend who is still looking."
+},
+{
+"n": "daniel",
+"v": "N",
+"p": [
+[
+"d01",
+"She prays every night and hears nothing back."
+],
+[
+"d02",
+"Daniel prayed for three weeks and heard nothing too,"
+],
+[
+"d03",
+"but Heaven answered him on day one."
+],
+[
+"d04",
+"For twenty-one days he ate no fine food, no meat and no wine."
+],
+[
+"d05",
+"Then one day by the river, a man dressed in linen stood in front of him."
+],
+[
+"d06",
+"His face was like lightning, and his eyes were like fire."
+],
+[
+"d07",
+"Daniel fell on his face."
+],
+[
+"d08",
+"Then a hand touched him, and the angel spoke."
+]
+],
+"i": 16,
+"text": "She prays every night and hears nothing back. Daniel prayed for three weeks and heard nothing too, but Heaven answered him on day one. For twenty-one days he ate no fine food, no meat and no wine. Then one day by the river, a man dressed in linen stood in front of him. His face was like lightning, and his eyes were like fire. Daniel fell on his face. Then a hand touched him, and the angel spoke."
+},
+{
+"n": "daniel",
+"v": "A",
+"p": [
+[
+"d09",
+"Fear not, Daniel:"
+],
+[
+"d10",
+"for from the first day that thou didst set thine heart to understand,"
+],
+[
+"d11",
+"and to chasten thyself before thy God,"
+],
+[
+"d12",
+"thy words were heard, and I am come for thy words."
+]
+],
+"i": 17,
+"text": "Fear not, Daniel: for from the first day that thou didst set thine heart to understand, and to chasten thyself before thy God, thy words were heard, and I am come for thy words."
+},
+{
+"n": "daniel",
+"v": "N",
+"p": [
+[
+"d13",
+"The answer left on the first day, so where had it been for three weeks?"
+]
+],
+"i": 18,
+"text": "The answer left on the first day, so where had it been for three weeks?"
+},
+{
+"n": "daniel",
+"v": "A",
+"p": [
+[
+"d14",
+"the prince of the kingdom of Persia withstood me one and twenty days:"
+],
+[
+"d15",
+"but, lo, Michael, one of the chief princes, came to help me."
+]
+],
+"i": 19,
+"text": "the prince of the kingdom of Persia withstood me one and twenty days: but, lo, Michael, one of the chief princes, came to help me."
+},
+{
+"n": "daniel",
+"v": "N",
+"p": [
+[
+"d16",
+"There was a fight over that answer, and Daniel never saw any of it."
+],
+[
+"d17",
+"You have prayed and heard nothing, and you thought God was not listening."
+],
+[
+"d18",
+"He heard you on the first day."
+],
+[
+"d19",
+"So do not quit on day twenty."
+],
+[
+"d20",
+"Type amen, and send this to a friend who is tired of waiting."
+]
+],
+"i": 20,
+"text": "There was a fight over that answer, and Daniel never saw any of it. You have prayed and heard nothing, and you thought God was not listening. He heard you on the first day. So do not quit on day twenty. Type amen, and send this to a friend who is tired of waiting."
+}
+]

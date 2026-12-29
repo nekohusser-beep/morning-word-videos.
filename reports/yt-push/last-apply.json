@@ -1,50 +1,21 @@
 {
- "7188n2zez3M-202612282145.json": [
+ "lost-books-long-hold.json": [
   {
-   "video_id": "7188n2zez3M",
+   "video_id": "Ar5T0pfubuY",
    "mode": "apply",
-   "time_utc": "2026-12-29T02:46:07",
+   "time_utc": "2026-12-29T13:05:17",
    "changed": [
-    "playlist PLFUwr_G3EjEI",
-    "playlist PLHiUbYqrFBJs",
-    "playlist PLfekl8f8NgP0"
+    "privacy -> private, schedule cleared",
+    "thumbnail"
    ],
    "skipped": [
     "metadata already matches"
    ],
-   "errors": [],
-   "live_title": "Worried About Your Family Tonight? Night Prayer for Protection Over My Home | Psalm 91 Prayer"
-  }
- ],
- "KVsB9n3FLtk-202612282145.json": [
-  {
-   "video_id": "KVsB9n3FLtk",
-   "mode": "apply",
-   "time_utc": "2026-12-29T02:46:10",
-   "changed": [
-    "playlist PLWCACU81qBPE"
+   "errors": [
+    "captions: 403 {'error': {'code': 403, 'message': 'Request had insufficient authentication scopes.', 'errors': [{'message': 'Insufficient Permission', 'domain': 'global', 'reason': 'insufficientPermissions'}], 'stat"
    ],
-   "skipped": [
-    "metadata already matches"
-   ],
-   "errors": [],
-   "live_title": "When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer"
-  }
- ],
- "LUIDcYIucKU-202612282145.json": [
-  {
-   "video_id": "LUIDcYIucKU",
-   "mode": "apply",
-   "time_utc": "2026-12-29T02:46:11",
-   "changed": [
-    "playlist PLHiUbYqrFBJs",
-    "playlist PLfekl8f8NgP0"
-   ],
-   "skipped": [
-    "metadata already matches"
-   ],
-   "errors": [],
-   "live_title": "Can't Sleep? Night Prayer for Anxiety Before Sleep | 1 Peter 5:7"
+   "live_title": "Missing Books of the Bible: What Happened to Them?",
+   "rollback": "reports/yt-push/rollback/Ar5T0pfubuY-20261229-130517.json"
   }
  ]
 }

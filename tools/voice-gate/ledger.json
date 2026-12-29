@@ -452,5 +452,23 @@
   "mos_min": 4.074,
   "flat": 0.039,
   "time_utc": "2026-12-28T23:20:44Z"
+ },
+ "e19e579a95b11d6a5e43f65942e52f624fc152d1f95493cdae48324aad430026": {
+  "pass": true,
+  "summary": "PASS mean 4.161 min 3.949 flat 0.0402",
+  "label": "Fourth-Man-in-the-Fire_v7.mp4",
+  "mos_mean": 4.161,
+  "mos_min": 3.949,
+  "flat": 0.0402,
+  "time_utc": "2026-12-29T00:57:37Z"
+ },
+ "7309dc887edcb740e3e63e2bfcf76bda1a66e96cadbe63202e88f0fe414920f3": {
+  "pass": true,
+  "summary": "PASS mean 4.161 min 3.949 flat 0.0402",
+  "label": "Fourth-Man-in-the-Fire_v8.mp4",
+  "mos_mean": 4.161,
+  "mos_min": 3.949,
+  "flat": 0.0402,
+  "time_utc": "2026-12-29T01:10:36Z"
  }
 }

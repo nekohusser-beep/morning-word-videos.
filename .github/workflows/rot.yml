@@ -6,14 +6,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -q faster-whisper
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: pip install -q 'av<14' faster-whisper
       - run: |
           python - <<'PY'
           import glob
           from faster_whisper import WhisperModel
           m=WhisperModel("medium.en",device="cpu",compute_type="int8")
           o=""
-          for p in sorted(glob.glob("tests/rot/*.mp3")):
+          for p in sorted(glob.glob("tests/rot/t_*.mp3")):
               s,_=m.transcribe(p); o+=p.split("/")[-1]+" | "+" ".join(x.text.strip() for x in s)+"\n"
           open("heard.txt","w").write(o); print(o)
           PY

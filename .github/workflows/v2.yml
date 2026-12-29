@@ -1,7 +1,7 @@
-name: cast-v3
+name: line-fix
 on:
   push:
-    branches: ['kve-16']
+    branches: ['kve-17']
 permissions:
   contents: write
 env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        k: [W0, W1, M0, M1, T0, T1, G0, G1, C0, C1, B0, B1, A0, A1]
+        k: [L]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,4 +22,4 @@ jobs:
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q qwen-tts soundfile numpy
       - env: {K: "${{ matrix.k }}"}
-        run: python tools/cast.py && tar cf cast_${{ matrix.k }}.tar out && gh release upload four-shorts-1228 cast_${{ matrix.k }}.tar --clobber
+        run: python tools/line.py && tar cf cast_${{ matrix.k }}.tar out && gh release upload four-shorts-1228 cast_${{ matrix.k }}.tar --clobber

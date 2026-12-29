@@ -1,0 +1,148 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "AWAKE AT 3 AM?",
+  "sents": [
+   {
+    "text": "Awake at three in the morning, alone with your thoughts again?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 2.91
+   }
+  ],
+  "text": "Awake at three in the morning, alone with your thoughts again?",
+  "t0": 0.0,
+  "t1": 2.91
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "THE DARK ISN'T DARK TO HIM",
+  "sents": [
+   {
+    "text": "What feels dark to you is not dark to Him.",
+    "quote": false,
+    "t0": 3.41,
+    "t1": 6.057
+   }
+  ],
+  "text": "What feels dark to you is not dark to Him.",
+  "t0": 3.41,
+  "t1": 6.057
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "PSALM 139:12",
+  "sents": [
+   {
+    "text": "\"Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.\"",
+    "quote": true,
+    "t0": 6.557,
+    "t1": 14.592
+   }
+  ],
+  "text": "\"Yea, the darkness hideth not from thee; but the night shineth as the day: the darkness and the light are both alike to thee.\"",
+  "t0": 6.557,
+  "t1": 14.592
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "PRAY THIS",
+  "sents": [
+   {
+    "text": "Jesus, sit with me in the dark.",
+    "quote": false,
+    "t0": 15.092,
+    "t1": 17.021
+   },
+   {
+    "text": "Quiet my thoughts, and let me rest in You.",
+    "quote": false,
+    "t0": 17.217,
+    "t1": 19.491
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 19.657,
+    "t1": 21.37
+   }
+  ],
+  "text": "Jesus, sit with me in the dark. Quiet my thoughts, and let me rest in You. In Jesus' name, Amen.",
+  "t0": 15.092,
+  "t1": 21.37
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "HE KNOWS YOU",
+  "sents": [
+   {
+    "text": "He knows every thought you never said out loud.",
+    "quote": false,
+    "t0": 21.87,
+    "t1": 24.385
+   }
+  ],
+  "text": "He knows every thought you never said out loud.",
+  "t0": 21.87,
+  "t1": 24.385
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "PSALM 139:2",
+  "sents": [
+   {
+    "text": "\"Thou knowest my downsitting and mine uprising, thou understandest my thought afar off.\"",
+    "quote": true,
+    "t0": 24.885,
+    "t1": 30.17
+   }
+  ],
+  "text": "\"Thou knowest my downsitting and mine uprising, thou understandest my thought afar off.\"",
+  "t0": 24.885,
+  "t1": 30.17
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "YOU ARE HERE",
+  "sents": [
+   {
+    "text": "But You are here.",
+    "quote": false,
+    "t0": 30.67,
+    "t1": 31.639
+   },
+   {
+    "text": "You never left me, and You never will.",
+    "quote": false,
+    "t0": 31.849,
+    "t1": 33.98
+   }
+  ],
+  "text": "But You are here. You never left me, and You never will.",
+  "t0": 30.67,
+  "t1": 33.98
+ },
+ {
+  "i": 7,
+  "sec": 7,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full night prayer for when you feel alone is on our channel.",
+    "quote": false,
+    "t0": 34.48,
+    "t1": 37.796
+   }
+  ],
+  "text": "The full night prayer for when you feel alone is on our channel.",
+  "t0": 34.48,
+  "t1": 37.796
+ }
+]

@@ -1,26 +1,18 @@
-name: clone-v2
+name: cast-v3
 on:
   push:
-    branches: ['kve-15']
+    branches: ['kve-16']
 permissions:
   contents: write
 env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
 jobs:
-  qwen:
+  cast:
     runs-on: ubuntu-latest
-    timeout-minutes: 150
+    timeout-minutes: 120
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - {who: N1, take: "0"}
-          - {who: N1, take: "1"}
-          - {who: N2, take: "0"}
-          - {who: N2, take: "1"}
-          - {who: N3, take: "0"}
-          - {who: N3, take: "1"}
-          - {who: N4, take: "0"}
-          - {who: N4, take: "1"}
+        k: [W0, W1, M0, M1, T0, T1, G0, G1, C0, C1, B0, B1, A0, A1]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -29,26 +21,5 @@ jobs:
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg sox libsndfile1 >/dev/null
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q qwen-tts soundfile numpy
-      - env: {WHO: "${{ matrix.who }}", TAKE: "${{ matrix.take }}"}
-        run: python tools/clone.py && tar cf c_${{ matrix.who }}_${{ matrix.take }}.tar out && gh release upload four-shorts-1228 c_${{ matrix.who }}_${{ matrix.take }}.tar --clobber
-  trucker:
-    runs-on: ubuntu-latest
-    timeout-minutes: 60
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with: {python-version: '3.11'}
-      - run: |
-          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg sox libsndfile1 >/dev/null
-          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
-          pip install -q qwen-tts soundfile numpy
-      - run: |
-          python - <<'PY'
-          import torch,numpy as np,soundfile as sf,os
-          from qwen_tts import Qwen3TTSModel
-          m=Qwen3TTSModel.from_pretrained("Qwen/Qwen3-TTS-12Hz-1.7B-VoiceDesign",device_map="cpu",dtype=torch.float32); os.makedirs('out',exist_ok=True)
-          I=["A Black American man about 45, a truck driver with a big deep resonant chest voice and a warm Southern accent, fed up at the end of a long day, speaking out loud to himself. Full voice, clear and strong.","A Black American working man about 50, deep full bass voice, tired but strong, complaining out loud with a big heavy sigh of frustration. Full voice, clear."]
-          for k in range(6):
-              torch.manual_seed(700+k); w,sr=m.generate_voice_design(text="Man, look at all this traffic. This job is killing me. I still have two more hours to go.",language="English",instruct=I[k%2]); sf.write(f"out/M_{k}.wav",np.asarray(w[0],np.float32).reshape(-1),int(sr))
-          PY
-          tar cf q3_M.tar out && gh release upload four-shorts-1228 q3_M.tar --clobber
+      - env: {K: "${{ matrix.k }}"}
+        run: python tools/cast.py && tar cf cast_${{ matrix.k }}.tar out && gh release upload four-shorts-1228 cast_${{ matrix.k }}.tar --clobber

@@ -1,18 +1,50 @@
 {
- "private-mway-20261228.json": [
+ "7188n2zez3M-202612282145.json": [
   {
-   "video_id": "TIjXxGeUl0I",
+   "video_id": "7188n2zez3M",
    "mode": "apply",
-   "time_utc": "2026-12-28T23:15:47",
+   "time_utc": "2026-12-29T02:46:07",
    "changed": [
-    "privacy -> private, schedule cleared"
+    "playlist PLFUwr_G3EjEI",
+    "playlist PLHiUbYqrFBJs",
+    "playlist PLfekl8f8NgP0"
    ],
    "skipped": [
     "metadata already matches"
    ],
    "errors": [],
-   "live_title": "No Way Out? God Will Make a Way | Prayer for a Breakthrough | Isaiah 43:19",
-   "rollback": "reports/yt-push/rollback/TIjXxGeUl0I-20261228-231548.json"
+   "live_title": "Worried About Your Family Tonight? Night Prayer for Protection Over My Home | Psalm 91 Prayer"
+  }
+ ],
+ "KVsB9n3FLtk-202612282145.json": [
+  {
+   "video_id": "KVsB9n3FLtk",
+   "mode": "apply",
+   "time_utc": "2026-12-29T02:46:10",
+   "changed": [
+    "playlist PLWCACU81qBPE"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer"
+  }
+ ],
+ "LUIDcYIucKU-202612282145.json": [
+  {
+   "video_id": "LUIDcYIucKU",
+   "mode": "apply",
+   "time_utc": "2026-12-29T02:46:11",
+   "changed": [
+    "playlist PLHiUbYqrFBJs",
+    "playlist PLfekl8f8NgP0"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Can't Sleep? Night Prayer for Anxiety Before Sleep | 1 Peter 5:7"
   }
  ]
 }

@@ -1,0 +1,176 @@
+[
+ {
+  "i": 0,
+  "sec": 0,
+  "screen": "FEEL ALONE TONIGHT?",
+  "sents": [
+   {
+    "text": "Feel alone tonight?",
+    "quote": false,
+    "t0": 0.0,
+    "t1": 1.27
+   }
+  ],
+  "text": "Feel alone tonight?",
+  "t0": 0.0,
+  "t1": 1.27
+ },
+ {
+  "i": 1,
+  "sec": 1,
+  "screen": "NOBODY SEES IT",
+  "sents": [
+   {
+    "text": "You smile through the day, and nobody knows how lonely the nights are.",
+    "quote": false,
+    "t0": 1.77,
+    "t1": 5.386
+   }
+  ],
+  "text": "You smile through the day, and nobody knows how lonely the nights are.",
+  "t0": 1.77,
+  "t1": 5.386
+ },
+ {
+  "i": 2,
+  "sec": 2,
+  "screen": "HEBREWS 13:5",
+  "sents": [
+   {
+    "text": "\"for he hath said, I will never leave thee, nor forsake thee.\"",
+    "quote": true,
+    "t0": 5.886,
+    "t1": 9.751
+   }
+  ],
+  "text": "\"for he hath said, I will never leave thee, nor forsake thee.\"",
+  "t0": 5.886,
+  "t1": 9.751
+ },
+ {
+  "i": 3,
+  "sec": 3,
+  "screen": "NEVER MEANS NEVER",
+  "sents": [
+   {
+    "text": "Never means never.",
+    "quote": false,
+    "t0": 10.251,
+    "t1": 11.167
+   },
+   {
+    "text": "Not tonight, not in this room, not in this feeling.",
+    "quote": false,
+    "t0": 11.381,
+    "t1": 14.064
+   }
+  ],
+  "text": "Never means never. Not tonight, not in this room, not in this feeling.",
+  "t0": 10.251,
+  "t1": 14.064
+ },
+ {
+  "i": 4,
+  "sec": 4,
+  "screen": "HE WAS ALONE FOR YOU",
+  "sents": [
+   {
+    "text": "Here is why you are never alone.",
+    "quote": false,
+    "t0": 14.564,
+    "t1": 16.527
+   },
+   {
+    "text": "On the night before the cross, His friends ran away.",
+    "quote": false,
+    "t0": 16.669,
+    "t1": 19.777
+   },
+   {
+    "text": "On the cross, He cried out.",
+    "quote": false,
+    "t0": 19.987,
+    "t1": 21.951
+   }
+  ],
+  "text": "Here is why you are never alone. On the night before the cross, His friends ran away. On the cross, He cried out.",
+  "t0": 14.564,
+  "t1": 21.951
+ },
+ {
+  "i": 5,
+  "sec": 5,
+  "screen": "MATTHEW 27:46",
+  "sents": [
+   {
+    "text": "\"My God, my God, why hast thou forsaken me?\"",
+    "quote": true,
+    "t0": 22.451,
+    "t1": 25.969
+   }
+  ],
+  "text": "\"My God, my God, why hast thou forsaken me?\"",
+  "t0": 22.451,
+  "t1": 25.969
+ },
+ {
+  "i": 6,
+  "sec": 6,
+  "screen": "SO YOU NEVER WILL BE",
+  "sents": [
+   {
+    "text": "He was left alone, so you would never have to be.",
+    "quote": false,
+    "t0": 26.469,
+    "t1": 29.421
+   },
+   {
+    "text": "He died for your sin, and three days later He walked out of the grave.",
+    "quote": false,
+    "t0": 29.531,
+    "t1": 33.921
+   }
+  ],
+  "text": "He was left alone, so you would never have to be. He died for your sin, and three days later He walked out of the grave.",
+  "t0": 26.469,
+  "t1": 33.921
+ },
+ {
+  "i": 7,
+  "sec": 7,
+  "screen": "YOU NEVER LEFT",
+  "sents": [
+   {
+    "text": "Lord, You never left me, and You never will.",
+    "quote": false,
+    "t0": 34.421,
+    "t1": 37.262
+   },
+   {
+    "text": "In Jesus' name, Amen.",
+    "quote": false,
+    "t0": 37.426,
+    "t1": 39.222
+   }
+  ],
+  "text": "Lord, You never left me, and You never will. In Jesus' name, Amen.",
+  "t0": 34.421,
+  "t1": 39.222
+ },
+ {
+  "i": 8,
+  "sec": 8,
+  "screen": "FULL PRAYER ON OUR CHANNEL",
+  "sents": [
+   {
+    "text": "The full night prayer for when you feel alone is on our channel.",
+    "quote": false,
+    "t0": 39.722,
+    "t1": 43.038
+   }
+  ],
+  "text": "The full night prayer for when you feel alone is on our channel.",
+  "t0": 39.722,
+  "t1": 43.038
+ }
+]

@@ -1,0 +1,18 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+moved Scared of What Might Happen? A Prayer for Worry an 2027-01-08 17:00:00 -> 2027-01-08 23:00:00
+[VOICE GATE] PASS Feel Like You Wasted This Year? Night Prayer for the Years t PASS mean 4.225 min 4.081 flat 0.0416
+2026-12-29-restore-jl225-v2.json -> S2vrpp5QhnM uploaded; goes public 2026-12-30T03:00:00Z 
+[VOICE GATE] PASS Feel Like God Isn't Listening? Morning Prayer When God Is Si PASS mean 4.231 min 4.1 flat 0.0428
+2026-12-31-silent-ps135-v3.json -> pkm7IyW4xsY uploaded; goes public 2026-12-31T11:00:00Z 
+[VOICE GATE] PASS Crying Over What You Lost This Year? A Night Prayer for Grie PASS mean 4.216 min 3.937 flat 0.0325
+2026-12-31-shorts1227-rsb-v2-cut.json -> keMhbVHm3x4 uploaded; goes public 2026-12-31T15:00:00Z 
+[VOICE GATE] PASS Feel Like You Wasted This Whole Year? A Prayer to Restore Wh PASS mean 4.281 min 4.204 flat 0.0402
+2026-12-31-shorts1227-rsa-v1-cut.json -> EGTD7iIoQR4 uploaded; goes public 2026-12-31T22:00:00Z 
+[VOICE GATE] PASS Nothing Going Right? Morning Prayer When Everything Goes Wro PASS mean 4.243 min 3.925 flat 0.0399
+2027-01-04-goodness-rm828-v3.json -> 5qC8sOZHmEM uploaded; goes public 2027-01-04T11:00:00Z 
+
+SUMMARY upload profile=bp done=5 failed=0 still queued=18
+=== profile bigskip ===
+profile: bigskip channel: Big Skip UCw_zfZtPSIg_LjQURb3o6MQ
+Nothing to upload.

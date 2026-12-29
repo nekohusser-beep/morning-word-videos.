@@ -3,8 +3,8 @@
   3
  ],
  "clips": {
-  "mirror_look": "https://videos.pexels.com/video-files/7311779/7311779-uhd_4096_2160_25fps.mp4",
   "f_wipe_tears": "https://videos.pexels.com/video-files/8428257/8428257-uhd_3840_2160_25fps.mp4",
+  "w_anxious": "https://videos.pexels.com/video-files/7273682/7273682-uhd_4096_2160_25fps.mp4",
   "d22_elder_window": "https://videos.pexels.com/video-files/7522206/7522206-uhd_3840_2160_25fps.mp4",
   "sitbed": "https://videos.pexels.com/video-files/8862327/8862327-uhd_4096_2160_25fps.mp4",
   "f_burn_paper": "https://videos.pexels.com/video-files/6037657/6037657-uhd_4096_2160_25fps.mp4",
@@ -22,8 +22,8 @@
  },
  "lines": [
   [
-   "mirror_look",
-   "f_wipe_tears"
+   "f_wipe_tears",
+   "w_anxious"
   ],
   [
    "d22_elder_window",

@@ -1,0 +1,24 @@
+{
+ "job": {
+  "video_id": "v5WX4dmDkc0",
+  "privacy": "private",
+  "thumbnail_file": "tools/yt-push/thumbs/lost-books-long.jpg"
+ },
+ "results": [
+  {
+   "video_id": "v5WX4dmDkc0",
+   "mode": "apply",
+   "time_utc": "2026-12-29T18:03:18",
+   "changed": [
+    "privacy -> private, schedule cleared",
+    "thumbnail"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Missing Books of the Bible: What Happened to Them?",
+   "rollback": "reports/yt-push/rollback/v5WX4dmDkc0-20261229-180319.json"
+  }
+ ]
+}

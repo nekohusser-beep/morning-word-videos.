@@ -1,0 +1,21 @@
+{
+ "job": {
+  "video_id": "5qC8sOZHmEM",
+  "thumbnail_file": "reports/sleep-shift/2026-12-27/goodness-thumbnail.jpg",
+  "playlist_names": [
+   "Morning Prayers | Start Your Day with God (KJV)"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "5qC8sOZHmEM",
+   "mode": "apply",
+   "time_utc": "2026-12-30T00:26:11",
+   "changed": [],
+   "skipped": [],
+   "errors": [
+    "thumbnail not found: reports/sleep-shift/2026-12-27/goodness-thumbnail.jpg"
+   ]
+  }
+ ]
+}

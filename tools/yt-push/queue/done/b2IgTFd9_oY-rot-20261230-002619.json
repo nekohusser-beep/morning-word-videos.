@@ -1,0 +1,25 @@
+{
+ "job": {
+  "video_id": "b2IgTFd9_oY",
+  "thumbnail_file": "tools/yt-push/thumbs/new-year-2027-prayer-thumbnail.jpg",
+  "playlist_names": [
+   "Morning Prayers | Start Your Day with God (KJV)"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "b2IgTFd9_oY",
+   "mode": "apply",
+   "time_utc": "2026-12-30T00:26:13",
+   "changed": [
+    "playlist PLWCACU81qBPE",
+    "thumbnail"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Scared of 2027? New Year Morning Prayer | Deuteronomy 31:8"
+  }
+ ]
+}

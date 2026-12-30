@@ -1,0 +1,21 @@
+{
+ "job": {
+  "video_id": "XMc5iKPwbws",
+  "thumbnail_file": "reports/sleep-shift/2026-12-28/strong-thumbnail.jpg",
+  "playlist_names": [
+   "Bible Verses for Sleep | KJV Scripture to Fall Asleep To"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "XMc5iKPwbws",
+   "mode": "apply",
+   "time_utc": "2026-12-30T00:26:12",
+   "changed": [],
+   "skipped": [],
+   "errors": [
+    "thumbnail not found: reports/sleep-shift/2026-12-28/strong-thumbnail.jpg"
+   ]
+  }
+ ]
+}

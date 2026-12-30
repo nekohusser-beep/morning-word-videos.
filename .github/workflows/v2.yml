@@ -1,7 +1,7 @@
 name: judge
 on:
   push:
-    branches: ['kve-21']
+    branches: ['kve-22']
 permissions:
   contents: write
 env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
@@ -12,13 +12,13 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        k: [J]
+        k: [V]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
       - run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg sox libsndfile1 >/dev/null
-          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q 'transformers<4.50' faster-whisper librosa numpy
+          pip install -q chatterbox-tts soundfile numpy librosa
       - env: {K: "${{ matrix.k }}"}
-        run: python tools/judge.py && tar cf cast_${{ matrix.k }}.tar out && gh release upload four-shorts-1228 cast_${{ matrix.k }}.tar --clobber
+        run: python tools/vc.py && mkdir -p ref2 && mv ref/* ref2/ && for f in out/*.wav; do ffmpeg -v error -y -i $f -ac 1 -ar 16000 ref/$(basename ${f%.wav}).mp3; done && pip install -q 'transformers<4.50' faster-whisper && python tools/judge.py && tar cf cast_${{ matrix.k }}.tar out && gh release upload four-shorts-1228 cast_${{ matrix.k }}.tar --clobber

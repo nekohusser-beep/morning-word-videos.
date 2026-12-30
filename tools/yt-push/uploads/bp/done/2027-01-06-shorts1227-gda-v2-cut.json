@@ -27,5 +27,10 @@
   "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1229-shorts1227-gda-v2-cut/shorts1227-gda-v2-cut_p00",
   "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1229-shorts1227-gda-v2-cut/shorts1227-gda-v2-cut_p01"
  ],
- "video_sha256": "398b2c20ce445bf2a18e2b7a5f65d22cd251d4d1e5a01c41eeebe2bd0e94f7d7"
+ "video_sha256": "398b2c20ce445bf2a18e2b7a5f65d22cd251d4d1e5a01c41eeebe2bd0e94f7d7",
+ "result": {
+  "time_utc": "2026-12-30T00:10:55",
+  "video_id": "OdU-HQqVe34",
+  "result": "uploaded; goes public 2027-01-06T17:00:00Z"
+ }
 }

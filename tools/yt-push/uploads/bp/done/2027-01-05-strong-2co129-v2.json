@@ -36,5 +36,10 @@
   "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1229-strong-2co129-v2/strong-2co129-v2_p01",
   "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1229-strong-2co129-v2/strong-2co129-v2_p02"
  ],
- "video_sha256": "36d83b14f938d084f36a93e74e0b28839fb0b0303d92fd8a8bd01ac7475856d0"
+ "video_sha256": "36d83b14f938d084f36a93e74e0b28839fb0b0303d92fd8a8bd01ac7475856d0",
+ "result": {
+  "time_utc": "2026-12-30T00:10:07",
+  "video_id": "XMc5iKPwbws",
+  "result": "uploaded; goes public 2027-01-06T01:30:00Z"
+ }
 }

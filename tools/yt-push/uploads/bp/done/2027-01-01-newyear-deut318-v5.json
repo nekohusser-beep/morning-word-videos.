@@ -43,5 +43,10 @@
   "Morning Prayers | Start Your Day with God (KJV)"
  ],
  "voice_fix": "Re-voiced Dec 26 2026 at natural speed (no stretch) from martyrs_ref_clean.wav, 66 takes checked by large-v3-turbo + UTMOS; release newyear-deut318-v4: voice gate PASS mean 4.42, worst 10 s 4.27, flatness 0.039. One line changed for the no-Christmas rule: 'next Christmas' -> 'this time next year'; 4 Christmas-table shots swapped out.",
- "edit_note": "v5: 'And subscribe, so you have somebody to pray with' cut out; moved to Jan 1 because the script says last year and this year"
+ "edit_note": "v5: 'And subscribe, so you have somebody to pray with' cut out; moved to Jan 1 because the script says last year and this year",
+ "result": {
+  "time_utc": "2026-12-30T00:08:01",
+  "video_id": "b2IgTFd9_oY",
+  "result": "uploaded; goes public 2027-01-01T11:00:00Z"
+ }
 }

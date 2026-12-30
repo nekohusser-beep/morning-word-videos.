@@ -40,3 +40,5 @@ GX8Y2g4wvy4 short public 2026-12-28T19:30:19Z cat 22 lang en tags 16 | Why Did P
 mHUGzePOAJk long private 2027-01-02T11:00:00Z cat 22 lang en tags 15 | Said Something You Regret? Morning Prayer to Guard Your Mouth | Psalm 141:3
 bDFAkHh-664 short public 2026-12-28T17:00:27Z cat 22 lang en tags 10 | Know You Were Wrong? Pray This Before You Say Sorry | Proverbs 28:13
 playlists: 20
+listed 925 public 816 not public (left out) 109
+snapshot: 208 videos, 13 reads kept

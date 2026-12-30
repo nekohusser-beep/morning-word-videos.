@@ -26,5 +26,10 @@
  "video_parts": [
   "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1229-shorts1226-pcb-v2-cut/shorts1226-pcb-v2-cut_p00"
  ],
- "video_sha256": "4db740b1fe1105d5d70a40adeccf50d88a68827301b0e7527f7c1146d43fc124"
+ "video_sha256": "4db740b1fe1105d5d70a40adeccf50d88a68827301b0e7527f7c1146d43fc124",
+ "result": {
+  "time_utc": "2026-12-30T00:13:16",
+  "video_id": "i6kYygosNR8",
+  "result": "uploaded; goes public 2027-01-08T23:00:00Z"
+ }
 }

@@ -1,7 +1,7 @@
-name: act
+name: judge
 on:
   push:
-    branches: ['kve-19']
+    branches: ['kve-20']
 permissions:
   contents: write
 env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
@@ -12,13 +12,13 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        k: [C_Vindemiatrix_1, C_Sami_0, G_Sulafat_2, G_Tova_0, T_Callirrhoe_2, T_Zali_0, B_Algieba_2, B_Algieba_0, B_Knox_2, M_Jett_0, M_Algenib_0, A_Charon_1]
+        k: [J]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
       - run: |
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg sox libsndfile1 >/dev/null
-          pip install -q chatterbox-tts soundfile numpy
+          pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q 'transformers<4.50' faster-whisper librosa numpy
       - env: {K: "${{ matrix.k }}"}
-        run: python tools/act.py && tar cf cast_${{ matrix.k }}.tar out && gh release upload four-shorts-1228 cast_${{ matrix.k }}.tar --clobber
+        run: python tools/judge.py && tar cf cast_${{ matrix.k }}.tar out && gh release upload four-shorts-1228 cast_${{ matrix.k }}.tar --clobber

@@ -1,0 +1,17 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+[VOICE GATE] PASS Praying the Same Prayer All Year? Don't Stop Asking | Luke 1 PASS mean 4.257 min 4.188 flat 0.0433
+2026-12-31-shorts1228-sa-v2-cut.json -> _iCAqGbNwsw uploaded; goes public 2027-01-01T01:30:00Z 
+[VOICE GATE] PASS Scared of 2027? New Year Morning Prayer | Deuteronomy 31:8 PASS mean 4.181 min 3.884 flat 0.0392
+2027-01-01-newyear-deut318-v5.json -> b2IgTFd9_oY uploaded; goes public 2027-01-01T11:00:00Z 
+[VOICE GATE] PASS Meant It for Evil Against You? God Meant It for Good | Genes PASS mean 4.291 min 4.129 flat 0.0357
+2027-01-05-shorts1227-gdb-v3-cut.json -> RWOkN3_KuRw uploaded; goes public 2027-01-05T17:00:00Z 
+[VOICE GATE] PASS Tired of Being the Strong One? Night Prayer for Strength Whe PASS mean 4.238 min 3.891 flat 0.0404
+2027-01-05-strong-2co129-v2.json -> XMc5iKPwbws uploaded; goes public 2027-01-06T01:30:00Z 
+[VOICE GATE] PASS Feel Like Nothing Is Going Right? God Is Working It for Your PASS mean 4.217 min 4.057 flat 0.0376
+2027-01-06-shorts1227-gda-v2-cut.json -> OdU-HQqVe34 uploaded; goes public 2027-01-06T17:00:00Z 
+
+SUMMARY upload profile=bp done=5 failed=0 still queued=16
+=== profile bigskip ===
+profile: bigskip channel: Big Skip UCw_zfZtPSIg_LjQURb3o6MQ
+Nothing to upload.

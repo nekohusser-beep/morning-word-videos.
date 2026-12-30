@@ -1,0 +1,11 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+[VOICE GATE] PASS Why Did Daniel's Answer Take 21 Days? It Left on Day 1 PASS mean 4.325 min 4.059 flat 0.0209
+2026-12-30-daniel-day-one-short.json -> qaQBU1Ij2gM uploaded; goes public 2026-12-30T19:30:00Z 
+[VOICE GATE] PASS What Happens When You Say "I'm Dead"? The Bible Answers PASS mean 4.316 min 3.819 flat 0.017
+2026-12-31-say-im-dead-short.json -> pp4PP_d3KUY uploaded; goes public 2026-12-31T19:30:00Z 
+
+SUMMARY upload profile=bp done=2 failed=0 still queued=0
+=== profile bigskip ===
+profile: bigskip channel: Big Skip UCw_zfZtPSIg_LjQURb3o6MQ
+Nothing to upload.

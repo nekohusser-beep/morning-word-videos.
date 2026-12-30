@@ -27,5 +27,10 @@
  ],
  "video_sha256": "e1f3e76dff0ad952ed9692a857419ab52dc7fc4595ab1552652550243a0f9d6e",
  "neko_ok": "Neko, build chat, Dec 29 2026 5:52 PM ET: '1 and 3 are actually decent. Like, it's ready to go out.' 6:08 PM ET (relayed by Lumi): 'pump one of those out per day'",
- "glasser": "Lumi run 06d73bf8, Dec 29 2026, $0.002"
+ "glasser": "Lumi run 06d73bf8, Dec 29 2026, $0.002",
+ "result": {
+  "time_utc": "2026-12-30T00:32:24",
+  "video_id": "pp4PP_d3KUY",
+  "result": "uploaded; goes public 2026-12-31T19:30:00Z"
+ }
 }

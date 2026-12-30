@@ -704,5 +704,23 @@
   "mos_min": 4.058,
   "flat": 0.041,
   "time_utc": "2026-12-30T00:22:14Z"
+ },
+ "a63cceea55a04ed3d567447e7afbd7443c0f19d21ac1c30d6f0bce3392dd287d": {
+  "pass": true,
+  "summary": "PASS mean 4.325 min 4.059 flat 0.0209",
+  "label": "Why Did Daniel's Answer Take 21 Days? It Left on Day 1",
+  "mos_mean": 4.325,
+  "mos_min": 4.059,
+  "flat": 0.0209,
+  "time_utc": "2026-12-30T00:32:21Z"
+ },
+ "e1f3e76dff0ad952ed9692a857419ab52dc7fc4595ab1552652550243a0f9d6e": {
+  "pass": true,
+  "summary": "PASS mean 4.316 min 3.819 flat 0.017",
+  "label": "What Happens When You Say \"I'm Dead\"? The Bible Answers",
+  "mos_mean": 4.316,
+  "mos_min": 3.819,
+  "flat": 0.017,
+  "time_utc": "2026-12-30T00:32:45Z"
  }
 }

@@ -1,0 +1,25 @@
+{
+ "job": {
+  "video_id": "S2vrpp5QhnM",
+  "thumbnail_file": "tools/yt-push/thumbs/rot-restore-thumbnail.jpg",
+  "playlist_names": [
+   "Bible Verses for Sleep | KJV Scripture to Fall Asleep To"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "S2vrpp5QhnM",
+   "mode": "apply",
+   "time_utc": "2026-12-30T00:28:45",
+   "changed": [
+    "playlist PLHiUbYqrFBJs",
+    "thumbnail"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Feel Like You Wasted This Year? Night Prayer for the Years the Locust Has Eaten | Joel 2:25"
+  }
+ ]
+}

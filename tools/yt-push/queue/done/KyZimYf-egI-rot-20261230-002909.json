@@ -1,0 +1,25 @@
+{
+ "job": {
+  "video_id": "KyZimYf-egI",
+  "thumbnail_file": "tools/yt-push/thumbs/rot-still-thumbnail.jpg",
+  "playlist_names": [
+   "Morning Prayers | Start Your Day with God (KJV)"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "KyZimYf-egI",
+   "mode": "apply",
+   "time_utc": "2026-12-30T00:28:41",
+   "changed": [
+    "playlist PLWCACU81qBPE",
+    "thumbnail"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Everything Out of Control? Morning Prayer to Trust God and Be Still | Psalm 46:10"
+  }
+ ]
+}

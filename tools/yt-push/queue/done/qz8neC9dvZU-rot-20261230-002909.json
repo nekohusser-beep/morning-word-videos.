@@ -1,0 +1,25 @@
+{
+ "job": {
+  "video_id": "qz8neC9dvZU",
+  "thumbnail_file": "tools/yt-push/thumbs/rot-alone-thumbnail.jpg",
+  "playlist_names": [
+   "Bible Verses for Sleep | KJV Scripture to Fall Asleep To"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "qz8neC9dvZU",
+   "mode": "apply",
+   "time_utc": "2026-12-30T00:29:01",
+   "changed": [
+    "playlist PLHiUbYqrFBJs",
+    "thumbnail"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Feel Alone Tonight? Night Prayer for Loneliness, God Will Never Leave You | Hebrews 13:5"
+  }
+ ]
+}

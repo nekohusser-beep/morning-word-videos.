@@ -1,0 +1,25 @@
+{
+ "job": {
+  "video_id": "5qC8sOZHmEM",
+  "thumbnail_file": "tools/yt-push/thumbs/rot-goodness-thumbnail.jpg",
+  "playlist_names": [
+   "Morning Prayers | Start Your Day with God (KJV)"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "5qC8sOZHmEM",
+   "mode": "apply",
+   "time_utc": "2026-12-30T00:28:37",
+   "changed": [
+    "playlist PLWCACU81qBPE",
+    "thumbnail"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Nothing Going Right? Morning Prayer When Everything Goes Wrong | Romans 8:28"
+  }
+ ]
+}

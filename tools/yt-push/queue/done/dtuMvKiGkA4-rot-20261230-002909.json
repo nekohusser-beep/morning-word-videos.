@@ -1,0 +1,25 @@
+{
+ "job": {
+  "video_id": "dtuMvKiGkA4",
+  "thumbnail_file": "tools/yt-push/thumbs/rot-storm-thumbnail.jpg",
+  "playlist_names": [
+   "Bible Verses for Sleep | KJV Scripture to Fall Asleep To"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "dtuMvKiGkA4",
+   "mode": "apply",
+   "time_utc": "2026-12-30T00:28:53",
+   "changed": [
+    "playlist PLHiUbYqrFBJs",
+    "thumbnail"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Storm Raging Tonight? Night Prayer for Peace in the Storm | Psalm 107:29"
+  }
+ ]
+}

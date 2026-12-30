@@ -1,0 +1,25 @@
+{
+ "job": {
+  "video_id": "xFLW0RUU8Uc",
+  "thumbnail_file": "tools/yt-push/thumbs/rot-peace-thumbnail.jpg",
+  "playlist_names": [
+   "Morning Prayers | Start Your Day with God (KJV)"
+  ]
+ },
+ "results": [
+  {
+   "video_id": "xFLW0RUU8Uc",
+   "mode": "apply",
+   "time_utc": "2026-12-30T00:29:05",
+   "changed": [
+    "playlist PLWCACU81qBPE",
+    "thumbnail"
+   ],
+   "skipped": [
+    "metadata already matches"
+   ],
+   "errors": [],
+   "live_title": "Woke Up Worried? Morning Prayer for Perfect Peace | Isaiah 26:3"
+  }
+ ]
+}

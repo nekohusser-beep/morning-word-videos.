@@ -1,0 +1,69 @@
+=== KEYWORDS: why did jesus wait for lazarus ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+why did jesus wait for lazarus         | 33 low       |    4.6K |     431 |  70% |  80%
+why did jesus want to raise lazarus    | 26 low       |   13.9K |    9.7K |   0% |  40%
+why did jesus wait 4 days to raise laz | 10 very low  |     374 |     283 |  40% |  80%
+why did jesus cry over lazarus         | 28 low       |   43.1K |    2.6K |   0% |  30%
+MATCHING (1): why did jesus wait 4 days to raise lazarus
+QUESTIONS (6): why did jesus want to raise lazarus | why did jesus wait 4 days to raise lazarus | why did jesus cry over lazarus | why did jesus weep over lazarus | why jesus used parables | why did jesus resurrect lazarus
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: lazarus come forth ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+lazarus come forth                     | 32 low       |  301.8K |   10.3K |  70% |  10%
+lazarus come forth carman              | 17 very low  |   25.9K |     337 |  70% |  40%
+lazarus come forth testimony           | 17 very low  |   24.4K |     292 |  30% |  50%
+lazarus come forth carman lyrics       | 10 very low  |   25.9K |     339 |  10% |  40%
+lazarus come forth the bishops         | 12 very low  |    9.8K |      61 |  50% |  50%
+lazarus come forth edit                | 20 low       |   72.6K |   12.6K |  20% |  40%
+lazarus come forth the chosen          | 18 very low  |  403.5K |   15.5K |  10% |  10%
+lazarus come forth sermon              | 19 very low  |   77.1K |     956 |   0% |  40%
+lazarus come forth karaoke             | 11 very low  |    2.1K |      32 |  30% |  70%
+lazarus come forth jesus of nazareth   | 23 low       |  403.5K |   12.6K |   0% |  30%
+who is lazarus in the bible            | 32 low       |   93.5K |    4.9K |   0% |   0%
+MATCHING (36): lazarus come forth carman | lazarus come forth testimony | lazarus come forth carman lyrics | lazarus come forth the bishops | lazarus come forth edit | lazarus come forth the chosen | lazarus come forth sermon | lazarus come forth karaoke | lazarus come forth jesus of nazareth | lazarus come forth john hall | the song lazarus come forth | sermon on lazarus come forth | lazarus come forth song | sermon lazarus come forth | lazarus come forth gospel song | lazarus come forth lyrics | lazarus come forth the last caretaker | lazarus come forth by carman | before lazarus come forth | bishop noel jones lazarus come forth | carman lazarus come forth official video | carmen singing lazarus come forth | lazarus come forth testimony edit | noel jones lazarus come forth | td jakes lazarus come forth | lazarus come forth live | lazarus come forth live today | lazarus come forth song lyrics | lazarus come forth meaning | nocturne 2026 s01e01 lazarus come forth | rccg prayer rain lazarus come forth | lazarus come forth speech | carmen song lazarus come forth | tommy walker lazarus come forth | lazarus come forth video | carman lazarus come forth video
+QUESTIONS (1): who is lazarus in the bible
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: jesus wept lazarus ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+jesus wept lazarus                     | 35 low       |  199.4K |   20.1K |  20% |  10%
+jesus wept lazarus the chosen          | 26 low       |   90.4K |   18.1K |   0% |  20%
+jesus wept over lazarus                | 24 low       |   45.2K |    8.2K |   0% |  20%
+jesus weeping for lazarus              | 27 low       |  153.4K |   19.3K |  10% |  10%
+why jesus wept over lazarus            | 26 low       |     78K |    8.4K |   0% |  20%
+why did jesus wept                     | 28 low       |   21.9K |    1.4K |   0% |  30%
+why jesus wept                         | 33 low       |   45.2K |    2.6K |  40% |  30%
+MATCHING (4): jesus wept lazarus the chosen | jesus wept over lazarus | why jesus wept over lazarus | lazarus died jesus wept
+QUESTIONS (3): why jesus wept over lazarus | why did jesus wept | why jesus wept
+RELATED (1): jesus weeping for lazarus
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: why did jesus wait two days ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+why did jesus wait two days            | 34 low       |      17 |     166 |  70% | 100%
+what did jesus do for 3 days           | 41 medium    |  298.3K |   20.2K |   0% |   0%
+what date did jesus die                | 37 low       |   49.1K |     13K |   0% |  20%
+where did jesus go for 3 days          | 42 medium    |  294.3K |   19.7K |  10% |   0%
+MATCHING (0): 
+QUESTIONS (6): what did jesus do for 3 days | what date did jesus die | where did jesus go for 3 days | why did jesus fast | where did jesus go when he died for 3 days | why did jesus go to hell for 3 days
+RELATED (0): 
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}
+=== KEYWORDS: jesus raises lazarus ===
+keyword | competition | top-10 median views | views/day landing on top 10 | titles using it | weak spots
+jesus raises lazarus                   | 32 low       |  350.6K |   18.5K |  40% |   0%
+jesus raises lazarus story             | 36 low       |    1.9M |   23.2K |   0% |   0%
+jesus raises lazarus from the dead sup | 28 low       |    3.8M |   33.9K |  10% |   0%
+jesus raises lazarus saddleback        | 21 low       |    1.9M |   21.7K |   0% |  20%
+jesus raises lazarus from the dead ser | 28 low       |    261K |    8.1K |   0% |   0%
+jesus raises lazarus from the dead bib | 35 low       |    1.9M |   22.6K |  10% |  30%
+jesus raises lazarus from the dead cho | 23 low       |   54.3K |   15.3K |  20% |  40%
+jesus raises lazarus from the dead kin | 14 very low  |   68.9K |   10.1K |   0% |  20%
+jesus raises lazarus from the dead son | 25 low       |   70.3K |     15K |   0% |  50%
+jesus raises lazarus edit              | 23 low       |     13K |   12.5K |  20% |  50%
+how jesus raised lazarus from the dead | 31 low       |  320.5K |   25.7K |   0% |  20%
+why did jesus raise lazarus from the d | 21 low       |   19.7K |   13.6K |  20% |  20%
+when jesus raised lazarus from the dea | 28 low       |  453.6K |   19.8K |   0% |   0%
+MATCHING (28): jesus raises lazarus story | jesus raises lazarus from the dead superbook | jesus raises lazarus saddleback | jesus raises lazarus from the dead sermon | jesus raises lazarus from the dead bible story | jesus raises lazarus from the dead chosen | jesus raises lazarus from the dead king of kings | jesus raises lazarus from the dead song | jesus raises lazarus edit | jesus raises lazarus from the dead the chosen | jesus raises lazarus from the dead | jesus raises lazarus the chosen | jesus raises lazarus from the dead in tamil | jesus raises lazarus from the dead full movie | jesus raises lazarus from the dead cartoon | jesus raises lazarus from the dead tagalog | jesus raises lazarus from death | jesus raises lazarus from dead | jesus raises lazarus chosen | jesus raises lazarus cartoon | jesus raises lazarus from the dead in hindi | jesus raises lazarus from the dead full scene | god's story jesus raises lazarus | jesus raises lazarus from the dead (john 11) | jesus raises lazarus from the dead jesus of nazareth | jesus of nazareth raises lazarus from the dead | sermon on jesus raises lazarus from the dead | jesus raises lazarus scene
+QUESTIONS (4): how jesus raised lazarus from the dead | why did jesus raise lazarus from the dead | when jesus raised lazarus from the dead | did jesus raise lazarus from the dead
+RELATED (11): jesus and lazarus animation | jesus and lazarus bible story | jesus raised lazarus gospel project | jesus and lazarus story in tamil | jesus and lazarus story in hindi | jesus and lazarus story | jesus and lazarus sermon | jesus and lazarus song | jesus and lazarus superbook | jesus and lazarus talk the chosen | jesus and lazarus talk
+TRENDS FROM RUNNER: {"ok": false, "why": "HTTP Error 429: unknown"}

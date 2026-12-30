@@ -1,0 +1,14 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+[VOICE GATE] PASS Storm Outside Tonight? A Prayer for Protection During a Stor PASS mean 4.2 min 3.822 flat 0.0391
+2027-01-10-shorts1226-psc-v3-cut.json -> 6-xFZGZp-P8 uploaded; goes public 2027-01-11T02:00:00Z 
+[VOICE GATE] PASS Everything Out of Control? Morning Prayer to Trust God and B PASS mean 4.209 min 4.001 flat 0.0439
+2027-01-11-stillness-ps4610-v2.json -> KyZimYf-egI uploaded; goes public 2027-01-11T11:00:00Z 
+[VOICE GATE] PASS Doing the Math Again Tonight? Night Prayer for Money Worries PASS mean 4.173 min 4.018 flat 0.0379
+2027-01-11-shorts1228-sd-v2-cut.json -> DKHZ1eg8I5g uploaded; goes public 2027-01-12T02:00:00Z 
+[VOICE GATE] PASS Feel Like God Stopped Listening? He Heard You the First Time PASS mean 4.186 min 4.079 flat 0.0419
+2027-01-12-shorts1228-sb-v2-cut.json -> h-9I9CCiaIY uploaded; goes public 2027-01-12T17:00:00Z 
+[VOICE GATE] PASS Feel Alone Tonight? Night Prayer for Loneliness, God Will Ne PASS mean 4.201 min 3.965 flat 0.0396
+2027-01-12-alone-heb135-v2.json -> qz8neC9dvZU uploaded; goes public 2027-01-13T01:30:00Z 
+
+SUMMARY upload profile=bp done=5 failed=0 still queued=6

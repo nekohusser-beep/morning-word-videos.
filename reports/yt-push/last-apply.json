@@ -1,130 +1,30 @@
 {
- "5qC8sOZHmEM-rot.json": [
+ "Aq6eUq2Clvs-rollback.json": [
   {
-   "video_id": "5qC8sOZHmEM",
+   "video_id": "Aq6eUq2Clvs",
    "mode": "apply",
-   "time_utc": "2026-12-30T00:28:37",
+   "time_utc": "2026-12-30T00:33:34",
    "changed": [
-    "playlist PLWCACU81qBPE",
-    "thumbnail"
+    "description"
    ],
-   "skipped": [
-    "metadata already matches"
-   ],
+   "skipped": [],
    "errors": [],
-   "live_title": "Nothing Going Right? Morning Prayer When Everything Goes Wrong | Romans 8:28"
+   "live_title": "Biblical Fasting Secrets for Spiritual Breakthrough",
+   "rollback": "reports/yt-push/rollback/Aq6eUq2Clvs-20261230-003334.json"
   }
  ],
- "KyZimYf-egI-rot.json": [
+ "KVsB9n3FLtk-guide.json": [
   {
-   "video_id": "KyZimYf-egI",
+   "video_id": "KVsB9n3FLtk",
    "mode": "apply",
-   "time_utc": "2026-12-30T00:28:41",
+   "time_utc": "2026-12-30T00:33:43",
    "changed": [
-    "playlist PLWCACU81qBPE",
-    "thumbnail"
+    "description"
    ],
-   "skipped": [
-    "metadata already matches"
-   ],
+   "skipped": [],
    "errors": [],
-   "live_title": "Everything Out of Control? Morning Prayer to Trust God and Be Still | Psalm 46:10"
-  }
- ],
- "S2vrpp5QhnM-rot.json": [
-  {
-   "video_id": "S2vrpp5QhnM",
-   "mode": "apply",
-   "time_utc": "2026-12-30T00:28:45",
-   "changed": [
-    "playlist PLHiUbYqrFBJs",
-    "thumbnail"
-   ],
-   "skipped": [
-    "metadata already matches"
-   ],
-   "errors": [],
-   "live_title": "Feel Like You Wasted This Year? Night Prayer for the Years the Locust Has Eaten | Joel 2:25"
-  }
- ],
- "XMc5iKPwbws-rot.json": [
-  {
-   "video_id": "XMc5iKPwbws",
-   "mode": "apply",
-   "time_utc": "2026-12-30T00:28:49",
-   "changed": [
-    "playlist PLHiUbYqrFBJs",
-    "thumbnail"
-   ],
-   "skipped": [
-    "metadata already matches"
-   ],
-   "errors": [],
-   "live_title": "Tired of Being the Strong One? Night Prayer for Strength When You're Exhausted | 2 Corinthians 12:9"
-  }
- ],
- "dtuMvKiGkA4-rot.json": [
-  {
-   "video_id": "dtuMvKiGkA4",
-   "mode": "apply",
-   "time_utc": "2026-12-30T00:28:53",
-   "changed": [
-    "playlist PLHiUbYqrFBJs",
-    "thumbnail"
-   ],
-   "skipped": [
-    "metadata already matches"
-   ],
-   "errors": [],
-   "live_title": "Storm Raging Tonight? Night Prayer for Peace in the Storm | Psalm 107:29"
-  }
- ],
- "pkm7IyW4xsY-rot.json": [
-  {
-   "video_id": "pkm7IyW4xsY",
-   "mode": "apply",
-   "time_utc": "2026-12-30T00:28:57",
-   "changed": [
-    "playlist PLWCACU81qBPE",
-    "thumbnail"
-   ],
-   "skipped": [
-    "metadata already matches"
-   ],
-   "errors": [],
-   "live_title": "Feel Like God Isn't Listening? Morning Prayer When God Is Silent | Psalm 13:5"
-  }
- ],
- "qz8neC9dvZU-rot.json": [
-  {
-   "video_id": "qz8neC9dvZU",
-   "mode": "apply",
-   "time_utc": "2026-12-30T00:29:01",
-   "changed": [
-    "playlist PLHiUbYqrFBJs",
-    "thumbnail"
-   ],
-   "skipped": [
-    "metadata already matches"
-   ],
-   "errors": [],
-   "live_title": "Feel Alone Tonight? Night Prayer for Loneliness, God Will Never Leave You | Hebrews 13:5"
-  }
- ],
- "xFLW0RUU8Uc-rot.json": [
-  {
-   "video_id": "xFLW0RUU8Uc",
-   "mode": "apply",
-   "time_utc": "2026-12-30T00:29:05",
-   "changed": [
-    "playlist PLWCACU81qBPE",
-    "thumbnail"
-   ],
-   "skipped": [
-    "metadata already matches"
-   ],
-   "errors": [],
-   "live_title": "Woke Up Worried? Morning Prayer for Perfect Peace | Isaiah 26:3"
+   "live_title": "When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer",
+   "rollback": "reports/yt-push/rollback/KVsB9n3FLtk-20261230-003343.json"
   }
  ]
 }

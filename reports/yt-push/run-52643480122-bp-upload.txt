@@ -1,0 +1,14 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+[VOICE GATE] PASS Woke Up Worried? Morning Prayer for Perfect Peace | Isaiah 2 cached: PASS mean 4.22 min 3.914 flat 0.0453
+2027-01-07-peace-is263-v3.json -> xFLW0RUU8Uc uploaded; goes public 2027-01-07T11:00:00Z 
+[VOICE GATE] PASS Everybody Leans on You? Night Prayer When You Are Tired of B PASS mean 4.266 min 4.219 flat 0.041
+2027-01-07-shorts1228-sc-v1-cut.json -> u0y8FpdXdeI uploaded; goes public 2027-01-08T02:00:00Z 
+[VOICE GATE] PASS Scared of What Might Happen? A Prayer for Worry and Anxiety  PASS mean 4.165 min 3.995 flat 0.0327
+2027-01-08-shorts1226-pcb-v2-cut.json -> i6kYygosNR8 uploaded; goes public 2027-01-08T23:00:00Z 
+[VOICE GATE] PASS Storm Raging Tonight? Night Prayer for Peace in the Storm |  cached: PASS mean 4.161 min 3.891 flat 0.0415
+2027-01-08-storm-ps10729-v2.json -> dtuMvKiGkA4 uploaded; goes public 2027-01-09T01:30:00Z 
+[VOICE GATE] PASS Worried the Second You Wake Up? A Prayer for Peace of Mind | PASS mean 4.099 min 3.872 flat 0.052
+2027-01-09-shorts1226-pca-v2-cut.json -> iNYRViwX7uU uploaded; goes public 2027-01-09T17:00:00Z 
+
+SUMMARY upload profile=bp done=5 failed=0 still queued=11

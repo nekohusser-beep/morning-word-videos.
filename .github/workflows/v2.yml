@@ -1,7 +1,7 @@
-name: line-fix
+name: depth
 on:
   push:
-    branches: ['kve-17']
+    branches: ['kve-18']
 permissions:
   contents: write
 env: {GH_TOKEN: "${{ github.token }}", GH_REPO: "${{ github.repository }}"}
@@ -12,7 +12,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        k: [L]
+        k: [D]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -22,4 +22,4 @@ jobs:
           pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu
           pip install -q qwen-tts soundfile numpy
       - env: {K: "${{ matrix.k }}"}
-        run: python tools/line.py && tar cf cast_${{ matrix.k }}.tar out && gh release upload four-shorts-1228 cast_${{ matrix.k }}.tar --clobber
+        run: python tools/depth.py && tar cf cast_${{ matrix.k }}.tar out && gh release upload four-shorts-1228 cast_${{ matrix.k }}.tar --clobber

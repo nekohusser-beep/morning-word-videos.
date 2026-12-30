@@ -1,0 +1,14 @@
+=== profile bp ===
+profile: bp channel: Blessed Prayers UCaKI8Xsi-MHu78UnJTY1xpg
+[VOICE GATE] PASS Life Out of Control? Be Still and Know That I Am God | Psalm PASS mean 4.276 min 4.03 flat 0.0408
+2027-01-13-shorts1229-sa-v2.json -> wSK6mW47kqs uploaded; goes public 2027-01-13T17:00:00Z 
+[VOICE GATE] PASS Feel Alone Tonight? He Will Never Leave You | Hebrews 13:5 PASS mean 4.245 min 4.021 flat 0.0371
+2027-01-14-shorts1229-sc-v3.json -> JbnQ_2PSoNs uploaded; goes public 2027-01-15T02:00:00Z 
+[VOICE GATE] PASS Feel Like You're Sinking? Lord, Save Me Prayer | Matthew 14: PASS mean 4.102 min 3.908 flat 0.045
+2027-01-15-shorts1226-psd-v3-cut.json -> ObTKKXOdms0 uploaded; goes public 2027-01-16T02:00:00Z 
+[VOICE GATE] PASS Worried About Tomorrow Already? Morning Prayer to Trust God  PASS mean 4.219 min 4.169 flat 0.0393
+2027-01-16-shorts1229-sb-v1.json -> FZ-82QqFEH8 uploaded; goes public 2027-01-16T17:00:00Z 
+[VOICE GATE] PASS Can't Sleep at Night? Prayer When You're Alone With Your Tho PASS mean 4.151 min 3.867 flat 0.0368
+2027-01-17-shorts1229-sd-v2.json -> kwBjLOm1eHM uploaded; goes public 2027-01-18T02:00:00Z 
+
+SUMMARY upload profile=bp done=5 failed=0 still queued=1

@@ -9,3 +9,5 @@ b2IgTFd9_oY | Scared of 2027? New Year Morning Prayer | Deuteronomy 31:8
   ERROR: thumbnail not found: reports/sleep-shift/2026-12-28/silent-thumbnail.jpg
   ERROR: thumbnail not found: reports/sleep-shift/2026-12-29/alone-thumbnail.jpg
   ERROR: thumbnail not found: reports/sleep-shift/2026-12-26/peace-thumbnail.jpg
+
+SUMMARY mode=apply jobs=9 failed=8

@@ -36,5 +36,10 @@
   "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1229-alone-heb135-v2/alone-heb135-v2_p01",
   "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1229-alone-heb135-v2/alone-heb135-v2_p02"
  ],
- "video_sha256": "94f75fd2a7daa3d9c409f84419fa4d8187b24635276e6ea03a1694bd5200a107"
+ "video_sha256": "94f75fd2a7daa3d9c409f84419fa4d8187b24635276e6ea03a1694bd5200a107",
+ "result": {
+  "time_utc": "2026-12-30T00:17:05",
+  "video_id": "qz8neC9dvZU",
+  "result": "uploaded; goes public 2027-01-13T01:30:00Z"
+ }
 }

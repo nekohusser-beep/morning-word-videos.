@@ -26,5 +26,10 @@
  "video_parts": [
   "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1229-shorts1228-sd-v2-cut/shorts1228-sd-v2-cut_p00"
  ],
- "video_sha256": "e696b42e1b8df2195f4c2490aba2f722531b0d1140228bbc709f3ea4ff19f6ad"
+ "video_sha256": "e696b42e1b8df2195f4c2490aba2f722531b0d1140228bbc709f3ea4ff19f6ad",
+ "result": {
+  "time_utc": "2026-12-30T00:16:33",
+  "video_id": "DKHZ1eg8I5g",
+  "result": "uploaded; goes public 2027-01-12T02:00:00Z"
+ }
 }

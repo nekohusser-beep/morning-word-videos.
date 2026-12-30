@@ -36,5 +36,10 @@
   "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1229-stillness-ps4610-v2/stillness-ps4610-v2_p01",
   "https://raw.githubusercontent.com/nekohusser-beep/morning-word-videos./up-v1229-stillness-ps4610-v2/stillness-ps4610-v2_p02"
  ],
- "video_sha256": "8cf83674300f57ae2cc0008b2cee435fbb52ab6f6c4d3b2c2807102902fb8838"
+ "video_sha256": "8cf83674300f57ae2cc0008b2cee435fbb52ab6f6c4d3b2c2807102902fb8838",
+ "result": {
+  "time_utc": "2026-12-30T00:15:28",
+  "video_id": "KyZimYf-egI",
+  "result": "uploaded; goes public 2027-01-11T11:00:00Z"
+ }
 }

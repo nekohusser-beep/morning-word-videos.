@@ -605,5 +605,50 @@
   "mos_min": 3.872,
   "flat": 0.052,
   "time_utc": "2026-12-30T00:13:53Z"
+ },
+ "ad0f8a6b3294237c1de14e9d0b66aee6c2ce2cb672297a9f81c835f1a3020742": {
+  "pass": true,
+  "summary": "PASS mean 4.2 min 3.822 flat 0.0391",
+  "label": "Storm Outside Tonight? A Prayer for Protection During a Storm | Psalm 46:1",
+  "mos_mean": 4.2,
+  "mos_min": 3.822,
+  "flat": 0.0391,
+  "time_utc": "2026-12-30T00:15:24Z"
+ },
+ "8cf83674300f57ae2cc0008b2cee435fbb52ab6f6c4d3b2c2807102902fb8838": {
+  "pass": true,
+  "summary": "PASS mean 4.209 min 4.001 flat 0.0439",
+  "label": "Everything Out of Control? Morning Prayer to Trust God and Be Still | Psalm 46:1",
+  "mos_mean": 4.209,
+  "mos_min": 4.001,
+  "flat": 0.0439,
+  "time_utc": "2026-12-30T00:16:28Z"
+ },
+ "e696b42e1b8df2195f4c2490aba2f722531b0d1140228bbc709f3ea4ff19f6ad": {
+  "pass": true,
+  "summary": "PASS mean 4.173 min 4.018 flat 0.0379",
+  "label": "Doing the Math Again Tonight? Night Prayer for Money Worries | Matthew 6:33",
+  "mos_mean": 4.173,
+  "mos_min": 4.018,
+  "flat": 0.0379,
+  "time_utc": "2026-12-30T00:16:46Z"
+ },
+ "9501940e0bcb66aaad34cbbcde3c5fe35d3e960ec0cbbfb01d534ff4c80d96a4": {
+  "pass": true,
+  "summary": "PASS mean 4.186 min 4.079 flat 0.0419",
+  "label": "Feel Like God Stopped Listening? He Heard You the First Time | 1 John 5:14",
+  "mos_mean": 4.186,
+  "mos_min": 4.079,
+  "flat": 0.0419,
+  "time_utc": "2026-12-30T00:17:01Z"
+ },
+ "94f75fd2a7daa3d9c409f84419fa4d8187b24635276e6ea03a1694bd5200a107": {
+  "pass": true,
+  "summary": "PASS mean 4.201 min 3.965 flat 0.0396",
+  "label": "Feel Alone Tonight? Night Prayer for Loneliness, God Will Never Leave You | Hebr",
+  "mos_mean": 4.201,
+  "mos_min": 3.965,
+  "flat": 0.0396,
+  "time_utc": "2026-12-30T00:17:59Z"
  }
 }

@@ -1,0 +1,206 @@
+{
+ "geo": "US",
+ "made_utc": "2026-12-30T18:04:57",
+ "items": [
+  {
+   "query": "nato",
+   "traffic": "1000+",
+   "pubDate": "Wed, 30 Dec 2026 09:50:00 -0800",
+   "news": [
+    {
+     "title": "Cuba\u2019s Military Was Once Feared. Now It Struggles Just to Get Fuel.",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Trump\u2019s Strike on Cuba Has Made It Harder to Negotiate the Deal He Wants",
+     "source": "WSJ"
+    },
+    {
+     "title": "The U.S. targeted Cuban drones. How sophisticated were the weapons?",
+     "source": "CBS News"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "donald trump shield of the americas",
+   "traffic": "2000+",
+   "pubDate": "Wed, 30 Dec 2026 09:40:00 -0800",
+   "news": [
+    {
+     "title": "Trump defends airstrike on Havana, vows to secure a \u2018free Cuba\u2019 and says Rubio has delivered U.S. terms \u2014 follow live updates",
+     "source": "Yahoo"
+    },
+    {
+     "title": "FULL: Trump defends Cuba strikes at Shield of the Americas meeting",
+     "source": "The Hill"
+    },
+    {
+     "title": "President Trump Participates in a Meeting with Leaders of the Shield of the Americas",
+     "source": "C-SPAN"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "eagles jalen hurts offseason future",
+   "traffic": "200+",
+   "pubDate": "Wed, 30 Dec 2026 09:40:00 -0800",
+   "news": [
+    {
+     "title": "Eagles' looming Jalen Hurts offseason decision seems more obvious each day",
+     "source": "Inside the Iggles"
+    },
+    {
+     "title": "Eagles News: Adam Schefter mentions Jalen Hurts amidst \u201clooming questions for franchise quarterbacks\u201d",
+     "source": "Bleeding Green Nation"
+    },
+    {
+     "title": "The Vermont Catamounts are winners of the America East Conference men's basketball championship game at Patrick Gym on Saturday",
+     "source": "Awful Announcing"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "dune 3 official release news",
+   "traffic": "500+",
+   "pubDate": "Wed, 30 Dec 2026 09:30:00 -0800",
+   "news": [
+    {
+     "title": "\u2018Dune: Part Three\u2019 set to hit Chinese theaters despite backlash over Dalai Lama comment",
+     "source": "NBC News"
+    },
+    {
+     "title": "'Dune: Part Three' Opening in China Despite Costume Controversy",
+     "source": "Gizmodo"
+    },
+    {
+     "title": "Dune: Part Three film to be released in China despite cancellation of premiere",
+     "source": "BBC"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "larry johnson ohio state",
+   "traffic": "1000+",
+   "pubDate": "Wed, 30 Dec 2026 09:20:00 -0800",
+   "news": [
+    {
+     "title": "Longtime Ohio State football defensive line coach Larry Johnson retires",
+     "source": "The Columbus Dispatch"
+    },
+    {
+     "title": "Larry Johnson Retiring After 13 Years as Ohio State\u2019s Defensive Line Coach",
+     "source": "Eleven Warriors"
+    },
+    {
+     "title": "Ohio State DL coach Larry Johnson retires, putting bow on stellar career",
+     "source": "247Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "lily rose depp",
+   "traffic": "1000+",
+   "pubDate": "Wed, 30 Dec 2026 09:10:00 -0800",
+   "news": [
+    {
+     "title": "\u2018Evil Film\u2019: Werwulf Viewers Debate if Movie Should\u2019ve Gotten NC-17 Rating for NSFW Content",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Werwulf Is Bleak, Brutal, and Beautiful",
+     "source": "Jacobin"
+    },
+    {
+     "title": "How Robert Eggers Mixes Horror With History in \u2018Werwulf\u2019",
+     "source": "The New York Times"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "toledo vs michigan",
+   "traffic": "5000+",
+   "pubDate": "Wed, 30 Dec 2026 09:00:00 -0800",
+   "news": [
+    {
+     "title": "Preview and prediction: Michigan basketball vs. Toledo",
+     "source": "On3"
+    },
+    {
+     "title": "Toledo at Michigan College Basketball Preview",
+     "source": "Maize n Brew"
+    },
+    {
+     "title": "Toledo vs Michigan Predictions, Start Time, Odds: NCAAB Picks for Wednesday",
+     "source": "Action Network"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "briggs cherry",
+   "traffic": "5000+",
+   "pubDate": "Wed, 30 Dec 2026 08:50:00 -0800",
+   "news": [
+    {
+     "title": "Seahawks Show 'Competitive Stamina' On Way To Their Fourth Straight Win",
+     "source": "Seattle Seahawks"
+    },
+    {
+     "title": "JSN's performance helps lift Seahawks to win, hurting Rams' playoff hopes",
+     "source": "ESPN"
+    },
+    {
+     "title": "Sean McVay takes blame for 'terrible' 4th-down call in loss to Seahawks as Rams near elimination",
+     "source": "NFL.com"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "kate middleton ring stack change",
+   "traffic": "2000+",
+   "pubDate": "Wed, 30 Dec 2026 08:50:00 -0800",
+   "news": [
+    {
+     "title": "Kate Middleton Makes a Major Change to Her $527K Ring Stack During Latest Appearance",
+     "source": "InStyle"
+    },
+    {
+     "title": "Did Kate Middleton Break Royal Protocol with Surprise Beauty Move on Christmas?",
+     "source": "People.com"
+    },
+    {
+     "title": "Princess Kate Broke One of Queen Elizabeth's Biggest Royal Style and Beauty Rules on Christmas Day",
+     "source": "Marie Claire"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "carlos alcaraz",
+   "traffic": "500+",
+   "pubDate": "Wed, 30 Dec 2026 08:50:00 -0800",
+   "news": [
+    {
+     "title": "Carlos Alcaraz, the best in the ATP under pressure",
+     "source": "MARCA"
+    },
+    {
+     "title": "Carlos Alcaraz in 2026: A Year of History",
+     "source": "Yahoo Sports"
+    },
+    {
+     "title": "'I am going to say something a little bit crazy' - Carlos Alcaraz defies conventional wisdom as bold injury assessment made",
+     "source": "Yardbarker"
+    }
+   ],
+   "hook": false
+  }
+ ]
+}

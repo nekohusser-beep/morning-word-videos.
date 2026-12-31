@@ -40,3 +40,5 @@ hvFRMGBsqLM short public 2026-12-29T17:00:10Z cat 22 lang en tags 10 | Said It A
 Ar5T0pfubuY long private 2026-12-29T13:04:00Z cat 22 lang en tags 18 | Missing Books of the Bible: What Happened to Them?
 KVsB9n3FLtk long public 2026-12-29T11:00:10Z cat 22 lang en tags 14 | When Life Doesn't Go as Planned, Pray This | Jeremiah 29:11 Morning Prayer
 playlists: 20
+listed 925 public 825 not public (left out) 100
+snapshot: 210 videos, 14 reads kept

@@ -1,0 +1,202 @@
+{
+ "geo": "US",
+ "made_utc": "2026-12-31T18:14:25",
+ "items": [
+  {
+   "query": "tim walz",
+   "traffic": "200+",
+   "pubDate": "Thu, 31 Dec 2026 10:00:00 -0800",
+   "news": [
+    {
+     "title": "Cheers & Jeers: The 2026 Minnesota news quiz",
+     "source": "Star Tribune"
+    },
+    {
+     "title": "From Operation Metro Surge to a DFL cakewalk \u2013 2026 in state government",
+     "source": "MinnPost"
+    },
+    {
+     "title": "MN Governor Walz prepares to exit office",
+     "source": "The Mighty 790 KFGO"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "nebraska football roster",
+   "traffic": "5000+",
+   "pubDate": "Thu, 31 Dec 2026 09:50:00 -0800",
+   "news": [
+    {
+     "title": "College basketball rankings: Red-hot Braden Frager on historic scoring streak for Nebraska",
+     "source": "CBS Sports"
+    },
+    {
+     "title": "No. 20 Huskers Sprint Past Chargers, 93-53 - University of Nebraska - Official Athletics Website",
+     "source": "huskers.com"
+    },
+    {
+     "title": "Frager's Heater Continues as No. 20 Nebrasketball Stomps New Haven",
+     "source": "Sports Illustrated"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "sandra bullock",
+   "traffic": "500+",
+   "pubDate": "Thu, 31 Dec 2026 09:40:00 -0800",
+   "news": [
+    {
+     "title": "Sandra Bullock Settles a 31-Year Debate About Her Classic '90s Hit, Says It \"Is a Christmas Movie\"",
+     "source": "IMDb"
+    },
+    {
+     "title": "\"To Grow Organic is Hard and Expensive\" : In 2007, Sandra Bullock Bought a $2.72 Million Ranch. She Turned It Into an Organic Avocado Farm",
+     "source": "Grazia"
+    },
+    {
+     "title": "Sandra Bullock confirms While You Were Sleeping is a Christmas film and settles the holiday movie debate",
+     "source": "KarloBag.eu"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "kaitlyn bristowe",
+   "traffic": "500+",
+   "pubDate": "Thu, 31 Dec 2026 09:40:00 -0800",
+   "news": [
+    {
+     "title": "Kaitlyn Bristowe Gets Candid About Her Feelings of Not Having a Family Yet: \u2018I Spend So Much Time in the Shoulds\u2019",
+     "source": "People.com"
+    },
+    {
+     "title": "Kaitlyn Bristowe, 41, Is Accepting Where She Is In Life: \u2018I Go Through the Shoulds All the Time\u2019",
+     "source": "Yahoo"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "aaron philo",
+   "traffic": "200+",
+   "pubDate": "Thu, 31 Dec 2026 09:40:00 -0800",
+   "news": [
+    {
+     "title": "Aaron Philo looks to cap Florida's turnaround with ReliaQuest Bowl victory",
+     "source": "On3"
+    },
+    {
+     "title": "Nebraska-Florida: What we're looking for and final predictions",
+     "source": "247Sports"
+    },
+    {
+     "title": "How to watch Florida vs. Nebraska: ReliaQuest Bowl live stream, TV channel, start time",
+     "source": "Yahoo Sports"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "abu dhabi",
+   "traffic": "200+",
+   "pubDate": "Thu, 31 Dec 2026 09:40:00 -0800",
+   "news": [
+    {
+     "title": "Israel, UAE seek to deepen ties as Eisenkot prepares for first Abu Dhabi visit",
+     "source": "The Jerusalem Post"
+    },
+    {
+     "title": "Staycations a 'pillar of support' for UAE hotels hoping for New Year's boost after Iran war challenges",
+     "source": "The National"
+    },
+    {
+     "title": "Israel, UAE hold intensive talks to arrange Eisenkot's first Abu Dhabi visit",
+     "source": "\u0648\u0643\u0627\u0644\u0629 \u0633\u0648\u0627 \u0627\u0644\u0625\u062e\u0628\u0627\u0631\u064a\u0629"
+    }
+   ],
+   "hook": true
+  },
+  {
+   "query": "james pearce jr",
+   "traffic": "20000+",
+   "pubDate": "Thu, 31 Dec 2026 09:20:00 -0800",
+   "news": [
+    {
+     "title": "Sources: Falcons to release Pearce after 2 fights with teammate Smith",
+     "source": "ESPN"
+    },
+    {
+     "title": "Falcons plan to release James Pearce",
+     "source": "NBC Sports"
+    },
+    {
+     "title": "Falcons\u2019 James Pearce Jr. to miss Saints game after pattern of disciplinary issues: Source",
+     "source": "The New York Times"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "gator game",
+   "traffic": "500+",
+   "pubDate": "Thu, 31 Dec 2026 09:20:00 -0800",
+   "news": [
+    {
+     "title": "Auburn achieves unthinkable: It makes reality of a bigger CFP tolerable",
+     "source": "USA Today"
+    },
+    {
+     "title": "5 thoughts after film: Auburn blows out Louisville to close 2026 season",
+     "source": "AL.com"
+    },
+    {
+     "title": "Brown accounts for 383 yards, 5 TDs as Auburn pummels Louisville in Gator Bowl",
+     "source": "ESPN"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "andy cohen partner",
+   "traffic": "10000+",
+   "pubDate": "Thu, 31 Dec 2026 09:10:00 -0800",
+   "news": [
+    {
+     "title": "Andy Cohen Is Engaged to Kevin Sobieski After More Than a Year of Dating",
+     "source": "People.com"
+    },
+    {
+     "title": "Andy Cohen announces engagement to Kevin Sobieski just hours before New Year\u2019s Eve 2027 show",
+     "source": "Page Six"
+    },
+    {
+     "title": "Andy Cohen and finance executive Kevin Sobieski are engaged: See the proposal pic",
+     "source": "Yahoo"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "duke clark",
+   "traffic": "500+",
+   "pubDate": "Thu, 31 Dec 2026 09:10:00 -0800",
+   "news": [
+    {
+     "title": "What college football bowl games are on today? Full schedule, info for Thursday, Dec. 31",
+     "source": "NBC Sports"
+    },
+    {
+     "title": "College Football Picks, Best Bets: Our Bowl Game Predictions for Thursday, Dec. 31",
+     "source": "Action Network"
+    },
+    {
+     "title": "New Year\u2019s Eve Bowl Slate: USC vs. Ole Miss Leads Four Games Worth Your Whole Day",
+     "source": "Yahoo Sports"
+    }
+   ],
+   "hook": false
+  }
+ ]
+}

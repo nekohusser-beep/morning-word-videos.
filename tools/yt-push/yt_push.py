@@ -951,6 +951,11 @@ def _publish_time(job):
         return ""
     now = dt.datetime.now(dt.timezone.utc).replace(tzinfo=None)
     t = _utc(w)
+    if job.get("exact_time"):  # Neko named the minute: keep it; a little late = public now; after 11:30 PM ET = stays private
+        if t >= now + dt.timedelta(minutes=2):
+            return t.strftime("%Y-%m-%dT%H:%M:00Z")
+        job["privacy"] = "public" if now < t + dt.timedelta(minutes=60) else "private"
+        return ""
     if t < now + dt.timedelta(minutes=10):
         t = now + dt.timedelta(minutes=20)
     return t.strftime("%Y-%m-%dT%H:%M:00Z")
@@ -993,6 +998,8 @@ def reslot(jobs):
             taken.add(_utc(w))
     last = None
     for path, _, job in [(j[1], 0, j[2]) for j in jobs]:
+        if job.get("exact_time"):
+            continue
         own = _utc(job["publish_at_utc"]) if job.get("publish_at_utc") else None
         floor = now + dt.timedelta(minutes=30)
         if last:
@@ -1013,6 +1020,7 @@ def upload_one(yt, job):
                "tags": fit_tags(job.get("tags", [])), "categoryId": str(job.get("category_id", "23")),
                "defaultLanguage": job.get("language", "en"), "defaultAudioLanguage": job.get("language", "en")}
     when = _publish_time(job)
+    print("publish", when or job.get("privacy"))
     meta = {"snippet": snippet, "status": _status(job, when)}
     src = job.get("video_url") or ",".join(job.get("video_parts", []))
     if job.get("video_parts"):

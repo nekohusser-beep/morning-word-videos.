@@ -1,0 +1,36 @@
+=== RIVAL BOARD (last 30 days) ===
+channel | subs | Shorts: posts, typical, best | long: posts, typical, best
+I've Got an Agent | 2 | 18, 28, 202 | 0, 0, 0
+InsiderForce | 106,000 | 12, 8,800, 82,157 | 6, 3,933, 28,017
+
+Their best uploads this month:
+82,157 | 91s | 5 Free GitHub Tools That Replace Expensive Paid Software [InsiderForce] https://youtu.be/zHXjQbSvxXA
+28,017 | 644s | How to Set Up Claude the Right Way (3 Files) [InsiderForce] https://youtu.be/vEoWZKTOzJs
+16,505 | 86s | 3 Free Claude Code Plugins That Scrape Any Website and Any Platform [InsiderForce] https://youtu.be/GSYlkcNTIAo
+14,926 | 89s | 4 MCPs That Make Claude Code and Codex Actually Work in the Real World [InsiderForce] https://youtu.be/rT7r3VnfE9g
+11,886 | 88s | Your Claude Code Agent Can Now Control Every App on Your Computer for Free [InsiderForce] https://youtu.be/MKFMl_MxdT4
+9,880 | 88s | Claude Can Now Create Fully Animated Videos in Whiteboard, 2D, or 3D Style With Narra [InsiderForce] https://youtu.be/viemuj8Y4xY
+9,381 | 665s | Why Every Developer Is Using a Mac [InsiderForce] https://youtu.be/sjUr7TmkrAc
+9,216 | 91s | 5 GitHub Repos for Claude Code You Need to Install Right Now [InsiderForce] https://youtu.be/1Gxzk6JUj58
+8,385 | 108s | Co-Inventor of ChatGPT Launches AI Model With Zero Hallucinations Called Jev [InsiderForce] https://youtu.be/v_or71zoRL8
+8,274 | 87s | 3 Claude Code Commands That Stop You Hitting Your Usage Limits Every Day [InsiderForce] https://youtu.be/HMYQqZfFsBQ
+5,398 | 105s | You Can Now Use Claude to Build a Voice AI That Talks to Your Real Customers [InsiderForce] https://youtu.be/Q8PIUw_-Ulw
+4,245 | 639s | Give Me 10 Minutes and I'll Make You Disgustingly Good With Claude for FREE [InsiderForce] https://youtu.be/tJNytCHTXk4
+4,112 | 92s | Local AI Agent Device That Watches How You Work and Takes Over Your Repetitive Admin  [InsiderForce] https://youtu.be/jCPqOB9sZuE
+3,621 | 661s | The 6 Layers Behind Every AI Company [InsiderForce] https://youtu.be/PWUXh4BM1dU
+3,028 | 657s | The 7 Levels of Building with Claude [InsiderForce] https://youtu.be/ibbldhLwij4
+2,928 | 93s | ChatGPT and CapCut Can Now Recreate Any Trending Video Style at Massive Scale [InsiderForce] https://youtu.be/Ifev_pTeBPU
+2,811 | 104s | Claude Can Now Read Your Kids Bedtime Stories in Your Own Voice [InsiderForce] https://youtu.be/eDrfQmJqem4
+1,244 | 621s | 12 Insane Claude Skills Blowing Up Right Now [InsiderForce] https://youtu.be/uOxXK4fNVXo
+202 | 32s | Why Your AI Coding Agent Feels Slow: The Hidden Layer [I've Got an Agent] https://youtu.be/49sZXnUwBOU
+131 | 30s | One Claude Skill Connects Almost Any App [I've Got an Agent] https://youtu.be/rJhjzU1YjOI
+119 | 36s | 7 Free Claude Code Skills Worth Installing [I've Got an Agent] https://youtu.be/5EYD56eVZrY
+97 | 30s | Why Claude Skills Stop AI Pages Looking the Same [I've Got an Agent] https://youtu.be/KVbcoKVQnA8
+62 | 30s | Why This Claude Code Setup Beats Building From Scratch [I've Got an Agent] https://youtu.be/Bew0jkpT1v8
+60 | 43s | Claude Marketing Skills: More Than 50 Free Skills [I've Got an Agent] https://youtu.be/rnYI73MmAUA
+42 | 31s | Why These 5 Claude Code MCP Servers Are Worth Adding [I've Got an Agent] https://youtu.be/msTW418Egkg
+32 | 32s | Why You Can Run AI Locally on a 4GB Graphics Card [I've Got an Agent] https://youtu.be/f0QEEO6rjEo
+30 | 47s | Claude Code for Beginners: 6 Moves for Non-Coders [I've Got an Agent] https://youtu.be/nvgvgv962cA
+27 | 29s | Claude Code Mods: What They Do [I've Got an Agent] https://youtu.be/Kir4XVUyn1s
+26 | 57s | Why Your AI Is Lying to You: 3 Problems and the Fix [I've Got an Agent] https://youtu.be/w6GR5cLNASU
+20 | 29s | Why I Let 5 AI Agents Run My Business on Night Shift [I've Got an Agent] https://youtu.be/JcS6kEky2NE

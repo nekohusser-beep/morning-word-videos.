@@ -1,0 +1,366 @@
+{
+ "rivals": [
+  {
+   "name": "I've Got an Agent",
+   "id": "UCmCu0fS_zy7K8U4rGTQWKJQ",
+   "subs": 2,
+   "shorts": {
+    "posts": 18,
+    "typical": 28.5,
+    "best": 202
+   },
+   "long": {
+    "posts": 0,
+    "typical": 0,
+    "best": 0
+   }
+  },
+  {
+   "name": "InsiderForce",
+   "id": "UC8L6EV01fAJ2A0sDpsQ-T5g",
+   "subs": 106000,
+   "shorts": {
+    "posts": 12,
+    "typical": 8800.5,
+    "best": 82157
+   },
+   "long": {
+    "posts": 6,
+    "typical": 3933.0,
+    "best": 28017
+   }
+  }
+ ],
+ "top": [
+  {
+   "id": "zHXjQbSvxXA",
+   "title": "5 Free GitHub Tools That Replace Expensive Paid Software",
+   "ch": "InsiderForce",
+   "chid": "UC8L6EV01fAJ2A0sDpsQ-T5g",
+   "at": "2026-12-04T15:31:04Z",
+   "sec": 91,
+   "views": 82157,
+   "likes": 5710,
+   "age": 27.366235295671295
+  },
+  {
+   "id": "vEoWZKTOzJs",
+   "title": "How to Set Up Claude the Right Way (3 Files)",
+   "ch": "InsiderForce",
+   "chid": "UC8L6EV01fAJ2A0sDpsQ-T5g",
+   "at": "2026-12-17T15:00:32Z",
+   "sec": 644,
+   "views": 28017,
+   "likes": 329,
+   "age": 14.387438999375
+  },
+  {
+   "id": "GSYlkcNTIAo",
+   "title": "3 Free Claude Code Plugins That Scrape Any Website and Any Platform",
+   "ch": "InsiderForce",
+   "chid": "UC8L6EV01fAJ2A0sDpsQ-T5g",
+   "at": "2026-12-02T15:15:01Z",
+   "sec": 86,
+   "views": 16505,
+   "likes": 913,
+   "age": 29.377381129004625
+  },
+  {
+   "id": "rT7r3VnfE9g",
+   "title": "4 MCPs That Make Claude Code and Codex Actually Work in the Real World",
+   "ch": "InsiderForce",
+   "chid": "UC8L6EV01fAJ2A0sDpsQ-T5g",
+   "at": "2026-12-14T15:05:17Z",
+   "sec": 89,
+   "views": 14926,
+   "likes": 755,
+   "age": 17.38414038826389
+  },
+  {
+   "id": "MKFMl_MxdT4",
+   "title": "Your Claude Code Agent Can Now Control Every App on Your Computer for Free",
+   "ch": "InsiderForce",
+   "chid": "UC8L6EV01fAJ2A0sDpsQ-T5g",
+   "at": "2026-12-07T16:07:19Z",
+   "sec": 88,
+   "views": 11886,
+   "likes": 645,
+   "age": 24.341061684560184
+  },
+  {
+   "id": "viemuj8Y4xY",
+   "title": "Claude Can Now Create Fully Animated Videos in Whiteboard, 2D, or 3D Style With Narration",
+   "ch": "InsiderForce",
+   "chid": "UC8L6EV01fAJ2A0sDpsQ-T5g",
+   "at": "2026-12-28T15:09:08Z",
+   "sec": 88,
+   "views": 9880,
+   "likes": 509,
+   "age": 3.3814667771527778
+  },
+  {
+   "id": "sjUr7TmkrAc",
+   "title": "Why Every Developer Is Using a Mac",
+   "ch": "InsiderForce",
+   "chid": "UC8L6EV01fAJ2A0sDpsQ-T5g",
+   "at": "2026-12-27T17:30:00Z",
+   "sec": 665,
+   "views": 9381,
+   "likes": 71,
+   "age": 4.283642703078704
+  },
+  {
+   "id": "1Gxzk6JUj58",
+   "title": "5 GitHub Repos for Claude Code You Need to Install Right Now",
+   "ch": "InsiderForce",
+   "chid": "UC8L6EV01fAJ2A0sDpsQ-T5g",
+   "at": "2026-12-18T15:04:14Z",
+   "sec": 91,
+   "views": 9216,
+   "likes": 460,
+   "age": 13.384869554930555
+  },
+  {
+   "id": "v_or71zoRL8",
+   "title": "Co-Inventor of ChatGPT Launches AI Model With Zero Hallucinations Called Jev",
+   "ch": "InsiderForce",
+   "chid": "UC8L6EV01fAJ2A0sDpsQ-T5g",
+   "at": "2026-12-21T15:03:59Z",
+   "sec": 108,
+   "views": 8385,
+   "likes": 390,
+   "age": 10.385043166041667
+  },
+  {
+   "id": "HMYQqZfFsBQ",
+   "title": "3 Claude Code Commands That Stop You Hitting Your Usage Limits Every Day",
+   "ch": "InsiderForce",
+   "chid": "UC8L6EV01fAJ2A0sDpsQ-T5g",
+   "at": "2026-12-09T15:08:55Z",
+   "sec": 87,
+   "views": 8274,
+   "likes": 384,
+   "age": 22.38161724011574
+  },
+  {
+   "id": "Q8PIUw_-Ulw",
+   "title": "You Can Now Use Claude to Build a Voice AI That Talks to Your Real Customers",
+   "ch": "InsiderForce",
+   "chid": "UC8L6EV01fAJ2A0sDpsQ-T5g",
+   "at": "2026-12-16T15:04:47Z",
+   "sec": 105,
+   "views": 5398,
+   "likes": 264,
+   "age": 15.384487610486111
+  },
+  {
+   "id": "tJNytCHTXk4",
+   "title": "Give Me 10 Minutes and I'll Make You Disgustingly Good With Claude for FREE",
+   "ch": "InsiderForce",
+   "chid": "UC8L6EV01fAJ2A0sDpsQ-T5g",
+   "at": "2026-12-20T18:00:15Z",
+   "sec": 639,
+   "views": 4245,
+   "likes": 76,
+   "age": 11.262635758634259
+  },
+  {
+   "id": "jCPqOB9sZuE",
+   "title": "Local AI Agent Device That Watches How You Work and Takes Over Your Repetitive Admin Work - Violoop",
+   "ch": "InsiderForce",
+   "chid": "UC8L6EV01fAJ2A0sDpsQ-T5g",
+   "at": "2026-12-11T15:07:10Z",
+   "sec": 92,
+   "views": 4112,
+   "likes": 173,
+   "age": 20.38283251789352
+  },
+  {
+   "id": "PWUXh4BM1dU",
+   "title": "The 6 Layers Behind Every AI Company",
+   "ch": "InsiderForce",
+   "chid": "UC8L6EV01fAJ2A0sDpsQ-T5g",
+   "at": "2026-12-12T21:30:27Z",
+   "sec": 661,
+   "views": 3621,
+   "likes": 88,
+   "age": 19.116663536412037
+  },
+  {
+   "id": "ibbldhLwij4",
+   "title": "The 7 Levels of Building with Claude",
+   "ch": "InsiderForce",
+   "chid": "UC8L6EV01fAJ2A0sDpsQ-T5g",
+   "at": "2026-12-22T15:00:06Z",
+   "sec": 657,
+   "views": 3028,
+   "likes": 63,
+   "age": 9.387739925300925
+  },
+  {
+   "id": "Ifev_pTeBPU",
+   "title": "ChatGPT and CapCut Can Now Recreate Any Trending Video Style at Massive Scale",
+   "ch": "InsiderForce",
+   "chid": "UC8L6EV01fAJ2A0sDpsQ-T5g",
+   "at": "2026-12-30T15:04:16Z",
+   "sec": 93,
+   "views": 2928,
+   "likes": 120,
+   "age": 1.3848464067824073
+  },
+  {
+   "id": "eDrfQmJqem4",
+   "title": "Claude Can Now Read Your Kids Bedtime Stories in Your Own Voice",
+   "ch": "InsiderForce",
+   "chid": "UC8L6EV01fAJ2A0sDpsQ-T5g",
+   "at": "2026-12-23T15:04:23Z",
+   "sec": 104,
+   "views": 2811,
+   "likes": 125,
+   "age": 8.384765388263888
+  },
+  {
+   "id": "uOxXK4fNVXo",
+   "title": "12 Insane Claude Skills Blowing Up Right Now",
+   "ch": "InsiderForce",
+   "chid": "UC8L6EV01fAJ2A0sDpsQ-T5g",
+   "at": "2026-12-31T21:00:29Z",
+   "sec": 621,
+   "views": 1244,
+   "likes": 91,
+   "age": 0.13747372159722224
+  },
+  {
+   "id": "49sZXnUwBOU",
+   "title": "Why Your AI Coding Agent Feels Slow: The Hidden Layer",
+   "ch": "I've Got an Agent",
+   "chid": "UCmCu0fS_zy7K8U4rGTQWKJQ",
+   "at": "2026-12-16T23:00:07Z",
+   "sec": 32,
+   "views": 202,
+   "likes": 4,
+   "age": 15.054395017893519
+  },
+  {
+   "id": "rJhjzU1YjOI",
+   "title": "One Claude Skill Connects Almost Any App",
+   "ch": "I've Got an Agent",
+   "chid": "UCmCu0fS_zy7K8U4rGTQWKJQ",
+   "at": "2026-12-30T14:02:43Z",
+   "sec": 30,
+   "views": 131,
+   "likes": 1,
+   "age": 1.427589462337963
+  },
+  {
+   "id": "5EYD56eVZrY",
+   "title": "7 Free Claude Code Skills Worth Installing",
+   "ch": "I've Got an Agent",
+   "chid": "UCmCu0fS_zy7K8U4rGTQWKJQ",
+   "at": "2026-12-31T18:14:27Z",
+   "sec": 36,
+   "views": 119,
+   "likes": 0,
+   "age": 0.25277464752314815
+  },
+  {
+   "id": "KVbcoKVQnA8",
+   "title": "Why Claude Skills Stop AI Pages Looking the Same",
+   "ch": "I've Got an Agent",
+   "chid": "UCmCu0fS_zy7K8U4rGTQWKJQ",
+   "at": "2026-12-16T15:00:08Z",
+   "sec": 30,
+   "views": 97,
+   "likes": 3,
+   "age": 15.387716777152779
+  },
+  {
+   "id": "Bew0jkpT1v8",
+   "title": "Why This Claude Code Setup Beats Building From Scratch",
+   "ch": "I've Got an Agent",
+   "chid": "UCmCu0fS_zy7K8U4rGTQWKJQ",
+   "at": "2026-12-15T05:46:53Z",
+   "sec": 30,
+   "views": 62,
+   "likes": 2,
+   "age": 16.771918166041665
+  },
+  {
+   "id": "rnYI73MmAUA",
+   "title": "Claude Marketing Skills: More Than 50 Free Skills",
+   "ch": "I've Got an Agent",
+   "chid": "UCmCu0fS_zy7K8U4rGTQWKJQ",
+   "at": "2026-12-30T01:10:31Z",
+   "sec": 43,
+   "views": 60,
+   "likes": 0,
+   "age": 1.963839462337963
+  },
+  {
+   "id": "msTW418Egkg",
+   "title": "Why These 5 Claude Code MCP Servers Are Worth Adding",
+   "ch": "I've Got an Agent",
+   "chid": "UCmCu0fS_zy7K8U4rGTQWKJQ",
+   "at": "2026-12-17T15:00:08Z",
+   "sec": 31,
+   "views": 42,
+   "likes": 0,
+   "age": 14.387716777152779
+  },
+  {
+   "id": "f0QEEO6rjEo",
+   "title": "Why You Can Run AI Locally on a 4GB Graphics Card",
+   "ch": "I've Got an Agent",
+   "chid": "UCmCu0fS_zy7K8U4rGTQWKJQ",
+   "at": "2026-12-15T23:00:36Z",
+   "sec": 32,
+   "views": 32,
+   "likes": 0,
+   "age": 16.05405936974537
+  },
+  {
+   "id": "nvgvgv962cA",
+   "title": "Claude Code for Beginners: 6 Moves for Non-Coders",
+   "ch": "I've Got an Agent",
+   "chid": "UCmCu0fS_zy7K8U4rGTQWKJQ",
+   "at": "2026-12-22T17:00:32Z",
+   "sec": 47,
+   "views": 30,
+   "likes": 0,
+   "age": 9.304105666041666
+  },
+  {
+   "id": "Kir4XVUyn1s",
+   "title": "Claude Code Mods: What They Do",
+   "ch": "I've Got an Agent",
+   "chid": "UCmCu0fS_zy7K8U4rGTQWKJQ",
+   "at": "2026-12-31T00:13:50Z",
+   "sec": 29,
+   "views": 27,
+   "likes": 0,
+   "age": 1.0032028882638888
+  },
+  {
+   "id": "w6GR5cLNASU",
+   "title": "Why Your AI Is Lying to You: 3 Problems and the Fix",
+   "ch": "I've Got an Agent",
+   "chid": "UCmCu0fS_zy7K8U4rGTQWKJQ",
+   "at": "2026-12-17T23:00:12Z",
+   "sec": 57,
+   "views": 26,
+   "likes": 1,
+   "age": 14.054337147523148
+  },
+  {
+   "id": "JcS6kEky2NE",
+   "title": "Why I Let 5 AI Agents Run My Business on Night Shift",
+   "ch": "I've Got an Agent",
+   "chid": "UCmCu0fS_zy7K8U4rGTQWKJQ",
+   "at": "2026-12-14T16:43:41Z",
+   "sec": 29,
+   "views": 20,
+   "likes": 1,
+   "age": 17.315807054930556
+  }
+ ]
+}

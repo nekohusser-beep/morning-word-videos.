@@ -81,8 +81,8 @@ if PROFILE == "bigskip":
     TOKEN_FILE = os.path.join(HERE, "signin-bigskip.enc")
     QUEUE = os.path.join(HERE, "queue-bigskip")
     DONE = os.path.join(QUEUE, "done")
-elif PROFILE == "iga":           # I've Got An Agent, @IveGotAnAgent (Neko Dec 31 2026). Id is filled by the first "check" run.
-    CHANNEL_ID = os.environ.get("YTP_IGA_CHANNEL", "") or "@IveGotAnAgent"
+elif PROFILE == "iga":           # I've Got An Agent, @IveGotAnAgent (Neko Dec 31 2026)
+    CHANNEL_ID = "UCmCu0fS_zy7K8U4rGTQWKJQ"
     CHANNEL_NAME = "I've Got An Agent"
     TOKEN_FILE = os.path.join(HERE, "signin-iga.enc")
     QUEUE = os.path.join(HERE, "queue-iga")

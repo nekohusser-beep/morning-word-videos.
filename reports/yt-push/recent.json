@@ -1,6 +1,30 @@
 {
- "made_utc": "2027-01-01T03:27:00.077940Z",
+ "made_utc": "2027-01-01T17:41:29.839099Z",
  "videos": [
+  {
+   "id": "POT_3TbHX5Q",
+   "title": "Don't Know Which Way to Go? Prayer for Divine Direction | Psalm 143:8",
+   "published_utc": "2027-01-01T17:00:16Z",
+   "publish_at_utc": null,
+   "privacy": "public",
+   "kind": "short",
+   "seconds": 44,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 10
+  },
+  {
+   "id": "b2IgTFd9_oY",
+   "title": "Scared of 2027? New Year Morning Prayer | Deuteronomy 31:8",
+   "published_utc": "2027-01-01T11:00:13Z",
+   "publish_at_utc": null,
+   "privacy": "public",
+   "kind": "long",
+   "seconds": 497,
+   "categoryId": "22",
+   "language": "en",
+   "tag_count": 15
+  },
   {
    "id": "_iCAqGbNwsw",
    "title": "Praying the Same Prayer All Year? Don't Stop Asking | Luke 18:1",
@@ -446,18 +470,6 @@
    "tag_count": 10
   },
   {
-   "id": "b2IgTFd9_oY",
-   "title": "Scared of 2027? New Year Morning Prayer | Deuteronomy 31:8",
-   "published_utc": "2026-12-30T00:09:39Z",
-   "publish_at_utc": "2027-01-01T11:00:00Z",
-   "privacy": "private",
-   "kind": "long",
-   "seconds": 497,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 15
-  },
-  {
    "id": "5qC8sOZHmEM",
    "title": "Nothing Going Right? Morning Prayer When Everything Goes Wrong | Romans 8:28",
    "published_utc": "2026-12-29T23:58:59Z",
@@ -468,18 +480,6 @@
    "categoryId": "22",
    "language": "en",
    "tag_count": 15
-  },
-  {
-   "id": "ze9K9OL6Zq0",
-   "title": "They Threw 3 Men in the Fire. Why Did the King See 4?",
-   "published_utc": "2026-12-29T23:50:28Z",
-   "publish_at_utc": null,
-   "privacy": "public",
-   "kind": "short",
-   "seconds": 47,
-   "categoryId": "22",
-   "language": "en",
-   "tag_count": 17
   }
  ],
  "playlists": {

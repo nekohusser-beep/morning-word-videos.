@@ -1,0 +1,52 @@
+{
+ "video_id": "awOFeR32QxI",
+ "saved_utc": "20270101-152628",
+ "snippet": {
+  "publishedAt": "2025-07-24T16:12:53Z",
+  "channelId": "UCaKI8Xsi-MHu78UnJTY1xpg",
+  "title": "Jesus Is King standing boldly for the Lord!",
+  "description": "",
+  "thumbnails": {
+   "default": {
+    "url": "https://i.ytimg.com/vi/awOFeR32QxI/default.jpg",
+    "width": 120,
+    "height": 90
+   },
+   "medium": {
+    "url": "https://i.ytimg.com/vi/awOFeR32QxI/mqdefault.jpg",
+    "width": 320,
+    "height": 180
+   },
+   "high": {
+    "url": "https://i.ytimg.com/vi/awOFeR32QxI/hqdefault.jpg",
+    "width": 480,
+    "height": 360
+   },
+   "standard": {
+    "url": "https://i.ytimg.com/vi/awOFeR32QxI/sddefault.jpg",
+    "width": 640,
+    "height": 480
+   },
+   "maxres": {
+    "url": "https://i.ytimg.com/vi/awOFeR32QxI/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720
+   }
+  },
+  "channelTitle": "Blessed Prayers",
+  "categoryId": "27",
+  "liveBroadcastContent": "none",
+  "defaultLanguage": "en-US",
+  "localized": {
+   "title": "Jesus Is King standing boldly for the Lord!",
+   "description": ""
+  },
+  "defaultAudioLanguage": "en"
+ },
+ "localizations": {
+  "en-US": {
+   "title": "Jesus Is King standing boldly for the Lord!",
+   "description": ""
+  }
+ }
+}

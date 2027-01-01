@@ -1,0 +1,52 @@
+{
+ "video_id": "BZoGSiGYOvo",
+ "saved_utc": "20270101-152618",
+ "snippet": {
+  "publishedAt": "2025-05-17T14:23:08Z",
+  "channelId": "UCaKI8Xsi-MHu78UnJTY1xpg",
+  "title": "Another Pretty Cool Song #prayer #blessedprayers #faithjourney",
+  "description": "",
+  "thumbnails": {
+   "default": {
+    "url": "https://i.ytimg.com/vi/BZoGSiGYOvo/default.jpg",
+    "width": 120,
+    "height": 90
+   },
+   "medium": {
+    "url": "https://i.ytimg.com/vi/BZoGSiGYOvo/mqdefault.jpg",
+    "width": 320,
+    "height": 180
+   },
+   "high": {
+    "url": "https://i.ytimg.com/vi/BZoGSiGYOvo/hqdefault.jpg",
+    "width": 480,
+    "height": 360
+   },
+   "standard": {
+    "url": "https://i.ytimg.com/vi/BZoGSiGYOvo/sddefault.jpg",
+    "width": 640,
+    "height": 480
+   },
+   "maxres": {
+    "url": "https://i.ytimg.com/vi/BZoGSiGYOvo/maxresdefault.jpg",
+    "width": 1280,
+    "height": 720
+   }
+  },
+  "channelTitle": "Blessed Prayers",
+  "categoryId": "22",
+  "liveBroadcastContent": "none",
+  "defaultLanguage": "en-US",
+  "localized": {
+   "title": "Another Pretty Cool Song #prayer #blessedprayers #faithjourney",
+   "description": ""
+  },
+  "defaultAudioLanguage": "en"
+ },
+ "localizations": {
+  "en-US": {
+   "title": "Another Pretty Cool Song #prayer #blessedprayers #faithjourney",
+   "description": ""
+  }
+ }
+}

@@ -2,7 +2,7 @@ name: iqvid
 on:
   workflow_dispatch:
     inputs:
-      mode: {description: "kw | out | batch | shorts | rank | breakouts | rivals | audit | history | forecast", required: true, default: "kw"}
+      mode: {description: "kw | out | batch | shorts | rank | breakouts | ideas | rivals | audit | history | forecast", required: true, default: "kw"}
       query: {description: "queries separated by |", required: true}
       opts: {description: "extra flags, e.g. --n 12 --top 30", required: false, default: ""}
 permissions:
@@ -27,7 +27,7 @@ jobs:
           YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
         run: |
           mkdir -p reports/iqvid
-          case "$MODE" in breakouts|rivals|audit|history|forecast) TOOL=plus.py; pip install -q cryptography;; *) TOOL=iqvid.py;; esac
+          case "$MODE" in breakouts|ideas|rivals|audit|history|forecast) TOOL=plus.py; pip install -q cryptography;; *) TOOL=iqvid.py;; esac
           python3 "tools/iqvid/$TOOL" "$MODE" "$QUERY" --out "reports/iqvid/run-${{ github.run_id }}" $OPTS
       - name: Commit report
         run: |

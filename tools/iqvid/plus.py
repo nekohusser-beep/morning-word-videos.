@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """IQ Vid Plus (Dec 24 2026): the vidIQ features IQ Vid was missing. Our own code, YouTube Data API reads only.
   breakouts "topic one|topic two"   Shorts from the last 90 days beating their OWN channel's typical Short, with length bands
+  ideas "topic one|topic two"       today's 5 ideas to make, ranked: what is breaking out NOW on small channels, the title shape and the length
   rivals "@handle|@handle"          rival board: last 30 days, typical views, best uploads
   audit                              our channel: 30 days vs the 30 before, by length, hour and title style; best and worst
   history                            our title/thumbnail changes and views a day before and after (needs 2+ snapshots)
@@ -127,6 +128,43 @@ def breakouts(q, a):
     return res, L
 
 
+SHAPES = [("number list", r"^\W*(top\s+)?\d+\s+\w+"), ("how to", r"\bhow (to|i|we)\b"), ("question", r"\?|^(why|what|who|when|is|can|did|does)\b"),
+          ("stop / mistake", r"\b(stop|never|don'?t|mistakes?|wrong)\b"), ("story", r"\b(he|she|they|his|her)\b"), ("free / new tool", r"\b(free|new|just (dropped|killed|released))\b")]
+shape = lambda t: next((n for n, r in SHAPES if re.search(r, t, re.I)), "plain statement")
+
+
+def rank_ideas(wins, n=5):
+    """Pure math, no lookups: same input, same order. Beats its own channel (capped so one freak does not win),
+    still moving today, and recent. One idea per channel, so five ideas are five different proofs."""
+    import math
+    for v in wins:
+        v["shape"] = shape(v["title"])
+        v["idea_score"] = round(min(v["x"], 30) * math.log10(v["perday"] + 10) / math.sqrt(v["age"] + 7), 2)
+    out, seen = [], set()
+    for v in sorted(wins, key=lambda v: (-v["idea_score"], v["id"])):
+        if v["chid"] in seen: continue
+        seen.add(v["chid"]); out.append(v)
+        if len(out) == n: break
+    return out
+
+
+def ideas(q, a):
+    full, L = breakouts(q, a)
+    wins = list({v["id"]: dict(v, topic=r["topic"]) for r in full for v in r["breakouts"]}.values())
+    pick = rank_ideas(wins)
+    if not pick:
+        return dict(ideas=[], full=full), ["No breakouts in this window. Widen it: --days 180 --minviews 2000"] + L
+    count = lambda k: sorted(((sum(v[k] == z for v in wins), z) for z in {v[k] for v in wins}), key=lambda p: (-p[0], str(p[1])))
+    for v in wins: v["len_band"] = band(v["sec"])
+    top, ln = count("shape")[0], count("len_band")[0]
+    H = ["=== TODAY'S IDEAS: %s ===" % q, "From %d breakouts on channels under %s subs, last %d days. Take the idea and the shape, never the wording." % (len(wins), f"{a.maxsubs:,}", a.days), ""]
+    for i, v in enumerate(pick, 1):
+        H += ["%d. [%s] %s" % (i, v["shape"], v["title"][:90]), "   %sx its channel's normal, %s views, %s a day, %ds, %.0f days old | https://youtube.com/shorts/%s" % (v["x"], f"{v['views']:,}", f"{v['perday']:,}", v["sec"], v["age"], v["id"])]
+    H += ["", "Most common winning shape: %s (%d of %d). Most common length: %s (%d of %d)." % (top[1], top[0], len(wins), ln[1], ln[0], len(wins)),
+          "ONE NEXT STEP: make idea 1 in our own words, %s." % pick[0]["len_band"] if "len_band" in pick[0] else "ONE NEXT STEP: make idea 1 in our own words.", ""]
+    return dict(ideas=pick, full=full), H + L
+
+
 def rivals(q, a):
     yt, res, L = api(), [], ["=== RIVAL BOARD (last 30 days) ===", "channel | subs | Shorts: posts, typical, best | long: posts, typical, best"]
     top = []
@@ -251,7 +289,7 @@ def history(q, a):
 
 
 def main():
-    p = argparse.ArgumentParser(); p.add_argument("mode", choices=["breakouts", "rivals", "audit", "history", "forecast", "snapshot"])
+    p = argparse.ArgumentParser(); p.add_argument("mode", choices=["breakouts", "ideas", "rivals", "audit", "history", "forecast", "snapshot"])
     p.add_argument("query", nargs="?", default=""); p.add_argument("--out", default="")
     p.add_argument("--extra", type=int, default=3); p.add_argument("--pages", type=int, default=2); p.add_argument("--days", type=int, default=90)
     p.add_argument("--maxsubs", type=int, default=50000); p.add_argument("--minviews", type=int, default=5000)

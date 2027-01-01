@@ -81,6 +81,14 @@ if PROFILE == "bigskip":
     TOKEN_FILE = os.path.join(HERE, "signin-bigskip.enc")
     QUEUE = os.path.join(HERE, "queue-bigskip")
     DONE = os.path.join(QUEUE, "done")
+elif PROFILE == "iga":           # I've Got An Agent, @IveGotAnAgent (Neko Dec 31 2026). Id is filled by the first "check" run.
+    CHANNEL_ID = os.environ.get("YTP_IGA_CHANNEL", "") or "@IveGotAnAgent"
+    CHANNEL_NAME = "I've Got An Agent"
+    TOKEN_FILE = os.path.join(HERE, "signin-iga.enc")
+    QUEUE = os.path.join(HERE, "queue-iga")
+    DONE = os.path.join(QUEUE, "done")
+elif PROFILE != "bp":
+    sys.exit("unknown channel profile: " + PROFILE)
 UPLOADS = os.path.join(HERE, "uploads", PROFILE)
 UPLOADS_DONE = os.path.join(UPLOADS, "done")
 MAX_UPLOADS_PER_RUN = int(os.environ.get("YTP_MAX_UPLOADS", "5"))  # insert = 1,600 quota units
@@ -1065,6 +1073,8 @@ def gate_block(job):
             return "no IQ Vid run named in iqvid_source"
         if len(job.get("tags") or []) < 8:
             return "only %d tags; IQ Vid tags are not on it" % len(job.get("tags") or [])
+        if PROFILE == "iga" and not str(job.get("neko_ok") or "").strip():
+            return "Neko has not OK'd this file (neko_ok: date + his words)"
         return ""
     name = os.path.basename(job.get("video_url", "") or (job.get("video_parts") or [""])[0])
     p = os.path.join(os.path.dirname(os.path.abspath(__file__)), "gate", name + ".json")

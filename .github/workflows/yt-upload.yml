@@ -18,11 +18,11 @@ on:
         type: choice
         options: [upload, signin, check, recent]
       profile:
-        description: "channel: bigskip or bp"
+        description: "channel: bigskip, bp or iga (I've Got An Agent)"
         required: true
         default: bigskip
         type: choice
-        options: [bigskip, bp]
+        options: [bigskip, bp, iga]
 permissions:
   contents: write
 concurrency:
@@ -68,7 +68,7 @@ jobs:
           mkdir -p reports/yt-push
           OUT="reports/yt-push/run-${{ github.run_id }}-$YTP_PROFILE-$MODE.txt"
           # Push and the daily run do every channel (Nov 28 2026: bp card jobs sat unrun when only bigskip ran).
-          if [ -n "${{ inputs.profile }}" ]; then PROFILES="$YTP_PROFILE"; else PROFILES="bp bigskip"; fi
+          if [ -n "${{ inputs.profile }}" ]; then PROFILES="$YTP_PROFILE"; else PROFILES="bp bigskip"; [ -f tools/yt-push/signin-iga.enc ] && PROFILES="$PROFILES iga"; fi
           rc=0
           for p in $PROFILES; do
             echo "=== profile $p ===" | tee -a "$OUT"

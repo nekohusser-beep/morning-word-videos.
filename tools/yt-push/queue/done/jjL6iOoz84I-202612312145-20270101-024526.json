@@ -1,0 +1,21 @@
+{
+ "job": {
+  "video_id": "jjL6iOoz84I",
+  "category_id": "22",
+  "note": "Studio finish Dec 31 2026: faith Short, category 27 -> 22 (en-US kept)"
+ },
+ "results": [
+  {
+   "video_id": "jjL6iOoz84I",
+   "mode": "apply",
+   "time_utc": "2027-01-01T02:44:59",
+   "changed": [
+    "categoryId"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Letting Go of the Past: Why the Crow Dropped His Stones",
+   "rollback": "reports/yt-push/rollback/jjL6iOoz84I-20270101-024459.json"
+  }
+ ]
+}

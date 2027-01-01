@@ -1,16 +1,58 @@
 {
- "qaQBU1Ij2gM-guide-comment.json": [
+ "GiQaRRZH9lA-202612312145.json": [
   {
-   "video_id": "qaQBU1Ij2gM",
+   "video_id": "GiQaRRZH9lA",
    "mode": "apply",
-   "time_utc": "2026-12-30T19:46:30",
-   "changed": [],
-   "skipped": [
-    "metadata already matches",
-    "comment not allowed with this sign-in (YouTube needs a wider one): post + pin in Studio"
+   "time_utc": "2027-01-01T02:44:50",
+   "changed": [
+    "categoryId"
    ],
+   "skipped": [],
    "errors": [],
-   "live_title": "Why Did Daniel's Answer Take 21 Days? It Left on Day 1"
+   "live_title": "Why Are You Still Tired? Jesus Said This About Rest",
+   "rollback": "reports/yt-push/rollback/GiQaRRZH9lA-20270101-024450.json"
+  }
+ ],
+ "jjL6iOoz84I-202612312145.json": [
+  {
+   "video_id": "jjL6iOoz84I",
+   "mode": "apply",
+   "time_utc": "2027-01-01T02:44:59",
+   "changed": [
+    "categoryId"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Letting Go of the Past: Why the Crow Dropped His Stones",
+   "rollback": "reports/yt-push/rollback/jjL6iOoz84I-20270101-024459.json"
+  }
+ ],
+ "qEpzx-Rwj80-202612312145.json": [
+  {
+   "video_id": "qEpzx-Rwj80",
+   "mode": "apply",
+   "time_utc": "2027-01-01T02:45:08",
+   "changed": [
+    "categoryId"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Can You Forgive Without Trusting Again? The Fox and the Hen",
+   "rollback": "reports/yt-push/rollback/qEpzx-Rwj80-20270101-024508.json"
+  }
+ ],
+ "znxvzKlMnNM-202612312145.json": [
+  {
+   "video_id": "znxvzKlMnNM",
+   "mode": "apply",
+   "time_utc": "2027-01-01T02:45:17",
+   "changed": [
+    "categoryId"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "The Comfort Zone Trap: Why the Mouse Never Left the Jar",
+   "rollback": "reports/yt-push/rollback/znxvzKlMnNM-20270101-024517.json"
   }
  ]
 }

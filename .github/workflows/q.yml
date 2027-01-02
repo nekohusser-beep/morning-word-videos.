@@ -1,0 +1,20 @@
+name: tmp-neh-qa
+on: {push: {branches: [tmp-neh-qa]}}
+permissions: {contents: write}
+jobs:
+  q:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: pip install -q faster-whisper soundfile
+      - run: |
+          python - <<'P'
+          import soundfile as sf
+          from faster_whisper import WhisperModel
+          w=WhisperModel("large-v3-turbo",compute_type="int8")
+          for f in ("mix","bed"):
+              a,_=sf.read(f+".flac",dtype="float32")
+              print("RESULT",f,"|"," ".join(s.text.strip()+(f"[{s.start:.0f}s np{s.no_speech_prob:.2f}]" if f=="bed" else "") for s in w.transcribe(a,language="en",vad_filter=(f=="bed"))[0]))
+          P

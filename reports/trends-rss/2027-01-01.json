@@ -1,203 +1,199 @@
 {
  "geo": "US",
- "made_utc": "2027-01-01T18:34:07",
+ "made_utc": "2027-01-02T01:41:32",
  "items": [
   {
-   "query": "tony diaz",
+   "query": "pickaxe mountain",
    "traffic": "500+",
-   "pubDate": "Fri, 1 Jan 2027 10:20:00 -0800",
+   "pubDate": "Fri, 1 Jan 2027 17:20:00 -0800",
    "news": [
     {
-     "title": "Tony Diaz\u2019s full circle football career lands him back at AT&T Stadium for the Cotton Bowl",
-     "source": "The Gazette"
+     "title": "Iran\u2019s deeply buried nuclear site poses a challenge for biggest U.S. bombs",
+     "source": "The Washington Post"
     },
     {
-     "title": "Toughest test yet awaits Iowa's Tony Diaz, Reece Vander Zee | Leistikow",
-     "source": "Hawk Central"
+     "title": "Why Is Trump Threatening Iran\u2019s Pickaxe Mountain Site?",
+     "source": "Bloomberg.com"
     },
     {
-     "title": "Hawkeyes\u2019 dynamic duo at wide receiver gives them an extra edge",
-     "source": "OurQuadCities"
+     "title": "US strikes may not permanently destroy Iran\u2019s Pickaxe Mountain nuclear site \u2013 WP",
+     "source": "Iran International"
     }
    ],
    "hook": false
   },
   {
-   "query": "adria arjona",
-   "traffic": "200+",
-   "pubDate": "Fri, 1 Jan 2027 10:20:00 -0800",
+   "query": "chris hansen",
+   "traffic": "500+",
+   "pubDate": "Fri, 1 Jan 2027 17:20:00 -0800",
    "news": [
     {
-     "title": "James Gunn\u2019s Man Of Tomorrow First Look At Adria Arjona\u2019s Mystery Character Unveiled",
-     "source": "ScreenRant"
+     "title": "Child Sex Sting Suspect Tells Chris Hansen He Regrets Voting for Trump Over Unreleased Jeffrey Epstein Files",
+     "source": "International Business Times UK"
     },
     {
-     "title": "Man Of Tomorrow Will Feature [Spoiler] And [Spoiler]; Has Adria Arjona Revealed Who She's Playing?",
+     "title": "Child sex sting suspect turns on Trump over Epstein in bonkers Chris Hansen interview",
+     "source": "Raw Story"
+    },
+    {
+     "title": "Child Sex Sting Suspect Tells Chris Hansen He Regrets Voting for Trump Over Unreleased Jeffrey Epstein Files",
+     "source": "inkl"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "van gogh artwork vandalism nyc",
+   "traffic": "200+",
+   "pubDate": "Fri, 1 Jan 2027 17:20:00 -0800",
+   "news": [
+    {
+     "title": "Protester Splatters Red Paint on van Gogh\u2019s \u2018The Starry Night\u2019 at MoMA",
+     "source": "The New York Times"
+    },
+    {
+     "title": "Vincent Van Gogh masterpiece vandalized at MoMA: police",
+     "source": "PIX11"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "christie brinkley",
+   "traffic": "500+",
+   "pubDate": "Fri, 1 Jan 2027 17:20:00 -0800",
+   "news": [
+    {
+     "title": "Christie Brinkley\u2019s Kids Are All Grown Up! See 11 Photos of the Supermodel with Her Children",
+     "source": "Yahoo"
+    },
+    {
+     "title": "Christie Brinkley\u2019s Kids: All About Alexa, Jack and Sailor",
+     "source": "TODAY.com"
+    },
+    {
+     "title": "Meet Christie Brinkley\u2019s 3 Kids, Alexa, Jack and Sailor",
+     "source": "Yahoo News UK"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "the rookie season 9",
+   "traffic": "2000+",
+   "pubDate": "Fri, 1 Jan 2027 17:10:00 -0800",
+   "news": [
+    {
+     "title": "ABC Is Already Lining Up John Nolan's Replacement for The Rookie Season 9",
+     "source": "Comic Book Resources"
+    },
+    {
+     "title": "'The Rookie's Nathan Fillion Confirms Major Guest Star's Return in Season 9",
+     "source": "Yahoo"
+    },
+    {
+     "title": "'The Rookie' S9: Eric Winter On Tim & Lucy's Post-Proposal Nightmare",
+     "source": "Deadline"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "prisoners",
+   "traffic": "500+",
+   "pubDate": "Fri, 1 Jan 2027 17:10:00 -0800",
+   "news": [
+    {
+     "title": "Russia and Ukraine enter 48-hour New Year's ceasefire, swap hundreds more prisoners",
+     "source": "PBS"
+    },
+    {
+     "title": "Russia, Ukraine accuse each other of truce breaches, swap 700 prisoners",
+     "source": "Al Jazeera"
+    },
+    {
+     "title": "Trump and Putin discuss final steps of fragile holiday truce",
+     "source": "Axios"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "digger streaming",
+   "traffic": "200+",
+   "pubDate": "Fri, 1 Jan 2027 17:10:00 -0800",
+   "news": [
+    {
+     "title": "Here\u2019s how \u2018Digger\u2019 can rebound at the Oscars",
      "source": "IMDb"
     },
     {
-     "title": "Man Of Tomorrow Will Feature [Spoiler] And [Spoiler]; Has Adria Arjona Revealed Who She's Playing?",
-     "source": "ComicBookMovie.com"
+     "title": "Tom Cruise\u2019s Biggest Sci-Fi Bomb Officially Begins a New Era on Streaming",
+     "source": "Collider"
+    },
+    {
+     "title": "I Understand Why Digger Divides Critics, But Here's Why You Need To Watch It",
+     "source": "Cinemablend"
     }
    ],
    "hook": false
   },
   {
-   "query": "tony diaz iowa",
-   "traffic": "200+",
-   "pubDate": "Fri, 1 Jan 2027 10:20:00 -0800",
+   "query": "denzel washington movies",
+   "traffic": "1000+",
+   "pubDate": "Fri, 1 Jan 2027 17:10:00 -0800",
    "news": [
     {
-     "title": "Iowa Defensive Tackle Emmanuel Olagbaju Plans to Enter Transfer Portal",
+     "title": "Denzel Washington\u2019s Very R-Rated Thriller Remake Is Coming Back To Streaming Tomorrow",
+     "source": "ScreenRant"
+    },
+    {
+     "title": "The Taking of Pelham 123 Returns to Netflix January 1",
+     "source": "BeritaJejaring.co.id"
+    },
+    {
+     "title": "The Taking of Pelham 123 Joins Netflix\u2019s U.S. Lineup on January 1, 2027",
+     "source": "gadget.qoo10.co.id"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "amber alert",
+   "traffic": "1000+",
+   "pubDate": "Fri, 1 Jan 2027 17:00:00 -0800",
+   "news": [
+    {
+     "title": "Amber Alert issued for child abducted in Taylor County, Kentucky",
+     "source": "WLKY"
+    },
+    {
+     "title": "AMBER Alert issued for child abducted from Taylor County",
+     "source": "WKYT"
+    },
+    {
+     "title": "KSP: AMBER Alert issued for child abducted out of Taylor County",
+     "source": "LEX 18 News"
+    }
+   ],
+   "hook": false
+  },
+  {
+   "query": "brentson buckner",
+   "traffic": "500+",
+   "pubDate": "Fri, 1 Jan 2027 17:00:00 -0800",
+   "news": [
+    {
+     "title": "Coming home: Former Clemson standout Brentson Buckner expected to join Swinney\u2019s staff",
+     "source": "TigerNet"
+    },
+    {
+     "title": "Nick Eason leaving Clemson staff to be the new defensive coordinator at FIU",
      "source": "247Sports"
     },
     {
-     "title": "Iowa Football Transfer Portal Target Already Has Strong Hawkeye Ties",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "The transfer portal has claimed its first player before Iowa's season officially ends",
-     "source": "Dear Old Gold"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "panthers vs predators",
-   "traffic": "2000+",
-   "pubDate": "Fri, 1 Jan 2027 10:10:00 -0800",
-   "news": [
-    {
-     "title": "Panthers at Predators projected lineups",
-     "source": "NHL.com"
-    },
-    {
-     "title": "Panthers vs Predators Prediction, Pick, NHL Odds for Friday, January 1",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Florida Panthers at Nashville Predators: Game Central, How To Watch, Injury Updates",
-     "source": "Sports Illustrated"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "historical drama",
-   "traffic": "500+",
-   "pubDate": "Fri, 1 Jan 2027 10:10:00 -0800",
-   "news": [
-    {
-     "title": "Netflix's 6-Episode Historical Drama Miniseries Is So Good, It Demands A Rewatch",
-     "source": "Yahoo"
-    },
-    {
-     "title": "10 Years Later, Prime Video's 3-Part Historical Romance Series Is Still a Masterpiece",
-     "source": "Collider"
-    },
-    {
-     "title": "The 17 Minutes Cut From A Historical Epic That Changed Everything",
-     "source": "Yahoo"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "elon musk spacex shares gift",
-   "traffic": "200+",
-   "pubDate": "Fri, 1 Jan 2027 10:10:00 -0800",
-   "news": [
-    {
-     "title": "Musk\u2019s Trump Accounts gift reaches 13 million children. An automatic deposit would reach all 70 million",
-     "source": "Fortune"
-    },
-    {
-     "title": "Elon Musk Calls It a Gift \u2018From Me Personally\u2019: Here\u2019s What June 14 Means for SpaceX Investors",
-     "source": "Barchart.com"
-    },
-    {
-     "title": "Bessent, citing Musk\u2019s deposits, says 4 million more Trump Accounts claimed",
-     "source": "The Hill"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "buffington iowa football",
-   "traffic": "200+",
-   "pubDate": "Fri, 1 Jan 2027 10:00:00 -0800",
-   "news": [
-    {
-     "title": "It\u2019s been a journey for Iowa LB Cam Buffington, from 8-man football to the College Football Playoff",
-     "source": "Chicago Tribune"
-    },
-    {
-     "title": "Iowa\u2019s CFP Record-Setter Learned From NFL All-Pro",
-     "source": "Yahoo Sports"
-    },
-    {
-     "title": "Photo",
-     "source": "Northwest Arkansas Democrat-Gazette"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "the take netflix",
-   "traffic": "2000+",
-   "pubDate": "Fri, 1 Jan 2027 09:50:00 -0800",
-   "news": [
-    {
-     "title": "Robert Pattinson\u2019s Very R-Rated Heist Thriller Sets Netflix Release Date",
-     "source": "Collider"
-    },
-    {
-     "title": "Netflix Brings In James Bond for New 2027 Heist Thriller Releasing in 3 Weeks",
-     "source": "Yahoo"
-    },
-    {
-     "title": "Netflix Sets January 15 Debut for Robert Pattinson Heist Thriller",
-     "source": "BeritaJejaring.co.id"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "the take movie",
-   "traffic": "2000+",
-   "pubDate": "Fri, 1 Jan 2027 09:50:00 -0800",
-   "news": [
-    {
-     "title": "Hollywood Minute: January movies bring action, drama and more",
-     "source": "CNN"
-    },
-    {
-     "title": "January Movies Preview: \u2018Slayground,\u2019 \u2018The Take,\u2019 \u2018A Long Winter,\u2019 \u2018The Beekeeper 2\u2019 & More",
-     "source": "The Playlist"
-    },
-    {
-     "title": "Poll: Vote For Your Most Anticipated Movies Of January",
-     "source": "Rotten Tomatoes"
-    }
-   ],
-   "hook": false
-  },
-  {
-   "query": "nfl mock draft 2027",
-   "traffic": "1000+",
-   "pubDate": "Fri, 1 Jan 2027 09:50:00 -0800",
-   "news": [
-    {
-     "title": "2027 NFL Mock Draft: Drew Mestemaker Or Austin Simmons No. 1? 4 QBs Go In Top 10",
-     "source": "FOX Sports"
-    },
-    {
-     "title": "2027 NFL mock draft roundup as top half of draft order becomes clearer",
-     "source": "USA Today"
-    },
-    {
-     "title": "Dolphins Could Strike Gold by Trading No. 1 Pick in 2027 Draft",
-     "source": "Yahoo Sports"
+     "title": "Clemson Football Staff Turnover Continues, Hope on the Horizon?",
+     "source": "Shakin The Southland"
     }
    ],
    "hook": false

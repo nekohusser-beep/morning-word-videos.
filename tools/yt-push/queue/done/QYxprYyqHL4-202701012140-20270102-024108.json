@@ -1,0 +1,20 @@
+{
+ "job": {
+  "video_id": "QYxprYyqHL4",
+  "category_id": "22"
+ },
+ "results": [
+  {
+   "video_id": "QYxprYyqHL4",
+   "mode": "apply",
+   "time_utc": "2027-01-02T02:40:32",
+   "changed": [
+    "categoryId"
+   ],
+   "skipped": [],
+   "errors": [],
+   "live_title": "Wolf in Sheep's Clothing: The Wolf Who Ate Grass",
+   "rollback": "reports/yt-push/rollback/QYxprYyqHL4-20270102-024033.json"
+  }
+ ]
+}

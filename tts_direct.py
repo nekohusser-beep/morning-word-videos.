@@ -14,6 +14,6 @@ for j in J:
         torch.manual_seed(11+take*17)
         a=m.generate(j["text"],audio_prompt_path="ny_ref.wav",exaggeration=ex,cfg_weight=cf,temperature=.8).squeeze(0).numpy()
         f=f"o/{j['id']}_t{take}";sf.write(f+".wav",a,m.sr)
-        W=[{"w":x.word.strip(),"t0":x.start,"t1":x.end} for s in w.transcribe(f+".wav",language="en",word_timestamps=True)[0] for x in s.words]
+        W=[{"w":x.word.strip(),"t0":x.start,"t1":x.end} for s in w.transcribe(librosa.resample(a,orig_sr=m.sr,target_sr=16000).astype("float32"),language="en",word_timestamps=True)[0] for x in s.words]
         H=N(" ".join(x["w"] for x in W));r=difflib.SequenceMatcher(None,R,H,autojunk=False).ratio()
         json.dump({"ratio":r,"mos":MOS(a,m.sr),"words":W,"dur":len(a)/m.sr,"ex":ex,"cf":cf},open(f+".json","w"));print(j["id"],take,round(r,3),round(len(a)/m.sr,1)," ".join(H),flush=True)

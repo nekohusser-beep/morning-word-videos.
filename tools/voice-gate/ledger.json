@@ -722,5 +722,23 @@
   "mos_min": 3.819,
   "flat": 0.017,
   "time_utc": "2026-12-30T00:32:45Z"
+ },
+ "0ad50f19f1f19c7e75f64fb927f0d4bb9a40be6eee25f9f5821f067d2c192d4b": {
+  "pass": true,
+  "summary": "PASS mean 4.108 min 3.896 flat 0.0389",
+  "label": "916050799.mp4",
+  "mos_mean": 4.108,
+  "mos_min": 3.896,
+  "flat": 0.0389,
+  "time_utc": "2027-01-02T12:53:25Z"
+ },
+ "c2535741c5dd58178cff0b945728f6de429583ef9c65e393b58beed3d54015a8": {
+  "pass": false,
+  "summary": "FAIL mean 4.091 min 3.773 flat 0.0441; window 30.0s scores 3.773 (< 3.8)",
+  "label": "916054157.mp4",
+  "mos_mean": 4.091,
+  "mos_min": 3.773,
+  "flat": 0.0441,
+  "time_utc": "2027-01-02T12:53:36Z"
  }
 }

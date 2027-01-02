@@ -1,0 +1,2 @@
+PASS 916050799.mp4 PASS mean 4.108 min 3.896 flat 0.0389
+FAIL 916054157.mp4 FAIL mean 4.091 min 3.773 flat 0.0441; window 30.0s scores 3.773 (< 3.8)

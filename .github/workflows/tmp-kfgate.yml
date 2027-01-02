@@ -1,0 +1,32 @@
+name: tmp-kfgate
+on:
+  push:
+    branches: [tmp-s0102-kfgate]
+permissions:
+  contents: write
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: deps
+        run: pip install -q torch torchaudio --index-url https://download.pytorch.org/whl/cpu && pip install -q librosa praat-parselmouth scipy soundfile imageio-ffmpeg
+      - name: get files
+        env: {GH_TOKEN: "${{ secrets.GITHUB_TOKEN }}"}
+        run: |
+          mkdir -p kf
+          for a in 916050799 916054157; do curl -sL -H "Authorization: Bearer $GH_TOKEN" -H "Accept: application/octet-stream" -o kf/$a.mp4 https://api.github.com/repos/${{ github.repository }}/releases/assets/$a; done
+          ls -la kf
+          for f in kf/*.mp4; do ffprobe -v error -show_entries stream=width,height,codec_name -show_entries format=duration -of compact $f; done > kf/probe.txt 2>&1 || true
+      - name: gate
+        run: |
+          python3 tools/voice-gate/check.py kf/916050799.mp4 kf/916054157.mp4 > kf/gate.txt 2>&1 || true
+          cat kf/gate.txt
+      - name: save
+        run: |
+          mkdir -p reports/sleep-shift/2027-01-02
+          cp kf/gate.txt kf/probe.txt reports/sleep-shift/2027-01-02/ || true
+          git config user.name gate-bot; git config user.email actions@users.noreply.github.com
+          git add reports/sleep-shift/2027-01-02 tools/voice-gate/ledger.json
+          git commit -qm "kf gate result" && git push -q origin HEAD:tmp-s0102-kfgate
